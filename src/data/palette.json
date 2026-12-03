@@ -1,12 +1,20 @@
-{
-  "midnight": "#101322",
-  "panel": "#1A2035",
-  "terrain": "#2A324C",
-  "border": "#424D70",
-  "frost": "#F1F3FF",
-  "mist": "#B5BED9",
-  "lime": "#D6FF69",
-  "mint": "#5EE4BB",
-  "iris": "#BDACFF",
-  "fjord": "#172F55"
+﻿{
+  "obsidian": "#101010",
+  "lime": "#84F000",
+  "gold": "#FFC53D",
+  "ivory": "#FFF1D2",
+  "crimson": "#B51E32",
+  "purple": "#603B91",
+  "aegean": "#2458A6",
+  "sunset": "#FF8736",
+  "forest": "#28633B",
+  "midnight": "#101010",
+  "panel": "#1A1712",
+  "terrain": "#2A2418",
+  "border": "#FFC53D",
+  "frost": "#FFF1D2",
+  "mist": "#C9B98A",
+  "mint": "#84F000",
+  "iris": "#603B91",
+  "fjord": "#2458A6"
 }

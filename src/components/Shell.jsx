@@ -16,7 +16,7 @@ export default function Shell({save,screen,setScreen,children,onToggleSound,mute
     <aside className="scuph-nav" aria-label="Main navigation">
       <div className="brand-lockup">
         <img src="./assets/brand/scuph-logo.png" alt="SCUPH logo" width="64" height="36"/>
-        <div><div className="kicker">NO TURD LEFT BEHIND</div><h1>SCUPH <span>SAFARI</span></h1></div>
+        <div><div className="kicker">THE AGE OF OLYMPUS</div><h1>SCUPH <span>SAFARI</span></h1></div>
       </div>
       <div className="profile-mini">
         <div className="row"><strong>{active.sprite} {active.name}</strong><span>Lv {save.level}</span></div>
@@ -29,7 +29,7 @@ export default function Shell({save,screen,setScreen,children,onToggleSound,mute
       </nav>
       <div style={{display:'grid',gap:8}}>
         <button className="ghost-btn" onClick={onToggleSound}>{muted?'🔇 Sound off':'🔊 Sound on'}</button>
-        <div className="small">Game coins/bones/XP are not $SCUPH.</div>
+        <div className="small">Coins, bones, XP — not $SCUPH.</div>
       </div>
     </aside>
     <main className="shell-main">{children}</main>

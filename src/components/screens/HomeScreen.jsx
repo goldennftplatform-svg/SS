@@ -25,9 +25,9 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate}){
     <section className="hero-banner">
       <div>
         <div className="eyebrow">SCUPH DIGITAL UNIVERSE � MAPLE VALLEY TO OLYMPIA</div>
-        <h2>NO TURD <em>LEFT BEHIND.</em></h2>
-        <p>Lead the SCUPH Safari crew through the South Sound. Ride routes, clear yards, train in the Academy, and build your legend. <strong>Everybody talks shit. We SCUPH it.</strong></p>
-        <div class="notice" style={{marginTop:12}}>Mascot identity: SCUPH King (ginger/red-bearded, purple crown/cloak, gold detailing) is the franchise mascot direction. <strong>Asset needed:</strong> final SCUPH King character art/portrait pack; current build uses existing logo + in-game character sprites/placeholders.</div>
+        <h2>AGE OF <em>OLYMPUS</em></h2>
+        <p>A premium retro pixel-art adventure where pet cleanup becomes legend. Guide heroic hounds through mythic realms, clear every yard, and claim your laurel. <strong>Time to SCUPH.</strong></p>
+        <div class="notice" style={{marginTop:12}}>Signature hero: a golden retriever in black "Deal With It" sunglasses, golden laurel crown, and crimson Roman cape. <strong>Asset needed:</strong> final pixel sprite sheet/portraits for the full Olympus cast.</div>
         <div className="hero-actions">
           <button className="primary-btn" onClick={()=>onNavigate('map')}>Start / Continue Adventure</button>
           <button className="ghost-btn" onClick={()=>onNavigate('academy')}>Train in Academy</button>
@@ -64,7 +64,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate}){
     </div>
 
     <div className="grid-2" style={{marginTop:16}}>
-      <div className="panel-card"><h3>Campaign Progress</h3><p>{campaignDone} branches secured. Olympia is the final campaign goal.</p><div className="xpbar"><i style={{width:`${(campaignDone/cities.length)*100}%`}}/></div><p className="small">Next target: {nextCity.name}</p><button className="ghost-btn" onClick={()=>onNavigate('map')}>Open Campaign Map</button></div>
+      <div className="panel-card"><h3>Campaign Progress</h3><p>{campaignDone} realms secured across the South Sound empire. Olympia is the final throne.</p><div className="xpbar"><i style={{width:`${(campaignDone/cities.length)*100}%`}}/></div><p className="small">Next target: {nextCity.name}</p><div className="small" style={{marginTop:8}}>Realms: Gardens of Olympus · Roman Colosseum · Forgotten Temple · Valley of the Gods · Golden Acropolis · Midnight Kingdom · Imperial Courtyard · Throne of Hercules</div><button className="ghost-btn" onClick={()=>onNavigate('map')}>Open Campaign Map</button></div>
       <div className="panel-card"><h3>Academy Progress</h3><p>Learn real cleanup, safety, route planning, and business fundamentals.</p><div className="xpbar"><i style={{width:`${ap.pct}%`}}/></div><p className="small">{ap.done}/{ap.total} lessons complete</p><button className="ghost-btn" onClick={()=>onNavigate('academy')}>Open Academy</button></div>
     </div>
   </div>
