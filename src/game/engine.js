@@ -1,12 +1,12 @@
-// Pure game logic. Kept free of React so platform adapters (Hopcity netcode,
-// wallet providers, etc.) can reuse it later.
-
-import { CHARACTERS, SERVICES, XP_PER_LEVEL, pickPerkChoices } from '../data/gameData.js'
+﻿import { CHARACTERS, SERVICES, XP_PER_LEVEL, pickPerkChoices } from '../data/gameData.js'
 import { open } from './region.js'
+import { evaluateAchievements, ACHIEVEMENTS } from '../data/achievements.js'
 
 const SAVE_KEY = 'scuph-safari-save-v1'
+export const SAVE_VERSION = 2
 
 export const defaultSave = () => ({
+  saveVersion: SAVE_VERSION,
   coins: 120,
   bones: 0,
   xp: 0,
@@ -26,14 +26,57 @@ export const defaultSave = () => ({
   dialogueSeen: [],
   eventLog: [],
   contract: null,
+  territories: {},
+  routeRecords: {},
+  lastCity: 0,
+  achievements: [],
+  achievementStats: { bestStars: 0, perfectYards: 0 },
+  academy: {},
+  settings: { seenIntro: false },
 })
+
+export function migrateSave(raw){
+  const base = defaultSave()
+  const s = raw && typeof raw === 'object' ? raw : {}
+  const merged = {
+    ...base,
+    ...s,
+    saveVersion: SAVE_VERSION,
+    upgrades: { ...base.upgrades, ...(s.upgrades || {}) },
+    territories: { ...base.territories, ...(s.territories || {}) },
+    routeRecords: { ...base.routeRecords, ...(s.routeRecords || {}) },
+    achievements: Array.isArray(s.achievements) ? s.achievements : base.achievements,
+    achievementStats: { ...base.achievementStats, ...(s.achievementStats || {}) },
+    academy: { ...base.academy, ...(s.academy || {}) },
+    settings: { ...base.settings, ...(s.settings || {}) },
+  }
+  // normalize known fields
+  merged.level = Math.max(1, Number(merged.level)||1)
+  merged.coins = Math.max(0, Number(merged.coins)||0)
+  merged.bones = Math.max(0, Number(merged.bones)||0)
+  merged.xp = Math.max(0, Number(merged.xp)||0)
+  merged.reputation = Math.max(0, Math.min(5, Number(merged.reputation)||0))
+  merged.streak = Math.max(1, Number(merged.streak)||1)
+  if(!CHARACTERS.some(c=>c.id===merged.activeCharacter)) merged.activeCharacter = base.activeCharacter
+  merged.unlockedCharacters = Array.isArray(merged.unlockedCharacters)?merged.unlockedCharacters.filter(id=>CHARACTERS.some(c=>c.id===id)):base.unlockedCharacters
+  if(!merged.unlockedCharacters.includes('sir-scoops')) merged.unlockedCharacters.unshift('sir-scoops')
+  merged.unlockedServices = Array.isArray(merged.unlockedServices)?merged.unlockedServices.filter(id=>SERVICES.some(sv=>sv.id===id)):base.unlockedServices
+  if(!merged.unlockedServices.includes('waste-removal')) merged.unlockedServices.unshift('waste-removal')
+  merged.perks = Array.isArray(merged.perks)?merged.perks.filter(Boolean):[]
+  merged.storySeen = Array.isArray(merged.storySeen)?merged.storySeen:[]
+  merged.dialogueSeen = Array.isArray(merged.dialogueSeen)?merged.dialogueSeen:[]
+  merged.eventLog = Array.isArray(merged.eventLog)?merged.eventLog.slice(0,6):[]
+  const evald = evaluateAchievements(merged)
+  merged.achievements = evald.achievements
+  return merged
+}
 
 export function loadSave() {
   try {
     const raw = localStorage.getItem(SAVE_KEY)
     if (!raw) return defaultSave()
     const parsed = JSON.parse(raw)
-    return { ...defaultSave(), ...parsed, upgrades: { ...defaultSave().upgrades, ...(parsed.upgrades || {}) } }
+    return migrateSave(parsed)
   } catch {
     return defaultSave()
   }
@@ -41,10 +84,8 @@ export function loadSave() {
 
 export function persistSave(save) {
   try {
-    localStorage.setItem(SAVE_KEY, JSON.stringify(save))
-  } catch {
-    /* storage disabled - game still works in memory */
-  }
+    localStorage.setItem(SAVE_KEY, JSON.stringify(migrateSave(save)))
+  } catch { /* storage disabled - game still works in memory */ }
 }
 
 export function characterById(id) {
@@ -64,7 +105,6 @@ export function progressToNextLevel(xp, level) {
   return { current: xp, need, pct: Math.min(100, (xp / need) * 100) }
 }
 
-// Score a finished route. `performance` is 0..1 (cleanliness + speed + combo).
 export function scoreRoute({ performance, urgency = false, character, mistakes = 0 }) {
   const stars = performance >= 0.93 ? 3 : performance >= 0.68 ? 2 : 1
   const baseCoins = Math.round(35 + performance * 70)
@@ -77,8 +117,6 @@ export function scoreRoute({ performance, urgency = false, character, mistakes =
   return { stars, coins, xp, bones, repDelta, revenue }
 }
 
-// Score a full yard job (find + scoop + mow + rake). More valuable than a
-// drive-by route because the customer trusts you with more of their yard.
 export function scoreYardJob({ performance, character, perks = [], mistakes = 0 }) {
   const stars = performance >= 0.93 ? 3 : performance >= 0.68 ? 2 : 1
   const perkBonus = perks.length * 0.05
@@ -99,8 +137,13 @@ export function rollPerkChoices(save) {
   return pickPerkChoices(save.perks || [], 3)
 }
 
+export function unlockAchievements(save){
+  const evald = evaluateAchievements(save)
+  return { ...save, achievements: evald.achievements, newlyUnlockedAchievements: evald.unlocked }
+}
+
 export function applyRewards(save, rewards) {
-  const next = { ...save, upgrades: { ...save.upgrades } }
+  const next = migrateSave({ ...save, upgrades: { ...save.upgrades }, achievementStats: { ...save.achievementStats } })
   next.coins += rewards.coins
   next.bones += rewards.bones
   next.xp += rewards.xp
@@ -109,6 +152,8 @@ export function applyRewards(save, rewards) {
   if (rewards.yard) next.yardJobsCompleted = (next.yardJobsCompleted || 0) + 1
   next.franchiseRevenue += rewards.revenue
   next.reputation = Math.max(0, Math.min(5, +(next.reputation + rewards.repDelta).toFixed(2)))
+  next.achievementStats.bestStars = Math.max(next.achievementStats.bestStars||0, rewards.stars||0)
+  if(rewards.yard && rewards.stars===3) next.achievementStats.perfectYards = (next.achievementStats.perfectYards||0)+1
 
   const need = XP_PER_LEVEL(next.level)
   if (next.xp >= need) {
@@ -120,24 +165,16 @@ export function applyRewards(save, rewards) {
     next.unlockedServices = [...new Set([...next.unlockedServices, ...newServices])]
     next.levelUpFlash = true
   }
-  return next
+  return unlockAchievements(next)
 }
 
-// A rotating contract gives every job a reason to exist beyond the map grind.
 export function makeContract(save, cities) {
   const available = cities.filter((c) => open(save, c.id))
   const pool = available.length ? available : cities.slice(0, 1)
   const city = pool[Math.floor(Math.random() * pool.length)]
   const goals = { yard: 4, route: 5, urgent: 3 }
   const rewards = { yard: 35, route: 45, urgent: 60 }
-  return {
-    city: city.id,
-    type: city.special,
-    goal: goals[city.special] || 4,
-    progress: 0,
-    reward: rewards[city.special] || 35,
-    label: city.special === 'yard' ? 'Yard Refreshes' : city.special === 'urgent' ? 'Rush cleanups' : 'Bike routes',
-  }
+  return { city: city.id, type: city.special, goal: goals[city.special] || 4, progress: 0, reward: rewards[city.special] || 35, label: city.special === 'yard' ? 'Yard Refreshes' : city.special === 'urgent' ? 'Rush cleanups' : 'Bike routes' }
 }
 
 export function updateContract(save, cities, result) {
@@ -168,12 +205,6 @@ export function buyUpgrade(save, upgradeId, upgradeDef) {
   if (level >= upgradeDef.max) return { save, ok: false, reason: 'maxed' }
   const cost = upgradeCost(upgradeDef, level)
   if (save.coins < cost) return { save, ok: false, reason: 'coins' }
-  return {
-    ok: true,
-    save: {
-      ...save,
-      coins: save.coins - cost,
-      upgrades: { ...save.upgrades, [upgradeId]: level + 1 },
-    },
-  }
+  return { ok: true, save: { ...save, coins: save.coins - cost, upgrades: { ...save.upgrades, [upgradeId]: level + 1 } } }
 }
+
