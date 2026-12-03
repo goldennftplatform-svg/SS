@@ -16,24 +16,24 @@ const L = (speaker, text) => ({ speaker, text })
 
 export const SCRIPTS = {
   intro: [
-    L('narrator', 'Maple Valley, Washington. A quiet street. A very not-quiet pile.'),
+    L('narrator', 'The Gardens of Olympus. A quiet path. A very not-quiet mess.'),
     L('mascot', 'Excuse me. I have been left unattended. Again.'),
     L('scoops', 'Fear not, citizen. The Knight Scūphr has arrived.'),
-    L('scoops', 'My scooper is polished. My visor is straight. My route is... substantial.'),
-    L('narrator', 'One street. One scoop. One small business. Tap anywhere to begin the takeover.'),
+    L('scoops', 'My scoop is legendary. My shades are on. My cape is immaculate.'),
+    L('narrator', 'One realm. One scoop. One legend. Tap anywhere to begin.'),
   ],
   dispatch: [
     L('dispatch', 'New work in {city}! The {job} request just came in.'),
     L('customer', 'Oh! You found it. I was about to get the rake. No rush,Scūphr.'),
   ],
   routeStart: [
-    L('dispatch', 'Your eBike has two assist charges. Use Shift or Boost before a gap for extra points. Follow the opening arrows at work fences.'),
-    L('dispatch', 'Ride to the client, park, then work the yard on foot. Jump the road gaps for points. Haul five piles back to your bike. Finish on time with 1,200 points for 25 extra coins.'),
+    L('dispatch', 'Your chariot has two boost charges. Use Shift or Boost before a gap for extra points. Follow the opening arrows at work fences.'),
+    L('dispatch', 'Ride to the courtyard, park, then scuph on foot. Jump gaps for glory. Haul five relics back to your chariot. Finish on time with 1,200 points for 25 extra coins.'),
   ],
-  mowerStart: [L('dispatch','Ride to the client, then stripe the whole lawn. Your mower goes straight until it reaches a hedge. Leave yourself room to turn!')],
+  mowerStart: [L('dispatch','Ride to the grove, then clear every stripe. Your mower goes straight until it reaches a hedge. Leave room to turn!')],
   yardStart: [
     L('customer', 'Bushes, piles, grass, leaves — and my truck is the dump point.'),
-    L('scoops', 'Carry only what you can haul. Keep moving or the chain dies. No farming today!'),
+    L('scoops', 'Carry only what you can haul. Keep moving or the chain dies. No farming.'),
   ],
   hotStreak: [L('scoops', 'HOT STREAK! The crowd is starting to notice.')],
   storm: [L('dispatch', 'SCUPH STORM! Keep that chain alive!')],
@@ -44,37 +44,37 @@ export const SCRIPTS = {
   found: [L('scoops', 'Found you. No pile escapes the visor.')],
   phase: [L('dispatch', 'Phase clear. Advance to the next station!')],
   gust: [L('mascot', 'WIND! I did not consent to be airborne!')],
-  onTime: [L('dispatch', 'Departure made! The next client is already waiting.')],
-  late: [L('dispatch', 'You missed the departure! The client cancelled and the referral is gone.')],
+  onTime: [L('dispatch', 'Departure made! The next realm awaits.')],
+  late: [L('dispatch', 'You missed the departure! The referral is lost.')],
   perfect: [
-    L('customer', 'Spotless. Absolutely spotless. Did you polishthe grass too?'),
-    L('scoops', 'Only the grass that required it, madam.'),
+    L('customer', 'Spotless. Absolutely spotless. Did you polish the marble too?'),
+    L('scoops', 'Only the marble that required it.'),
   ],
   good: [L('customer', 'That is a huge improvement. Thank you,Scūphr!')],
-  rough: [L('customer', 'A valiant start! A few stragglers remain, but the yard breathes easier.')],
+  rough: [L('customer', 'A valiant start! A few stragglers remain, but the realm breathes easier.')],
   branch: [
-    L('dispatch', 'Branch established in {city}! Your flag goes up.'),
-    L('captain', 'That is how a route becomes a network. Onward!'),
+    L('dispatch', 'Realm secured in {city}! Your banner rises.'),
+    L('captain', 'That is how a route becomes an empire. Onward!'),
   ],
   olympia: [
-    L('narrator', 'Olympia secured. The capital knows the name SCUPH.'),
-    L('scoops', 'We came. We scooped. We left a cleaner kingdom.'),
+    L('narrator', 'Olympia secured. The throne knows the name SCUPH.'),
+    L('scoops', 'We came. We scuphed. We left a cleaner kingdom.'),
   ],
   levelUp: [
-    L('narrator', 'LEVEL {level}! A new chapter opens for the crew.'),
-    L('scoops', 'A bigger shovel is fine, but a bigger heart is better.'),
+    L('narrator', 'LEVEL {level}! A new chapter opens for the heroes.'),
+    L('scoops', 'A bigger scooper is fine, but a sharper shade game is better.'),
   ],
   contract: [
-    L('dispatch', 'Daily contract complete: {goal}. Bonus {reward} coins deposited!'),
+    L('dispatch', 'Daily decree complete: {goal}. Bonus {reward} coins deposited!'),
   ],
   contractHint: [
-    L('dispatch', 'Current contract: {goal} in {city}. Finish it for {reward} bonus coins.'),
+    L('dispatch', 'Current decree: {goal} in {city}. Finish it for {reward} bonus coins.'),
   ],
   hub: [
-    L('hopscotch', 'I sniffed the whole map. Everything smells like opportunity.'),
-    L('duchess', 'And a little like litter boxes. We should charge extra.'),
+    L('hopscotch', 'I scouted the whole realm. Everything smells like opportunity.'),
+    L('duchess', 'And a little like ancient litter. We should charge extra.'),
   ],
-  unlocked: [L('narrator', 'New crew and services unlocked. Check Crew & HQ!')],
+  unlocked: [L('narrator', 'New heroes and services unlocked. Check Crew & HQ!')],
 }
 
 export function buildLines(key, ctx = {}) {

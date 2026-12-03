@@ -4,7 +4,7 @@
 
 **New in this build:** a full in-game dialogue cast (intro, dispatch, combo callouts, customer reactions, branch/level celebrations), a procedural **instrumental 8-bit soundtrack** — main map theme plus `route`, `yard` and `urgent` loops, with extra layers unlocking at levels 3 and 5 — generated at the reference track's ~112 BPM in E♭ minor. No vocals, no samples, no downloads. Tap-to-advance dialogue blips, scoop/coin/fanfare SFX, and a mute button are included. The map now has a campaign tracker, daily contract, next-unlock meter, activity log, animated flags/paws/sparkles and per-town customer progress rings. Streaks of 3+ clean jobs pay a bonus. Yard Jobs are now real action sprints: the knight moves and collects on contact while a departure clock threatens your pay, reputation and regulars.
 
-**Current campaign: South Sound takeover.** Start on the interactive 20-city atlas. Dispatch a job in Maple Valley, win regular customers and establish your first branch. Each flag opens neighboring markets and pays six coins on future jobs. Choose your road to Olympia, reinvest spare coins in local flyers, or build out every district. The atlas is a schematic inspired by western Washington, not a navigation map. Open `release/SCUPH-SAFARI.html` for the standalone build.
+**Current campaign: Age of Olympus.** Start on the interactive 20-city realm atlas. Dispatch a job, win regular customers, and secure realms on the road to Olympia. Each flag opens neighboring markets and pays six coins on future jobs. Choose your road to Olympia, reinvest spare coins in local flyers, or build out every district. The atlas is a schematic inspired by western Washington, not a navigation map. Open `release/SCUPH-SAFARI.html` for the standalone build.
 
 > **Making the world cleaner, one scoop at a time.**
 
@@ -39,7 +39,7 @@ No backend, no accounts, no wallet needed to play. Progress saves in `localStora
 - **🚨 Rush Cleanup:** the same street ride at night — 2× rewards, faster bike, tighter clock.
 - **🏡 Yard refresh:** after the ride, find and scoop hidden piles, mow and rake. Return to the bike when the bag fills.
 - **Roguelite perk cards:** every level-up offers 3 of 8 perks (Bigger Haul, Turbo Mower, Leaf Blower 3000, Golden Scoop, Super Sniffer, Hearth Shield, Rally Timer, Combo Keeper). **Earned, never bought.**
-- **6 characters** with unique perks and unlock levels (Sir Scoops-a-Lot, Hopscotch Hound, Duchess Litterly, Sir Wags-a-Lot, Sir Hearthguard, Captain Sunbeam)
+- **6 characters** with unique perks and unlock levels (Argos the Golden, Scout the Shepherd, Cleo the Tabby, Brutus the Pit, Titan the Bulldog, Corgi Caesar)
 - **The Upsell Tree:** all 6 real SCUPH services with real prices, unlocked as your reputation grows
 - **Economy:** coins, bones, XP, reputation stars, day streak, franchise revenue, Clash-style HQ upgrades
 - **Story + Business Lessons:** "Your First Route" → "Scūph Franchise"
@@ -79,7 +79,7 @@ SCUPH-SAFARI/
 ├── docs/GDD.md              # full game design document
 ├── public/assets/
 │   ├── characters/          # drop character art here (placeholder now)
-│   └── brand/               # logo, frog-knight art, etc.
+│   └── brand/               # logo, olympus art/sheets, etc.
 ├── src/
 │   ├── data/gameData.js     # characters, services, upgrades, story (single source of truth)
 │   ├── game/engine.js       # pure logic: scoring, rewards, save, upgrades
@@ -116,7 +116,7 @@ The architecture keeps game logic pure (`src/game/engine.js`) so your other proj
 
 ## Swapping in the real art
 
-1. Put your SCUPH logo and vintage frog-knight images into `public/assets/brand/` and `public/assets/characters/`.
+1. Put final Olympus pixel-art sheets into `public/assets/olympus/` following `docs/OLYMPUS_ASSET_MANIFEST.md`.
 2. In `src/data/gameData.js`, add an `image` field to each character (e.g. `image: '/assets/characters/sir-scoops.png'`).
 3. In `Hub.jsx` / `RouteGame.jsx`, replace the emoji sprite with `<img src={char.image} />`.
 4. Keep the `color`/`accent` values for card trim — they're tuned to the sunset palette.

@@ -152,7 +152,7 @@ export const CHARACTER_ART = {
 export const BRAND_ART = {
   logo: '/assets/brand/scuph-logo.png',
   keyArt: null,
-  rally: '/assets/brand/safari-knights-rally.gif',
-  lineup: '/assets/brand/frog-knights-castle-lineup.png',
+  rally: null, // legacy asset removed from Olympus direction
+  lineup: null, // legacy asset removed from Olympus direction
   olympusManifest: '/docs/OLYMPUS_ASSET_MANIFEST.md',
 }
