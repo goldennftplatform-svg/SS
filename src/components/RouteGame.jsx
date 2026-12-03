@@ -92,19 +92,19 @@ export default function RouteGame({ market, characterId, urgency, upgrades, leve
   const jumpNow=!steerNext && eta<=.67 && eta>0
   const side=['left','right','center'][run.gapIndex]
   const district=Math.min(2,Math.floor(run.distance/25))
-  return <div className={`ride-game block-${district} ${urgency?'urgent':''}`}>
-    <div className="ride-hud"><button className="hud-quit" onClick={onQuit}>← Map</button><strong>{market}</strong><span className="ride-hud-right">⚡ eBike → {mower?'Mow':'Scoop'}</span></div>
+  return <div className={`ride-game block-${district} realm-bg ${urgency?"realm-midnight-kingdom":"realm-gardens-olympus"} ${urgency?'urgent':''}`}><div className="realm-overlay" aria-hidden="true"/>
+    <div className="ride-hud"><button className="hud-quit" onClick={onQuit}>← Map</button><strong>{market}</strong><span className="ride-hud-right">⚡ Chariot → {mower?'Mow':'Scoop'}</span></div>
     <div className="ride-minimap"><div className="ride-mini-track">
       <i className="ride-mini-fill" style={{width:progress(run.distance)}}/>
       {GAPS.map(at=><span key={at} className="ride-mini-house" style={{left:progress(at)}}>∧</span>)}
       <span className="ride-mini-house" style={{left:'98%'}}>🏡</span><b className="ride-mini-bike" style={{left:progress(run.distance)}}>🚲</b>
     </div></div>
-    <div className="stop-order"><small>SCUPH DISPATCH · LEG 1/2 · {['Cedar Row','Market Steps','Sound View'][district]}</small>
-      <strong>{!started?'Steer past fences. Jump the gaps.':steerNext?`Fence ahead · stay ${fence.side>0?'RIGHT ▶':'◀ LEFT'}`:jumpNow?'Jump now!':gap?`Gap ahead · bonus paw ${side}`:'Customer’s gate ahead'}</strong>
+    <div className="stop-order"><small>SCUPH DISPATCH · LEG 1/2 · {['Gardens Path','Marble Steps','Olympus View'][district]}</small>
+      <strong>{!started?'Steer past fences. Jump the gaps. Time to SCUPH.':steerNext?`Fence ahead · stay ${fence.side>0?'RIGHT ▶':'◀ LEFT'}`:jumpNow?'Jump now!':gap?`Gap ahead · bonus paw ${side}`:'Customer’s gate ahead'}</strong>
       <span>{!started?'Arrows steer · Space jumps · Shift boosts. Clear a gap on assist for +25.':`Next: ${Math.ceil(Math.max(0,(steerNext?fence.at:gap??LENGTH)-run.distance))} m · ${run.gaps*75+run.badges*50+run.bonus} pts · Delay −${Math.min(run.mistakes,4)} ${mower?'stripes':'sec'}`}{record>0 && ` · Best ${record}`}</span></div>
     <div className="ride-viewport"><canvas className="courier-scene" ref={canvas} aria-label="South Sound bike ride. Follow dispatch cues to steer and jump."/>
       {run.messageUntil>run.t&&<div className="ride-banner">{run.message}</div>}
-      <div className="ride-controls">{!started?<button className="ride-scoop" onClick={()=>start(true)}>🚲 Pedal to {market} →</button>:<>
+      <div className="ride-controls">{!started?<button className="ride-scoop" onClick={()=>start(true)}>🚲 Ride to {market} →</button>:<>
         <button onClick={assist} disabled={!run.cells || run.t<run.assistUntil}>⚡ {run.t<run.assistUntil?'Boosting':`Boost ×${run.cells}`}</button>
         {['left','jump','right'].map(dir=>dir==='jump'?<button key={dir} className={`ride-jump ${jumpNow?'lit':''}`} onClick={hop}>↑ Jump</button>:<button key={dir} aria-label={`Steer ${dir}`} onPointerDown={e=>{e.currentTarget.setPointerCapture(e.pointerId);keys.current['arrow'+dir]=true}} onLostPointerCapture={()=>{keys.current['arrow'+dir]=false}}>{dir==='left'?'◀':'▶'}</button>)}
       </>}</div>

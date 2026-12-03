@@ -132,3 +132,17 @@ body { background:
 .asset-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); gap:12px; }
 .asset-slot { border:2px solid #FFC53D55; background:#101010; padding:10px; text-align:center; }
 .asset-slot img { width:64px; height:64px; image-rendering:pixelated; }
+
+
+/* Realm background slots (map to 8 Olympus realms) */
+.realm-bg{position:relative;overflow:hidden;background:#101010;}
+.realm-bg::before{content:'';position:absolute;inset:0;pointer-events:none;image-rendering:pixelated;}
+.realm-gardens-olympus{background:linear-gradient(180deg,#2458A6 0%,#603B91 28%,#FF8736 45%,#28633B 46%,#1a3d24 100%);}
+.realm-roman-colosseum{background:linear-gradient(180deg,#603B91 0%,#B51E32 30%,#FF8736 45%,#c9a46c 46%,#5a4528 100%);}
+.realm-forgotten-temple{background:linear-gradient(180deg,#2458A6 0%,#28633B 35%,#5a4528 55%,#101010 100%);}
+.realm-valley-gods{background:linear-gradient(180deg,#2458A6 0%,#FF8736 35%,#FFC53D 50%,#28633B 51%,#101010 100%);}
+.realm-golden-acropolis{background:linear-gradient(180deg,#2458A6 0%,#603B91 25%,#FFC53D 45%,#FFF1D2 55%,#c9a46c 56%,#101010 100%);}
+.realm-midnight-kingdom{background:linear-gradient(180deg,#101010 0%,#603B91 35%,#2458A6 55%,#101010 100%);}
+.realm-imperial-courtyard{background:linear-gradient(180deg,#2458A6 0%,#603B91 30%,#FF8736 45%,#c9a46c 46%,#28633B 70%,#101010 100%);}
+.realm-throne-hercules{background:linear-gradient(180deg,#603B91 0%,#FFC53D 30%,#FF8736 45%,#B51E32 55%,#101010 100%);}
+.realm-bg .realm-overlay{position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,241,210,.04) 0 2px,transparent 2px 32px);pointer-events:none;}

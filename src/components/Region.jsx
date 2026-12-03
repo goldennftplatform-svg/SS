@@ -49,14 +49,14 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
   }, [zoom]) // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
-    <main className={embedded?"atlas atlas-embedded":"atlas"} style={Object.fromEntries(Object.entries(colors).map(([k, v]) => [`--${k}`, v]))}>
-      <header>
+    <main className={(embedded?"atlas atlas-embedded":"atlas")+" realm-bg realm-golden-acropolis"} style={Object.fromEntries(Object.entries(colors).map(([k, v]) => [`--${k}`, v]))}>
+      <div className="realm-overlay" aria-hidden="true"/><header>
         <div className="atlas-title">
           <div className="atlas-hero"><ScoopKnight pose="ride" /></div>
           <div>
             <small><span className="brand-pip" /> SCŪPH SAFARI　/　CAMPAIGN 01</small>
-            <h1>South Sound <em>takeover.</em></h1>
-            <p className="atlas-sub">From Maple Valley to Olympia — one clean yard at a time.</p>
+            <h1>Age of <em>Olympus</em></h1>
+            <p className="atlas-sub">Eight realms. One heroic cleanup. No mess left behind.</p>
           </div>
         </div>
         <div className="atlas-actions">
@@ -145,10 +145,10 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
 
             <small>🚲 BIKE DISPATCH · RIDE → PARK → SERVICE</small>
           <div className="ledger"><b>{branches.length}/{cities.length} branches</b><b>{save.coins} coins</b></div>
-          <p>{owned(save, 19) ? '★ Olympia secured! Fill the remaining districts to own the whole region.' : 'Campaign goal: plant your flag in Olympia.'}</p>
+          <p>{owned(save, 19) ? '★ Olympia secured! Fill the remaining districts to own the whole region.' : 'Campaign goal: claim the Throne of Hercules in Olympia.'}</p>
 
           <hr />
-          <small>{claimed ? 'ESTABLISHED BRANCH' : available ? 'DISPATCH BOARD' : 'UNREACHED MARKET'}</small>
+          <small>{claimed ? 'SECURED REALM' : available ? 'HERO DISPATCH' : 'UNREACHED REALM'}</small>
           <h2>{c.name} <span className="h2-emoji">{emojiFor[c.special]}</span></h2>
           <i>{c.hood}</i>
           <p>{count(save, id)} / {c.goal} regular customers</p>
@@ -167,11 +167,11 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
 
           <hr /><small>RECENT DISPATCHES</small>
           <ul className="event-log">
-            {(save.eventLog || []).length === 0 && <li>No dispatches yet. Your story starts here.</li>}
+            {(save.eventLog || []).length === 0 && <li>No dispatches yet. Your legend starts here.</li>}
             {(save.eventLog || []).slice(0, 3).map((e, i) => <li key={`${e.at}-${i}`}>{e.text}</li>)}
           </ul>
 
-          <hr /><small>CONNECTING ROADS</small>
+          <hr /><small>CONNECTING REALMS</small>
           <div className="road-links">{neighbors(id).map((i) => <button key={i} onClick={() => locate(cities[i])}>{cities[i].name} ↗</button>)}</div>
         </aside>
       </section>

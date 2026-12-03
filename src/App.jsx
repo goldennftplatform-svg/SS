@@ -85,7 +85,7 @@ export default function App() {
     if(['mower','walk','fetch'].includes(type)){setScreen(type);return}
     const seen = save.dialogueSeen?.includes('dispatch')
     const lines = [
-      ...(seen ? [] : buildLines('dispatch', { city: market.name, job: jobType === 'mower'?'mowing visit':jobType === 'yard' ? 'yard refresh' : 'scoop visit' })),
+      ...(seen ? [] : buildLines('dispatch', { city: market.name, job: jobType === 'mower'?'grove clearing':jobType === 'yard' ? 'courtyard service' : jobType==='walk'?'pack patrol':jobType==='fetch'?'relic relay':'chariot run' })),
       ...buildLines('routeStart', {}),
     ]
     afterDialogue.current = () => {

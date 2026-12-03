@@ -1,18 +1,18 @@
 import React, { memo } from 'react'
 
-// Front, sunlit lid, shaded end. All props share one projection and light source.
+// Age of Olympus: pixel/block art primitives. Preserves existing kind API for gameplay visuals.
 function Brick({ x, y, w, h, d = 4, color }) {
   const r = d * .65
   return <g fill={color}>
     <rect x={x} y={y} width={w} height={h}/>
     <path d={`M${x} ${y}l${d} ${-r}h${w}l${-d} ${r}z`} />
-    <path d={`M${x} ${y}l${d} ${-r}h${w}l${-d} ${r}z`} fill="#fff5cc" opacity=".38"/>
+    <path d={`M${x} ${y}l${d} ${-r}h${w}l${-d} ${r}z`} fill="#FFF1D2" opacity=".22"/>
     <path d={`M${x+w} ${y}l${d} ${-r}v${h}l${-d} ${r}z`}/>
-    <path d={`M${x+w} ${y}l${d} ${-r}v${h}l${-d} ${r}z`} fill="#152939" opacity=".36"/>
+    <path d={`M${x+w} ${y}l${d} ${-r}v${h}l${-d} ${r}z`} fill="#101010" opacity=".32"/>
   </g>
 }
 const box = (x,y,w,h,color,d) => <Brick {...{x,y,w,h,color,d}}/>
-const ink = '#263839', brass = '#e6b456', leaf = '#85af58'
+const ink = '#101010', brass = '#FFC53D', leaf = '#28633B', lime='#84F000', marble='#FFF1D2', crimson='#B51E32', purple='#603B91', aegean='#2458A6'
 function Cabin({ variant }) {
   const wall = ['#c07b51','#67a49a','#d5a963'][variant % 3]
   return <>{box(6,27,45,28,wall,9)}{box(3,23,49,6,ink,9)}
@@ -41,14 +41,14 @@ export const BlockArt = memo(function BlockArt({ kind, variant = 0, character, p
     case 'bike': art = <><g fill="none" strokeWidth="4"><circle cx="13" cy="44" r="10" stroke={ink}/><circle cx="50" cy="44" r="10" stroke={ink}/><path d="m13 44 12-20 8 20H13l29-14 8 14-9-26h-7" stroke={brass}/></g>{box(5,23,16,10,'#326e60',3)}{box(20,20,11,4,ink,2)}</>;break
     case 'house': art = <Cabin variant={variant}/>; break
     case 'worker': art = <Worker ride={pose === 'ride'} {...{pose}} color={character?.id === 'sir-scoops' ? leaf : character?.color} id={character?.id}/>; break
-    case 'pine': art = <>{box(25,41,9,19,'#805c41')}{box(8,31,40,15,'#315f49',7)}{box(14,20,28,14,'#43805a',6)}{box(21,10,15,13,'#64995e',5)}</>; break
-    case 'pile': art = <>{box(9,38,41,13,'#845534',7)}{box(16,28,27,11,'#a16940',6)}{box(23,20,12,9,'#b77d4d',4)}</>; break
-    case 'truck': art = <>{box(5,33,47,14,'#2b7765',6)}{box(31,18,18,17,brass,6)}{box(35,20,11,9,'#98d2d3',1)}{box(9,44,10,9,ink)}{box(39,44,10,9,ink)}</>; break
-    case 'grass': art = <>{box(7,32,11,17,'#5a883f')}{box(22,19,10,30,leaf)}{box(36,28,11,21,'#6d993d')}</>; break
-    case 'leaf': art = <>{box(9,35,14,10,'#bf8039')}{box(20,27,16,14,'#da9644')}{box(33,19,12,14,'#edb55a')}{box(43,15,6,9,'#a86637')}</>; break
-    case 'cone': art = <>{box(8,47,42,6,ink)}{box(15,34,27,12,'#dd7848')}{box(20,26,18,9,'#ffe7ac')}{box(24,16,10,10,'#cf6442')}</>; break
-    case 'market': art = <>{box(9,36,44,16,'#ab7149',6)}{box(12,19,4,18,ink,2)}{box(46,19,4,18,ink,2)}{box(6,14,48,8,'#cb7448',6)}{[12,26,40].map(x=><rect key={x} x={x} y="14" width="6" height="8" fill="#ffdfa2"/>)}{box(20,32,12,5,leaf)}</>; break
-    case 'lighthouse': art = <>{box(10,50,39,6,'#596c65')}{box(21,21,17,29,'#f3dab5',6)}{box(21,32,17,8,'#bc6747',6)}{box(16,17,26,5,ink)}{box(21,9,16,8,brass)}{box(18,5,22,4,ink)}</>; break
+    case 'pine': art = <>{box(25,41,9,19,'#6d4520')}{box(8,31,40,15,'#28633B',7)}{box(14,20,28,14,'#2f7a49',6)}{box(21,10,15,13,'#84F000',5)}</>; break
+    case 'pile': art = <><image href="/assets/olympus/items/waste-relic.svg" x='8' y='8' width='48' height='48' imageRendering='pixelated'/></>; break
+    case 'truck': art = <><image href="/assets/olympus/items/waste-bag.svg" x='8' y='8' width='48' height='48' imageRendering='pixelated'/></>; break
+    case 'grass': art = <>{box(7,32,11,17,'#28633B')}{box(22,19,10,30,lime)}{box(36,28,11,21,'#2f7a49')}</>; break
+    case 'leaf': art = <>{box(9,35,14,10,'#B51E32')}{box(20,27,16,14,'#FF8736')}{box(33,19,12,14,'#FFC53D')}{box(43,15,6,9,'#603B91')}</>; break
+    case 'cone': art = <>{box(8,47,42,6,ink)}{box(15,34,27,12,crimson)}{box(20,26,18,9,marble)}{box(24,16,10,10,brass)}</>; break
+    case 'market': art = <>{box(9,36,44,16,'#8B5A2B',6)}{box(12,19,4,18,ink,2)}{box(46,19,4,18,ink,2)}{box(6,14,48,8,crimson,6)}{[12,26,40].map(x=><rect key={x} x={x} y="14" width="6" height="8" fill={marble}/>)}{box(20,32,12,5,leaf)}<rect x='28' y='6' width='8' height='8' fill={brass}/></>; break
+    case 'lighthouse': art = <>{box(10,50,39,6,'#3a352a')}{box(21,21,17,29,marble,6)}{box(21,32,17,8,crimson,6)}{box(16,17,26,5,ink)}{box(21,9,16,8,brass)}{box(18,5,22,4,ink)}</>; break
     default: return null
   }
   return <svg viewBox="0 0 64 64" className={`block-art ${className}`} role={label?'img':undefined} aria-label={label} aria-hidden={label?undefined:true}>{art}</svg>

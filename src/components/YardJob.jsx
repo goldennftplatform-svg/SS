@@ -439,7 +439,7 @@ export default function YardJob({ market, characterId, perks = [], upgrades = {}
   const full = carried >= capacity
 
   return (
-    <div className={`yard-job action ${urgent ? 'urgent' : ''} ${tier ? `tier-${['', 'hot', 'storm', 'legend'][tier]}` : ''}`}>
+    <div className={`yard-job action realm-bg realm-imperial-courtyard ${urgent ? 'urgent' : ''} ${tier ? `tier-${['', 'hot', 'storm', 'legend'][tier]}` : ''}`}><div className="realm-overlay" aria-hidden="true"/>
       <div className="yard-hud">
         <button className="hud-quit" onClick={onQuit}>← Map</button><strong>{market}</strong>
         <div className="phase-track">
@@ -451,10 +451,10 @@ export default function YardJob({ market, characterId, perks = [], upgrades = {}
         </div>
       </div>
 
-      <div className="departure-bar"><i style={{ width: `${(timeLeft / SHIFT) * 100}%` }} /><span>{urgent ? '⏰ DEPARTURE IMMINENT!' : `NEXT JOB DEPARTS IN ${timeLeft}s · ROUTE SMART`}</span></div>
+      <div className="departure-bar"><i style={{ width: `${(timeLeft / SHIFT) * 100}%` }} /><span>{urgent ? '⏰ DEPARTURE IMMINENT!' : `NEXT CHARIOT DEPARTS IN ${timeLeft}s · SCUPH SMART`}</span></div>
       <div className="pressure-bar">
         <div className="combo-meter"><span>🔥 CHAIN {combo}</span><i style={{ width: `${comboClock * 100}%` }} /></div>
-        <div className={`bag-meter ${full ? 'full' : ''} ${bagFlash ? 'flash' : ''}`}><span>🎒 {carried}/{capacity}</span><small>{full ? 'UNLOAD AT BIKE!' : 'carry limit'}</small></div>
+        <div className={`bag-meter ${full ? 'full' : ''} ${bagFlash ? 'flash' : ''}`}><span>🎒 {carried}/{capacity}</span><small>{full ? 'UNLOAD AT CHARIOT!' : 'carry limit'}</small></div>
         <div className="mistake-meter">⚠ {mistakes} mistakes</div>
       </div>
 
