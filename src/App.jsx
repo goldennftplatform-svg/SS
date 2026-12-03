@@ -6,6 +6,13 @@ import MowerMaze from './components/MowerMaze.jsx'
 import PackWalk from './components/PackWalk.jsx'
 import FetchRelay from './components/FetchRelay.jsx'
 import RiderBoard from './components/RiderBoard.jsx'
+import Shell from './components/Shell.jsx'
+import HomeScreen from './components/screens/HomeScreen.jsx'
+import CharactersScreen from './components/screens/CharactersScreen.jsx'
+import AcademyScreen from './components/screens/AcademyScreen.jsx'
+import CommunityScreen from './components/screens/CommunityScreen.jsx'
+import FameScreen from './components/screens/FameScreen.jsx'
+import TokenScreen from './components/screens/TokenScreen.jsx'
 import {challenge,recordScore,syncBoard,profile,onlineRanks} from './game/riders.js'
 import YardJob from './components/YardJob.jsx'
 import Results from './components/Results.jsx'
@@ -20,7 +27,7 @@ import {
 } from './game/engine.js'
 
 export default function App() {
-  const [screen, setScreen] = useState(()=>challenge()?'board':'map')
+  const [screen, setScreen] = useState(()=>challenge()?'fame':'home')
   const [save, setSave] = useState(() => {
     const s = loadSave()
     return s.contract ? s : { ...s, contract: makeContract(s, cities) }
@@ -202,42 +209,31 @@ export default function App() {
     muted,
   }
 
+  const playMode = (mode)=>{ setScreen('map'); if(open(save,city)) briefJob(mode) }
+  const screenIsGame = ['route','gate','yard','mower','walk','fetch','results','perk','board-old'].includes(screen)
   return (
     <div className="app">
-      {screen==='board' && <RiderBoard back={()=>setScreen('map')} play={mode=>{setScreen('map');if(open(save,city))briefJob(mode)}}/>}
-      {screen === 'map' && (
-        <Region save={save} id={city} select={(i) => { audio.tap(); setCity(i) }}
-          onHQ={() => setScreen('hub')}
-          onBoard={()=>setScreen('board')}
-          onFlyer={() => { audio.tap(); setSave((s) => canvass(s, city)) }}
-          onJob={briefJob}
-          onShowDialogue={showDialogue}
-          {...gameProps} />
-      )}
-      {screen === 'hub' && (
-        <Hub save={save} onMap={() => setScreen('map')}
-          onBuyUpgrade={buy}
-          onSelectCharacter={(id) => { audio.select(); setSave((s) => ({ ...s, activeCharacter: id })) }}
-          onReset={reset} />
-      )}
+      {screenIsGame ? (
+        <>
+      {screen==='board-old' && <RiderBoard back={()=>setScreen('home')} play={mode=>{setScreen('home');if(open(save,city))briefJob(mode)}}/>}
       {screen === 'route' && jobConfig && (
         <RouteGame market={cities[jobConfig.city].name} characterId={save.activeCharacter} urgency={jobConfig.urgency} mower={jobConfig.type==='mower'}
           record={save.routeRecords?.[`${jobConfig.city}:${jobConfig.type}`]}
           upgrades={save.upgrades} level={save.level} onCallout={calloutLine}
           onFinish={(ride) => { setJobConfig({...jobConfig, ride}); setScreen('gate') }}
-          onQuit={() => setScreen('map')} />
+          onQuit={() => setScreen('home')} />
       )}
       {screen === 'gate' && jobConfig && <div className="screen results-screen"><div className="results-card">
-        <small>SCUPH BIKE DISPATCH · LEG 1 COMPLETE</small><h2>Parked at the client’s gate</h2>
-        <p>{jobConfig.ride.points} ride points · {jobConfig.ride.delay ? `Road delay: −${jobConfig.ride.delay} ${jobConfig.type==='mower'?'stripes':'seconds'}` : 'Clean ride: full service budget'}</p>
+        <small>SCUPH BIKE DISPATCH A� LEG 1 COMPLETE</small><h2>Parked at the client�?Ts gate</h2>
+        <p>{jobConfig.ride.points} ride points A� {jobConfig.ride.delay ? `Road delay: �^'${jobConfig.ride.delay} ${jobConfig.type==='mower'?'stripes':'seconds'}` : 'Clean ride: full service budget'}</p>
         <p>{jobConfig.type==='mower'?'Trim every grass square. Each direction sends the mower straight to the next hedge. Plan your turns before your stripe budget runs out.':'Walk over piles to scoop. Return to the parked eBike to unload five piles for 200 points each.'}{jobConfig.type === 'yard' && ' This refresh also includes finding, mowing and raking.'}</p>
-        <button className="btn btn-primary" onClick={()=>setScreen('yard')}>Dismount & start service →</button>
+        <button className="btn btn-primary" onClick={()=>setScreen('yard')}>Dismount & start service �+'</button>
       </div></div>}
-      {screen==='mower' && <MowerMaze city={jobConfig.city} level={save.level} onQuit={()=>setScreen('map')} onFinish={result=>{
+      {screen==='mower' && <MowerMaze city={jobConfig.city} level={save.level} onQuit={()=>setScreen('home')} onFinish={result=>{
         completeJob({...result,points:result.servicePoints,tip:!result.late && result.servicePoints>=1200?25:0},scoreYardJob)
       }}/>}
-      {screen==='walk' && <PackWalk level={save.level} market={cities[jobConfig.city].name} onQuit={()=>setScreen('map')} onFinish={r=>completeJob(r,scoreRoute)}/>}
-      {screen==='fetch' && <FetchRelay onQuit={()=>setScreen('map')} onFinish={r=>completeJob(r,scoreRoute)}/>}
+      {screen==='walk' && <PackWalk level={save.level} market={cities[jobConfig.city].name} onQuit={()=>setScreen('home')} onFinish={r=>completeJob(r,scoreRoute)}/>} 
+      {screen==='fetch' && <FetchRelay onQuit={()=>setScreen('home')} onFinish={r=>completeJob(r,scoreRoute)}/>} 
       {screen === 'yard' && jobConfig && (
         <YardJob market={cities[jobConfig.city].name} characterId={save.activeCharacter} perks={save.perks} upgrades={save.upgrades} level={save.level}
           scoopOnly={jobConfig.type !== 'yard'} rush={jobConfig.urgency} delay={jobConfig.ride.delay} ridePoints={jobConfig.ride.points} onCallout={calloutLine}
@@ -246,13 +242,27 @@ export default function App() {
             completeJob({...result, points, badges:ride.badges, urgency:jobConfig.urgency, tip:!result.late && points>=1200?25:0,
               performance:Math.min(1,result.performance*.85+.15*Math.max(0,1-ride.mistakes*.15))},jobConfig.type==='yard'?scoreYardJob:scoreRoute)
           }}
-          onQuit={() => setScreen('map')} />
+          onQuit={() => setScreen('home')} />
       )}
       {screen === 'results' && lastRewards && (
         <Results rewards={lastRewards} save={save} leveledUp={leveledUp} onContinue={afterResults} />
       )}
       {screen === 'perk' && (
         <PerkScreen choices={perkChoices} newLevel={save.level} onPick={pickPerk} />
+      )}
+        </>
+      ) : (
+        <Shell save={save} screen={screen} setScreen={setScreen} onToggleSound={()=>audio.toggleMute()} muted={muted}>
+          {screen==='home' && <HomeScreen save={save} cityId={city} onPlay={(mode)=>{ if(open(save,city)) briefJob(mode); else setScreen('map') }} onNavigate={setScreen} />}
+          {screen==='map' && <Region save={save} id={city} select={(i)=>{audio.tap(); setCity(i)}} onHQ={()=>setScreen('home')} onBoard={()=>setScreen('fame')} onFlyer={()=>{audio.tap(); setSave(s=>canvass(s,city))}} onJob={briefJob} onShowDialogue={showDialogue} {...gameProps} />}
+          {screen==='characters' && <CharactersScreen save={save} onSelect={(id)=>{audio.select(); setSave(s=>({...s,activeCharacter:id}))}} />}
+          {screen==='academy' && <AcademyScreen save={save} onSave={(s)=>{audio.coin(); setSave(s)}} />}
+          {screen==='community' && <CommunityScreen save={save} />}
+          {screen==='fame' && <FameScreen save={save} onPlay={playMode} />}
+          {screen==='token' && <TokenScreen />}
+          {screen==='hub' && <Hub save={save} onMap={()=>setScreen('home')} onBuyUpgrade={buy} onSelectCharacter={(id)=>{audio.select(); setSave(s=>({...s,activeCharacter:id}))}} onReset={reset} />}
+          {screen==='board' && <RiderBoard back={()=>setScreen('fame')} play={playMode} />}
+        </Shell>
       )}
 
       {callout && <Callout line={callout} onDone={() => setCallout(null)} />}
