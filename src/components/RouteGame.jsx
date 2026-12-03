@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react'
 import { rideRenderer } from '../game/rideRenderer.js'
 import { characterById } from '../game/engine.js'
 import { audio } from '../audio/chiptune.js'
+import { getRealmForCity } from '../data/olympusAssets.js'
 
 const LENGTH = 75
 const GAPS = [14, 36, 59]
@@ -12,7 +13,7 @@ const lift = t => t > 0 && t < .95 ? 4 * (t/.95) * (1-t/.95) : 0
 const clamp = v => Math.max(-1, Math.min(1,v))
 const progress = d => `${d / LENGTH * 100}%`
 
-export default function RouteGame({ market, characterId, urgency, upgrades, level, record, mower, onFinish, onQuit }) {
+export default function RouteGame({ market, cityId=0, characterId, urgency, upgrades, level, record, mower, onFinish, onQuit }) {
   const char = characterById(characterId)
   const speed = (urgency ? 6.4 : 5.2) + Math.min(1.8,(level-1)*.08 + (upgrades.bike || 0)*.22)
   const opening = urgency ? .55 : .45
@@ -92,7 +93,8 @@ export default function RouteGame({ market, characterId, urgency, upgrades, leve
   const jumpNow=!steerNext && eta<=.67 && eta>0
   const side=['left','right','center'][run.gapIndex]
   const district=Math.min(2,Math.floor(run.distance/25))
-  return <div className={`ride-game block-${district} realm-bg ${urgency?"realm-midnight-kingdom":"realm-gardens-olympus"} ${urgency?'urgent':''}`}><div className="realm-overlay" aria-hidden="true"/>
+  const realm = getRealmForCity(cityId)?.bgClass || (urgency?"realm-midnight-kingdom":"realm-gardens-olympus")
+  return <div className={`ride-game block-${district} realm-bg ${realm} ${urgency?'urgent':''}`}><div className="realm-overlay" aria-hidden="true"/>
     <div className="ride-hud"><button className="hud-quit" onClick={onQuit}>← Map</button><strong>{market}</strong><span className="ride-hud-right">⚡ Chariot → {mower?'Mow':'Scoop'}</span></div>
     <div className="ride-minimap"><div className="ride-mini-track">
       <i className="ride-mini-fill" style={{width:progress(run.distance)}}/>

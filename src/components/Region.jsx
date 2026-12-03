@@ -5,6 +5,7 @@ import { ScoopKnight } from './CharacterSprite.jsx'
 import Install from './Install.jsx'
 import './region.css'
 import colors from '../data/palette.json'
+import { getRealmForCity } from '../data/olympusAssets.js'
 
 const missions = { yard: '🚜 Yard refresh', route: '⚡ eBike route', urgent: '🚨 Rush cleanup', mower: '🌱 Mower Maze', walk:'🐕 Pack Walk', fetch:'🎾 Fetch Relay' }
 const emojiFor = { yard: '🍂', route: '🚲', urgent: '🚨' }
@@ -49,7 +50,7 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
   }, [zoom]) // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
-    <main className={(embedded?"atlas atlas-embedded":"atlas")+" realm-bg realm-golden-acropolis"} style={Object.fromEntries(Object.entries(colors).map(([k, v]) => [`--${k}`, v]))}>
+    <main className={(embedded?"atlas atlas-embedded":"atlas")+" realm-bg "+(getRealmForCity(id)?.bgClass||"realm-golden-acropolis")} style={Object.fromEntries(Object.entries(colors).map(([k, v]) => [`--${k}`, v]))}>
       <div className="realm-overlay" aria-hidden="true"/><header>
         <div className="atlas-title">
           <div className="atlas-hero"><ScoopKnight pose="ride" /></div>
@@ -148,9 +149,10 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
           <p>{owned(save, 19) ? '★ Olympia secured! Fill the remaining districts to own the whole region.' : 'Campaign goal: claim the Throne of Hercules in Olympia.'}</p>
 
           <hr />
-          <small>{claimed ? 'SECURED REALM' : available ? 'HERO DISPATCH' : 'UNREACHED REALM'}</small>
+          <small>{(getRealmForCity(id)?.name || "REALM").toUpperCase()} · {claimed ? 'SECURED' : available ? 'HERO DISPATCH' : 'UNREACHED'}</small>
           <h2>{c.name} <span className="h2-emoji">{emojiFor[c.special]}</span></h2>
           <i>{c.hood}</i>
+          <p className="realm-tag">🏛️ {getRealmForCity(id)?.name}</p>
           <p>{count(save, id)} / {c.goal} regular customers</p>
           <progress value={count(save, id)} max={c.goal} />
           {available ? <>

@@ -3,6 +3,7 @@ import { YARD_PHASES } from '../data/gameData.js'
 import { characterById } from '../game/engine.js'
 import CharacterSprite from './CharacterSprite.jsx'
 import { audio } from '../audio/chiptune.js'
+import { getRealmForCity } from '../data/olympusAssets.js'
 
 const BUSHES = 5, STRIPS = 6, LEAVES = 6
 const TARGETS = BUSHES + BUSHES + STRIPS + LEAVES
@@ -25,7 +26,7 @@ function makeObjects() {
   return { bushes, poops, strips, leaves }
 }
 
-export default function YardJob({ market, characterId, perks = [], upgrades = {}, level = 1, scoopOnly=false, rush=false, delay=0, ridePoints=0, onFinish, onQuit, onCallout }) {
+export default function YardJob({ market, cityId=0, characterId, perks = [], upgrades = {}, level = 1, scoopOnly=false, rush=false, delay=0, ridePoints=0, onFinish, onQuit, onCallout }) {
   const char = characterById(characterId)
   const hasPerk = useCallback((id) => perks.includes(id), [perks])
   const difficulty = 1 + Math.min(0.4, (level - 1) * 0.06)
@@ -439,7 +440,7 @@ export default function YardJob({ market, characterId, perks = [], upgrades = {}
   const full = carried >= capacity
 
   return (
-    <div className={`yard-job action realm-bg realm-imperial-courtyard ${urgent ? 'urgent' : ''} ${tier ? `tier-${['', 'hot', 'storm', 'legend'][tier]}` : ''}`}><div className="realm-overlay" aria-hidden="true"/>
+    <div className={`yard-job action realm-bg ${getRealmForCity(cityId)?.bgClass || "realm-imperial-courtyard"} ${urgent ? 'urgent' : ''} ${tier ? `tier-${['', 'hot', 'storm', 'legend'][tier]}` : ''}`}><div className="realm-overlay" aria-hidden="true"/>
       <div className="yard-hud">
         <button className="hud-quit" onClick={onQuit}>← Map</button><strong>{market}</strong>
         <div className="phase-track">

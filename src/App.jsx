@@ -217,7 +217,7 @@ export default function App() {
         <>
       {screen==='board-old' && <RiderBoard back={()=>setScreen('home')} play={mode=>{setScreen('home');if(open(save,city))briefJob(mode)}}/>}
       {screen === 'route' && jobConfig && (
-        <RouteGame market={cities[jobConfig.city].name} characterId={save.activeCharacter} urgency={jobConfig.urgency} mower={jobConfig.type==='mower'}
+        <RouteGame market={cities[jobConfig.city].name} cityId={jobConfig.city} characterId={save.activeCharacter} urgency={jobConfig.urgency} mower={jobConfig.type==='mower'}
           record={save.routeRecords?.[`${jobConfig.city}:${jobConfig.type}`]}
           upgrades={save.upgrades} level={save.level} onCallout={calloutLine}
           onFinish={(ride) => { setJobConfig({...jobConfig, ride}); setScreen('gate') }}
@@ -229,10 +229,10 @@ export default function App() {
         <p>{jobConfig.type==='mower'?'Trim every grass square. Each direction sends the mower straight to the next hedge. Plan your turns before your stripe budget runs out.':'Walk over piles to scoop. Return to the parked eBike to unload five piles for 200 points each.'}{jobConfig.type === 'yard' && ' This refresh also includes finding, mowing and raking.'}</p>
         <button className="btn btn-primary" onClick={()=>setScreen('yard')}>Dismount & start service �+'</button>
       </div></div>}
-      {screen==='mower' && <MowerMaze city={jobConfig.city} level={save.level} onQuit={()=>setScreen('home')} onFinish={result=>{
+      {screen==='mower' && <MowerMaze city={jobConfig.city} cityId={jobConfig.city} level={save.level} onQuit={()=>setScreen('home')} onFinish={result=>{
         completeJob({...result,points:result.servicePoints,tip:!result.late && result.servicePoints>=1200?25:0},scoreYardJob)
       }}/>}
-      {screen==='walk' && <PackWalk level={save.level} market={cities[jobConfig.city].name} onQuit={()=>setScreen('home')} onFinish={r=>completeJob(r,scoreRoute)}/>} 
+      {screen==='walk' && <PackWalk level={save.level} cityId={jobConfig.city} market={cities[jobConfig.city].name} onQuit={()=>setScreen('home')} onFinish={r=>completeJob(r,scoreRoute)}/>} 
       {screen==='fetch' && <FetchRelay onQuit={()=>setScreen('home')} onFinish={r=>completeJob(r,scoreRoute)}/>} 
       {screen === 'yard' && jobConfig && (
         <YardJob market={cities[jobConfig.city].name} characterId={save.activeCharacter} perks={save.perks} upgrades={save.upgrades} level={save.level}

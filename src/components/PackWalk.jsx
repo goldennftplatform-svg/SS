@@ -1,5 +1,6 @@
 import React,{useEffect,useRef,useState} from 'react'
 import {audio} from '../audio/chiptune.js'
+import { getRealmForCity } from '../data/olympusAssets.js'
 
 const dogs=[
   {name:'Maple',coat:'#bc8251',pull:7,pace:3},
@@ -24,7 +25,7 @@ function Pup({dog,x,y}){
     <ellipse cy="-5" rx="3" ry="2.4" fill={dog.coat}/><path d="m-2-6-2-1 .2 3zm4 0 2-1-.2 3z" fill="#403936"/>
   </g>
 }
-export default function PackWalk({level,market,onFinish,onQuit}){
+export default function PackWalk({level,market,cityId=0,onFinish,onQuit}){
   const r=useRef({time:0,leg:0,elapsed:0,lane:1,x:[50],clear:0,heel:false,used:false,feedback:'',finished:false}).current
   const [started,start]=useState(false),[,paint]=useState(0)
   const finish=useRef(onFinish);finish.current=onFinish
@@ -65,8 +66,8 @@ export default function PackWalk({level,market,onFinish,onQuit}){
   },[started,r,duration])
   const [kind,at]=trail[Math.min(r.leg,trail.length-1)],dir=kind==='bridge'?(at<50?'LEFT':'RIGHT'):(at<50?'RIGHT':'LEFT')
   const y=8+59*Math.min(1,r.elapsed/duration)
-  return <section className="mow-mode pack-walk"><header><button onClick={onQuit}>← Map</button><b>SCUPH · PACK WALK</b></header><main>
-    <small>{market} / DOG WALKING</small><h1>Walk the whole pack.</h1>
+  return <section className={`mow-mode pack-walk realm-bg ${getRealmForCity(cityId)?.bgClass || "realm-valley-gods"}`}><div className="realm-overlay" aria-hidden="true"/><header><button onClick={onQuit}>← Map</button><b>SCUPH · PACK WALK</b></header><main>
+    <small>{market} / DOG WALKING</small><h1>Lead the pack through Olympus.</h1>
     <div className="mow-stats"><b>🐾 {r.x.length}/4 dogs</b><b>{r.clear}/9 clean passes</b></div>
     <p className="pack-order">{!started?'Guide Maple home. Three friends join on the way.':`${icons[kind]} ${kind==='bridge'?'Narrow bridge':kind==='squirrel'?'Squirrel ahead':'Puddle ahead'} · move ${dir}`}</p>
     <svg className="pack-trail" viewBox="0 0 100 90" role="img" aria-label={`Trail with ${r.x.length} leashed dogs. ${kind} ahead.`}

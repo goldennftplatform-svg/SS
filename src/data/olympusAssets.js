@@ -26,16 +26,19 @@ export const OLYMPUS = {
     bone:         { id:'bone-relic', name:'Bone Relic', icon:'/assets/olympus/items/bone-relic.svg' },
   },
   realms: [
-    { id:'gardens-olympus', name:'The Gardens of Olympus', mapsTo:'oak-lane', mood:'lush dawn gardens' },
-    { id:'roman-colosseum', name:'The Roman Colosseum', mapsTo:'birch-bend', mood:'arena challenge' },
-    { id:'forgotten-temple', name:'The Forgotten Temple', mapsTo:'fox-hollow', mood:'mossy ruins' },
-    { id:'valley-gods', name:'The Valley of the Gods', mapsTo:'sunset-estates', mood:'golden valley' },
-    { id:'golden-acropolis', name:'The Golden Acropolis', mapsTo:'campaign-mid', mood:'marble heights' },
-    { id:'midnight-kingdom', name:'The Midnight Kingdom', mapsTo:'emergency-zone', mood:'moonlit urgent' },
-    { id:'imperial-courtyard', name:'The Imperial Courtyard', mapsTo:'yard-hub', mood:'courtyard service' },
-    { id:'throne-hercules', name:'The Throne of Hercules', mapsTo:'olympia-finale', mood:'final triumph' },
+    { id:'gardens-olympus', name:'The Gardens of Olympus', mapsTo:'oak-lane', cityIds:[0,1,2], mood:'lush dawn gardens', bgClass:'realm-gardens-olympus' },
+    { id:'roman-colosseum', name:'The Roman Colosseum', mapsTo:'birch-bend', cityIds:[3,4], mood:'arena challenge', bgClass:'realm-roman-colosseum' },
+    { id:'forgotten-temple', name:'The Forgotten Temple', mapsTo:'fox-hollow', cityIds:[5,6,7], mood:'mossy ruins', bgClass:'realm-forgotten-temple' },
+    { id:'valley-gods', name:'The Valley of the Gods', mapsTo:'sunset-estates', cityIds:[8,9,10], mood:'golden valley', bgClass:'realm-valley-gods' },
+    { id:'golden-acropolis', name:'The Golden Acropolis', mapsTo:'campaign-mid', cityIds:[11,12,13], mood:'marble heights', bgClass:'realm-golden-acropolis' },
+    { id:'midnight-kingdom', name:'The Midnight Kingdom', mapsTo:'emergency-zone', cityIds:[14,15,16], mood:'moonlit urgent', bgClass:'realm-midnight-kingdom' },
+    { id:'imperial-courtyard', name:'The Imperial Courtyard', mapsTo:'yard-hub', cityIds:[17,18], mood:'courtyard service', bgClass:'realm-imperial-courtyard' },
+    { id:'throne-hercules', name:'The Throne of Hercules', mapsTo:'olympia-finale', cityIds:[19], mood:'final triumph', bgClass:'realm-throne-hercules' },
   ],
 }
 
 export function getOlympusCharacter(id){ return OLYMPUS.characters[id] || null }
 export function getOlympusPortrait(id){ return OLYMPUS.characters[id]?.portrait || null }
+export function getRealmForCity(cityId){
+  return OLYMPUS.realms.find(r => (r.cityIds||[]).includes(Number(cityId))) || OLYMPUS.realms[0]
+}
