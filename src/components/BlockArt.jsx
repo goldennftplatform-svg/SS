@@ -42,8 +42,8 @@ export const BlockArt = memo(function BlockArt({ kind, variant = 0, character, p
     case 'house': art = <Cabin variant={variant}/>; break
     case 'worker': art = <Worker ride={pose === 'ride'} {...{pose}} color={character?.id === 'sir-scoops' ? leaf : character?.color} id={character?.id}/>; break
     case 'pine': art = <>{box(25,41,9,19,'#6d4520')}{box(8,31,40,15,'#28633B',7)}{box(14,20,28,14,'#2f7a49',6)}{box(21,10,15,13,'#84F000',5)}</>; break
-    case 'pile': art = <><image href="/assets/olympus/items/waste-relic.svg" x='8' y='8' width='48' height='48' imageRendering='pixelated'/></>; break
-    case 'truck': art = <><image href="/assets/olympus/items/waste-bag.svg" x='8' y='8' width='48' height='48' imageRendering='pixelated'/></>; break
+    case 'pile': art = <><image href="/assets/olympus/items/waste-relic.png" x='8' y='8' width='48' height='48' imageRendering='pixelated'/></>; break
+    case 'truck': art = <><image href="/assets/olympus/items/waste-bag.png" x='8' y='8' width='48' height='48' imageRendering='pixelated'/></>; break
     case 'grass': art = <>{box(7,32,11,17,'#28633B')}{box(22,19,10,30,lime)}{box(36,28,11,21,'#2f7a49')}</>; break
     case 'leaf': art = <>{box(9,35,14,10,'#B51E32')}{box(20,27,16,14,'#FF8736')}{box(33,19,12,14,'#FFC53D')}{box(43,15,6,9,'#603B91')}</>; break
     case 'cone': art = <>{box(8,47,42,6,ink)}{box(15,34,27,12,crimson)}{box(20,26,18,9,marble)}{box(24,16,10,10,brass)}</>; break
