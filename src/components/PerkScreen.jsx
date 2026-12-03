@@ -2,12 +2,12 @@ import React from 'react'
 
 export default function PerkScreen({ choices, newLevel, onPick }) {
   return (
-    <div className="screen perk-screen">
+    <div className="screen perk-screen realm-bg realm-golden-acropolis">
       <div className="perk-bg-stars" aria-hidden="true">✦ ✧ ✦ ✧ ✦</div>
       <div className="perk-header">
-        <div className="perk-burst">🎉</div>
+        <div className="perk-burst">⚡</div>
         <h1>LEVEL {newLevel}!</h1>
-        <p>Your Scūph business is growing. Choose one upgrade to keep it rolling!</p>
+        <p>Your Scuph legend grows. Choose one upgrade to keep it rolling!</p>
       </div>
       <div className="perk-cards">
         {choices.map((perk) => (
@@ -20,7 +20,7 @@ export default function PerkScreen({ choices, newLevel, onPick }) {
           </button>
         ))}
       </div>
-      <p className="perk-footnote">Perks are earned by playing — never bought. That's the Scūph way.</p>
+      <p className="perk-footnote">Perks are earned by playing — never bought. That's the Scuph way.</p>
     </div>
   )
 }

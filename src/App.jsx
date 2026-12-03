@@ -224,8 +224,8 @@ export default function App() {
           onQuit={() => setScreen('home')} />
       )}
       {screen === 'gate' && jobConfig && <div className="screen results-screen"><div className="results-card">
-        <small>SCUPH BIKE DISPATCH A� LEG 1 COMPLETE</small><h2>Parked at the client�?Ts gate</h2>
-        <p>{jobConfig.ride.points} ride points A� {jobConfig.ride.delay ? `Road delay: �^'${jobConfig.ride.delay} ${jobConfig.type==='mower'?'stripes':'seconds'}` : 'Clean ride: full service budget'}</p>
+        <small>SCUPH BIKE DISPATCH • LEG 1 COMPLETE</small><h2>Parked at the client—s gate</h2>
+        <p>{jobConfig.ride.points} ride points • {jobConfig.ride.delay ? `Road delay: �^'${jobConfig.ride.delay} ${jobConfig.type==='mower'?'stripes':'seconds'}` : 'Clean ride: full service budget'}</p>
         <p>{jobConfig.type==='mower'?'Trim every grass square. Each direction sends the mower straight to the next hedge. Plan your turns before your stripe budget runs out.':'Walk over piles to scoop. Return to the parked eBike to unload five piles for 200 points each.'}{jobConfig.type === 'yard' && ' This refresh also includes finding, mowing and raking.'}</p>
         <button className="btn btn-primary" onClick={()=>setScreen('yard')}>Dismount & start service �+'</button>
       </div></div>}

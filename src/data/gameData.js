@@ -5,7 +5,7 @@ export const CHARACTERS = [
   {
     id: 'sir-scoops',
     name: 'Argos the Golden',
-    title: 'The Knight Scūphr',
+    title: 'The Knight Scuphr',
     perk: 'Wide scoop radius. Slow, steady, thorough.',
     perkShort: 'Wide Scoop',
     unlockLevel: 1,
@@ -98,7 +98,7 @@ export const UPGRADES = [
   { id: 'bike', name: 'Bike Speed', icon: '🚲', max: 5, baseCost: 60, desc: 'Ride faster through the route.' },
   { id: 'scoop', name: 'Scooper Pro', icon: '🥄', max: 5, baseCost: 75, desc: 'Bigger scoop radius, faster pops.' },
   { id: 'bag', name: 'Bag Capacity', icon: '🎒', max: 5, baseCost: 50, desc: 'Carry more before heading home.' },
-  { id: 'crew', name: 'Crew Slots', icon: '👥', max: 4, baseCost: 120, desc: 'Bring more Scūphrs on group routes.' },
+  { id: 'crew', name: 'Crew Slots', icon: '👥', max: 4, baseCost: 120, desc: 'Bring more Scuphrs on group routes.' },
   { id: 'service', name: 'Service Level', icon: '⭐', max: 5, baseCost: 100, desc: 'Level up services for bigger tips.' },
 ]
 
@@ -107,7 +107,7 @@ export const STORY_BEATS = [
   { level: 2, title: 'A Happy Customer', text: 'A happy customer tells a friend. That is how a route becomes a business.' },
   { level: 3, title: 'More Than Poop', text: 'Clean yards earn trust. Trust lets you offer more care.' },
   { level: 4, title: 'The Finish Line', text: 'Reliability is a habit. Show up, finish strong, repeat.' },
-  { level: 5, title: 'Scūph Franchise', text: 'You built this from a bedroom dream into a Maple Valley crew.' },
+  { level: 5, title: 'Scuph Franchise', text: 'You built this from a bedroom dream into a Maple Valley crew.' },
 ]
 
 export const XP_PER_LEVEL = (level) => 100 + (level - 1) * 60

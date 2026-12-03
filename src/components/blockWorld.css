@@ -1,23 +1,23 @@
 .block-art { overflow: visible; vertical-align: middle; }
 .yard-obj .block-art,.yard-house .block-art,.yard-truck .block-art,.ride-target .block-art,.ride-hazard .block-art { width:1.4em;height:1.4em;display:block }
-.ride-game .ride-mini-track {height:30px;background:linear-gradient(#315648 0 34%,#54635e 34% 66%,#315648 66%);border-radius:2px}
+.ride-game .ride-mini-track {height:30px;background:linear-gradient(#28633B 0 34%,#3a4a3a 34% 66%,#28633B 66%);border-radius:2px}
 .ride-mini-house {font-size:clamp(9px,1.5vw,14px)}
-.stop-order {position:relative;z-index:9;padding:6px 14px;background:#1e343a;color:#fff4d2;border-left:7px solid #8ab4ab;display:grid;gap:2px}
-.stop-order small {color:#acd7cb;font:800 10px ui-monospace,monospace;letter-spacing:.09em}
+.stop-order {position:relative;z-index:9;padding:6px 14px;background:#1A1712;color:#FFF1D2;border-left:7px solid #84F000;display:grid;gap:2px}
+.stop-order small {color:#C9B98A;font:800 10px ui-monospace,monospace;letter-spacing:.09em}
 .stop-order strong {font:900 clamp(15px,2.2vw,24px) system-ui,sans-serif}
 .stop-order span {font:600 12px system-ui,sans-serif}
-.stop-order.ready {border-color:#ffd56b}
-.ride-controls .ride-scoop.lit {background:#e5ff88;outline:3px solid #29473b;box-shadow:0 0 0 5px #e5ff88}
-.ride-target b {display:block;background:#263933;color:#fff3b4;text-align:center;font:900 14px monospace}
-.ride-game .ride-sky {background:linear-gradient(#9ccfd8 0 30%,#8ca870 30% 43%,#669260 43% 100%)}
-.ride-game.block-1 .ride-sky {background:linear-gradient(#f9cfa0 0 30%,#cca77c 30% 43%,#aa8f6a 43%)}
-.ride-game.block-2 .ride-sky {background:linear-gradient(#a3c9de 0 30%,#7ba9ac 30% 43%,#67978e 43%)}
-.ride-game.urgent .ride-sky {background:linear-gradient(#202b48 0 30%,#384b61 30% 43%,#405951 43%)}
+.stop-order.ready {border-color:#FFC53D}
+.ride-controls .ride-scoop.lit {background:#84F000;outline:3px solid #101010;box-shadow:0 0 0 5px #84F000}
+.ride-target b {display:block;background:#1A1712;color:#FFF1D2;text-align:center;font:900 14px monospace}
+.ride-game .ride-sky {background:linear-gradient(#2458A6 0 30%,#28633B 30% 43%,#28633B 43% 100%)}
+.ride-game.block-1 .ride-sky {background:linear-gradient(#FF8736 0 30%,#B51E32 30% 43%,#603B91 43%)}
+.ride-game.block-2 .ride-sky {background:linear-gradient(#2458A6 0 30%,#28633B 30% 43%,#28633B 43%)}
+.ride-game.urgent .ride-sky {background:linear-gradient(#101010 0 30%,#603B91 30% 43%,#28633B 43%)}
 .ride-sun,.yard-sun {border-radius:0}
 .district-props {position:absolute;top:20%;height:12%;inset-inline:1%;display:flex;align-items:flex-end;justify-content:space-between;pointer-events:none}
 .district-props svg {height:80%;width:12%}.district-props svg:nth-child(even) {height:58%}
-.ride-hills {top:19%;height:15%;background:linear-gradient(#4b7862,#5f896f);clip-path:polygon(0 50%,8% 50%,8% 28%,16% 28%,16% 47%,28% 47%,28% 66%,37% 66%,37% 36%,48% 36%,48% 12%,58% 12%,58% 42%,68% 42%,68% 65%,80% 65%,80% 30%,92% 30%,92% 50%,100% 50%,100% 100%,0 100%)}
-.ride-game .ride-controls button,.app .atlas button,.app .crew-card,.app .upgrade-card,.app .results-card,.app .perk-card,.app .btn,.app .map-shell,.app .atlas-layout aside,.app .dlg-box {border-radius:3px;box-shadow:inset 0 2px 0 #ffffff29,0 3px 0 #172731}
+.ride-hills {top:19%;height:15%;background:linear-gradient(#28633B,#28633B);clip-path:polygon(0 50%,8% 50%,8% 28%,16% 28%,16% 47%,28% 47%,28% 66%,37% 66%,37% 36%,48% 36%,48% 12%,58% 12%,58% 42%,68% 42%,68% 65%,80% 65%,80% 30%,92% 30%,92% 50%,100% 50%,100% 100%,0 100%)}
+.ride-game .ride-controls button,.app .atlas button,.app .crew-card,.app .upgrade-card,.app .results-card,.app .perk-card,.app .btn,.app .map-shell,.app .atlas-layout aside,.app .dlg-box {border-radius:3px;box-shadow:inset 0 2px 0 #FFC53D22,0 3px 0 #000000}
 .ride-game .ride-controls button {min-height:42px}
 .route-receipt {padding:.65em;background:#233c38;color:#fff1c7;font-weight:800;border-left:5px solid #d6a34c}
 @media (max-width:560px) {
@@ -26,29 +26,29 @@
   .ride-game .ride-bottom {bottom:55px}
   .ride-game .ride-banner {white-space:normal;width:max-content;max-width:90%;text-align:center}
 }
-.ride-goal {color:#ffdb87;font:800 clamp(11px,1.6vw,16px) system-ui,sans-serif}
-.ride-controls .ride-jump {background:#9de0d8}
-.ride-controls .ride-jump.lit {background:#ffd269;outline:3px solid #76532b}
+.ride-goal {color:#FFC53D;font:800 clamp(11px,1.6vw,16px) system-ui,sans-serif}
+.ride-controls .ride-jump {background:#84F000}
+.ride-controls .ride-jump.lit {background:#ffd269;outline:3px solid #603B91}
 .brass-paw {position:absolute;z-index:6;width:clamp(22px,4vw,42px);padding-bottom:clamp(34px,7vh,72px);pointer-events:none;transform-origin:bottom center}
-.brass-paw svg {display:block;width:100%;filter:drop-shadow(0 2px 1px #26372a80)}
+.brass-paw svg {display:block;width:100%;filter:drop-shadow(0 2px 1px #00000080)}
 .courier-scene {position:absolute;inset:0;width:100%;height:100%;display:block}
-.app .ride-hud,.app .yard-hud {background:#182b31;color:#eae8db}
+.app .ride-hud,.app .yard-hud {background:#1A1712;color:#FFF1D2}
 .app .ride-hud strong,.app .yard-hud strong {font:700 14px system-ui,sans-serif;letter-spacing:.04em}
-.app .ride-controls button,.app .yard-dpad button {background:#20363a;color:#f4edda;border:1px solid #91a49b;border-radius:4px;box-shadow:0 2px 0 #152728;min-height:44px;font:650 13px system-ui,sans-serif}
-.app .ride-controls .ride-jump.lit {background:#e2bc77;color:#182b31;border-color:#ffe1a2}
-.app .yard-grass {background:repeating-linear-gradient(104deg,#ffffff05 0 13px,#142c1c08 13px 26px),linear-gradient(#587354,#68815b 64%,#627d55)}
-.mow-mode{height:100%;overflow:auto;background:#132d29;color:#fff0ce;text-align:center;font:600 15px system-ui}
+.app .ride-controls button,.app .yard-dpad button {background:#2A2418;color:#FFF1D2;border:1px solid #FFC53D;border-radius:4px;box-shadow:0 2px 0 #000000;min-height:44px;font:650 13px system-ui,sans-serif}
+.app .ride-controls .ride-jump.lit {background:#84F000;color:#1A1712;border-color:#FFF1D2}
+.app .yard-grass {background:repeating-linear-gradient(104deg,#ffffff05 0 13px,#142c1c08 13px 26px),linear-gradient(#28633B,#28633B 64%,#28633B)}
+.mow-mode{height:100%;overflow:auto;background:#101010;color:#FFF1D2;text-align:center;font:600 15px system-ui}
 .mow-mode header,.mow-stats,.mow-pad{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.mow-mode header{background:#19262a;padding:10px 16px}.mow-mode main{max-width:490px;margin:auto;padding:16px}
-.mow-mode h1{margin:4px 0 10px;font:700 clamp(24px,4vw,38px) Georgia,serif}.mow-mode small{letter-spacing:.08em;color:#d4dcbf}
-.mow-board{width:min(100%,52vh);margin:12px auto;display:grid;grid-template-columns:repeat(6,1fr);border:5px solid #b39567;box-shadow:0 6px 0 #25372c}
-.mow-board div{aspect-ratio:1;display:grid;place-items:center;border:1px solid #274c3a44;font-size:clamp(15px,4vh,32px)}.mow-board .hedge{background:#284d3a}.mow-board .tall{background:#538347;color:#c4e488}.mow-board .trim{background:repeating-linear-gradient(90deg,#a2bb68 0 6px,#acc774 6px 12px)}.mower{filter:drop-shadow(1px 2px 1px #244c35)}
-.mow-pad{justify-content:center}.mow-mode button{min-height:42px;min-width:48px;background:#ebcb87;border:1px solid #bb9654;color:#16312d;border-radius:5px;font-weight:800}
-.rider-board input,.rider-board select{background:#223e37;border:1px solid #8baf94;color:#fff4d6;border-radius:4px;padding:10px;max-width:100%;font:inherit}
-.rider-board form{display:grid;gap:10px}.rider-board li{text-align:left;padding:8px;border-bottom:1px solid #45685b}.rider-board li b{float:right}.rider-board h2{font-size:18px;margin-top:24px}
-.pack-trail{display:block;width:min(100%,43vh);margin:0 auto 5px;border:3px solid #ad956a;border-radius:8px;background:#547452}
-.pack-walk main{padding-top:8px}.pack-walk p{margin:8px 0}.pack-order{padding:5px;background:#25473b;color:#ffe2a0}.pack-walk .mow-pad button:disabled{opacity:.65}
+.mow-mode header{background:#1A1712;padding:10px 16px}.mow-mode main{max-width:490px;margin:auto;padding:16px}
+.mow-mode h1{margin:4px 0 10px;font:700 clamp(24px,4vw,38px) Georgia,serif}.mow-mode small{letter-spacing:.08em;color:#C9B98A}
+.mow-board{width:min(100%,52vh);margin:12px auto;display:grid;grid-template-columns:repeat(6,1fr);border:5px solid #FFC53D;box-shadow:0 6px 0 #101010}
+.mow-board div{aspect-ratio:1;display:grid;place-items:center;border:1px solid #28633B44;font-size:clamp(15px,4vh,32px)}.mow-board .hedge{background:#28633B}.mow-board .tall{background:#28633B;color:#84F000}.mow-board .trim{background:repeating-linear-gradient(90deg,#84F00066 0 6px,#84F00088 6px 12px)}.mower{filter:drop-shadow(1px 2px 1px #101010)}
+.mow-pad{justify-content:center}.mow-mode button{min-height:42px;min-width:48px;background:#FFC53D;border:1px solid #FFC53D;color:#101010;border-radius:5px;font-weight:800}
+.rider-board input,.rider-board select{background:#2A2418;border:1px solid #84F000;color:#FFF1D2;border-radius:4px;padding:10px;max-width:100%;font:inherit}
+.rider-board form{display:grid;gap:10px}.rider-board li{text-align:left;padding:8px;border-bottom:1px solid #28633B}.rider-board li b{float:right}.rider-board h2{font-size:18px;margin-top:24px}
+.pack-trail{display:block;width:min(100%,43vh);margin:0 auto 5px;border:3px solid #FFC53D;border-radius:8px;background:#28633B}
+.pack-walk main{padding-top:8px}.pack-walk p{margin:8px 0}.pack-order{padding:5px;background:#1A1712;color:#FFC53D}.pack-walk .mow-pad button:disabled{opacity:.65}
 .mow-board {touch-action:none;user-select:none}.pack-trail,.mow-pad button{touch-action:manipulation;user-select:none}
 .mow-board .trim{animation:clip-grass .2s ease-out}.mow-pad button:active,.ride-controls button:active{transform:translateY(2px);filter:brightness(1.16)}
-@keyframes clip-grass{from{box-shadow:inset 0 0 0 4px #ede4a4}to{box-shadow:inset 0 0 0 0 transparent}}
+@keyframes clip-grass{from{box-shadow:inset 0 0 0 4px #84F000}to{box-shadow:inset 0 0 0 0 transparent}}
 @media(prefers-reduced-motion:reduce){.mow-board .trim{animation:none}}

@@ -13,7 +13,7 @@ export default function Hub({ save, onMap, onBuyUpgrade, onSelectCharacter, onRe
     <div className="screen hub-screen">
       <header className="hud">
         <div className="hud-brand">
-          <img src="./assets/brand/scuph-logo.png" width="54" height="30" alt="Scūph" />
+          <img src="./assets/brand/scuph-logo.png" width="54" height="30" alt="Scuph" />
           <span>SCUPH SAFARI · BIKE DEPOT</span>
         </div>
         <div className="hud-stats">
@@ -59,14 +59,14 @@ function RoutePanel({ save, onStartRoute, onStartYard }) {
   return (
     <div>
       <div className="panel-head">
-        <h2>Today's Route Board</h2>
-        <p>Pick a route, ride the street, scoop every pile, reach the finish line!</p>
+        <h2>Today's Quest Board</h2>
+        <p>Pick a quest, ride the realm, scuph every pile, reach the finish line!</p>
       </div>
       <div className="route-cards">
         <button className="route-card featured" onClick={() => onStartRoute('normal')}>
           <div className="route-icon">🛵</div>
-          <h3>Maple Valley Route</h3>
-          <p>Your neighborhood. Scoop, dodge sprinklers, make customers smile.</p>
+          <h3>Olympus Route</h3>
+          <p>Your realm. Scoop, dodge hazards, make customers smile.</p>
           <span className="tag">STANDARD · 3 STARS</span>
         </button>
         <button className="route-card urgent" onClick={() => onStartRoute('urgent')}>
@@ -101,7 +101,7 @@ function RoutePanel({ save, onStartRoute, onStartYard }) {
 function CrewPanel({ save, onSelectCharacter }) {
   return (
     <div>
-      <div className="panel-head"><h2>Your Scūphr Crew</h2><p>Six heroes. One clean mission. Level up to unlock them all.</p></div>
+      <div className="panel-head"><h2>Your Scuphr Crew</h2><p>Six heroes. One clean mission. Level up to unlock them all.</p></div>
       <div className="crew-grid">
         {CHARACTERS.map((c) => {
           const unlocked = save.unlockedCharacters.includes(c.id)
@@ -178,7 +178,7 @@ function UpgradesPanel({ save, onBuyUpgrade }) {
 function StoryPanel({ save }) {
   return (
     <div>
-      <div className="panel-head"><h2>The Bedroom-to-Business Story</h2><p>Every great company starts small. Follow the Scūph journey.</p></div>
+      <div className="panel-head"><h2>The Bedroom-to-Business Story</h2><p>Every great company starts small. Follow the Scuph journey.</p></div>
       <div className="story-list">
         {STORY_BEATS.map((b) => {
           const seen = save.level >= b.level
