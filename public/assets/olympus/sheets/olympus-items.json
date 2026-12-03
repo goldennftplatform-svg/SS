@@ -1,52 +1,365 @@
 {
+  "frames": {
+    "waste-relic_0": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "waste-relic_1": {
+      "frame": {
+        "x": 32,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "waste-relic_2": {
+      "frame": {
+        "x": 64,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "waste-relic_3": {
+      "frame": {
+        "x": 96,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "scoop-tool_0": {
+      "frame": {
+        "x": 0,
+        "y": 32,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "scoop-tool_1": {
+      "frame": {
+        "x": 32,
+        "y": 32,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "scoop-tool_2": {
+      "frame": {
+        "x": 64,
+        "y": 32,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "scoop-tool_3": {
+      "frame": {
+        "x": 96,
+        "y": 32,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "waste-bag_0": {
+      "frame": {
+        "x": 0,
+        "y": 64,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "waste-bag_1": {
+      "frame": {
+        "x": 32,
+        "y": 64,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "waste-bag_2": {
+      "frame": {
+        "x": 64,
+        "y": 64,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "waste-bag_3": {
+      "frame": {
+        "x": 96,
+        "y": 64,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "laurel-reward_0": {
+      "frame": {
+        "x": 0,
+        "y": 96,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "laurel-reward_1": {
+      "frame": {
+        "x": 32,
+        "y": 96,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "laurel-reward_2": {
+      "frame": {
+        "x": 64,
+        "y": 96,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "laurel-reward_3": {
+      "frame": {
+        "x": 96,
+        "y": 96,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "ambrosia-coin_0": {
+      "frame": {
+        "x": 0,
+        "y": 128,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "ambrosia-coin_1": {
+      "frame": {
+        "x": 32,
+        "y": 128,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "ambrosia-coin_2": {
+      "frame": {
+        "x": 64,
+        "y": 128,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "ambrosia-coin_3": {
+      "frame": {
+        "x": 96,
+        "y": 128,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "bone-relic_0": {
+      "frame": {
+        "x": 0,
+        "y": 160,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "bone-relic_1": {
+      "frame": {
+        "x": 32,
+        "y": 160,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "bone-relic_2": {
+      "frame": {
+        "x": 64,
+        "y": 160,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    },
+    "bone-relic_3": {
+      "frame": {
+        "x": 96,
+        "y": 160,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 160
+    }
+  },
   "meta": {
-    "image": "olympus-items-sheet.png",
+    "image": "olympus-items.png",
     "size": {
       "w": 128,
-      "h": 64
+      "h": 192
     },
-    "tile": {
+    "frameSize": {
       "w": 32,
       "h": 32
     },
-    "pixelated": true
-  },
-  "frames": {
-    "waste-relic": {
-      "x": 0,
-      "y": 0,
-      "w": 32,
-      "h": 32
-    },
-    "scoop-tool": {
-      "x": 32,
-      "y": 0,
-      "w": 32,
-      "h": 32
-    },
-    "waste-bag": {
-      "x": 64,
-      "y": 0,
-      "w": 32,
-      "h": 32
-    },
-    "laurel-reward": {
-      "x": 96,
-      "y": 0,
-      "w": 32,
-      "h": 32
-    },
-    "ambrosia-coin": {
-      "x": 0,
-      "y": 32,
-      "w": 32,
-      "h": 32
-    },
-    "bone-relic": {
-      "x": 32,
-      "y": 32,
-      "w": 32,
-      "h": 32
+    "animations": {
+      "waste-relic": [
+        "waste-relic_0",
+        "waste-relic_1",
+        "waste-relic_2",
+        "waste-relic_3"
+      ],
+      "scoop-tool": [
+        "scoop-tool_0",
+        "scoop-tool_1",
+        "scoop-tool_2",
+        "scoop-tool_3"
+      ],
+      "waste-bag": [
+        "waste-bag_0",
+        "waste-bag_1",
+        "waste-bag_2",
+        "waste-bag_3"
+      ],
+      "laurel-reward": [
+        "laurel-reward_0",
+        "laurel-reward_1",
+        "laurel-reward_2",
+        "laurel-reward_3"
+      ],
+      "ambrosia-coin": [
+        "ambrosia-coin_0",
+        "ambrosia-coin_1",
+        "ambrosia-coin_2",
+        "ambrosia-coin_3"
+      ],
+      "bone-relic": [
+        "bone-relic_0",
+        "bone-relic_1",
+        "bone-relic_2",
+        "bone-relic_3"
+      ]
     }
   }
 }

@@ -3,9 +3,8 @@ import { BlockArt } from './BlockArt.jsx'
 import { getOlympusPortrait } from '../data/olympusAssets.js'
 
 export function ScoopKnight({ pose = 'ride' }) {
-  const src = getOlympusPortrait('sir-scoops')
-  if (src) return <img src={src} alt="Argos the Golden" className={`scoop-knight knight-${pose} pixel-art`} draggable="false" />
-  return <BlockArt kind="worker" pose={pose} className={`scoop-knight knight-${pose}`} label="Argos the Golden"/>
+  const src = getOlympusPortrait('sir-scoops') || '/assets/olympus/characters/argos-golden.png'
+  return <img src={src} alt="Argos the Golden" className={`scoop-knight knight-${pose} pixel-art`} draggable="false" />
 }
 
 export default function CharacterSprite({ character, pose = 'work', className = '' }) {

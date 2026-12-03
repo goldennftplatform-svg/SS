@@ -36,7 +36,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate}){
       </div>
       <div className="panel-card">
         <div className="eyebrow">ACTIVE SCUPHR</div>
-        <div style={{margin:'8px 0'}}><img src={`/assets/olympus/characters/${active.id==='sir-scoops'?'argos-golden':active.id==='hopscotch'?'scout-shepherd':active.id==='duchess-litterly'?'cleo-tabby':active.id==='sir-wags'?'brutus-pit':active.id==='sir-hearthguard'?'titan-bulldog':'corgi-caesar'}.svg`} alt={active.name} width="96" height="96" style={{imageRendering:'pixelated'}}/></div>
+        <div style={{margin:'8px 0'}}><img src={`/assets/olympus/characters/${active.id==='sir-scoops'?'argos-golden':active.id==='hopscotch'?'scout-shepherd':active.id==='duchess-litterly'?'cleo-tabby':active.id==='sir-wags'?'brutus-pit':active.id==='sir-hearthguard'?'titan-bulldog':'corgi-caesar'}.png`} alt={active.name} width="96" height="96" style={{imageRendering:'pixelated'}}/></div>
         <h3 style={{margin:0}}>{active.name}</h3>
         <p>{active.title} � {active.perk}</p>
         <div className="xpbar"><i style={{width:`${xp.pct}%`}}/></div>
