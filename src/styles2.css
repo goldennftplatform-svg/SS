@@ -121,3 +121,14 @@ body { background:
 /* pixel frame utility */
 .pixel-frame{border:4px solid #FFC53D; box-shadow:4px 4px 0 #000; image-rendering:pixelated;}
 @media (max-width:980px){.scuph-nav{border-right:0;border-bottom:4px solid #FFC53D;}}
+
+
+/* Olympus asset rendering */
+.pixel-art, .character-sprite, .portrait img, .portrait-large img { image-rendering: pixelated; image-rendering: crisp-edges; }
+.portrait { width:72px; height:72px; display:grid; place-items:center; background:#101010; border:3px solid #FFC53D; box-shadow:3px 3px 0 #000; }
+.portrait img, .character-sprite { width:64px; height:64px; object-fit:contain; }
+.portrait-large { width:140px; height:140px; display:grid; place-items:center; background:#101010; border:4px solid #FFC53D; box-shadow:4px 4px 0 #000; margin:10px 0; }
+.portrait-large img { width:128px; height:128px; }
+.asset-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); gap:12px; }
+.asset-slot { border:2px solid #FFC53D55; background:#101010; padding:10px; text-align:center; }
+.asset-slot img { width:64px; height:64px; image-rendering:pixelated; }

@@ -9,3 +9,5 @@ dist/
 !/public/assets/brand/scuph-logo.png
 /public/assets/characters/*.webp
 /public/assets/ART-MANIFEST.md
+!/public/assets/olympus/
+!/public/assets/olympus/**

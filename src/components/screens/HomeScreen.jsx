@@ -27,7 +27,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate}){
         <div className="eyebrow">SCUPH DIGITAL UNIVERSE � MAPLE VALLEY TO OLYMPIA</div>
         <h2>AGE OF <em>OLYMPUS</em></h2>
         <p>A premium retro pixel-art adventure where pet cleanup becomes legend. Guide heroic hounds through mythic realms, clear every yard, and claim your laurel. <strong>Time to SCUPH.</strong></p>
-        <div class="notice" style={{marginTop:12}}>Signature hero: a golden retriever in black "Deal With It" sunglasses, golden laurel crown, and crimson Roman cape. <strong>Asset needed:</strong> final pixel sprite sheet/portraits for the full Olympus cast.</div>
+        <div class="notice" style={{marginTop:12}}>Signature hero: Argos the Golden — golden retriever, black "Deal With It" sunglasses, golden laurel crown, crimson Roman cape. <strong>Asset system ready:</strong> replace SVG placeholders in <code>public/assets/olympus/characters/</code> with final pixel sheets (same IDs/filenames).</div>
         <div className="hero-actions">
           <button className="primary-btn" onClick={()=>onNavigate('map')}>Start / Continue Adventure</button>
           <button className="ghost-btn" onClick={()=>onNavigate('academy')}>Train in Academy</button>
@@ -36,7 +36,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate}){
       </div>
       <div className="panel-card">
         <div className="eyebrow">ACTIVE SCUPHR</div>
-        <div style={{fontSize:64,lineHeight:1,margin:'8px 0'}}>{active.sprite}</div>
+        <div style={{margin:'8px 0'}}><img src={`/assets/olympus/characters/${active.id==='sir-scoops'?'argos-golden':active.id==='hopscotch'?'scout-shepherd':active.id==='duchess-litterly'?'cleo-tabby':active.id==='sir-wags'?'brutus-pit':active.id==='sir-hearthguard'?'titan-bulldog':'corgi-caesar'}.svg`} alt={active.name} width="96" height="96" style={{imageRendering:'pixelated'}}/></div>
         <h3 style={{margin:0}}>{active.name}</h3>
         <p>{active.title} � {active.perk}</p>
         <div className="xpbar"><i style={{width:`${xp.pct}%`}}/></div>
