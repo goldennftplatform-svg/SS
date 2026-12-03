@@ -24,9 +24,10 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate}){
   return <div>
     <section className="hero-banner">
       <div>
-        <div className="eyebrow">SCUPH DIGITAL UNIVERSE · MAPLE VALLEY TO OLYMPIA</div>
+        <div className="eyebrow">SCUPH DIGITAL UNIVERSE ï¿½ MAPLE VALLEY TO OLYMPIA</div>
         <h2>NO TURD <em>LEFT BEHIND.</em></h2>
-        <p>Lead the SCUPH Safari crew through the South Sound. Ride routes, clear yards, train in the Academy, and build your legend. Everybody talks shit. We SCUPH it.</p>
+        <p>Lead the SCUPH Safari crew through the South Sound. Ride routes, clear yards, train in the Academy, and build your legend. <strong>Everybody talks shit. We SCUPH it.</strong></p>
+        <div class="notice" style={{marginTop:12}}>Mascot identity: SCUPH King (ginger/red-bearded, purple crown/cloak, gold detailing) is the franchise mascot direction. <strong>Asset needed:</strong> final SCUPH King character art/portrait pack; current build uses existing logo + in-game character sprites/placeholders.</div>
         <div className="hero-actions">
           <button className="primary-btn" onClick={()=>onNavigate('map')}>Start / Continue Adventure</button>
           <button className="ghost-btn" onClick={()=>onNavigate('academy')}>Train in Academy</button>
@@ -37,10 +38,10 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate}){
         <div className="eyebrow">ACTIVE SCUPHR</div>
         <div style={{fontSize:64,lineHeight:1,margin:'8px 0'}}>{active.sprite}</div>
         <h3 style={{margin:0}}>{active.name}</h3>
-        <p>{active.title} · {active.perk}</p>
+        <p>{active.title} ï¿½ {active.perk}</p>
         <div className="xpbar"><i style={{width:`${xp.pct}%`}}/></div>
-        <p className="small">Level {save.level} · XP {xp.current}/{xp.need}</p>
-        <div className="notice">Next challenge: <strong>{nextCity.name}</strong> — {count(save,nextCity.id)}/{nextCity.goal} regulars.</div>
+        <p className="small">Level {save.level} ï¿½ XP {xp.current}/{xp.need}</p>
+        <div className="notice">Next challenge: <strong>{nextCity.name}</strong> ï¿½ {count(save,nextCity.id)}/{nextCity.goal} regulars.</div>
       </div>
     </section>
 

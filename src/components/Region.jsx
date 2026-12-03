@@ -23,7 +23,7 @@ function district(c) {
 }
 const polygons = cities.map(district)
 
-export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard,onShowDialogue, muted, onToggleSound }) {
+export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard,onShowDialogue, muted, onToggleSound, embedded=false }) {
   const [zoom, setZoom] = useState(1)
   const box = useRef(null)
   const c = cities[id]
@@ -49,7 +49,7 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
   }, [zoom]) // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
-    <main className="atlas" style={Object.fromEntries(Object.entries(colors).map(([k, v]) => [`--${k}`, v]))}>
+    <main className={embedded?"atlas atlas-embedded":"atlas"} style={Object.fromEntries(Object.entries(colors).map(([k, v]) => [`--${k}`, v]))}>
       <header>
         <div className="atlas-title">
           <div className="atlas-hero"><ScoopKnight pose="ride" /></div>

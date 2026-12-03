@@ -1,6 +1,6 @@
 import React,{useState,useEffect} from 'react'
 import {profile,saveName,modes,challenge,challengeURL,syncBoard,onlineRanks} from '../game/riders.js'
-export default function RiderBoard({back,play}){
+export default function RiderBoard({back,play,embedded=false}){
   const rival=challenge(),[p,setP]=useState(profile),[name,setName]=useState(p.name),[mode,setMode]=useState(rival?.mode||'route')
   const [rows,setRows]=useState([]),[msg,status]=useState(''),[link,setLink]=useState('')
   useEffect(()=>{let active=true;setRows([]);setLink('');status('')
@@ -8,7 +8,7 @@ export default function RiderBoard({back,play}){
     return()=>{active=false}
   },[mode,p])
   const local=[...(p.best[mode]!=null?[{nickname:p.name||'You',points:p.best[mode]}]:[]),...(rival?.mode===mode?[rival]:[])].sort((a,b)=>b.points-a.points)
-  return <section className="mow-mode rider-board"><header><button onClick={back}>← Map</button><b>SCUPH · RIDER CLUB</b></header><main><small>SOUTH SOUND / TIME SHIFT LEAGUE</small><h1>Rider leaderboard</h1>
+  return <section className={embedded?"mow-mode rider-board rider-embedded":"mow-mode rider-board"}><header><button onClick={back}>← Map</button><b>SCUPH · RIDER CLUB</b></header><main><small>SOUTH SOUND / TIME SHIFT LEAGUE</small><h1>Rider leaderboard</h1>
     <form onSubmit={e=>{e.preventDefault();try{saveName(name.trim());setP(profile())}catch(err){status(err.message)}}}>
       <label>Rider nickname <input value={name} maxLength={16} placeholder="e.g. CedarFox" autoComplete="off" onChange={e=>setName(e.target.value)}/></label>
       <button>{p.name?'Save name':'Join with nickname'}</button></form>
