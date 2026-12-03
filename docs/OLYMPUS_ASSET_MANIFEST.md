@@ -56,3 +56,9 @@
 ## Naming
 - kebab-case files, stable IDs in code.
 - Sprite sheet convention: `<name>-sheet.png` with `<name>.json` frame map (future).
+
+
+## Sprite Sheet Frame Maps (added)
+- Character sheets: `public/assets/olympus/sheets/<name>.json` (128x192, 32x48 frames, idle/walk/run/victory). Replace `<name>-sheet.png` with final pixel art.
+- Item sheet: `public/assets/olympus/sheets/olympus-items.json` (128x64, 32x32 frames).
+- Runtime currently uses SVG portraits/placeholders; frame maps are ready for a sprite-sheet renderer when final PNG sheets land.

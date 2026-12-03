@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "image": "olympus-items-sheet.png",
+    "size": {
+      "w": 128,
+      "h": 64
+    },
+    "tile": {
+      "w": 32,
+      "h": 32
+    },
+    "pixelated": true
+  },
+  "frames": {
+    "waste-relic": {
+      "x": 0,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "scoop-tool": {
+      "x": 32,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "waste-bag": {
+      "x": 64,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "laurel-reward": {
+      "x": 96,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "ambrosia-coin": {
+      "x": 0,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    },
+    "bone-relic": {
+      "x": 32,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    }
+  }
+}
