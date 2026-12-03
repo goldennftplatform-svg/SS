@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react'
+import React, { useState } from 'react'
 import { ACADEMY_MODULES } from '../../data/academy.js'
 import { academyProgress } from '../../game/progression.js'
 import { completeAcademyLesson } from '../../game/progression.js'
@@ -22,7 +22,7 @@ export default function AcademyScreen({save,onSave}){
     <div className="grid-2">
       <div className="panel-card">
         <h3>Learning Paths</h3>
-        <div className="list-clean">{ACADEMY_MODULES.map(m=>{ const mDone=!!save.academy?.[m.id]?.completed; return <li key={m.id}><button className="ghost-btn" style={{width:'100%'}} onClick={()=>{setActiveMod(m.id);setQuizPick(null);setScenarioPick(null)}}>{mDone?'✅':'📘'} {m.title}<div className="small">{m.desc}</div></button></li> })}</div>
+        <div className="list-clean">{ACADEMY_MODULES.map(m=>{ const mDone=!!save.academy?.[m.id]?.completed; return <li key={m.id}><button className="ghost-btn" style={{width:'100%'}} onClick={()=>{setActiveMod(m.id);setQuizPick(null);setScenarioPick(null)}}>{mDone?'?':'??'} {m.title}<div className="small">{m.desc}</div></button></li> })}</div>
       </div>
       <div className="panel-card">
         <div className="eyebrow">MODULE</div><h3>{mod.title}</h3><p>{mod.desc}</p>

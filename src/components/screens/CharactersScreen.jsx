@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react'
+import React, { useState } from 'react'
 import { CHARACTERS } from '../../data/gameData.js'
 
 export default function CharactersScreen({save,onSelect}){

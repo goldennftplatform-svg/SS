@@ -1,8 +1,8 @@
-ï»¿import React from 'react'
-import { CHARACTERS } from '../data/gameData.js'
-import { cities, owned, open, count } from '../game/region.js'
-import { achievementProgress, academyProgress } from '../game/progression.js'
-import { progressToNextLevel } from '../game/engine.js'
+import React from 'react'
+import { CHARACTERS } from '../../data/gameData.js'
+import { cities, owned, open, count } from '../../game/region.js'
+import { achievementProgress, academyProgress } from '../../game/progression.js'
+import { progressToNextLevel } from '../../game/engine.js'
 
 const MODES = [
   {id:'route',name:'eBike Route',desc:'Ride, dodge hazards, collect brass paws, park and scoop.',meta:'Skill + timing'},
@@ -24,7 +24,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate}){
   return <div>
     <section className="hero-banner">
       <div>
-        <div className="eyebrow">SCUPH DIGITAL UNIVERSE Â· MAPLE VALLEY TO OLYMPIA</div>
+        <div className="eyebrow">SCUPH DIGITAL UNIVERSE · MAPLE VALLEY TO OLYMPIA</div>
         <h2>NO TURD <em>LEFT BEHIND.</em></h2>
         <p>Lead the SCUPH Safari crew through the South Sound. Ride routes, clear yards, train in the Academy, and build your legend. Everybody talks shit. We SCUPH it.</p>
         <div className="hero-actions">
@@ -34,19 +34,19 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate}){
         </div>
       </div>
       <div className="panel-card">
-        <div className="eyebrow">ACTIVE SCÅªPHR</div>
+        <div className="eyebrow">ACTIVE SCUPHR</div>
         <div style={{fontSize:64,lineHeight:1,margin:'8px 0'}}>{active.sprite}</div>
         <h3 style={{margin:0}}>{active.name}</h3>
-        <p>{active.title} Â· {active.perk}</p>
+        <p>{active.title} · {active.perk}</p>
         <div className="xpbar"><i style={{width:`${xp.pct}%`}}/></div>
-        <p className="small">Level {save.level} Â· XP {xp.current}/{xp.need}</p>
-        <div className="notice">Next challenge: <strong>{nextCity.name}</strong> â€” {count(save,nextCity.id)}/{nextCity.goal} regulars.</div>
+        <p className="small">Level {save.level} · XP {xp.current}/{xp.need}</p>
+        <div className="notice">Next challenge: <strong>{nextCity.name}</strong> — {count(save,nextCity.id)}/{nextCity.goal} regulars.</div>
       </div>
     </section>
 
     <div className="stat-grid">
       <div className="stat-card"><div className="label">LEVEL</div><div className="value">{save.level}</div></div>
-      <div className="stat-card"><div className="label">COINS</div><div className="value">ðŸª™ {save.coins}</div></div>
+      <div className="stat-card"><div className="label">COINS</div><div className="value">?? {save.coins}</div></div>
       <div className="stat-card"><div className="label">CAMPAIGN</div><div className="value">{campaignDone}/{cities.length}</div></div>
       <div className="stat-card"><div className="label">ACHIEVEMENTS</div><div className="value">{unlockedAch}/{ach.length}</div></div>
     </div>
