@@ -27,7 +27,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate}){
         <div className="eyebrow">SCUPH DIGITAL UNIVERSE � MAPLE VALLEY TO OLYMPIA</div>
         <h2>AGE OF <em>OLYMPUS</em></h2>
         <p>A premium retro pixel-art adventure where pet cleanup becomes legend. Guide heroic hounds through mythic realms, clear every yard, and claim your laurel. <strong>Time to SCUPH.</strong></p>
-        <div class="notice" style={{marginTop:12}}>Signature hero: Argos the Golden — golden retriever, black "Deal With It" sunglasses, golden laurel crown, crimson Roman cape. <strong>Asset system ready:</strong> replace SVG placeholders in <code>public/assets/olympus/characters/</code> with final pixel sheets (same IDs/filenames).</div>
+        <div className="notice" style={{marginTop:12}}>Signature hero: Argos the Golden — golden retriever, black "Deal With It" sunglasses, golden laurel crown, crimson Roman cape. <strong>Asset system ready:</strong> replace SVG placeholders in <code>public/assets/olympus/characters/</code> with final pixel sheets (same IDs/filenames).</div>
         <div className="hero-actions">
           <button className="primary-btn" onClick={()=>onNavigate('map')}>Start / Continue Adventure</button>
           <button className="ghost-btn" onClick={()=>onNavigate('academy')}>Train in Academy</button>
@@ -47,7 +47,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate}){
 
     <div className="stat-grid">
       <div className="stat-card"><div className="label">LEVEL</div><div className="value">{save.level}</div></div>
-      <div className="stat-card"><div className="label">COINS</div><div className="value">?? {save.coins}</div></div>
+      <div className="stat-card"><div className="label">COINS</div><div className="value">🪙 {save.coins}</div></div>
       <div className="stat-card"><div className="label">CAMPAIGN</div><div className="value">{campaignDone}/{cities.length}</div></div>
       <div className="stat-card"><div className="label">ACHIEVEMENTS</div><div className="value">{unlockedAch}/{ach.length}</div></div>
     </div>

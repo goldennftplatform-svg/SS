@@ -149,7 +149,7 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
           <p>{owned(save, 19) ? '★ Olympia secured! Fill the remaining districts to own the whole region.' : 'Campaign goal: claim the Throne of Hercules in Olympia.'}</p>
 
           <hr />
-          <small>{(getRealmForCity(id)?.name || "REALM").toUpperCase()} · {claimed ? 'SECURED' : available ? 'HERO DISPATCH' : 'UNREACHED'}</small>
+          <small>{(getRealmForCity(id)?.name || "REALM").toUpperCase()} · {claimed ? 'SECURED' : available ? 'HERO DISPATCH' : 'READY'}</small>
           <h2>{c.name} <span className="h2-emoji">{emojiFor[c.special]}</span></h2>
           <i>{c.hood}</i>
           <p className="realm-tag">🏛️ {getRealmForCity(id)?.name}</p>
@@ -161,7 +161,7 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
               <button key={type} onClick={() => onJob(type)}>{label}{type === c.special ? ' · Local demand +1' : ''} →</button>
             ))}
             {!claimed && id !== 0 && <button disabled={save.coins < flyerCost} onClick={onFlyer}>📣 Send flyers · {flyerCost} coins / +1 regular</button>}
-          </> : <p>Establish a branch in a connected city to enter this market.</p>}
+          </> : <p>Dispatch a hero to this realm.</p>}
 
           {nextUnlock && <><hr /><small>NEXT UNLOCK · LEVEL {nextUnlock.unlockLevel}</small>
             <div className="unlock-row"><span>{nextChar ? nextChar.sprite : nextService.icon}</span><b>{nextChar?.name || nextService.name}</b></div>

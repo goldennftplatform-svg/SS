@@ -26,7 +26,7 @@ export const roads = [[0,1],[0,2],[1,3],[1,4],[2,4],[2,6],[3,5],[3,4],[4,7],[5,8
 export const count=(s,id)=>s.territories?.[id]||0
 export const owned=(s,id)=>count(s,id)>=cities[id].goal
 export const neighbors=id=>roads.filter(r=>r.includes(id)).map(r=>r.find(i=>i!==id))
-export const open=(s,id)=>id===0||owned(s,id)||neighbors(id).some(n=>owned(s,n))
+export const open=(_s,_id)=>true // all realms playable; ownership/progression still tracked
 export const dividend=s=>cities.filter(c=>owned(s,c.id)).length*6
 export function expand(s,id,gain){
   if(!cities[id]||!open(s,id)) return s
