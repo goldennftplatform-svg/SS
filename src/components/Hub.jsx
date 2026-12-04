@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { CHARACTERS, SERVICES, UPGRADES, STORY_BEATS } from '../data/gameData.js'
+import { BRAND_ART, CHARACTERS, SERVICES, UPGRADES, STORY_BEATS } from '../data/gameData.js'
 import CharacterSprite from './CharacterSprite.jsx'
 import { progressToNextLevel, upgradeCost } from '../game/engine.js'
 
@@ -13,7 +13,7 @@ export default function Hub({ save, onMap, onBuyUpgrade, onSelectCharacter, onRe
     <div className="screen hub-screen">
       <header className="hud">
         <div className="hud-brand">
-          <img src="./assets/brand/scuph-logo.png" width="54" height="30" alt="Scuph" />
+          <img src={BRAND_ART.logo} width="80" height="30" alt="" />
           <span>SCUPH SAFARI · BIKE DEPOT</span>
         </div>
         <div className="hud-stats">

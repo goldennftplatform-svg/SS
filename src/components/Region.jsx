@@ -42,11 +42,11 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
   function locate(n) {
     select(n.id)
     const el = box.current
-    if (el) el.scrollTo({ left: el.scrollWidth * n.x / 1040 - el.clientWidth / 2, top: el.scrollHeight * n.y / 646 - el.clientHeight / 2, behavior: 'smooth' })
+    if (el && zoom > 1) el.scrollTo({ left: el.scrollWidth * n.x / 1040 - el.clientWidth / 2, top: el.scrollHeight * n.y / 646 - el.clientHeight / 2 })
   }
   React.useEffect(() => {
     const el = box.current
-    if (el) { el.scrollLeft = el.scrollWidth * c.x / 1040 - el.clientWidth / 2; el.scrollTop = el.scrollHeight * c.y / 646 - el.clientHeight / 2 }
+    if (el && zoom > 1) { el.scrollLeft = el.scrollWidth * c.x / 1040 - el.clientWidth / 2; el.scrollTop = el.scrollHeight * c.y / 646 - el.clientHeight / 2 }
   }, [zoom]) // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
@@ -86,12 +86,12 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
         <div className="map-shell">
           <div className="map-tools">
             <b>🗺️ WASHINGTON · FIELD ATLAS</b>
-            <span className="map-tools-note">Tap a town to dispatch</span>
+            <span className="map-tools-note">{zoom > 1 ? 'Scroll the zoomed map · − to fit' : 'Tap a town to dispatch'}</span>
             <button aria-label="Zoom out" disabled={zoom <= 1} onClick={() => setZoom(zoom - .5)}>−</button>
             <button aria-label="Zoom in" disabled={zoom >= 2} onClick={() => setZoom(zoom + .5)}>+</button>
           </div>
-          <div className="map-scroll" ref={box}>
-            <svg viewBox="0 0 1040 646" style={{ width: `${zoom * 100}%`, minWidth: 740 * zoom }} aria-label="Interactive South Sound territory map">
+          <div className={`map-scroll${zoom > 1 ? ' is-zoomed' : ''}`} ref={box}>
+            <svg viewBox="0 0 1040 646" style={{ width: `${zoom * 100}%` }} aria-label="Interactive South Sound territory map">
               <defs>
                 <pattern id="pines" width="34" height="28" patternUnits="userSpaceOnUse"><path d="m8 16 5-8 5 8m-8-1 3-4 2 3" fill="none" stroke="var(--mist)" opacity=".25" /></pattern>
                 <pattern id="water" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="var(--fjord)" /><circle cx="4" cy="4" r="1" fill="#57759a" /></pattern>

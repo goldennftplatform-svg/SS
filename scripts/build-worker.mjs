@@ -1,7 +1,7 @@
 import {readFile,writeFile,readdir} from 'node:fs/promises'
 import {createHash} from 'node:crypto'
 const html=await readFile('dist/index.html','utf8')
-const files=['./','./index.html','./manifest.webmanifest','./assets/brand/scuph-logo.png',
+const files=['./','./index.html','./manifest.webmanifest','./assets/brand/olympus-wordmark.svg',
   ...['apple','192','512','maskable'].map(i=>`./icons/${i}.png`),
   ...[...html.matchAll(/(?:src|href)="(\.\/assets\/[^"]+\.(?:js|css))"/g)].map(m=>m[1])]
 const hash=createHash('sha256')

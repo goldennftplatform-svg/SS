@@ -1,6 +1,6 @@
 ﻿import React from 'react'
 import { progressToNextLevel } from '../game/engine.js'
-import { CHARACTERS } from '../data/gameData.js'
+import { BRAND_ART, CHARACTERS } from '../data/gameData.js'
 import { getOlympusPortrait } from '../data/olympusAssets.js'
 import { achievementProgress, academyProgress } from '../game/progression.js'
 
@@ -16,8 +16,8 @@ export default function Shell({save,screen,setScreen,children,onToggleSound,mute
   return <div className="scuph-shell">
     <aside className="scuph-nav" aria-label="Main navigation">
       <div className="brand-lockup">
-        <img src="./assets/brand/scuph-logo.png" alt="SCUPH logo" width="64" height="36"/>
-        <div><div className="kicker">THE AGE OF OLYMPUS</div><h1>SCUPH <span>SAFARI</span></h1></div>
+        <h1><img src={BRAND_ART.logo} alt="SCUPH SAFARI" width="212" height="80"/></h1>
+        <div className="kicker">THE AGE OF OLYMPUS</div>
       </div>
       <div className="profile-mini">
         <div className="row"><strong style={{display:"flex",alignItems:"center",gap:8}}><img src={getOlympusPortrait(active.id)} alt="" width="28" height="28" style={{imageRendering:"pixelated"}}/> {active.name}</strong><span>Lv {save.level}</span></div>
