@@ -10,7 +10,7 @@ export default function CharactersScreen({save,onSelect,onEquip,onBuyPack,locker
   const o=getOlympusCharacter(active.id)
   const unlocked=save.unlockedCharacters.includes(active.id)
   const locker=<GearLocker save={save} onEquip={onEquip} onBuyPack={onBuyPack}/>
-  return <div>
+  return <div className="characters-screen">
     <div className="section-title"><h2>Characters</h2><span className="badge">Heroes of Olympus</span></div>
     {lockerFirst&&locker}
     <div className="grid-2">

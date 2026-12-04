@@ -15,6 +15,8 @@
 .pixel-hero-frame .gear-overlay .gear-overlay-tool { width: 38%; right: -9%; }
 .yard-tool .gear-art { width: clamp(25px, 4vw, 38px); height: auto; }
 .gear-locker { margin-top: 16px; }
+.characters-screen .section-title { flex-wrap: wrap; align-items: baseline; gap: 8px; }
+.characters-screen .section-title h2 { font-size: clamp(16px,3vw,28px); }
 .gear-locker + .grid-2 { margin-top: 16px; }
 .gear-locker > p { font: 500 14px/1.5 system-ui,sans-serif; }
 .gear-locker fieldset { border: 1px solid #866b52; margin: 12px 0 0; padding: 8px; min-width: 0; }
