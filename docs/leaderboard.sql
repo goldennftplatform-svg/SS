@@ -10,9 +10,9 @@ alter table public.rider_scores enable row level security;
 alter table public.rider_scores drop constraint if exists rider_scores_mode_check;
 alter table public.rider_scores add constraint rider_scores_mode_check check(mode in ('route','yard','urgent','mower','walk','fetch'));
 revoke all on public.rider_scores from public, anon, authenticated;
-grant select(mode,nickname,points) on public.rider_scores to authenticated;
+grant select(mode,nickname,points) on public.rider_scores to anon, authenticated;
 drop policy if exists rider_read on public.rider_scores;
-create policy rider_read on public.rider_scores for select to authenticated using(true);
+create policy rider_read on public.rider_scores for select to anon, authenticated using(true);
 create or replace function public.post_rider_best(m text,n text,v int) returns void
 language sql security definer set search_path='' as $$
  insert into public.rider_scores as s(rider,mode,nickname,points) values(auth.uid(),m,n,v)

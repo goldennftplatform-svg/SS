@@ -116,7 +116,7 @@ export default function App() {
     const late = !!result.late
     if(!late){
       recordScore(jobConfig.type,result.points)
-      if(onlineRanks && profile().name)syncBoard(jobConfig.type).catch(()=>{})
+      if(onlineRanks && profile().name)syncBoard(jobConfig.type,save.routeRecords).catch(()=>{})
     }
     if (late) {
       rewards.coins = Math.round(rewards.coins * 0.5)
@@ -218,7 +218,7 @@ export default function App() {
     <div className="app">
       {screenIsGame ? (
         <>
-      {screen==='board-old' && <RiderBoard back={()=>setScreen('home')} play={mode=>{setScreen('home');if(open(save,city))briefJob(mode)}}/>}
+      {screen==='board-old' && <RiderBoard records={save.routeRecords} back={()=>setScreen('home')} play={playMode}/>}
       {screen === 'route' && jobConfig && (
         <RouteGame market={cities[jobConfig.city].name} cityId={jobConfig.city} characterId={save.activeCharacter} urgency={jobConfig.urgency} mower={jobConfig.type==='mower'}
           record={save.routeRecords?.[`${jobConfig.city}:${jobConfig.type}`]}
@@ -261,7 +261,7 @@ export default function App() {
           {screen==='fame' && <FameScreen save={save} onPlay={playMode} />}
           {screen==='token' && <TokenScreen />}
           {screen==='hub' && <Hub save={save} onMap={()=>setScreen('home')} onBuyUpgrade={buy} onSelectCharacter={(id)=>{audio.select(); setSave(s=>({...s,activeCharacter:id}))}} onReset={reset} />}
-          {screen==='board' && <RiderBoard back={()=>setScreen('fame')} play={playMode} />}
+          {screen==='board' && <RiderBoard records={save.routeRecords} back={()=>setScreen('fame')} play={playMode} />}
         </Shell>
       )}
 

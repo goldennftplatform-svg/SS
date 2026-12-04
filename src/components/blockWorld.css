@@ -70,6 +70,11 @@
 .mow-pad{justify-content:center}.mow-mode button{min-height:42px;min-width:48px;background:#FFC53D;border:1px solid #FFC53D;color:#101010;border-radius:5px;font-weight:800}
 .rider-board input,.rider-board select{background:#2A2418;border:1px solid #84F000;color:#FFF1D2;border-radius:4px;padding:10px;max-width:100%;font:inherit}
 .rider-board form{display:grid;gap:10px}.rider-board li{text-align:left;padding:8px;border-bottom:1px solid #28633B}.rider-board li b{float:right}.rider-board h2{font-size:18px;margin-top:24px}
+.rider-board .rider-records{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px;padding:0}
+.rider-board .rider-records li{padding:0;border:0}
+.rider-board .rider-records button{display:grid;gap:4px;width:100%;padding:8px;background:#262033;color:#fff1d2;border-color:#a18156}
+.rider-board .rider-records button[aria-pressed=true]{border-color:#84f000;color:#dcffab}
+.rider-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
 .pack-trail{display:block;width:min(100%,43vh);margin:0 auto 5px;border:3px solid #FFC53D;border-radius:8px;background:#28633B}
 .relay-arena{display:block;width:min(100%,60vh);margin:0 auto 10px;border:3px solid #FFC53D;box-shadow:0 4px #1a1627}
 .relay-mode main{max-width:560px}
