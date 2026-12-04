@@ -1,41 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="212" height="80" viewBox="0 0 106 40" shape-rendering="crispEdges">
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="96" viewBox="0 0 120 48" shape-rendering="crispEdges">
   <defs>
-    <path id="S" d="M1 0h5v1H1zM0 1h1v2H0zM1 3h4v1H1zM5 4h1v2H5zM0 6h5v1H0z"/>
-    <path id="C" d="M1 0h5v1H1zM0 1h1v5H0zM1 6h5v1H1z"/>
-    <path id="U" d="M0 0h1v6H0zM5 0h1v6H5zM1 6h4v1H1z"/>
-    <path id="P" d="M0 0h5v1H0zM0 1h1v6H0zM5 1h1v2H5zM1 3h4v1H1z"/>
-    <path id="H" d="M0 0h1v7H0zM5 0h1v7H5zM1 3h4v1H1z"/>
-    <path id="A" d="M1 0h3v1H1zM0 1h1v6H0zM4 1h1v6H4zM1 3h3v1H1z"/>
-    <path id="F" d="M0 0h5v1H0zM0 1h1v6H0zM1 3h3v1H1z"/>
-    <path id="R" d="M0 0h4v1H0zM0 1h1v6H0zM4 1h1v2H4zM1 3h3v1H1zM3 4h1v1H3zM4 5h1v2H4z"/>
-    <path id="I" d="M0 0h5v1H0zM2 1h1v5H2zM0 6h5v1H0z"/>
-    <g id="scuph">
-      <use href="#S"/><use href="#C" x="7"/><use href="#U" x="14"/><use href="#P" x="21"/><use href="#H" x="28"/>
+    <!-- Individually drawn letters, independent of fonts at any output size. -->
+    <g id="word">
+      <path d="M3 0h9v4H4v2h5v2h3v5h-2v2H0v-4h8V9H3V8H0V3h1V1h2z"/>
+      <path d="M16 0h10v4h-7v7h7v4H16v-2h-2V2h2z"/>
+      <path d="M28 0h4v11h4V0h4v13h-2v2h-8v-2h-2z"/>
+      <path fill-rule="evenodd" d="M42 0h10v2h2v6h-2v2h-6v5h-4zm4 4v2h4V4z"/>
+      <path d="M56 0h4v5h4V0h4v15h-4V9h-4v6h-4z"/>
+      <path d="M28-4h12v2H28z"/>
     </g>
+    <g id="safari">
+      <path d="M1 0h5v2H2v1h3v1h1v2H5v1H0V5h4V4H1V3H0V1h1z"/>
+      <path d="M9 0h4v1h1v6h-2V5h-2v2H8V1h1zm1 2v1h2V2z"/>
+      <path d="M16 0h6v2h-4v1h3v2h-3v2h-2z"/>
+      <path d="M25 0h4v1h1v6h-2V5h-2v2h-2V1h1zm1 2v1h2V2z"/>
+      <path d="M32 0h5v1h1v3h-2v1h1v1h1v1h-3V6h-1v1h-2zm2 2v1h2V2z"/>
+      <path d="M40 0h6v2h-2v3h2v2h-6V5h2V2h-2z"/>
+    </g>
+    <path id="t" d="M0 0h3v1H2v4H1V1H0z"/>
+    <path id="h" d="M0 0h1v2h1V0h1v5H2V3H1v2H0z"/>
+    <path id="e" d="M0 0h3v1H1v1h2v1H1v1h2v1H0z"/>
+    <path id="a" d="M1 0h1v1h1v4H2V3H1v2H0V1h1zm0 1v1h1V1z" fill-rule="evenodd"/>
+    <path id="g" d="M1 0h2v1H1v3h1V2h1v3H1V4H0V1h1z"/>
+    <path id="o" d="M0 0h3v5H0zm1 1v3h1V1z" fill-rule="evenodd"/>
+    <path id="f" d="M0 0h3v1H1v1h2v1H1v2H0z"/>
+    <path id="l" d="M0 0h1v4h2v1H0z"/>
+    <path id="y" d="M0 0h1v2h1V0h1v2H2v3H1V2H0z"/>
+    <path id="m" d="M0 0h1v1h1V0h1v5H2V2H1v3H0z"/>
+    <path id="p" d="M0 0h3v3H1v2H0zm1 1v1h1V1z" fill-rule="evenodd"/>
+    <path id="u" d="M0 0h1v4h1V0h1v5H0z"/>
+    <path id="s" d="M0 0h3v1H1v1h2v3H0V4h2V3H0z"/>
+    <clipPath id="wordlight"><path d="M0-4h68v10H0z"/></clipPath>
+    <clipPath id="wordshade"><path d="M0 10h68v5H0z"/></clipPath>
   </defs>
-  <!-- Stepped shield, crimson cape, and Argos with laurel and checker shades. -->
-  <path fill="#100d17" d="M4 2h27v4h4v23h-4v5h-5v3h-5v3h-7v-3H9v-3H4v-5H0V6h4z"/>
-  <path fill="#ffc55d" d="M5 3h25v4h4v21h-4v5h-5v3h-5v3h-5v-3h-5v-3H5v-5H1V7h4z"/>
-  <path fill="#332240" d="M6 5h23v4h3v18h-4v5h-5v3h-5v2h-1v-2h-5v-3H7v-5H3V9h3z"/>
-  <path fill="#a52e50" d="M10 25h16v4h-4v4h-8v-2h-4z"/>
-  <path fill="#eb5e65" d="M12 26h11v2H12z"/>
-  <path fill="#572a31" d="M9 12h17v2h3v10h-4v4H11v-2H7V15h2z"/>
-  <path fill="#b86c39" d="M8 15h4v11H8zm16-2h4v11h-4z"/>
-  <path fill="#efab48" d="M11 12h13v13h-3v3h-8v-3h-2z"/>
-  <path fill="#ffde83" d="M13 21h9v4h-2v2h-5v-2h-2z"/>
-  <path fill="#17121b" d="M9 16h17v4h-3v1h-4v-3h-3v3h-4v-1H9zm7 6h4v2h-4z"/>
-  <path fill="#f5ffe3" d="M11 17h2v1h-2zm9 0h2v1h-2z"/>
-  <path fill="#aee16a" d="M13 18h2v1h-2zm9 0h2v1h-2z"/>
-  <path fill="#bcdf66" d="M9 9h3v2h3v1h5v-1h3V9h3v4h-4v1h-9v-1H9z"/>
-  <path fill="#e7f797" d="M10 8h2v2h-2zm14 0h2v2h-2z"/>
-  <!-- Drawn letterforms keep the mark independent of web fonts. -->
-  <path fill="#080811" d="M66 4h12v2H66z"/>
-  <path fill="#ffe19a" d="M66 2h12v2H66z"/>
-  <use href="#scuph" transform="translate(38 8) scale(2)" fill="#080811"/>
-  <use href="#scuph" transform="translate(38 6) scale(2)" fill="#ffe19a"/>
-  <path fill="#ffc55d" d="M38 18h10v2H38zm14 0h10v2H52zm16 0h8v2h-8zm12 0h2v2h-2zm14 0h2v2h-2zm10 0h2v2h-2z"/>
-  <g fill="#c8e87c" transform="translate(39 26)">
-    <use href="#S"/><use href="#A" x="10"/><use href="#F" x="20"/><use href="#A" x="30"/><use href="#R" x="40"/><use href="#I" x="50"/>
-    <path d="M59 3h7v1h-7z" fill="#f9c36a"/>
+
+  <!-- Argos over a stepped purple shield with gold enamel. -->
+  <path fill="#0d0a13" d="M6 1h33v4h5v25h-4v7h-6v4h-6v5h-9v-4h-7v-4H6v-6H1V6h5z"/>
+  <path fill="#cd8842" d="M7 2h31v4h5v23h-4v7h-6v4h-6v5h-7v-4h-7v-4H7v-6H2V7h5z"/>
+  <path fill="#ffe298" d="M7 2h31v3H10v4H5v20H2V7h5zm30 4h5v2h-5z"/>
+  <path fill="#3b2a50" d="M10 5h25v4h5v19h-4v6h-5v4h-6v4h-3v-3h-7v-4h-5v-6H5V10h5z"/>
+  <path fill="#594174" d="M11 7h23v3h4v7H7v-6h4z"/>
+  <path fill="#281726" d="M9 28h28v6h-4v4h-6v4h-6v-3h-7v-3h-5z"/>
+  <path fill="#aa304b" d="M10 29h26v4h-4v4h-6v4h-4v-3h-6v-3h-6z"/>
+  <path fill="#ea615b" d="M10 29h8v3h-4v2h-4zm16 4h8v2h-4v3h-4z"/>
+  <path fill="#452332" d="M13 13h20v3h4v11h-3v5h-7v3h-9v-3h-6v-4H8V18h2v-3h3z"/>
+  <path fill="#c16d39" d="M11 17h6v13h-4v-3h-3v-7h1zm21 0h3v10h-3v3h-4V18h4z"/>
+  <path fill="#f0a647" d="M14 13h15v3h3v5h-3v8h-3v4h-8v-3h-4V13z"/>
+  <path fill="#ffdc8e" d="M16 14h10v3H16zm2 10h10v4h-2v2h-7v-2h-3v-2h2z"/>
+  <path fill="#161320" d="M11 18h24v3h-3v3h-8v-2h-3v2h-7v-2h-3zm9 8h6v2h-2v1h-2v-1h-2z"/>
+  <path fill="#fff9dc" d="M14 19h2v1h-2zm12 0h2v1h-2z"/>
+  <path fill="#beed84" d="M16 20h2v1h-2zm12 0h2v1h-2z"/>
+  <path fill="#976035" d="M10 8h5v2h3v2h9v-2h3V8h5v7h-5v2H15v-2h-5z"/>
+  <path fill="#efb64d" d="M11 8h3v3h4v2h8v-2h4V8h3v5h-4v2H15v-2h-4z"/>
+  <path fill="#fff0a1" d="M11 8h2v2h-2zm19 0h3v2h-3zm-14 4h3v1h-3zm10 0h3v1h-3z"/>
+  <path fill="#ffd174" d="M21 34h5v4h-5z"/>
+  <path fill="#9b553d" d="M22 35h3v2h-3z"/>
+  <path fill="#b7ea76" d="M5 13h2v2H5zm33 1h2v2h-2z"/>
+
+  <!-- Cast-gold title and an engraved subtitle on the same nameplate. -->
+  <path fill="#15101d" d="M46 23h72v21h-2v3H46v-3h-3V28h3z"/>
+  <path fill="#75514b" d="M47 26h69v2H47zm-2 11h73v6h-3v3H48v-3h-3z"/>
+  <path fill="#30233b" d="M47 38h69v4h-3v2H50v-2h-3z"/>
+  <g transform="translate(47 9)">
+    <use href="#word" fill="#17101d" stroke="#17101d" stroke-width="3" stroke-linejoin="bevel"/>
+    <use href="#word" y="2" fill="#9e4739"/>
+    <use href="#word" fill="#ffc658"/>
+    <use href="#word" fill="#fff0b4" clip-path="url(#wordlight)"/>
+    <use href="#word" fill="#eca14b" clip-path="url(#wordshade)"/>
+  </g>
+  <path fill="#cf9758" d="M49 31h8v2h-8zm56 0h9v2h-9z"/>
+  <use href="#safari" x="58" y="29" fill="#e9daaf"/>
+  <g transform="translate(48 39)" fill="#f8cf83">
+    <use href="#t"/><use href="#h" x="4"/><use href="#e" x="8"/>
+    <use href="#a" x="14"/><use href="#g" x="18"/><use href="#e" x="22"/>
+    <use href="#o" x="28"/><use href="#f" x="32"/>
+    <use href="#o" x="38"/><use href="#l" x="42"/><use href="#y" x="46"/><use href="#m" x="50"/><use href="#p" x="54"/><use href="#u" x="58"/><use href="#s" x="62"/>
   </g>
 </svg>

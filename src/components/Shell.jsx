@@ -16,8 +16,7 @@ export default function Shell({save,screen,setScreen,children,onToggleSound,mute
   return <div className="scuph-shell">
     <aside className="scuph-nav" aria-label="Main navigation">
       <div className="brand-lockup">
-        <h1><img src={BRAND_ART.logo} alt="SCŪPH SAFARI" width="212" height="80"/></h1>
-        <div className="kicker">THE AGE OF OLYMPUS</div>
+        <h1><img src={BRAND_ART.logo} alt="SCŪPH SAFARI — The Age of Olympus" width="240" height="96"/></h1>
       </div>
       <div className="profile-mini">
         <div className="row"><strong style={{display:"flex",alignItems:"center",gap:8}}><img src={getOlympusPortrait(active.id)} alt="" width="28" height="28" style={{imageRendering:"pixelated"}}/> {active.name}</strong><span>Lv {save.level}</span></div>
