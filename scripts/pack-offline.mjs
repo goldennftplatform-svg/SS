@@ -21,6 +21,7 @@ for(const [expr,name] of [...code.matchAll(/import\("\.\/([^"/]+\.js)"\)/g)]){
   code=code.replace(expr,()=>`import("data:text/javascript;base64,${chunk.toString('base64')}")`)
 }
 const style = await inlineArt(await read(css[1]))
+page = await inlineArt(page)
 page = page.replace(js[0], '').replace(css[0], () => `<style>${style}</style>`)
   .replace(/<link[^>]+https:\/\/fonts\.[^>]+>/g, '')
   .replace(/<link rel="(?:manifest|apple-touch-icon)"[^>]*>/g, '')

@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useEffect } from 'react'
 import { createRoot } from 'react-dom/client'
 import App from './App.jsx'
 import './styles.css'
@@ -24,8 +24,26 @@ if(import.meta.env.PROD && /^https?:$/.test(location.protocol) && 'serviceWorker
   })
 }
 
-createRoot(document.getElementById('root')).render(
+const root = document.getElementById('root')
+
+function GameBootReady() {
+  useEffect(() => {
+    const start = performance.getEntriesByName('scuph-boot', 'mark')[0]?.startTime ?? 0
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    const delay = reducedMotion ? 0 : Math.max(0, 700 - (performance.now() - start))
+    const reveal = setTimeout(() => {
+      root.classList.add('game-ready')
+      root.inert = false
+      document.getElementById('game-boot')?.remove()
+    }, delay)
+    return () => clearTimeout(reveal)
+  }, [])
+  return null
+}
+
+createRoot(root).render(
   <React.StrictMode>
     <App />
+    <GameBootReady />
   </React.StrictMode>,
 )

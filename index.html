@@ -15,9 +15,66 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet" />
+    <style>
+      #game-boot {
+        position: fixed; inset: 0; z-index: 10000; display: grid; place-items: center;
+        overflow: auto; isolation: isolate; box-sizing: border-box; padding: 20px;
+        background: linear-gradient(#13101f, #33233e 58%, #111821 88%);
+        color: #fff0d5; text-align: center; font: 700 14px/1.5 ui-monospace, monospace;
+      }
+      .boot-landscape { position: absolute; inset: auto 0 0; z-index: -1; width: 100%; height: 48%; }
+      .boot-console { width: min(100%, 440px); }
+      .boot-console h1 { margin: 0 0 12px; font: inherit; }
+      .boot-console img { display: block; width: 100%; height: auto; margin: auto; image-rendering: pixelated; }
+      .boot-console p { margin: 12px 0 0; letter-spacing: .1em; }
+      .boot-track {
+        width: min(66%, 192px); height: 10px; margin: auto; overflow: hidden;
+        border: 2px solid #a88760; background: #15121d; box-shadow: 3px 3px #101018;
+      }
+      .boot-track::before {
+        content: ""; display: block; width: 50%; height: 100%;
+        background: repeating-linear-gradient(90deg, #bde269 0 9px, transparent 9px 12px);
+        animation: cartridge-read 1s steps(12) infinite;
+      }
+      .boot-console a { display: inline-block; padding: 10px; color: #d0f58c; }
+      .boot-console [hidden], #game-boot [hidden] { display: none; }
+      #root.game-ready { animation: cartridge-reveal 180ms ease-out both; }
+      @keyframes cartridge-read {
+        from { transform: translateX(-100%); }
+        to { transform: translateX(200%); }
+      }
+      @keyframes cartridge-reveal { from { opacity: .55; } to { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        .boot-track::before, #root.game-ready { animation: none; }
+      }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="game-boot">
+      <svg class="boot-landscape" viewBox="0 0 320 100" preserveAspectRatio="none" aria-hidden="true" shape-rendering="crispEdges">
+        <path fill="#44364f" d="M0 62 45 46 70 52 137 16 182 48 215 32 260 51 320 34V100H0z"/>
+        <path fill="#85798b" d="m107 32 30-16 21 15-14-3-7 6-8-5z"/>
+        <path fill="#252c3a" d="M0 72 43 65 83 72 116 59 162 70 220 61 275 69 320 60V100H0z"/>
+        <path fill="#131d26" d="M0 84h320v16H0zM9 87V76H1l7-10H4l9-15 9 15h-4l7 10h-8v11zm28 0V76h-6l5-8h-3l7-12 7 12h-3l5 8h-6v11zm243 0V76h-6l5-8h-3l7-12 7 12h-3l5 8h-6v11zm24 0V76h-8l7-10h-4l9-15 9 15h-4l7 10h-8v11z"/>
+      </svg>
+      <div class="boot-console">
+        <h1><img src="./assets/brand/olympus-crest.svg" width="240" height="96" alt="SCŪPH SAFARI — The Age of Olympus" /></h1>
+        <div class="boot-track" aria-hidden="true"></div>
+        <p id="boot-status" role="status">Loading the campaign…</p>
+        <a id="boot-retry" href="" hidden>Reload game</a>
+        <noscript><p>Enable JavaScript to play.</p></noscript>
+      </div>
+    </div>
+    <div id="root" inert></div>
+    <script>
+      performance.mark('scuph-boot')
+      setTimeout(() => {
+        const status = document.getElementById('boot-status')
+        if (!status) return
+        status.textContent = 'Still loading. You can wait or reload the game.'
+        document.getElementById('boot-retry').hidden = false
+      }, 12000)
+    </script>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
