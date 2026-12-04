@@ -1,15 +1,11 @@
-import React, { useEffect } from 'react'
+import React from 'react'
 import { createRoot } from 'react-dom/client'
 import App from './App.jsx'
 import './styles.css'
 import './styles2.css'
 import './components/blockWorld.css'
 import { audio } from './audio/chiptune.js'
-
-// Mobile browsers only allow audio after a real gesture.
-const wake = () => audio.wake()
-window.addEventListener('pointerdown', wake, { once: true })
-window.addEventListener('keydown', wake, { once: true })
+import { challenge, profile } from './game/riders.js'
 
 if(import.meta.env.PROD && /^https?:$/.test(location.protocol) && 'serviceWorker' in navigator){
   window.addEventListener('load',()=>{
@@ -25,25 +21,25 @@ if(import.meta.env.PROD && /^https?:$/.test(location.protocol) && 'serviceWorker
 }
 
 const root = document.getElementById('root')
+const startButton = document.getElementById('boot-start')
+const bootStart = performance.getEntriesByName('scuph-boot', 'mark')[0]?.startTime ?? 0
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
-function GameBootReady() {
-  useEffect(() => {
-    const start = performance.getEntriesByName('scuph-boot', 'mark')[0]?.startTime ?? 0
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    const delay = reducedMotion ? 0 : Math.max(0, 700 - (performance.now() - start))
-    const reveal = setTimeout(() => {
-      root.classList.add('game-ready')
-      root.inert = false
-      document.getElementById('game-boot')?.remove()
-    }, delay)
-    return () => clearTimeout(reveal)
-  }, [])
-  return null
-}
+startButton.addEventListener('click', () => {
+  audio.wake()
+  audio.select()
+  document.getElementById('game-boot').remove()
+  root.inert = false
+  root.classList.add('game-ready')
+  root.focus({ preventScroll: true })
+  createRoot(root).render(<React.StrictMode><App /></React.StrictMode>)
+}, { once: true })
 
-createRoot(root).render(
-  <React.StrictMode>
-    <App />
-    <GameBootReady />
-  </React.StrictMode>,
-)
+setTimeout(() => {
+  const house = profile().name
+  if (house) document.getElementById('boot-greeting').textContent = `Hello, House of ${house}.`
+  if (challenge()) startButton.textContent = 'Open friend challenge →'
+  document.getElementById('boot-loading').hidden = true
+  document.getElementById('boot-welcome').hidden = false
+  startButton.focus({ preventScroll: true })
+}, reducedMotion ? 0 : Math.max(0, 1150 - (performance.now() - bootStart)))
