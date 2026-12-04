@@ -11,6 +11,6 @@ export default function RewardDisclosure() {
     <dt>No wallet or token connection</dt>
     <dd>The game does not mint, award, or airdrop $SCUPH. Playing, completing levels, or earning a high score does not earn blockchain tokens. Holding $SCUPH does not credit your game balance or unlock game benefits. You do not need a wallet or $SCUPH to play.</dd>
     <dt>Separate from the service business</dt>
-    <dd>Campaign jobs, tips, customer counts, and treasury figures are simulated. They are not real invoices, business revenue, earnings, or payouts. Any real-world SCUPH service work, invoices, or payment arrangements are handled separately under their own terms.</dd>
+    <dd>Campaign jobs, tips, customer counts, and Business Ledger figures are simulated. Revenue, expenses, and profit in the game are not real invoices, business revenue, earnings, or payouts. Any real-world SCUPH service work, invoices, or payment arrangements are handled separately under their own terms.</dd>
   </dl>
 }

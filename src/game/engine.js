@@ -4,6 +4,7 @@ import { evaluateAchievements, ACHIEVEMENTS } from '../data/achievements.js'
 import { gearForSlot } from '../data/gear.js'
 import { MAX_LEVEL, xpForLevel } from '../data/career.js'
 import { initialPackPoints, normalizeGearMarks } from './gearPacks.js'
+import { normalizeBusiness } from './business.js'
 
 const SAVE_KEY = 'scuph-safari-save-v1'
 export const SAVE_VERSION = 2
@@ -25,6 +26,7 @@ export const defaultSave = () => ({
   yardJobsCompleted: 0,
   totalStars: 0,
   franchiseRevenue: 0,
+  business: { towns:{}, milestones:[] },
   storySeen: [],
   dialogueSeen: [],
   eventLog: [],
@@ -57,6 +59,7 @@ export function migrateSave(raw){
     achievementStats: { ...base.achievementStats, ...(s.achievementStats || {}) },
     academy: { ...base.academy, ...(s.academy || {}) },
     settings: { ...base.settings, ...(s.settings || {}) },
+    business: normalizeBusiness(s.business),
   }
   // normalize known fields
   merged.level = Math.min(MAX_LEVEL, Math.max(1, Math.floor(Number(merged.level))||1))

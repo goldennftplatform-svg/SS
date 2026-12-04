@@ -1,0 +1,24 @@
+.business-screen { max-width: 980px; margin-inline: auto; }
+.business-screen .section-title h2 { font-size: clamp(16px,3vw,28px); }
+.business-screen h3 { font-size: clamp(12px,2vw,18px); margin: 8px 0; }
+.business-screen p,.business-totals,.business-milestones li,.business-table-wrap { font: 500 14px/1.45 system-ui,sans-serif; }
+.business-screen section+section { margin-top: 14px; }
+.business-summary .primary-btn { min-height: 44px; font-size: 18px; }
+.business-totals { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 6px; }
+.business-totals div { min-width: 0; border: 1px solid #98764d; background: #261e31; padding: 8px; }
+.business-totals dt { color: #ead2af; font-size: 12px; }
+.business-totals dd { margin: 3px 0 0; font-size: clamp(17px,3vw,24px); font-weight: 800; overflow-wrap: anywhere; }
+.business-profit { color: #c2ec86; }
+.business-loss { color: #ffad99; }
+.business-milestones li { display:flex; justify-content:space-between; flex-wrap:wrap; gap: 3px 10px; }
+.business-milestones li span { color: #dfc9a3; }
+.business-table-wrap { overflow-x: auto; }
+.business-table-wrap table { border-collapse: collapse; width: 100%; }
+.business-table-wrap th,.business-table-wrap td { padding: 7px 6px; border-bottom: 1px solid #614c63; text-align: right; }
+.business-table-wrap th:first-child { text-align: left; }
+.job-receipt { margin: 10px 0; padding: 8px; border: 1px solid #917051; background: #30233a; text-align: left; font: 500 12px/1.45 system-ui,sans-serif; }
+.job-receipt h3 { margin: 0 0 5px; font-size: 13px; color: #ffdc9d; }
+.job-receipt dl { margin: 0; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 5px; }
+.job-receipt dd { margin: 0; font-weight: 800; }
+.job-receipt p { margin: 5px 0 0; color: #edd7ae; }
+@media(max-width:620px) { .business-totals { grid-template-columns: repeat(2,minmax(0,1fr)); } }

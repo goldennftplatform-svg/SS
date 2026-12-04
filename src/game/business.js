@@ -1,0 +1,58 @@
+const JOB_COSTS = {
+  route: { travel:8, supplies:5 },
+  urgent: { travel:12, supplies:9 },
+  yard: { travel:8, supplies:14 },
+  mower: { travel:5, supplies:8 },
+  walk: { travel:4, supplies:4 },
+  fetch: { travel:4, supplies:3 },
+}
+
+export const BUSINESS_MILESTONES = [
+  { id:'first-surplus', name:'First Surplus', profit:100, coins:30 },
+  { id:'profitable-route', name:'Profitable Route', profit:400, coins:60 },
+  { id:'self-sustaining', name:'Self-Sustaining Crew', profit:1000, coins:110 },
+  { id:'growth-ready', name:'Ready to Expand', profit:2500, coins:200 },
+  { id:'regional-business', name:'Regional Business', profit:6000, coins:350 },
+]
+
+export function businessReceipt(mode, revenue, late, mistakes) {
+  const { travel, supplies } = JOB_COSTS[mode]
+  const collected = Math.round(revenue*(late ? .5 : 1))
+  const rework = Math.min(20, Math.max(0, mistakes)*3)
+  const costs = travel + supplies + rework
+  return { collected, travel, supplies, rework, costs, profit:collected-costs }
+}
+
+export function businessTotals(business) {
+  const totals = { collected:0, costs:0, jobs:0 }
+  for (const town of Object.values(business.towns)) {
+    totals.collected += town.collected
+    totals.costs += town.costs
+    totals.jobs += town.jobs
+  }
+  return { ...totals, profit:totals.collected-totals.costs }
+}
+
+export function recordBusinessJob(business, city, receipt) {
+  const previous = business.towns[city] ?? { collected:0, costs:0, jobs:0 }
+  const towns = { ...business.towns, [city]:{
+    collected:previous.collected+receipt.collected,
+    costs:previous.costs+receipt.costs,
+    jobs:previous.jobs+1,
+  }}
+  const { profit } = businessTotals({ towns })
+  const reached = BUSINESS_MILESTONES.filter(item=>profit>=item.profit && !business.milestones.includes(item.id))
+  return {
+    business:{ towns, milestones:[...business.milestones,...reached.map(item=>item.id)] },
+    reached,
+    bonus:reached.reduce((total,item)=>total+item.coins,0),
+  }
+}
+
+export function normalizeBusiness(raw) {
+  const safe = value=>Number.isSafeInteger(value) && value>=0 ? value : 0
+  const towns = Object.fromEntries(Object.entries(raw?.towns??{}).filter(([,town])=>town&&safe(town.jobs)>0)
+    .map(([city,town])=>[city,{ collected:safe(town.collected), costs:safe(town.costs), jobs:safe(town.jobs) }]))
+  const milestones = BUSINESS_MILESTONES.filter(item=>Array.isArray(raw?.milestones)&&raw.milestones.includes(item.id)).map(item=>item.id)
+  return { towns, milestones }
+}

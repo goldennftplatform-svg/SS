@@ -10,6 +10,7 @@ import RiderBoard from './components/RiderBoard.jsx'
 import Shell from './components/Shell.jsx'
 import HomeScreen from './components/screens/HomeScreen.jsx'
 import CareerScreen from './components/screens/CareerScreen.jsx'
+import BusinessScreen from './components/screens/BusinessScreen.jsx'
 import CharactersScreen from './components/screens/CharactersScreen.jsx'
 import AcademyScreen from './components/screens/AcademyScreen.jsx'
 import CommunityScreen from './components/screens/CommunityScreen.jsx'
@@ -26,6 +27,7 @@ import { OLYMPUS_TRIAL_BONUS, SCUPH_ROUTE_BONUS, SCUPH_ROUTE_TARGET } from './da
 import { GEAR, gearForSlot } from './data/gear.js'
 import { MAX_LEVEL, careerRank } from './data/career.js'
 import { buyGearPack } from './game/gearPacks.js'
+import { businessReceipt, recordBusinessJob } from './game/business.js'
 import { cities, open, owned, count, expand, dividend, canvass, neighbors } from './game/region.js'
 import {
   loadSave, persistSave, applyRewards, buyUpgrade, scoreRoute, scoreYardJob, characterById,
@@ -155,10 +157,15 @@ export default function App() {
     }
     const id = jobConfig.city
     const market = cities[id]
+    const errors = (result.mistakes ?? 0) + (jobConfig.ride?.mistakes ?? 0)
+    rewards.businessReceipt = businessReceipt(jobConfig.type,rewards.revenue,late,errors)
+    const businessUpdate = recordBusinessJob(save.business,id,rewards.businessReceipt)
+    rewards.revenue = rewards.businessReceipt.collected
+    rewards.businessMilestones = businessUpdate.reached
     const bonus = dividend(save)
     const streakBonus = !late && (save.streak || 1) >= 3 ? 15 : 0
     rewards.trialBonus = jobConfig.trial && !late && rewards.stars >= 2 ? OLYMPUS_TRIAL_BONUS : 0
-    rewards.coins += bonus + streakBonus + rewards.trialBonus
+    rewards.coins += bonus + streakBonus + rewards.trialBonus + businessUpdate.bonus
 
     const contract = updateContract(save, cities, {
       city: id, type: jobConfig.type, jobType: market.special, stars: rewards.stars,
@@ -168,6 +175,7 @@ export default function App() {
 
     const quality = !late && result.performance >= 0.3
     let next = expand(applyRewards(contract.save, rewards), id, quality ? rewards.stars + Number(market.special === jobConfig.type) : 0)
+    next.business = businessUpdate.business
     next.packPoints = Math.min(Number.MAX_SAFE_INTEGER,next.packPoints+rewards.packPoints)
     // Missing the departure window costs a regular, not just a worse grade.
     if (late) next = { ...next, territories: { ...next.territories, [id]: Math.max(0, count(next, id) - 1) } }
@@ -287,7 +295,7 @@ export default function App() {
           onQuit={() => setScreen('home')} />
       )}
       {screen === 'results' && lastRewards && (
-        <Results rewards={lastRewards} save={save} leveledUp={leveledUp} needsPerk={leveledUp&&perkChoices.length>0} onContinue={afterResults} onLocker={()=>setScreen('locker')}
+        <Results rewards={lastRewards} save={save} leveledUp={leveledUp} needsPerk={leveledUp&&perkChoices.length>0} onContinue={afterResults} onLocker={()=>setScreen('locker')} onBusiness={()=>setScreen('business')}
           onReplay={leveledUp&&perkChoices.length>0?undefined:()=>briefJob(jobConfig.type)} />
       )}
       {screen === 'perk' && (
@@ -297,8 +305,9 @@ export default function App() {
       ) : (
         <Shell save={save} screen={screen} setScreen={setScreen} onToggleSound={()=>audio.toggleMute()} muted={muted}>
           {screen==='home' && <HomeScreen save={save} cityId={city} onPlay={(mode)=>{ if(open(save,city)) briefJob(mode); else setScreen('map') }} onNavigate={setScreen} onTrialChange={setTrials} />}
-          {screen==='career' && <CareerScreen save={save} onLocker={()=>setScreen('locker')} onMap={()=>setScreen('map')}/>}
-          {screen==='map' && <Region save={save} id={city} select={(i)=>{audio.tap(); setCity(i)}} onHQ={()=>setScreen('home')} onBoard={()=>setScreen('fame')} onAcademy={()=>setScreen('academy')} onFlyer={()=>{audio.tap(); setSave(s=>canvass(s,city))}} onJob={briefJob} onShowDialogue={showDialogue} onTrialChange={setTrials} {...gameProps} />}
+          {screen==='career' && <CareerScreen save={save} onLocker={()=>setScreen('locker')} onMap={()=>setScreen('map')} onBusiness={()=>setScreen('business')}/>}
+          {screen==='business' && <BusinessScreen save={save} onMap={()=>setScreen('map')}/>}
+          {screen==='map' && <Region save={save} id={city} select={(i)=>{audio.tap(); setCity(i)}} onHQ={()=>setScreen('home')} onBoard={()=>setScreen('fame')} onAcademy={()=>setScreen('academy')} onBusiness={()=>setScreen('business')} onFlyer={()=>{audio.tap(); setSave(s=>canvass(s,city))}} onJob={briefJob} onShowDialogue={showDialogue} onTrialChange={setTrials} {...gameProps} />}
           {(screen==='characters'||screen==='locker') && <CharactersScreen save={save} lockerFirst={screen==='locker'} onEquip={equipGear} onBuyPack={openGearPack} onSelect={(id)=>{audio.select(); setSave(s=>({...s,activeCharacter:id}))}} />}
           {screen==='academy' && <AcademyScreen save={save} onSave={saveLesson} onMap={()=>setScreen('map')} />}
           {screen==='community' && <CommunityScreen save={save} onFame={()=>setScreen('fame')} />}

@@ -85,6 +85,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
     </div>
 
     <div className="camp-links">
+      <button className="ghost-btn" onClick={()=>onNavigate('business')}>Business Ledger →</button>
       <button className="ghost-btn" onClick={()=>onNavigate('locker')}>SCUPH Locker{nextGear?` · Lv ${nextGear.level}: ${nextGear.name}`:''}</button>
       <button className="ghost-btn" onClick={()=>onNavigate('academy')}>Free Business Sprint · {ap.done}/{ap.total} lessons</button>
       <button className="ghost-btn" onClick={()=>onNavigate('token')}>$SCUPH Info</button>

@@ -5,7 +5,7 @@ import { GEAR } from '../../data/gear.js'
 import { progressToNextLevel } from '../../game/engine.js'
 import { cities, owned } from '../../game/region.js'
 
-export default function CareerScreen({ save, onLocker, onMap }) {
+export default function CareerScreen({ save, onLocker, onMap, onBusiness }) {
   const rank = careerRank(save.level)
   const progress = progressToNextLevel(save.xp, save.level)
   const branches = cities.filter(city=>owned(save,city.id)).length
@@ -20,7 +20,7 @@ export default function CareerScreen({ save, onLocker, onMap }) {
         <div className="career-meter"><b>Level {save.level} / {MAX_LEVEL}</b><span>{progress.label}</span></div>
         <progress aria-label="Progress toward the next level" value={progress.pct} max={100}/>
         <p>{next?`Next promotion: ${next.title} at level ${next.level}.`:'Every career rank is unlocked. Keep building your dispatch record.'}</p>
-        <div className="career-actions"><button className="primary-btn" onClick={onMap}>Open Campaign Map →</button><button className="ghost-btn" onClick={onLocker}>Open Locker</button></div>
+        <div className="career-actions"><button className="primary-btn" onClick={onMap}>Open Campaign Map →</button><button className="ghost-btn" onClick={onLocker}>Open Locker</button><button className="ghost-btn" onClick={onBusiness}>Business Ledger</button></div>
       </div>
     </section>
     <div className="career-stats"><span>{save.routesCompleted} dispatches</span><span>{branches}/{cities.length} branches</span><span>{save.totalStars} stars</span></div>
