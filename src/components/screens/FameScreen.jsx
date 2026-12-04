@@ -5,11 +5,12 @@ import { modes, riderBests } from '../../game/riders.js'
 import { MAX_LEVEL, careerRank } from '../../data/career.js'
 import { businessTotals } from '../../game/business.js'
 
-export default function FameScreen({save, onPlay, onBusiness}){
+export default function FameScreen({save, onPlay, onBusiness, onRanked}){
   const ach = achievementProgress(save).filter(a=>a.unlocked)
   const trials = Object.entries(riderBests(save.trialRecords, {}))
   return <div>
     <div className="section-title"><h2>Hall of Fame</h2></div>
+    <button className="primary-btn" onClick={onRanked}>Verified Daily Dispatch rankings →</button>
     <RiderBoard records={save.routeRecords} business={businessTotals(save.business)} play={onPlay} onBusiness={onBusiness} embedded />
     {trials.length>0&&<section className="panel-card" style={{marginTop:16}}>
       <h3>Olympus Trial records</h3>

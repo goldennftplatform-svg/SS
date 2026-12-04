@@ -16,7 +16,15 @@ export default function GearLocker({ save, onEquip, onBuyPack }) {
     <h3 id="gear-locker-title">SCUPH Locker</h3>
     <p>Level up to earn gear. Pick a hat and a tool for your crew. Gear changes your look; upgrades still handle performance.</p>
     <section className="gear-workshop" aria-labelledby="gear-packs-title">
-      <h4 id="gear-packs-title">Gear Packs</h4>
+      <div className="forge-header">
+        <svg viewBox="0 0 90 32" aria-hidden="true" shapeRendering="crispEdges">
+          <path fill="#21182b" d="M0 0h90v32H0z"/><path fill="#4b394e" d="M2 8h86v3H2zm0 8h86v3H2zm0 8h86v3H2z"/>
+          <path fill="#81516a" d="M8 12h6V7h22v5h5v16H8z"/><path fill="#f39e57" d="M15 16h18v10H15z"/><path fill="#ffdc7f" d="M21 18h4v-4h2v5h4v7H19z"/>
+          <path fill="#4b5772" d="M47 15h33v3h-5v4h-9v4h5v3H55v-3h4v-5h-8z"/><path fill="#aac5c7" d="M47 15h33v2H47z"/>
+          <path fill="#d0a575" d="M58 5h3v6h-3zm8-2h2v5h-2zm9 4h3v3h-3z"/>
+        </svg>
+        <div><div className="eyebrow">SCŪPH WORKSHOP</div><h4 id="gear-packs-title">The Forge · Gear Packs</h4></div>
+      </div>
       <p>Every pack adds the listed Forge Marks to one item you choose. Marks raise its gear level and change its finish. No random pulls.</p>
       <div className="gear-balances"><b>{packPoints.toLocaleString()} Pack Points</b><b>{coins.toLocaleString()} game coins</b></div>
       <p>Points from on-time dispatches go into your Pack Points balance. Spending them leaves your scores and records intact. Both balances work only in the game.</p>

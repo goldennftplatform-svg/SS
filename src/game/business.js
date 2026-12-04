@@ -12,6 +12,12 @@ const percent = new Intl.NumberFormat('en-US', { style:'percent', maximumFractio
 export const businessMoney = amount => dollars.format(amount)
 export const businessMargin = (profit, collected) => collected > 0 ? percent.format(profit / collected) : '—'
 
+export function businessWeek(date=new Date()) {
+  const start=new Date(date)
+  start.setUTCDate(start.getUTCDate()-(start.getUTCDay()+6)%7)
+  return start.toISOString().slice(0,10)
+}
+
 export const BUSINESS_MILESTONES = [
   { id:'first-surplus', name:'First Surplus', profit:100, coins:30 },
   { id:'profitable-route', name:'Profitable Route', profit:400, coins:60 },
@@ -38,7 +44,7 @@ export function businessTotals(business) {
   return { ...totals, profit:totals.collected-totals.costs }
 }
 
-export function recordBusinessJob(business, city, receipt) {
+export function recordBusinessJob(business, city, receipt, week=businessWeek()) {
   const previous = business.towns[city] ?? { collected:0, costs:0, jobs:0 }
   const towns = { ...business.towns, [city]:{
     collected:previous.collected+receipt.collected,
@@ -47,8 +53,9 @@ export function recordBusinessJob(business, city, receipt) {
   }}
   const { profit } = businessTotals({ towns })
   const reached = BUSINESS_MILESTONES.filter(item=>profit>=item.profit && !business.milestones.includes(item.id))
+  const weekly=business.weekly?.week===week?business.weekly:{week,profit:0}
   return {
-    business:{ towns, milestones:[...business.milestones,...reached.map(item=>item.id)] },
+    business:{ towns, milestones:[...business.milestones,...reached.map(item=>item.id)], weekly:{week,profit:weekly.profit+receipt.profit} },
     reached,
     bonus:reached.reduce((total,item)=>total+item.coins,0),
   }
@@ -59,5 +66,6 @@ export function normalizeBusiness(raw) {
   const towns = Object.fromEntries(Object.entries(raw?.towns??{}).filter(([,town])=>town&&safe(town.jobs)>0)
     .map(([city,town])=>[city,{ collected:safe(town.collected), costs:safe(town.costs), jobs:safe(town.jobs) }]))
   const milestones = BUSINESS_MILESTONES.filter(item=>Array.isArray(raw?.milestones)&&raw.milestones.includes(item.id)).map(item=>item.id)
-  return { towns, milestones }
+  const weekly=/^\d{4}-\d{2}-\d{2}$/.test(raw?.weekly?.week)&&Number.isSafeInteger(raw.weekly.profit)?raw.weekly:null
+  return { towns, milestones, weekly }
 }

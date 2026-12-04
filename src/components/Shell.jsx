@@ -6,7 +6,7 @@ import { achievementProgress, academyProgress } from '../game/progression.js'
 import { careerRank } from '../data/career.js'
 
 const NAV = [
-  ['home','PLAY'],['map','CAMPAIGN MAP'],['characters','CHARACTERS'],['academy','ACADEMY'],['community','COMMUNITY'],['fame','HALL OF FAME'],['token','$SCUPH']
+  ['home','PLAY'],['empire','EMPIRE HQ'],['map','CAMPAIGN MAP'],['characters','CHARACTERS'],['academy','ACADEMY'],['community','COMMUNITY'],['fame','HALL OF FAME'],['token','$SCUPH']
 ]
 
 export default function Shell({save,screen,setScreen,children,onToggleSound,muted}){

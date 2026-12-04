@@ -54,6 +54,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
         <h2 id="camp-title">AGE OF <em>OLYMPUS</em></h2>
         <p>Ride the route. Clear the yard. Build your crew.</p>
         <button className="primary-btn" onClick={()=>onNavigate('map')}>Open Campaign Map →</button>
+        <button className="ghost-btn camp-daily-link" onClick={()=>onNavigate('empire')}>Daily Dispatch &amp; HQ</button>
       </div>
       <div className="camp-status">
         <div><span className="eyebrow">ACTIVE HERO</span><strong>{active.name}</strong><span>{active.title} · {active.perkShort}</span></div>

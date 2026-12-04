@@ -26,6 +26,7 @@
 .camp-copy p { margin: 0 0 14px; color: #ede2cc; font-size: 14px; }
 .dispatch-home button { min-height: 44px; }
 .camp-copy button, .camp-links button { font-size: 18px; }
+.camp-daily-link { display:block; margin-top:8px; }
 .olympus-camp {
   grid-area: 1 / 2;
   position: relative;
@@ -48,7 +49,7 @@
 .camp-scout .pixel-hero-frame { --frame-row: 25%; animation-duration: .36s; }
 .camp-cleo { left: 57%; bottom: 15%; animation: camp-patrol 6s steps(16) infinite alternate-reverse; }
 .camp-cleo .pixel-hero-frame { --frame-row: 25%; animation-duration: .48s; }
-.camp-lead { left: 45%; bottom: 0; width: 17%; }
+.camp-lead { left: 42%; bottom: -3%; width: 23%; }
 @keyframes camp-clouds { to { transform: translateX(18px); } }
 @keyframes camp-birds { from { transform: translate(-36px, 22px); } to { transform: translate(320px, 16px); } }
 @keyframes camp-rabbit { 12%, 22% { transform: translate(-2px,-3px); } 18%, 28% { transform: translate(-4px,0); } }
@@ -74,7 +75,7 @@
 .dispatch-title span { color: #d7c59f; font-size: 12px; }
 .dispatch-home kbd { color: #fff1d2; background: #211c2b; border: 1px solid #ab8c62; padding: 1px 4px; }
 .dispatch-home .dispatch-modes { grid-template-columns: repeat(auto-fit,minmax(min(100%,220px),1fr)); gap: 10px; }
-.dispatch-home .dispatch-mode { padding: 10px; gap: 6px; border: 1px solid #9c7b55; background: #211d28; }
+.dispatch-home .dispatch-mode { padding: 10px; gap: 6px; border: 1px solid #66566c; box-shadow:3px 3px #100c17; background: #262033; }
 .dispatch-mode-art {
   --banner: #446c61;
   display: flex;

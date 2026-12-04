@@ -5,6 +5,7 @@ import { gearForSlot } from '../data/gear.js'
 import { MAX_LEVEL, xpForLevel } from '../data/career.js'
 import { initialPackPoints, normalizeGearMarks } from './gearPacks.js'
 import { normalizeBusiness } from './business.js'
+import { normalizeRecurring } from './contracts.js'
 
 const SAVE_KEY = 'scuph-safari-save-v1'
 export const SAVE_VERSION = 2
@@ -27,6 +28,9 @@ export const defaultSave = () => ({
   totalStars: 0,
   franchiseRevenue: 0,
   business: { towns:{}, milestones:[] },
+  dailyRecords: {},
+  recurringCustomers: {},
+  fieldwork: {},
   storySeen: [],
   dialogueSeen: [],
   eventLog: [],
@@ -60,6 +64,10 @@ export function migrateSave(raw){
     academy: { ...base.academy, ...(s.academy || {}) },
     settings: { ...base.settings, ...(s.settings || {}) },
     business: normalizeBusiness(s.business),
+    dailyRecords: Object.fromEntries(Object.entries(s.dailyRecords??{}).filter(([day,moves])=>
+      /^\d{4}-\d{2}-\d{2}$/.test(day)&&Number.isInteger(moves)&&moves>=1&&moves<=18)),
+    recurringCustomers: normalizeRecurring(s.recurringCustomers),
+    fieldwork: { ...base.fieldwork, ...s.fieldwork },
   }
   // normalize known fields
   merged.level = Math.min(MAX_LEVEL, Math.max(1, Math.floor(Number(merged.level))||1))

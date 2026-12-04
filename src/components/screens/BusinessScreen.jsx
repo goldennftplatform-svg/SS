@@ -1,5 +1,5 @@
 import React from 'react'
-import { BUSINESS_MILESTONES, businessMargin, businessMoney, businessTotals } from '../../game/business.js'
+import { BUSINESS_MILESTONES, businessMargin, businessMoney, businessTotals, businessWeek } from '../../game/business.js'
 import { cities } from '../../game/region.js'
 import './business.css'
 
@@ -12,6 +12,7 @@ export default function BusinessScreen({ save, onMap, onFame }) {
       return (second.collected-second.costs)-(first.collected-first.costs)
     })
   const next = BUSINESS_MILESTONES.find(item=>!save.business.milestones.includes(item.id))
+  const week=save.business.weekly
   return <div className="business-screen">
     <div className="section-title"><h2>Business Ledger</h2></div>
     <section className="panel-card business-summary" aria-labelledby="business-title">
@@ -25,6 +26,7 @@ export default function BusinessScreen({ save, onMap, onFame }) {
         <div><dt>Profit margin</dt><dd>{businessMargin(totals.profit,totals.collected)}</dd></div>
         <div><dt>Profit per job</dt><dd>{totals.jobs ? businessMoney(totals.profit/totals.jobs) : '—'}</dd></div>
         <div><dt>Jobs tracked</dt><dd>{totals.jobs.toLocaleString()}</dd></div>
+        <div><dt>This week’s profit</dt><dd>{businessMoney(week?.week===businessWeek()?week.profit:0)}</dd></div>
       </dl>
       <p>Compare profit per job before expanding. A town can bring in more revenue simply because you ran more jobs there. New receipts include estimated labor; older costs are kept as recorded. Taxes and overhead are outside this model.</p>
       {earlierRevenue>0&&<p>Earlier revenue: <strong>{businessMoney(earlierRevenue)}</strong>. Jobs without recorded costs are excluded from these profit totals.</p>}
@@ -51,6 +53,14 @@ export default function BusinessScreen({ save, onMap, onFame }) {
           return <tr key={city.id}><th scope="row">{city.name}</th><td>{jobs}</td><td>{businessMoney(collected)}</td><td>{businessMoney(costs)}</td><td className={profit<0?'business-loss':'business-profit'}>{businessMoney(profit)}</td><td>{businessMoney(profit/jobs)}</td></tr>
         })}</tbody>
       </table></div>:<p>Complete a dispatch to see which towns are profitable.</p>}
+    </section>
+    <section className="panel-card business-milestones">
+      <h3>Recurring customers</h3>
+      <p>Earn one per town with two distinct on-time dispatch types, each scoring at least 2★ and $35 simulated profit. A qualifying visit on a later UTC day adds $12 simulated revenue, once per day. Two missed dispatches pause the contract.</p>
+      <ul className="list-clean">{cities.filter(city=>save.recurringCustomers[city.id]?.modes?.length).map(city=>{
+        const contract=save.recurringCustomers[city.id]
+        return <li key={city.id}><strong>{city.name}</strong><span>{contract.active?`Active · ${contract.visits} renewals`:`${contract.modes.length}/2 dispatch types`}</span></li>
+      })}</ul>
     </section>
   </div>
 }

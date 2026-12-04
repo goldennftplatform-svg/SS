@@ -80,7 +80,8 @@ export default function RiderBoard({ back, play, records, business, onBusiness, 
       </ul>
       {challengeScore && <p>Friend challenge: <strong>{challengeScore.nickname} · {format(challengeScore.points)}{businessMode?' simulated profit':''}</strong></p>}
       {onlineRanks && <>
-        <h2>Shared top 20 · {leaderboardModes[mode]}</h2>
+        <h2>Community top 20 · {leaderboardModes[mode]}</h2>
+        <p>Community scores are self-reported. Use Empire HQ for verified Daily Dispatch rankings.</p>
         {board.state === 'loading' ? <p>Loading rankings…</p>
           : board.state === 'error' ? <p>Shared rankings could not load. Your score is saved here.</p>
           : board.rows.length ? <ol>{board.rows.map((row, index) => <li key={index}>{row.nickname} <b>{format(row.points)}</b></li>)}</ol>

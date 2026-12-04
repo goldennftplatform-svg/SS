@@ -43,6 +43,7 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
   const contract = save.contract
   const contractCity = contract ? cities[contract.city] : null
   const townBusiness = save.business?.towns[id]
+  const recurring = save.recurringCustomers?.[id]
 
   function locate(n) {
     select(n.id)
@@ -99,13 +100,21 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
           <div className={`map-scroll${zoom > 1 ? ' is-zoomed' : ''}`} ref={box}>
             <svg viewBox="0 0 1040 646" style={{ width: `${zoom * 100}%` }} aria-label="Interactive South Sound territory map">
               <defs>
-                <pattern id="pines" width="34" height="28" patternUnits="userSpaceOnUse"><path d="m8 16 5-8 5 8m-8-1 3-4 2 3" fill="none" stroke="var(--mist)" opacity=".25" /></pattern>
+                <pattern id="pines" width="34" height="28" patternUnits="userSpaceOnUse">
+                  <path d="M8 19v-3H4l4-5H6l4-7 4 7h-2l4 5h-4v3zm15 5v-3h-4l3-4h-2l4-6 4 6h-2l3 4h-4v3z" fill="#9ab785" opacity=".27"/>
+                  <path d="M10 8h1v8h-1zm14 7h1v6h-1z" fill="#d3d5a0" opacity=".22"/>
+                </pattern>
                 <pattern id="water" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="var(--fjord)" /><circle cx="4" cy="4" r="1" fill="#57759a" /></pattern>
               </defs>
               <rect width="1040" height="646" fill="var(--terrain)" />
               {cities.map((n) => <polygon key={n.id} points={polygons[n.id]} className={owned(save, n.id) ? 'district owned' : open(save, n.id) ? 'district available' : 'district'} onClick={() => select(n.id)} />)}
               <path d="M0 0H458L402 79 419 116 389 162 404 202 352 263 330 237 346 190 310 208 280 274 237 263 251 211 216 239 181 324 135 355 157 392 108 458 81 439 117 373 93 370 53 456 62 520 36 573 27 548 29 489 0 510Z" fill="url(#water)" stroke="#51678e" strokeWidth="2" />
-              <path d="M1040 300 995 330 942 390 855 423 802 475 687 512 566 646h474Z" fill="url(#pines)" />
+              <g pointerEvents="none">
+                <path d="M1040 300 995 330 942 390 855 423 802 475 687 512 566 646h474Z" fill="url(#pines)" />
+                <path d="M768 578l46-32 16 12 40-45 48 36 22-20 66 54v28H768z" fill="#61596f" opacity=".65"/>
+                <path d="M848 538l22-25 29 22-18-2-10-7-10 10z" fill="#c1bac1" opacity=".63"/>
+                <path d="M1040 371l-70 17-29 36-48 13-31 27-68 9" fill="none" stroke="#719ca5" strokeWidth="4" opacity=".62"/>
+              </g>
               <text x="98" y="148" transform="rotate(-22 98 148)" className="geo-label">PUGET SOUND</text>
               <text x="730" y="544" className="geo-label">CASCADE FOOTHILLS</text>
               <g className="compass" transform="translate(976 96)"><circle r="30" fill="none" stroke="var(--border)" /><path d="M0-24 6 0 0 24-6 0Z" fill="var(--lime)" /><text y="-36" textAnchor="middle" className="geo-label">N</text></g>
@@ -162,6 +171,7 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
           <p>{count(save, id)} / {c.goal} regular customers</p>
           <progress value={count(save, id)} max={c.goal} />
           {townBusiness&&<p>Simulated town profit: <strong>{businessMoney(townBusiness.collected-townBusiness.costs)}</strong> across {townBusiness.jobs} jobs</p>}
+          <p>{recurring?.active?`Recurring customer · ${recurring.visits} renewals`:`Recurring contract · ${recurring?.modes.length??0}/2 distinct dispatches with 2★ and $35 profit`}</p>
           {available ? <>
             <p>{claimed ? `Your network awards ${dividend(save)} bonus game coins per completed job.` : `Win ${c.goal - count(save, id)} more to plant a flag. Each star earns a regular.`}</p>
             {onTrialChange&&<TrialToggle enabled={save.settings.trials===true} onChange={onTrialChange}/>}

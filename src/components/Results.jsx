@@ -40,6 +40,8 @@ export default function Results({ rewards, save, leveledUp, needsPerk, onContinu
           </dl>
           <p>Labor {businessMoney(receipt.labor)} · Travel {businessMoney(receipt.travel)} · Supplies {businessMoney(receipt.supplies)} · Rework {businessMoney(receipt.rework)}</p>
           <p>Margin: {businessMargin(receipt.profit,receipt.collected)}{rewards.late?' · Late: half revenue collected':''}</p>
+          {rewards.recurringMessage&&<p>{rewards.recurringMessage}</p>}
+          {rewards.fieldwork&&<p><strong>{rewards.fieldwork}</strong></p>}
           {rewards.businessMilestones?.map(item=><p key={item.id}><strong>{item.name} reached</strong> · +{item.coins} game coins</p>)}
         </section>}
         <p className="reward-note">{GAME_REWARD_NOTICE}</p>

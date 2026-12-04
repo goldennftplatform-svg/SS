@@ -1,9 +1,10 @@
 import React, { useState } from 'react'
 import { ACADEMY_MODULES } from '../../data/academy.js'
 import { MAX_LEVEL } from '../../data/career.js'
+import { FIELDWORK } from '../../data/fieldwork.js'
 import { academyProgress, completeAcademyLesson } from '../../game/progression.js'
 
-export default function AcademyScreen({save,onSave,onMap}){
+export default function AcademyScreen({save,onSave,onMap,onPractice}){
   const [activeMod,setActiveMod]=useState(ACADEMY_MODULES[0].id)
   const [activeLesson,setActiveLesson]=useState(0)
   const [quizPick,setQuizPick]=useState(null)
@@ -12,6 +13,7 @@ export default function AcademyScreen({save,onSave,onMap}){
   const mod = ACADEMY_MODULES.find(m=>m.id===activeMod)
   const lesson = mod.lessons[activeLesson]
   const done = !!save.academy?.[mod.id]?.lessons?.[lesson.id]
+  const fieldwork = FIELDWORK[lesson.id]
   const prog = academyProgress(save)
   const selectLesson = (moduleId,index) => {
     setActiveMod(moduleId)
@@ -50,6 +52,11 @@ export default function AcademyScreen({save,onSave,onMap}){
           {done&&mod.id==='business'&&activeLesson===mod.lessons.length-1&&<button className="primary-btn" onClick={onMap}>Practice on the map →</button>}
         </div>
         {attempted&&!done&&<p className="small" role="status">Check your answers and try again.</p>}
+        {fieldwork&&<section className="academy-fieldwork">
+          <strong>{save.fieldwork[lesson.id]?'Fieldwork complete':'Fieldwork'}</strong>
+          <p>{fieldwork.goal}</p>
+          <button className="ghost-btn" onClick={()=>onPractice(fieldwork.mode,lesson.id)}>Start practice dispatch →</button>
+        </section>}
       </div>
     </div>
     <div className="panel-card" style={{marginTop:16}}>

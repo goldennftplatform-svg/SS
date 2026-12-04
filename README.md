@@ -61,6 +61,12 @@ For the optional shared top 20, apply `docs/leaderboard.sql` to a Supabase proje
 
 The Business Profit board ranks current lifetime simulated operating profit, so a loss can lower a rider’s standing. Reapply `docs/leaderboard.sql` if upgrading an existing shared board. Real payments and payouts are outside the leaderboard.
 
+### Build Your Empire
+
+Daily Dispatch uses a UTC date, a shared Mower Maze layout, and a fixed 18-stripe budget. It works locally without an account. To enable ranked play and campaign backups, apply `docs/empire.sql` to the same Supabase project as `docs/leaderboard.sql`, enable email sign-up and confirmation, configure the hosted game URL as an allowed redirect, and set the two public build variables above. Do not publish a service-role key. If testing locally, use separate build variables for a test project.
+
+Empire profiles use email sign-in and a public nickname. **Back up this campaign** imports the existing browser save into the account; **Restore cloud backup** replaces the selected browser save only after confirmation. Cloud backups are never used as ranking inputs. Ranked submissions contain only the UTC date and mower moves. The database replays those moves, derives the result and keeps one best run per account per day. Verified lifetime profit, weekly profit, margin, dispatch score, and town rankings cover those ranked runs only. Existing campaign earnings and legacy dispatch scores remain in the Business Ledger and Hall of Fame.
+
 **eBike:** two motor-assist charges per trip (Shift or Boost). A boosted gap clear earns 25 extra points. **Mower Maze:** starts directly on the lawn. Use arrows/WASD or the direction buttons to mow until a hedge stops you. Trim every square; finish in 20 stripes or fewer for 25 extra coins.
 
 | Action | Keyboard | Mobile |

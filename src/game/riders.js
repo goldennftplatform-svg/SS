@@ -32,11 +32,12 @@ export function recordScore(mode,points){
 }
 const url=import.meta.env.VITE_RANKS_URL,key=import.meta.env.VITE_RANKS_KEY
 export const onlineRanks=Boolean(url && key)
-async function api(path,token,body){
+export async function ranksRequest(path,token,body){
   const response=await fetch(url.replace(/\/$/,'')+path,{method:body?'POST':'GET',headers:{apikey:key,...(token?{Authorization:'Bearer '+token}:{}),'Content-Type':'application/json'},...(body?{body:JSON.stringify(body)}:{}),signal:AbortSignal.timeout(9000)})
   if(!response.ok)throw Error('Shared board unavailable. Your browser score is saved.')
   const text=await response.text();return text?JSON.parse(text):null
 }
+const api = ranksRequest
 async function session(){
   let s
   try{s=JSON.parse(localStorage.getItem(AUTH)||'null')}catch{s=null}

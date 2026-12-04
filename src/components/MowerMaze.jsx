@@ -1,6 +1,7 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { audio } from '../audio/chiptune.js'
 import { getRealmForCity } from '../data/olympusAssets.js'
+import { mowPath } from '../game/dailyDispatch.js'
 
 // A stripe runs until a hedge or edge. Reflections keep the same solvability.
 const lawn=['..#...','......','......','...#..','#....#','#.##.#']
@@ -15,23 +16,24 @@ for(let turn=1;turn<4;turn++){
     initial:(previous.initial%SIZE)*SIZE+SIZE-1-Math.floor(previous.initial/SIZE),
   })
 }
-export default function MowerMaze({city,cityId,level,trial=false,onFinish,onQuit}) {
+export default function MowerMaze({city,cityId,level,trial=false,daily,onFinish,onQuit}) {
   const layout=layouts[trial?1+city%3:0]
-  const rows=city%2?layout.rows.map(row=>[...row].reverse().join('')):layout.rows
-  const initial=city%2?Math.floor(layout.initial/SIZE)*SIZE+SIZE-1-layout.initial%SIZE:layout.initial
+  const rows=daily?.rows ?? (city%2?layout.rows.map(row=>[...row].reverse().join('')):layout.rows)
+  const initial=daily?.initial ?? (city%2?Math.floor(layout.initial/SIZE)*SIZE+SIZE-1-layout.initial%SIZE:layout.initial)
   const [pos,setPos]=useState(initial),[cut,setCut]=useState(()=>new Set([initial])),[moves,setMoves]=useState(0)
   const [hint,setHint]=useState('Pick a direction. The chariot stops at a hedge or wall.')
   const busy=useRef(false),timer=useRef(),act=useRef(),done=useRef(false)
   const queued=useRef(null),gesture=useRef(null)
+  const directions=useRef('')
   const [turnArrow,setTurnArrow]=useState('')
-  const fuel=trial?17:20-Math.min(2,Math.floor((level-1)/3))
+  const fuel=daily?.fuel ?? (trial?17:20-Math.min(2,Math.floor((level-1)/3)))
   act.current=(dx,dy)=>{
     if(done.current)return
     if(busy.current){queued.current=[dx,dy];setTurnArrow(dx<0?'←':dx>0?'→':dy<0?'↑':'↓');return}
-    let x=pos%6,y=Math.floor(pos/6);const path=[]
-    while(rows[y+dy]?.[x+dx]==='.'){x+=dx;y+=dy;path.push(y*6+x)}
+    const path=mowPath(rows,pos,dx,dy)
     if(!path.length){setHint('Blocked. Choose another path.');return}
     busy.current=true
+    if(daily)directions.current+=dx<0?'L':dx>0?'R':dy<0?'U':'D'
     const next=new Set(cut),turn=moves+1
     setMoves(turn);let i=0
     const step=()=>{
@@ -44,7 +46,7 @@ export default function MowerMaze({city,cityId,level,trial=false,onFinish,onQuit
         const win=next.size===total
         if(win||turn>=fuel){
           done.current=true
-          onFinish({late:!win,mistakes:0,performance:win?Math.max(.65,1-(turn-16)*.025):.45*next.size/total,
+          onFinish({directions:directions.current,late:!win,mistakes:0,performance:win?Math.max(.65,1-(turn-16)*.025):.45*next.size/total,
             servicePoints:Math.round(next.size/total*1000)+(win?Math.max(0,24-turn)*50:0),serviceLabel:`${next.size}/${total} tiles cleared in ${turn} stripes`})
         }
       }
@@ -60,7 +62,7 @@ export default function MowerMaze({city,cityId,level,trial=false,onFinish,onQuit
     window.addEventListener('keydown',key);return()=>{clearInterval(timer.current);window.removeEventListener('keydown',key)}
   },[])
   return <section className={`mow-mode realm-bg ${getRealmForCity(cityId??city)?.bgClass || "realm-gardens-olympus"}`}><div className="realm-overlay" aria-hidden="true"/><header><button onClick={onQuit}>← Map</button><b>SCUPH · MOWER MAZE</b></header>
-    <main><small>{trial?'OLYMPUS TRIAL · 17 STRIPES TOTAL':'LAWN PUZZLE · FINISH IN 20 STRIPES FOR +25 COINS'}</small><h1>Clear the sacred grove.</h1>
+    <main><small>{daily?`DAILY DISPATCH · ${daily.day} UTC`:trial?'OLYMPUS TRIAL · 17 STRIPES TOTAL':'LAWN PUZZLE · FINISH IN 20 STRIPES FOR +25 COINS'}</small><h1>Clear the sacred grove.</h1>
     <div className="mow-stats"><b>🌱 {cut.size}/{total} cut</b><b>⚡ {fuel-moves} stripes left</b></div>
     <div className="mow-board" aria-label="Grove puzzle" onPointerDown={e=>{if(!e.isPrimary)return;e.currentTarget.setPointerCapture(e.pointerId);gesture.current=[e.clientX,e.clientY]}}
       onPointerCancel={()=>{gesture.current=null}} onPointerMove={e=>{if(!e.isPrimary||!gesture.current)return;const dx=e.clientX-gesture.current[0],dy=e.clientY-gesture.current[1];if(Math.max(Math.abs(dx),Math.abs(dy))<16)return;gesture.current=null;act.current(...(Math.abs(dx)>Math.abs(dy)?[Math.sign(dx),0]:[0,Math.sign(dy)]))}} onPointerUp={()=>{gesture.current=null}}>

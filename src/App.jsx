@@ -11,6 +11,7 @@ import Shell from './components/Shell.jsx'
 import HomeScreen from './components/screens/HomeScreen.jsx'
 import CareerScreen from './components/screens/CareerScreen.jsx'
 import BusinessScreen from './components/screens/BusinessScreen.jsx'
+import EmpireScreen from './components/screens/EmpireScreen.jsx'
 import CharactersScreen from './components/screens/CharactersScreen.jsx'
 import AcademyScreen from './components/screens/AcademyScreen.jsx'
 import CommunityScreen from './components/screens/CommunityScreen.jsx'
@@ -28,9 +29,12 @@ import { GEAR, gearForSlot } from './data/gear.js'
 import { MAX_LEVEL, careerRank } from './data/career.js'
 import { buyGearPack } from './game/gearPacks.js'
 import { businessReceipt, businessTotals, recordBusinessJob } from './game/business.js'
+import { submitDaily } from './game/empireOnline.js'
+import { updateRecurringContract } from './game/contracts.js'
+import { FIELDWORK } from './data/fieldwork.js'
 import { cities, open, owned, count, expand, dividend, canvass, neighbors } from './game/region.js'
 import {
-  loadSave, persistSave, applyRewards, buyUpgrade, scoreRoute, scoreYardJob, characterById,
+  loadSave, migrateSave, persistSave, applyRewards, buyUpgrade, scoreRoute, scoreYardJob, characterById,
   grantPerk, rollPerkChoices, makeContract, updateContract, logEvent, markDialogue,
 } from './game/engine.js'
 
@@ -43,6 +47,9 @@ export default function App() {
   const [city, setCity] = useState(() => cities[save.lastCity]?.id ?? 0)
   const [jobConfig, setJobConfig] = useState(null)
   const [lastRewards, setLastRewards] = useState(null)
+  const [daily,setDaily] = useState(null)
+  const [dailyResult,setDailyResult] = useState('')
+  const [dailyPending,setDailyPending] = useState(false)
   const [leveledUp, setLeveledUp] = useState(false)
   const [perkChoices, setPerkChoices] = useState([])
   const [perkReturn, setPerkReturn] = useState('map')
@@ -84,11 +91,11 @@ export default function App() {
     })
   }, []) // eslint-disable-line react-hooks/exhaustive-deps
 
-  const briefJob = (type) => {
+  const briefJob = (type, lessonId) => {
     if (!open(save, city)) return
     const market = cities[city]
     const jobType = type
-    const config = { city, type: jobType, urgency: type === 'urgent', trial: save.settings.trials === true }
+    const config = { city, type: jobType, urgency: type === 'urgent', trial: save.settings.trials === true, lessonId }
     setJobConfig(config)
     audio.select()
     if(['mower','walk','fetch'].includes(type)){setScreen(type);return}
@@ -121,6 +128,29 @@ export default function App() {
   const openGearPack = (itemId, packId, currency) => {
     audio.coin()
     setSave(current=>buyGearPack(current,itemId,packId,currency))
+  }
+
+  const playDaily = (dispatch) => {
+    if(dailyPending)return
+    setDaily(dispatch)
+    setDailyResult('')
+    audio.select()
+    setScreen('daily')
+  }
+
+  const finishDaily = async (result) => {
+    setScreen('empire')
+    if(result.late){setDailyResult('Dispatch incomplete. Try again for a recorded finish.');return}
+    const moves=result.directions.length
+    setSave(current=>({...current,dailyRecords:{...current.dailyRecords,[daily.day]:Math.min(moves,current.dailyRecords[daily.day]??moves)}}))
+    setDailyResult(`Grove cleared in ${moves} stripes. Local result saved.`)
+    setDailyPending(true)
+    try {
+      const verified=await submitDaily(daily.day,result.directions)
+      if(verified)setDailyResult(`Verified best: ${verified.moves} stripes · ${verified.score} points.`)
+      else if(onlineRanks)setDailyResult(`Grove cleared in ${moves} stripes. Sign in with a ranked profile before playing to post a verified result.`)
+    } catch {setDailyResult('Local result saved, but verification failed. Check your profile and retry today’s dispatch.')}
+    finally {setDailyPending(false)}
   }
 
   const completeJob = (result, scorer) => {
@@ -159,6 +189,12 @@ export default function App() {
     const market = cities[id]
     const errors = (result.mistakes ?? 0) + (jobConfig.ride?.mistakes ?? 0)
     rewards.businessReceipt = businessReceipt(jobConfig.type,rewards.revenue,late,errors)
+    const recurring=updateRecurringContract(save.recurringCustomers[id],{
+      mode:jobConfig.type, day:new Date().toISOString().slice(0,10),profit:rewards.businessReceipt.profit, stars:rewards.stars, late,
+    })
+    rewards.recurringMessage=recurring.message
+    rewards.businessReceipt.collected+=recurring.bonus
+    rewards.businessReceipt.profit+=recurring.bonus
     const businessUpdate = recordBusinessJob(save.business,id,rewards.businessReceipt)
     if (onlineRanks && profile().name) syncBoard(BUSINESS_BOARD,undefined,businessTotals(businessUpdate.business).profit).catch(()=>{})
     rewards.revenue = rewards.businessReceipt.collected
@@ -177,6 +213,13 @@ export default function App() {
     const quality = !late && result.performance >= 0.3
     let next = expand(applyRewards(contract.save, rewards), id, quality ? rewards.stars + Number(market.special === jobConfig.type) : 0)
     next.business = businessUpdate.business
+    next.recurringCustomers = { ...next.recurringCustomers, [id]:recurring.account }
+    const lesson=FIELDWORK[jobConfig.lessonId]
+    if(lesson){
+      const passed=!late && rewards.businessReceipt.profit>=(lesson.profit??-Infinity)
+      if(passed)next.fieldwork={...next.fieldwork,[jobConfig.lessonId]:true}
+      rewards.fieldwork=passed?'Academy fieldwork complete.':`Fieldwork goal: ${lesson.goal}`
+    }
     next.packPoints = Math.min(Number.MAX_SAFE_INTEGER,next.packPoints+rewards.packPoints)
     // Missing the departure window costs a regular, not just a worse grade.
     if (late) next = { ...next, territories: { ...next.territories, [id]: Math.max(0, count(next, id) - 1) } }
@@ -264,11 +307,12 @@ export default function App() {
   }
 
   const playMode = (mode)=>{ setScreen('map'); if(open(save,city)) briefJob(mode) }
-  const screenIsGame = ['route','gate','yard','mower','walk','fetch','results','perk','board-old'].includes(screen)
+  const screenIsGame = ['route','gate','yard','mower','walk','fetch','daily','results','perk','board-old'].includes(screen)
   return (
     <div className="app">
       {screenIsGame ? (
         <>
+      {screen==='daily'&&daily&&<MowerMaze city={daily.city} level={1} daily={daily} onFinish={finishDaily} onQuit={()=>setScreen('empire')}/>}
       {screen==='board-old' && <RiderBoard records={save.routeRecords} business={businessTotals(save.business)} onBusiness={()=>setScreen('business')} back={()=>setScreen('home')} play={playMode}/>}
       {screen === 'route' && jobConfig && (
         <RouteGame market={cities[jobConfig.city].name} cityId={jobConfig.city} characterId={save.activeCharacter} gear={save.gear} gearMarks={save.gearMarks} urgency={jobConfig.urgency} mower={jobConfig.type==='mower'} trial={jobConfig.trial}
@@ -297,7 +341,7 @@ export default function App() {
       )}
       {screen === 'results' && lastRewards && (
         <Results rewards={lastRewards} save={save} leveledUp={leveledUp} needsPerk={leveledUp&&perkChoices.length>0} onContinue={afterResults} onLocker={()=>setScreen('locker')} onBusiness={()=>setScreen('business')}
-          onReplay={leveledUp&&perkChoices.length>0?undefined:()=>briefJob(jobConfig.type)} />
+          onReplay={leveledUp&&perkChoices.length>0?undefined:()=>briefJob(jobConfig.type,jobConfig.lessonId)} />
       )}
       {screen === 'perk' && (
         <PerkScreen choices={perkChoices} newLevel={save.level} onPick={pickPerk} />
@@ -306,13 +350,16 @@ export default function App() {
       ) : (
         <Shell save={save} screen={screen} setScreen={setScreen} onToggleSound={()=>audio.toggleMute()} muted={muted}>
           {screen==='home' && <HomeScreen save={save} cityId={city} onPlay={(mode)=>{ if(open(save,city)) briefJob(mode); else setScreen('map') }} onNavigate={setScreen} onTrialChange={setTrials} />}
+          {screen==='empire' && <EmpireScreen save={save} onDaily={playDaily} dailyResult={dailyResult} dailyPending={dailyPending}
+            onRestore={backup=>{const restored=migrateSave(backup);setSave(restored);setCity(cities[restored.lastCity]?.id??0)}}
+            onLedger={()=>setScreen('business')} onMap={()=>setScreen('map')} onForge={()=>setScreen('locker')} onCrew={()=>setScreen('hub')}/>}
           {screen==='career' && <CareerScreen save={save} onLocker={()=>setScreen('locker')} onMap={()=>setScreen('map')} onBusiness={()=>setScreen('business')}/>}
           {screen==='business' && <BusinessScreen save={save} onMap={()=>setScreen('map')} onFame={()=>setScreen('fame')}/>}
-          {screen==='map' && <Region save={save} id={city} select={(i)=>{audio.tap(); setCity(i)}} onHQ={()=>setScreen('home')} onBoard={()=>setScreen('fame')} onAcademy={()=>setScreen('academy')} onBusiness={()=>setScreen('business')} onFlyer={()=>{audio.tap(); setSave(s=>canvass(s,city))}} onJob={briefJob} onShowDialogue={showDialogue} onTrialChange={setTrials} {...gameProps} />}
+          {screen==='map' && <Region save={save} id={city} select={(i)=>{audio.tap(); setCity(i)}} onHQ={()=>setScreen('empire')} onBoard={()=>setScreen('fame')} onAcademy={()=>setScreen('academy')} onBusiness={()=>setScreen('business')} onFlyer={()=>{audio.tap(); setSave(s=>canvass(s,city))}} onJob={briefJob} onShowDialogue={showDialogue} onTrialChange={setTrials} {...gameProps} />}
           {(screen==='characters'||screen==='locker') && <CharactersScreen save={save} lockerFirst={screen==='locker'} onEquip={equipGear} onBuyPack={openGearPack} onSelect={(id)=>{audio.select(); setSave(s=>({...s,activeCharacter:id}))}} />}
-          {screen==='academy' && <AcademyScreen save={save} onSave={saveLesson} onMap={()=>setScreen('map')} />}
+          {screen==='academy' && <AcademyScreen save={save} onSave={saveLesson} onMap={()=>setScreen('map')} onPractice={briefJob} />}
           {screen==='community' && <CommunityScreen save={save} onFame={()=>setScreen('fame')} />}
-          {screen==='fame' && <FameScreen save={save} onPlay={playMode} onBusiness={()=>setScreen('business')} />}
+          {screen==='fame' && <FameScreen save={save} onPlay={playMode} onBusiness={()=>setScreen('business')} onRanked={()=>setScreen('empire')} />}
           {screen==='token' && <TokenScreen />}
           {screen==='hub' && <Hub save={save} onMap={()=>setScreen('home')} onBuyUpgrade={buy} onSelectCharacter={(id)=>{audio.select(); setSave(s=>({...s,activeCharacter:id}))}} onReset={reset} />}
           {screen==='board' && <RiderBoard records={save.routeRecords} business={businessTotals(save.business)} onBusiness={()=>setScreen('business')} back={()=>setScreen('fame')} play={playMode} />}

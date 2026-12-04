@@ -35,6 +35,9 @@
 .gear-unlocks span { display: flex; align-items: center; gap: 6px; border: 1px solid #c49f65; padding: 4px 8px; color: #ffdf99; font-size: 12px; }
 .gear-workshop { border: 1px solid #a47d53; background: #241b30; padding: clamp(10px,2vw,16px); color: #fff0d0; font: 500 14px/1.4 system-ui,sans-serif; }
 .gear-workshop h4 { font: 400 clamp(11px,2vw,15px)/1.4 var(--font-display); color: #ffd183; margin: 0 0 8px; }
+.forge-header { display:flex; flex-wrap:wrap; align-items:center; gap:12px; padding-bottom:8px; border-bottom:1px solid #765564; }
+.forge-header svg { width:min(42%,144px); height:auto; }
+.forge-header h4 { margin:5px 0 0; }
 .gear-workshop p { font: inherit; margin: 7px 0 12px; }
 .gear-balances { display: flex; flex-wrap: wrap; gap: 6px; }
 .gear-balances b { border: 1px solid #807050; color: #e4ffc0; background: #30372c; padding: 5px 8px; font-size: 12px; }
