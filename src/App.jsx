@@ -122,11 +122,11 @@ export default function App() {
     {
       rewards.coins += result.tip
       rewards.routeCard = jobConfig.type==='fetch'
-        ? `${result.serviceLabel} · ${result.points} relay pts${result.tip?' · +25 coins for speedy returns':''}`
+        ? `${result.serviceLabel} · ${result.points} relay pts${result.tip?' · +25 game coins for speedy returns':''}`
         : jobConfig.type==='walk'
-        ? `${result.serviceLabel} · ${result.points} walk pts${result.tip?' · +25 coins for a happy pack':''}`
+        ? `${result.serviceLabel} · ${result.points} walk pts${result.tip?' · +25 game coins for a happy pack':''}`
         : jobConfig.type==='mower'
-        ? `${result.serviceLabel} · ${result.points} lawn pts${result.tip?' · +25 coins for efficient mowing':''}`
+        ? `${result.serviceLabel} · ${result.points} lawn pts${result.tip?' · +25 game coins for efficient mowing':''}`
         : `Ride ${jobConfig.ride.points} + service ${result.points-jobConfig.ride.points} = ${result.points} pts · ${result.delivered}/5 piles hauled · ${result.late ? 'Service incomplete · ' : ''}${result.badges}/3 brass paws`
       if (jobConfig.ride && !result.late) rewards.scuphBonus = result.tip
       rewards.routeCard += newBest ? ` · New ${jobConfig.trial?'trial':'town'} best!` : previousBest!=null ? ` · Best: ${previousBest}` : ''
@@ -164,7 +164,7 @@ export default function App() {
     next.streak = !late && rewards.stars >= 2 ? (save.streak || 1) + 1 : 1
     const won = !owned(save, id) && owned(next, id)
     const newMarkets = neighbors(id).filter((i) => !open(save, i) && open(next, i)).map((i) => cities[i].name)
-    rewards.dispatch = `${market.name}: +${count(next, id) - count(save, id)} regulars. ${won ? (id === 19 ? 'Olympia secured! Campaign won. ' : 'Branch established! ') : ''}${newMarkets.length ? 'Roads opened: ' + newMarkets.join(', ') + '. ' : ''}${bonus ? 'Network dividend: +' + bonus + ' coins. ' : ''}${streakBonus ? 'Streak bonus: +' + streakBonus + ' coins. ' : ''}${late ? ' LATE: lost a regular, half pay and reputation. ' : ''}${!quality && !late ? ' More completed work earns referrals.' : ''}`
+    rewards.dispatch = `${market.name}: +${count(next, id) - count(save, id)} regulars. ${won ? (id === 19 ? 'Olympia secured! Campaign won. ' : 'Branch established! ') : ''}${newMarkets.length ? 'Roads opened: ' + newMarkets.join(', ') + '. ' : ''}${bonus ? 'Network bonus: +' + bonus + ' game coins. ' : ''}${streakBonus ? 'Streak bonus: +' + streakBonus + ' game coins. ' : ''}${late ? ' LATE: lost a regular, game rewards and reputation reduced. ' : ''}${!quality && !late ? ' More completed work earns referrals.' : ''}`
     next = logEvent(next, `${late ? '⏰' : won ? '🏁' : '🧹'} ${market.name} ${jobConfig.type} · ${rewards.stars}★ · +${rewards.coins}🪙${late ? ' · LATE' : ''}`)
 
     const didLevel = next.level > save.level

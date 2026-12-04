@@ -141,6 +141,17 @@ body { background:
 .mode-card button,.character-card .badge,.badge{border-radius:0;}
 .notice{border-radius:0; border:2px solid #84F000; background:#84F00014; color:#FFF1D2;}
 .token-disclaimer{border-color:#B51E32; background:#B51E3218;}
+.token-screen .section-title h2{font-size:clamp(16px,3vw,28px)}
+.reward-policy{margin-bottom:16px}
+.reward-policy h3{margin:8px 0}
+.reward-disclosure{margin:12px 0 0;text-align:left;font:500 14px/1.5 system-ui,sans-serif;color:var(--cream)}
+.reward-disclosure dt{color:#ffdb91;font-weight:750}
+.reward-disclosure dd{margin:2px 0 10px}
+.reward-nav-note,.reward-policy-link,.reward-note,.reward-details{font:500 12px/1.45 system-ui,sans-serif;color:#e5d7b9}
+.reward-policy-link{justify-self:start;text-align:left;text-decoration:underline;background:none;border:0;padding:0 0 4px;cursor:pointer}
+.reward-details{margin:0 0 14px}
+.reward-details summary{cursor:pointer;text-decoration:underline}
+.reward-details .reward-disclosure{font-size:12px}
 .shell-main{background:transparent;}
 /* pixel frame utility */
 .pixel-frame{border:4px solid #FFC53D; box-shadow:4px 4px 0 #000; image-rendering:pixelated;}

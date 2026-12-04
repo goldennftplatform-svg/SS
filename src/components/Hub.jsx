@@ -18,7 +18,7 @@ export default function Hub({ save, onMap, onBuyUpgrade, onSelectCharacter, onRe
         </div>
         <div className="hud-stats">
           <span className="stat" title="Level">⭐ Lv {save.level}</span>
-          <span className="stat" title="Coins">🪙 {save.coins}</span>
+          <span className="stat" title="Game coins">🪙 {save.coins} game coins</span>
           <span className="stat" title="Bones">🦴 {save.bones}</span>
           <span className="stat" title="Reputation">🌟 {save.reputation.toFixed(1)}</span>
           <span className="stat" title="Day streak">🔥 {save.streak}</span>
@@ -88,7 +88,7 @@ function RoutePanel({ save, onStartRoute, onStartYard }) {
         <div><strong>{save.totalStars}</strong><span>stars earned</span></div>
         <div><strong>{unlockedServices}</strong><span>services offered</span></div>
         <div><strong>{(save.perks || []).length}</strong><span>perks earned</span></div>
-        <div><strong>${save.franchiseRevenue}</strong><span>revenue</span></div>
+        <div><strong>{save.franchiseRevenue.toLocaleString()}</strong><span>simulated revenue</span></div>
       </div>
       <div className="active-crew-strip">
         <CharacterSprite key={active?.id} character={active} />

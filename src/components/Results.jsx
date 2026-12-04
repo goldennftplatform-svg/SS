@@ -2,6 +2,7 @@ import React from 'react'
 import CharacterSprite from './CharacterSprite.jsx'
 import { characterById } from '../game/engine.js'
 import { GearArt } from './GearArt.jsx'
+import RewardDisclosure, { GAME_REWARD_NOTICE } from './RewardDisclosure.jsx'
 
 export default function Results({ rewards, save, leveledUp, onContinue, onReplay }) {
   const { stars, coins, bones, xp, repDelta } = rewards
@@ -17,13 +18,15 @@ export default function Results({ rewards, save, leveledUp, onContinue, onReplay
         {rewards.scuphBonus > 0 && <p className="scuph-bonus-prompt"><strong>SCUPH BONUS!</strong> <span>+{rewards.scuphBonus} game coins</span></p>}
         {rewards.trial && <p className="scuph-bonus-prompt"><strong>TRIAL BONUS</strong> <span>{rewards.trialBonus ? `+${rewards.trialBonus} game coins` : 'Finish on time with 2 stars or more to earn it.'}</span></p>}
         <div className="rewards-grid">
-          <div><span>🪙</span><strong>+{coins}</strong><small>Coins</small></div>
+          <div><span>🪙</span><strong>+{coins}</strong><small>Game coins</small></div>
           <div><span>✨</span><strong>+{xp}</strong><small>XP</small></div>
           <div><span>🏛️</span><strong>{repDelta >= 0 ? '+' : ''}{repDelta.toFixed(1)}</strong><small>Reputation</small></div>
           <div><span>🦴</span><strong>+{bones}</strong><small>Bones</small></div>
           {rewards.contractBonus > 0 && <div className="contract-bonus"><span>📜</span><strong>+{rewards.contractBonus}</strong><small>Decree</small></div>}
         </div>
-        <div className="revenue-line">Kingdom treasury: <strong>${save.franchiseRevenue}</strong> total</div>
+        <div className="revenue-line">Simulated treasury: <strong>{save.franchiseRevenue.toLocaleString()}</strong></div>
+        <p className="reward-note">{GAME_REWARD_NOTICE}</p>
+        <details className="reward-details"><summary>Game reward rules</summary><RewardDisclosure/></details>
         {leveledUp && <div className="level-up-banner">⚡ LEVEL UP! You're now Level {save.level} — new heroes & services unlocked!</div>}
         {rewards.gearUnlocks?.length>0&&<div className="gear-unlocks" aria-label="New locker gear">{rewards.gearUnlocks.map(item=><span key={item.id}><GearArt id={item.id}/>Unlocked: {item.name}</span>)}</div>}
         <div className="dispatch-result-actions">

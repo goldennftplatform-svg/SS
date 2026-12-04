@@ -77,7 +77,7 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
           <b>{branches.length}/{cities.length} branches · {campaignPct}%</b>
         </div>
         <div className="tracker-chip"><span>⭐</span><b>Lv {save.level}</b><small>XP {save.xp}</small></div>
-        <div className="tracker-chip"><span>🪙</span><b>{save.coins}</b><small>coins</small></div>
+        <div className="tracker-chip"><span>🪙</span><b>{save.coins}</b><small>game coins</small></div>
         <div className="tracker-chip"><span>🌟</span><b>{save.reputation.toFixed(1)}</b><small>reputation</small></div>
         <div className="tracker-chip"><span>🔥</span><b>{save.streak || 1}×</b><small>streak</small></div>
         <div className="tracker-chip"><span>⭐</span><b>{stars}</b><small>stars</small></div>
@@ -147,7 +147,7 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
           </div>
 
             <small>🚲 BIKE DISPATCH · RIDE → PARK → SERVICE</small>
-          <div className="ledger"><b>{branches.length}/{cities.length} branches</b><b>{save.coins} coins</b></div>
+          <div className="ledger"><b>{branches.length}/{cities.length} branches</b><b>{save.coins} game coins</b></div>
           <p>{owned(save, 19) ? '★ Olympia secured! Fill the remaining districts to own the whole region.' : 'Campaign goal: claim the Throne of Hercules in Olympia.'}</p>
 
           <hr />
@@ -158,7 +158,7 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
           <p>{count(save, id)} / {c.goal} regular customers</p>
           <progress value={count(save, id)} max={c.goal} />
           {available ? <>
-            <p>{claimed ? `Your network pays ${dividend(save)} bonus coins per completed job.` : `Win ${c.goal - count(save, id)} more to plant a flag. Each star earns a regular.`}</p>
+            <p>{claimed ? `Your network awards ${dividend(save)} bonus game coins per completed job.` : `Win ${c.goal - count(save, id)} more to plant a flag. Each star earns a regular.`}</p>
             {onTrialChange&&<TrialToggle enabled={save.settings.trials===true} onChange={onTrialChange}/>}
             {Object.entries(missions).sort(([a], [b]) => Number(b === c.special) - Number(a === c.special)).map(([type, label]) => (
               <button key={type} onClick={() => onJob(type)}>{label}{type === c.special ? ' · Local demand +1' : ''} →</button>

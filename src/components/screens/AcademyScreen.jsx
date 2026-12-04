@@ -54,6 +54,7 @@ export default function AcademyScreen({save,onSave,onMap}){
     <div className="panel-card" style={{marginTop:16}}>
       <div className="eyebrow">REAL-WORLD OPPORTUNITY</div><h3>Service your area with SCUPH</h3>
       <p>Ready to take what you learned outside the game? Apply to join SCUPH and help serve pet owners in your area. SCUPH handles invoicing. Ask the team about same-day payouts in cash or crypto and the terms for your area.</p>
+      <p className="small">This application is separate from the game. In-game jobs and rewards do not count as real work, invoices, or payouts.</p>
       <a className="primary-btn academy-join" href="https://scuph.com/join" target="_blank" rel="noopener noreferrer">Apply to Join SCUPH ↗</a>
     </div>
   </div>

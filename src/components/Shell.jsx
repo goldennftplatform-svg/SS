@@ -21,7 +21,7 @@ export default function Shell({save,screen,setScreen,children,onToggleSound,mute
       <div className="profile-mini">
         <div className="row"><strong style={{display:"flex",alignItems:"center",gap:8}}><img src={getOlympusPortrait(active.id)} alt="" width="28" height="28" style={{imageRendering:"pixelated"}}/> {active.name}</strong><span>Lv {save.level}</span></div>
         <div className="xpbar" aria-label="XP progress"><i style={{width:`${xp.pct}%`}}/></div>
-        <div className="row" style={{marginTop:8}}><span>🪙 {save.coins}</span><span>🦴 {save.bones}</span><span>🏆 {ach}</span></div>
+        <div className="row" style={{marginTop:8}}><span>{save.coins.toLocaleString()} game coins</span><span>🦴 {save.bones}</span><span>🏆 {ach}</span></div>
         <div className="small" style={{marginTop:6}}>Academy {ap.done}/{ap.total}</div>
       </div>
       <nav className="nav-links">
@@ -29,7 +29,8 @@ export default function Shell({save,screen,setScreen,children,onToggleSound,mute
       </nav>
       <div style={{display:'grid',gap:8}}>
         <button className="ghost-btn" onClick={onToggleSound}>{muted?'🔇 Sound off':'🔊 Sound on'}</button>
-        <div className="small">Coins, bones, XP — not $SCUPH.</div>
+        <div className="reward-nav-note">Game rewards have no cash value.</div>
+        <button className="reward-policy-link" onClick={()=>{setScreen('token');window.scrollTo(0,0)}}>Game rewards &amp; $SCUPH disclosure</button>
       </div>
     </aside>
     <main className="shell-main">{children}</main>

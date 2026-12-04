@@ -60,7 +60,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
 
     <div className="stat-grid camp-stats">
       <div className="stat-card"><div className="label">LEVEL</div><div className="value">{save.level}</div><div className="xpbar" aria-label={`${xp.current} of ${xp.need} XP`}><i style={{width:`${xp.pct}%`}}/></div></div>
-      <div className="stat-card"><div className="label">COINS</div><div className="value"><img src={OLYMPUS.items.coin.icon} alt="" width="22" height="22"/> {save.coins.toLocaleString()}</div></div>
+      <div className="stat-card"><div className="label">GAME COINS</div><div className="value"><img src={OLYMPUS.items.coin.icon} alt="" width="22" height="22"/> {save.coins.toLocaleString()}</div></div>
       <div className="stat-card"><div className="label">CAMPAIGN</div><div className="value">{campaignDone}/{cities.length}</div></div>
       <div className="stat-card"><div className="label">ACHIEVEMENTS</div><div className="value">{unlockedAch}/{ach.length}</div></div>
     </div>
