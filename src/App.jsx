@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useRef, useState } from 'react'
 import Region from './components/Region.jsx'
 import Hub from './components/Hub.jsx'
 import RouteGame from './components/RouteGame.jsx'
+import RouteArrival from './components/RouteArrival.jsx'
 import MowerMaze from './components/MowerMaze.jsx'
 import PackWalk from './components/PackWalk.jsx'
 import FetchRelay from './components/FetchRelay.jsx'
@@ -20,9 +21,10 @@ import PerkScreen from './components/PerkScreen.jsx'
 import { Dialogue, Callout } from './components/Dialogue.jsx'
 import { audio } from './audio/chiptune.js'
 import { buildLines } from './data/dialogue.js'
+import { SCUPH_ROUTE_BONUS, SCUPH_ROUTE_TARGET } from './data/gameData.js'
 import { cities, open, owned, count, expand, dividend, canvass, neighbors } from './game/region.js'
 import {
-  loadSave, persistSave, applyRewards, buyUpgrade, scoreRoute, scoreYardJob,
+  loadSave, persistSave, applyRewards, buyUpgrade, scoreRoute, scoreYardJob, characterById,
   grantPerk, rollPerkChoices, makeContract, updateContract, logEvent, markDialogue,
 } from './game/engine.js'
 
@@ -107,7 +109,8 @@ export default function App() {
         ? `${result.serviceLabel} · ${result.points} walk pts${result.tip?' · +25 coins for a happy pack':''}`
         : jobConfig.type==='mower'
         ? `${result.serviceLabel} · ${result.points} lawn pts${result.tip?' · +25 coins for efficient mowing':''}`
-        : `Ride ${jobConfig.ride.points} + service ${result.points-jobConfig.ride.points} = ${result.points} pts · ${result.delivered}/5 piles hauled · ${result.tip ? `+${result.tip} coins for the 1,200-point target` : result.late ? 'Service incomplete' : 'Target: 1,200 pts'} · ${result.badges}/3 brass paws`
+        : `Ride ${jobConfig.ride.points} + service ${result.points-jobConfig.ride.points} = ${result.points} pts · ${result.delivered}/5 piles hauled · ${result.late ? 'Service incomplete · ' : ''}${result.badges}/3 brass paws`
+      if (jobConfig.ride && !result.late) rewards.scuphBonus = result.tip
       rewards.routeCard += !result.late && result.points > previousBest ? ' · New town best!' : previousBest ? ` · Town best: ${previousBest}` : ''
     }
     const late = !!result.late
@@ -223,12 +226,9 @@ export default function App() {
           onFinish={(ride) => { setJobConfig({...jobConfig, ride}); setScreen('gate') }}
           onQuit={() => setScreen('home')} />
       )}
-      {screen === 'gate' && jobConfig && <div className="screen results-screen"><div className="results-card">
-        <small>SCUPH BIKE DISPATCH • LEG 1 COMPLETE</small><h2>Parked at the client's gate</h2>
-        <p>{jobConfig.ride.points} ride points • {jobConfig.ride.delay ? `Road delay: +${jobConfig.ride.delay} ${jobConfig.type==='mower'?'stripes':'seconds'}` : 'Clean ride: full service budget'}</p>
-        <p>{jobConfig.type==='mower'?'Trim every grass square. Each direction sends the mower straight to the next hedge. Plan your turns before your stripe budget runs out.':'Walk over piles to scoop. Return to the parked eBike to unload five piles for 200 points each.'}{jobConfig.type === 'yard' && ' This refresh also includes finding, mowing and raking.'}</p>
-        <button className="btn btn-primary" onClick={()=>setScreen('yard')}>Dismount & start service →</button>
-      </div></div>}
+      {screen === 'gate' && jobConfig && <RouteArrival city={cities[jobConfig.city]}
+        character={characterById(save.activeCharacter)} ride={jobConfig.ride}
+        urgency={jobConfig.urgency} refresh={jobConfig.type==='yard'} onStart={()=>setScreen('yard')}/>}
       {screen==='mower' && <MowerMaze city={jobConfig.city} cityId={jobConfig.city} level={save.level} onQuit={()=>setScreen('home')} onFinish={result=>{
         completeJob({...result,points:result.servicePoints,tip:!result.late && result.servicePoints>=1200?25:0},scoreYardJob)
       }}/>}
@@ -239,7 +239,7 @@ export default function App() {
           scoopOnly={jobConfig.type !== 'yard'} rush={jobConfig.urgency} delay={jobConfig.ride.delay} ridePoints={jobConfig.ride.points} onCallout={calloutLine}
           onFinish={(result) => {
             const ride=jobConfig.ride, points=ride.points+result.delivered*200
-            completeJob({...result, points, badges:ride.badges, urgency:jobConfig.urgency, tip:!result.late && points>=1200?25:0,
+            completeJob({...result, points, badges:ride.badges, urgency:jobConfig.urgency, tip:!result.late && points>=SCUPH_ROUTE_TARGET?SCUPH_ROUTE_BONUS:0,
               performance:Math.min(1,result.performance*.85+.15*Math.max(0,1-ride.mistakes*.15))},jobConfig.type==='yard'?scoreYardJob:scoreRoute)
           }}
           onQuit={() => setScreen('home')} />

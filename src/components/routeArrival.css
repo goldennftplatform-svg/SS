@@ -1,0 +1,87 @@
+.route-arrival {
+  min-height: 100%;
+  display: grid;
+  align-items: safe center;
+  justify-items: center;
+  padding: clamp(12px, 3vw, 32px);
+  background: radial-gradient(ellipse at top, #47375d, #17121e 70%);
+  color: #fff1d2;
+}
+.arrival-shell {
+  width: min(100%, 42rem);
+  border: 3px solid #ffc55d;
+  box-shadow: 5px 5px #0d0b11;
+}
+.arrival-scene {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  aspect-ratio: 320 / 138;
+  background: #7286b4;
+  border-bottom: 3px solid #ffc55d;
+}
+.arrival-scene .arrival-property { display: block; width: 100%; }
+.arrival-scene .arrival-address {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  max-width: calc(100% - 12px);
+  padding: 4px 6px;
+  background: #201a2b;
+  color: #fff1d2;
+  font: 700 clamp(10px, 2.3vw, 14px) system-ui;
+  z-index: 3;
+}
+.arrival-scene .arrival-rider {
+  position: absolute;
+  left: 34%;
+  bottom: 2%;
+  z-index: 3;
+  width: 13%;
+  aspect-ratio: 1.2;
+  animation: arrival-roll .85s cubic-bezier(.18,.76,.34,1) both;
+}
+.arrival-rider .character-sprite { position: absolute; width: 83%; height: 114%; left: 4%; bottom: 23%; }
+.arrival-bike { position: absolute; width: 100%; left: 0; bottom: 0; }
+.arrival-window { animation: arrival-porch .9s steps(1) both; }
+.is-entering .arrival-gate-left { transform-box: fill-box; transform-origin: left; animation: arrival-open .45s steps(5) both; }
+.is-entering .arrival-gate-right { transform-box: fill-box; transform-origin: right; animation: arrival-open .45s steps(5) both; }
+.is-entering .arrival-rider { animation: arrival-enter .58s steps(8) both; }
+.arrival-brief { background: #221b2b; padding: clamp(14px, 3vw, 24px); }
+.arrival-brief small { letter-spacing: .1em; color: #ffc55d; }
+.arrival-brief h2 { font: 400 clamp(13px, 2.5vw, 20px)/1.5 var(--font-display); margin: 8px 0; }
+.arrival-brief p { margin: 0 0 12px; font: 500 clamp(13px, 2vw, 16px)/1.45 system-ui; }
+.arrival-stats { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font: 700 12px system-ui; }
+.arrival-stats span { background: #382c45; border: 1px solid #725a76; padding: 5px 8px; }
+.arrival-brief .btn { min-height: 44px; }
+.scuph-bonus-prompt {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 12px;
+  padding: 8px 10px;
+  background: #171526;
+  border-left: 4px solid #a8ed39;
+  color: #fff1d2;
+  font: 700 13px/1.45 system-ui;
+}
+.scuph-bonus-prompt strong {
+  color: #d3ff77;
+  font: 400 clamp(9px, 2vw, 11px)/1.45 var(--font-display);
+  text-shadow: 2px 2px #080710;
+}
+@keyframes arrival-roll {
+  from { transform: translateX(-370%); }
+  to { transform: translateX(0); }
+}
+@keyframes arrival-porch {
+  from { fill: #665273; }
+  65%, to { fill: #ffe08b; }
+}
+@keyframes arrival-open { to { transform: scaleX(.12); } }
+@keyframes arrival-enter { to { transform: translate(80%, -49%) scale(.78); } }
+@media (prefers-reduced-motion: reduce) {
+  .arrival-rider, .arrival-window, .is-entering .arrival-rider, .is-entering .arrival-gate-left, .is-entering .arrival-gate-right {
+    animation: none;
+  }
+}

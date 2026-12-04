@@ -156,3 +156,5 @@ export const BRAND_ART = {
   lineup: null, // legacy asset removed from Olympus direction
   olympusManifest: '/docs/OLYMPUS_ASSET_MANIFEST.md',
 }
+export const SCUPH_ROUTE_TARGET = 1200
+export const SCUPH_ROUTE_BONUS = 25

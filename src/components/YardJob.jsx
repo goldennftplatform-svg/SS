@@ -1,5 +1,5 @@
 ﻿import React, { useCallback, useEffect, useRef, useState } from 'react'
-import { YARD_PHASES } from '../data/gameData.js'
+import { SCUPH_ROUTE_TARGET, YARD_PHASES } from '../data/gameData.js'
 import { characterById } from '../game/engine.js'
 import YardScenery from './YardScenery.jsx'
 import { audio } from '../audio/chiptune.js'
@@ -450,7 +450,7 @@ export default function YardJob({ market, cityId=0, characterId, perks = [], upg
           {scoopOnly ? <b>🚲 PARKED · SCOOP {hauled.current}/5</b> : YARD_PHASES.map((p, i) => <div key={p.id} className={`phase-pill ${i < phaseIndex ? 'done' : i === phaseIndex ? 'active' : ''}`}><span>{p.icon}</span><small>{p.label}</small></div>)}
         </div>
         <div className="yard-hud-right">
-          <span className="yard-score">{ridePoints+hauled.current*200}/1200 pts</span>
+          <span className="yard-score" aria-label="SCUPH Bonus progress">{ridePoints+hauled.current*200}/{SCUPH_ROUTE_TARGET} pts</span>
           <span className={`timer ${urgent ? 'low' : ''}`}>⏱ {timeLeft}s</span>
         </div>
       </div>
