@@ -29,7 +29,7 @@ export default function RouteGame({ market, cityId=0, characterId, urgency, upgr
   const [, frame] = useState(0)
   const canvas=useRef(null), painter=useRef(null)
   useEffect(()=>{
-    const draw=rideRenderer(canvas.current,{market,night:urgency,gaps:GAPS,paws,fences,opening,length:LENGTH,lift,jersey:char.id==='sir-scoops'?'#39675b':char.color})
+    const draw=rideRenderer(canvas.current,{market,night:urgency,gaps:GAPS,paws,fences,opening,length:LENGTH,lift,jersey:char.id==='sir-scoops'?null:char.color})
     painter.current=draw;draw(run)
     const observer=new ResizeObserver(()=>draw(run));observer.observe(canvas.current)
     return ()=>{observer.disconnect();painter.current=null}

@@ -139,7 +139,7 @@ body { background:
 /* Generated pixel realm backgrounds */
 .realm-bg::before, .realm-bg::after { content:''; position:absolute; inset:0; pointer-events:none; image-rendering:pixelated; }
 .realm-bg::before {
-  background-image: var(--realm-sky), var(--realm-far), var(--realm-mid);
+  background-image: var(--realm-mid), var(--realm-far), var(--realm-sky);
   background-size: cover, cover, cover;
   background-position: center bottom, center bottom, center bottom;
   background-repeat: no-repeat;

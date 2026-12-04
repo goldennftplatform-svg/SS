@@ -20,11 +20,13 @@ const BRIDGE_HALF_WIDTH=14
 const HAZARD_RADIUS=20
 function Pup({dog,x,y}){
   return <g transform={`translate(${x} ${y})`} aria-label={dog.name}>
-    <ellipse cy="2" rx="4.4" ry="2.6" fill="#192f3440"/>
-    <ellipse cy="-1" rx="2.9" ry="4.2" fill={dog.coat}/>
-    <path d="M1 2q4 4 5 1" fill="none" stroke={dog.coat} strokeWidth="1.6" strokeLinecap="round"/>
-    <rect x="-2.7" y="-4.4" width="5.4" height="1.5" rx=".5" fill="#efe499"/>
-    <ellipse cy="-5" rx="3" ry="2.4" fill={dog.coat}/><path d="m-2-6-2-1 .2 3zm4 0 2-1-.2 3z" fill="#403936"/>
+    <g shapeRendering="crispEdges">
+      <path d="M-4 1h9v3h-9z" fill="#273e3d88"/>
+      <path d="M-4-7h2v-1h4v1h2v4H3v6h-2V2h-2v1h-2v-6h-1z" fill="#332d38"/>
+      <path d="M-2-7h4v4h1v4h-6v-4h1zM2 1h3v-2h1v3H2z" fill={dog.coat}/>
+      <path d="M-3-3h6v1h-6z" fill="#e6cd72"/>
+      <path d="M-1-7h2v2h-2z" fill="#f5d8ae"/>
+    </g>
   </g>
 }
 export default function PackWalk({level,market,cityId=0,onFinish,onQuit}){
@@ -74,7 +76,8 @@ export default function PackWalk({level,market,cityId=0,onFinish,onQuit}){
     <p className="pack-order">{!started?'Guide Maple home. Three more dogs join along the trail.':`${icons[kind]} ${kind==='bridge'?'Narrow bridge':kind==='squirrel'?'Squirrel ahead':'Puddle ahead'} · move ${dir}${kind==='bridge'&&r.x.length>1?' · call heel just before crossing':''}`}</p>
     <svg className="pack-trail" viewBox="0 0 100 90" role="img" aria-label={`Trail with ${r.x.length} leashed dogs. ${kind} ahead.`}
       onPointerDown={e=>{if(!started||r.finished)return;const box=e.currentTarget.getBoundingClientRect();r.lane=Math.max(0,Math.min(2,Math.floor((e.clientX-box.left)/box.width*3)));draw()}}>
-      <rect width="100" height="90" fill="#547452"/><path d="M9 0h82l5 90H4z" fill="#ad9670"/>
+      <defs><pattern id="trail-meadow" width="8" height="9" patternUnits="userSpaceOnUse"><rect width="8" height="9" fill="#426e51"/><path d="M1 5h1V3h1v3H1zm5 2h1v1H6z" fill="#659566"/></pattern></defs>
+      <rect width="100" height="90" fill="url(#trail-meadow)"/><path d="M9 0h82l5 90H4z" fill="#664c55"/><path d="M11 0h78l5 90H6z" fill="#bd9a70"/>
       {[17,50,82].map(x=><path key={x} d={`M${x} 0v90`} stroke="#ead7aa" strokeDasharray="1 5" opacity=".5"/>)}
       {kind==='bridge'?<g><rect y={y-4} width="100" height="8" fill="#53858a"/><rect x={at-BRIDGE_HALF_WIDTH} y={y-5} width={2*BRIDGE_HALF_WIDTH} height="10" fill="#745638"/>{[0,1,2,3,4].map(i=><path key={i} d={`M${at-BRIDGE_HALF_WIDTH+1} ${y-4+i*2}h${2*BRIDGE_HALF_WIDTH-2}`} stroke="#c4a57b"/>)}</g>:<g><ellipse cx={at} cy={y} rx={HAZARD_RADIUS} ry="5" fill={kind==='puddle'?'#487e85':'#a78355'}/><text x={at} y={y+2} textAnchor="middle" fontSize="9">{icons[kind]}</text></g>}
       {r.x.map((x,i)=><path key={i} d={`M${lanes[r.lane]} 80Q${(x+lanes[r.lane])/2} 78 ${x} 67`} fill="none" stroke={r.heel?'#ffdf80':'#443b30'} strokeWidth=".8"/>)}

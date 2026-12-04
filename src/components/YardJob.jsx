@@ -1,7 +1,7 @@
 ﻿import React, { useCallback, useEffect, useRef, useState } from 'react'
 import { YARD_PHASES } from '../data/gameData.js'
 import { characterById } from '../game/engine.js'
-import CharacterSprite from './CharacterSprite.jsx'
+import YardScenery from './YardScenery.jsx'
 import { audio } from '../audio/chiptune.js'
 import { getRealmForCity } from '../data/olympusAssets.js'
 
@@ -463,7 +463,7 @@ export default function YardJob({ market, cityId=0, characterId, perks = [], upg
       </div>
 
       <div className="yard-arena">
-        <div className="yard-sky" /><div className="yard-sun" /><div className="yard-fence" /><div className="yard-grass" /><div className="yard-house"><BlockArt kind="house"/></div>
+        <YardScenery realm={market} night={rush} />
         <div className="yard-target-field">
           <div className={`yard-truck ${full ? 'calling' : ''}`} style={{ left: `${TRUCK.x}%`, top: `${TRUCK.y}%` }}><BlockArt kind="bike"/><small>BIKE · UNLOAD</small></div>
           {phase.id === 'find' && objects.bushes.filter((b) => !b.found).map((b) => (
@@ -491,8 +491,8 @@ export default function YardJob({ market, cityId=0, characterId, perks = [], upg
             </div>
           )}
 
-          <div className={`yard-player ${moving ? 'moving' : ''} ${popping ? 'popping' : ''}`} style={{ left: `${player.x}%`, top: `${player.y}%`, '--player-color': char.color }}>
-            <CharacterSprite character={char} pose="work" />
+          <div className={`yard-player ${moving ? 'moving' : ''} ${popping ? 'popping' : ''}`} style={{ left: `${player.x}%`, top: `${player.y}%` }}>
+            <span className="yard-hero-frame" data-hero={char.id} role="img" aria-label={char.name}/>
             <span className="yard-tool">{full ? '🚲' : tool}</span>
           </div>
         </div>

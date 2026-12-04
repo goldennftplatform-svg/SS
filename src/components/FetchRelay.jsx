@@ -48,8 +48,10 @@ export default function FetchRelay({cityId=0,onQuit,onFinish}){
   return <section className={`mow-mode pack-walk realm-bg ${getRealmForCity(cityId)?.bgClass || "realm-roman-colosseum"}`}><div className="realm-overlay" aria-hidden="true"/><header><button onClick={onQuit}>← Map</button><b>SCUPH · DOG PARK</b></header><main>
     <small>OLYMPUS TEAM TRIAL</small><h1>Relic Relay</h1>
     <div className="mow-stats"><b>🎾 {game.bank.size}/6 home</b><b>{Math.max(0,Math.ceil(RELAY_LIMIT-game.time))}s left</b></div>
-    <svg viewBox="0 0 210 150" style={{display:'block',width:'min(100%,65vh)',margin:'auto',background:'#6b985b',borderRadius:10}} aria-label="Fenced relic arena">
-      {beds.map(([x,z,w,h])=><g key={x}><rect x={10*x} y={10*z} width={10*w} height={10*h} rx="2" fill="#38583f" stroke="#e0bc88" strokeWidth="2"/><path d={`M${10*x+7} ${10*z+4}v${10*h-8}`} stroke="#70925d" strokeDasharray="4 3"/></g>)}
+    <svg viewBox="0 0 210 150" className="relay-arena" aria-label="Fenced relic arena">
+      <defs><pattern id="relay-lawn" width="14" height="12" patternUnits="userSpaceOnUse"><rect width="14" height="12" fill="#54825d"/><path d="M2 7h3V5h2v3H2zm9 3h2v1h-2z" fill="#6a996c"/></pattern></defs>
+      <rect width="210" height="150" fill="url(#relay-lawn)"/>
+      {beds.map(([x,z,w,h])=><g key={x} shapeRendering="crispEdges"><rect x={10*x} y={10*z} width={10*w} height={10*h} fill="#355750" stroke="#e0bc88" strokeWidth="2"/><path d={`M${10*x+5} ${10*z+3}v${10*h-6}m7 0v-${10*h-6}`} stroke="#7ea36b" strokeWidth="3" strokeDasharray="5 3"/></g>)}
       <rect x="8" y="98" width="30" height="43" rx="8" fill="#c6aa77"/><text x="12" y="106" fontSize="6">HOME</text>
       {toys.map(([x,z],n)=>!busy(n)&&<g key={n} onClick={()=>send(n)} style={{cursor:'pointer'}}><circle cx={10*x} cy={10*z} r="8" fill="#ecfa71"/><text x={10*x} y={10*z+3} textAnchor="middle" fontSize="9">{n+1}</text></g>)}
       {kennels.map(([x,z],i)=>{const pos=park.current?.agents[i].position(),job=game.jobs[i];return <g key={i} transform={`translate(${10*(pos?.x??x)} ${10*(pos?.z??z)})`}>
