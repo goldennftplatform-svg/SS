@@ -1,0 +1,22 @@
+.house-name-form, .rider-board .house-name-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 8px 12px;
+}
+
+.house-name-form label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+}
+
+.house-name-form input {
+  width: 10rem;
+  min-height: 44px;
+  box-sizing: border-box;
+}
+
+.house-name-form button { min-height: 44px; }

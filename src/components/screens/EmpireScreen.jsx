@@ -5,6 +5,7 @@ import { dailyDispatch } from '../../game/dailyDispatch.js'
 import { businessMoney } from '../../game/business.js'
 import { cities } from '../../game/region.js'
 import Headquarters from './Headquarters.jsx'
+import HouseNameForm from '../HouseNameForm.jsx'
 import './empire.css'
 
 const boards={ lifetime:'Lifetime profit', weekly:'This week’s profit', margin:'Profit margin', dispatch:'Dispatch high score', daily:'Today’s dispatch', town:'Town profit' }
@@ -13,7 +14,7 @@ export default function EmpireScreen({ save, onDaily, onLedger, onMap, onForge, 
   const daily=dailyDispatch()
   const [account,setAccount]=useState(empireAccount)
   const [cloud,setCloud]=useState(null)
-  const [nickname,setNickname]=useState(profile().name)
+  const [houseName,setHouseName]=useState(() => profile().name)
   const [status,setStatus]=useState('')
   const [pending,setPending]=useState(false)
   const [metric,setMetric]=useState('lifetime')
@@ -54,6 +55,11 @@ export default function EmpireScreen({ save, onDaily, onLedger, onMap, onForge, 
       </div>
       <button className="primary-btn" disabled={dailyPending} onClick={()=>onDaily(daily)}>{dailyPending?'Checking result…':'Start Daily Dispatch →'}</button>
     </section>
+    <section className="empire-panel" aria-labelledby="house-title">
+      <h2 id="house-title">{houseName ? `House of ${houseName}` : 'Name your house'}</h2>
+      <p>Pick a name for your crew. It’s saved in this browser and used in the Hall of Fame and friend challenges.</p>
+      <HouseNameForm records={save.routeRecords} onSave={rider => setHouseName(rider.name)}/>
+    </section>
     <Headquarters save={save} onMap={onMap} onLedger={onLedger} onForge={onForge} onCrew={onCrew}/>
     <section className="empire-panel">
       <h2>Verified rankings</h2>
@@ -88,10 +94,11 @@ export default function EmpireScreen({ save, onDaily, onLedger, onMap, onForge, 
       </form>:<>
         {cloud&&!cloud.nickname&&<form className="empire-account" onSubmit={event=>{
           event.preventDefault()
-          if(!validName(nickname.trim())){setStatus('Use 2–16 letters, numbers, spaces, dashes or underscores.');return}
-          perform(async()=>setCloud(await empireProfile({p_name:nickname.trim()})))
+          const nickname = new FormData(event.currentTarget).get('nickname').trim()
+          if(!validName(nickname)){setStatus('Use 2–16 letters, numbers, spaces, dashes or underscores.');return}
+          perform(async()=>setCloud(await empireProfile({p_name:nickname})))
         }}>
-          <label>Public nickname <input value={nickname} onChange={event=>setNickname(event.target.value)} maxLength={16} required/></label>
+          <label>Public nickname <input name="nickname" defaultValue={houseName} maxLength={16} required/></label>
           <button className="primary-btn" disabled={pending}>Create ranked profile</button>
         </form>}
         {cloud?.nickname&&<><p>Signed in as <strong>{cloud.nickname}</strong>.</p><div className="career-actions">
