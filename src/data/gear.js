@@ -14,3 +14,22 @@ export const GEAR = [
 export function gearForSlot(id, slot, level) {
   return GEAR.find(item => item.id === id && item.slot === slot && level >= item.level)
 }
+
+const GEAR_STEPS = [0, 1, 3, 6, 10]
+export const MAX_GEAR_MARKS = GEAR_STEPS.at(-1)
+
+export const GEAR_PACKS = [
+  { id:'single', name:'Workshop Pack', marks:1, coins:75, packPoints:750 },
+  { id:'triple', name:'Forge Pack', marks:3, coins:195, packPoints:1950 },
+]
+
+export function gearGrade(marks=0) {
+  const next = GEAR_STEPS.findIndex(step => step > marks)
+  return { level:next<0?GEAR_STEPS.length:next, next:next<0?null:GEAR_STEPS[next] }
+}
+
+export function gearColors(item, marks) {
+  const [trim, fill, shine] = item.colors
+  const { level } = gearGrade(marks)
+  return [level>=3?'#e9ac55':trim, fill, level>=5?'#faffce':shine]
+}

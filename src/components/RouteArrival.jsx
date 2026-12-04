@@ -54,7 +54,7 @@ function Property({ night }) {
   </svg>
 }
 
-export default function RouteArrival({ city, character, gear, ride, urgency, refresh, trial, onStart }) {
+export default function RouteArrival({ city, character, gear, gearMarks, ride, urgency, refresh, trial, onStart }) {
   const [entering, setEntering] = useState(false)
   const timer = useRef(null)
   const realm = getRealmForCity(city.id)
@@ -74,7 +74,7 @@ export default function RouteArrival({ city, character, gear, ride, urgency, ref
         <span className="arrival-address">{city.name} · {realm.name}</span>
         <Property night={urgency}/>
         <div className="arrival-rider" aria-hidden="true">
-          <CharacterSprite character={character} pose="idle" gear={gear}/>
+          <CharacterSprite character={character} pose="idle" gear={gear} gearMarks={gearMarks}/>
           <svg className="arrival-bike" viewBox="0 0 40 20" shapeRendering="crispEdges">
             <path fill="#241c2b" d="M1 11h3V8h7v3h3v6h-3v3H4v-3H1zm25 0h3V8h7v3h3v6h-3v3h-7v-3h-3z"/>
             <path fill="#d1bc9c" d="M5 12h5v4H5zm25 0h5v4h-5z"/>

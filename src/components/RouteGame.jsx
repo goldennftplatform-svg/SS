@@ -3,7 +3,7 @@ import { rideRenderer } from '../game/rideRenderer.js'
 import { characterById } from '../game/engine.js'
 import { audio } from '../audio/chiptune.js'
 import { getRealmForCity } from '../data/olympusAssets.js'
-import { gearForSlot } from '../data/gear.js'
+import { gearColors, gearForSlot, gearGrade } from '../data/gear.js'
 import { GEAR_SHAPES } from './GearArt.jsx'
 
 const LENGTH = 75
@@ -17,7 +17,7 @@ const lift = t => t > 0 && t < .95 ? 4 * (t/.95) * (1-t/.95) : 0
 const clamp = v => Math.max(-1, Math.min(1,v))
 const progress = d => `${d / LENGTH * 100}%`
 
-export default function RouteGame({ market, cityId=0, characterId, gear, urgency, upgrades, level, record, mower, trial=false, onFinish, onQuit }) {
+export default function RouteGame({ market, cityId=0, characterId, gear, gearMarks, urgency, upgrades, level, record, mower, trial=false, onFinish, onQuit }) {
   const char = characterById(characterId)
   const speed = (urgency ? 7.1 : 5.9) + Math.min(1.8,(level-1)*.08 + (upgrades.bike || 0)*.22) + (trial ? .6 : 0)
   const opening = (urgency ? .62 : .50) + (trial ? .06 : 0)
@@ -31,13 +31,16 @@ export default function RouteGame({ market, cityId=0, characterId, gear, urgency
   const [, frame] = useState(0)
   const canvas=useRef(null), painter=useRef(null)
   const hat=gearForSlot(gear?.hat,'hat',level)
+  const hatMarks=gearMarks?.[hat?.id]
   useEffect(()=>{
-    const hatLayers=hat&&GEAR_SHAPES[hat.art??hat.id].map((shape,index)=>({shape,color:index===0?'#22172b':hat.colors[index]}))
+    const colors=hat&&gearColors(hat,hatMarks)
+    const hatLayers=hat&&GEAR_SHAPES[hat.art??hat.id].map((shape,index)=>({shape,color:index===0?'#22172b':colors[index],
+      outline:index===0&&gearGrade(hatMarks).level>=3?colors[0]:null}))
     const draw=rideRenderer(canvas.current,{market,night:urgency,gaps:GAPS,paws,fences,opening,length:LENGTH,lift,hatLayers,jersey:char.id==='sir-scoops'?null:char.color})
     painter.current=draw;draw(run)
     const observer=new ResizeObserver(()=>draw(run));observer.observe(canvas.current)
     return ()=>{observer.disconnect();painter.current=null}
-  },[run,urgency,opening,char,market,paws,fences,hat])
+  },[run,urgency,opening,char,market,paws,fences,hat,hatMarks])
   const finish = useRef(onFinish); finish.current = onFinish
   const hop = () => {
     if(!started)return

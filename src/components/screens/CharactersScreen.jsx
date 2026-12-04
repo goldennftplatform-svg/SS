@@ -4,12 +4,12 @@ import CharacterSprite from '../CharacterSprite.jsx'
 import { getOlympusCharacter } from '../../data/olympusAssets.js'
 import GearLocker from '../GearLocker.jsx'
 
-export default function CharactersScreen({save,onSelect,onEquip,lockerFirst=false}){
+export default function CharactersScreen({save,onSelect,onEquip,onBuyPack,lockerFirst=false}){
   const [sel,setSel]=useState(save.activeCharacter)
   const active=CHARACTERS.find(c=>c.id===sel)||CHARACTERS[0]
   const o=getOlympusCharacter(active.id)
   const unlocked=save.unlockedCharacters.includes(active.id)
-  const locker=<GearLocker level={save.level} equipped={save.gear} onEquip={onEquip}/>
+  const locker=<GearLocker save={save} onEquip={onEquip} onBuyPack={onBuyPack}/>
   return <div>
     <div className="section-title"><h2>Characters</h2><span className="badge">Heroes of Olympus</span></div>
     {lockerFirst&&locker}
@@ -27,7 +27,7 @@ export default function CharactersScreen({save,onSelect,onEquip,lockerFirst=fals
       </div>
       <div className="panel-card">
         <div className="eyebrow">CHARACTER PROFILE</div>
-        <div className="portrait-large"><CharacterSprite character={active} pose="victory" gear={save.gear}/></div>
+        <div className="portrait-large"><CharacterSprite character={active} pose="victory" gear={save.gear} gearMarks={save.gearMarks}/></div>
         <h3>{active.name}</h3>
         <p><strong>{active.title}</strong></p>
         <p>{active.perk}</p>

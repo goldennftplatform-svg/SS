@@ -7,13 +7,13 @@ import CareerBadge from './CareerBadge.jsx'
 import { MAX_LEVEL } from '../data/career.js'
 import { progressToNextLevel } from '../game/engine.js'
 
-export default function Results({ rewards, save, leveledUp, needsPerk, onContinue, onReplay }) {
+export default function Results({ rewards, save, leveledUp, needsPerk, onContinue, onReplay, onLocker }) {
   const { stars, coins, bones, xp, repDelta } = rewards
   const progress = progressToNextLevel(save.xp,save.level)
   return (
     <div className="screen results-screen dispatch-results realm-bg realm-golden-acropolis">
       <div className="results-card">
-        <CharacterSprite character={characterById(save.activeCharacter)} pose="report" gear={save.gear}/>
+        <CharacterSprite character={characterById(save.activeCharacter)} pose="report" gear={save.gear} gearMarks={save.gearMarks}/>
         {rewards.trial && <p className="trial-marker">OLYMPUS TRIAL</p>}
         <div className="results-banner">{rewards.late ? 'DISPATCH MISSED' : stars === 3 ? 'LEGENDARY SCUPH!' : 'DISPATCH COMPLETE'}</div>
         <div className="stars" aria-label={`${stars} of 3 stars`}>{[0, 1, 2].map((i) => <span key={i} className={i < stars ? 'lit' : ''} aria-hidden="true">★</span>)}</div>
@@ -26,6 +26,7 @@ export default function Results({ rewards, save, leveledUp, needsPerk, onContinu
           <div><span>✨</span><strong>{xp?`+${xp}`:'MAX'}</strong><small>XP</small></div>
           <div><span>🏛️</span><strong>{repDelta >= 0 ? '+' : ''}{repDelta.toFixed(1)}</strong><small>Reputation</small></div>
           <div><span>🦴</span><strong>+{bones}</strong><small>Bones</small></div>
+          {rewards.packPoints>0&&<div><span>⚒</span><strong>+{rewards.packPoints.toLocaleString()}</strong><small>Pack Points</small></div>}
           {rewards.contractBonus > 0 && <div className="contract-bonus"><span>📜</span><strong>+{rewards.contractBonus}</strong><small>Decree</small></div>}
         </div>
         <div className="revenue-line">Simulated treasury: <strong>{save.franchiseRevenue.toLocaleString()}</strong></div>
@@ -37,6 +38,7 @@ export default function Results({ rewards, save, leveledUp, needsPerk, onContinu
         {rewards.gearUnlocks?.length>0&&<div className="gear-unlocks" aria-label="New locker gear">{rewards.gearUnlocks.map(item=><span key={item.id}><GearArt id={item.id}/>Unlocked: {item.name}</span>)}</div>}
         <div className="dispatch-result-actions">
           {onReplay && <button className="btn btn-primary big" onClick={onReplay}>↻ Run it again</button>}
+          {!needsPerk&&rewards.packPoints>0&&<button className="ghost-btn" onClick={onLocker}>Open Gear Packs →</button>}
           <button className={onReplay?'ghost-btn':'btn btn-primary big'} onClick={onContinue}>{needsPerk?'Choose your perk →':'Return to Atlas'}</button>
         </div>
       </div>

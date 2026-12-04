@@ -3,6 +3,7 @@ import { open } from './region.js'
 import { evaluateAchievements, ACHIEVEMENTS } from '../data/achievements.js'
 import { gearForSlot } from '../data/gear.js'
 import { MAX_LEVEL, xpForLevel } from '../data/career.js'
+import { initialPackPoints, normalizeGearMarks } from './gearPacks.js'
 
 const SAVE_KEY = 'scuph-safari-save-v1'
 export const SAVE_VERSION = 2
@@ -32,6 +33,8 @@ export const defaultSave = () => ({
   routeRecords: {},
   trialRecords: {},
   gear: { hat: null, tool: null },
+  gearMarks: {},
+  packPoints: 0,
   lastCity: 0,
   achievements: [],
   achievementStats: { bestStars: 0, perfectYards: 0 },
@@ -57,6 +60,8 @@ export function migrateSave(raw){
   }
   // normalize known fields
   merged.level = Math.min(MAX_LEVEL, Math.max(1, Math.floor(Number(merged.level))||1))
+  merged.gearMarks = normalizeGearMarks(s.gearMarks)
+  merged.packPoints = initialPackPoints(s)
   merged.gear = {
     hat: gearForSlot(s.gear?.hat, 'hat', merged.level)?.id ?? null,
     tool: gearForSlot(s.gear?.tool, 'tool', merged.level)?.id ?? null,

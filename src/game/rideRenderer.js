@@ -24,7 +24,7 @@ export function rideRenderer(canvas, {market,night, gaps, paws, fences, opening,
   const terrain=scenery(market), motion=window.matchMedia('(prefers-reduced-motion: reduce)')
   const g=canvas.getContext('2d',{alpha:false}), sky=document.createElement('canvas')
   const bg=sky.getContext('2d')
-  const hat=hatLayers?.map(({shape,color})=>({path:new Path2D(shape),color}))
+  const hat=hatLayers?.map(({shape,color,outline})=>({path:new Path2D(shape),color,outline}))
   let w=1,h=1
   function poly(c,ink,...v){c.fillStyle=ink;c.beginPath();c.moveTo(v[0],v[1]);for(let i=2;i<v.length;i+=2)c.lineTo(v[i],v[i+1]);c.closePath();c.fill()}
   function stroke(c,ink,width,...v){c.strokeStyle=ink;c.lineWidth=width;c.beginPath();c.moveTo(v[0],v[1]);for(let i=2;i<v.length;i+=2)c.lineTo(v[i],v[i+1]);c.stroke()}
@@ -191,7 +191,10 @@ export function rideRenderer(canvas, {market,night, gaps, paws, fences, opening,
     })
     if(hat){
       g.save();g.translate(-14.4,-74);g.scale(1.2,1.2)
-      for(const {path,color} of hat){g.fillStyle=color;g.fill(path)}
+      for(const {path,color,outline} of hat){
+        if(outline){g.strokeStyle=outline;g.lineWidth=2;g.stroke(path)}
+        g.fillStyle=color;g.fill(path)
+      }
       g.restore()
     }
     for(const a of [-1,1]){poly(g,'#33574e',a*4,-23,a*14,-22,a*13,-9,a*5,-8);stroke(g,'#d3af75',1.6,a*5,-20,a*13,-19)}

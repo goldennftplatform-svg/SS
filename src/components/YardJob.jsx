@@ -28,7 +28,7 @@ function makeObjects() {
   return { bushes, poops, strips, leaves }
 }
 
-export default function YardJob({ market, cityId=0, characterId, gear, perks = [], upgrades = {}, level = 1, scoopOnly=false, rush=false, trial=false, delay=0, ridePoints=0, onFinish, onQuit, onCallout }) {
+export default function YardJob({ market, cityId=0, characterId, gear, gearMarks, perks = [], upgrades = {}, level = 1, scoopOnly=false, rush=false, trial=false, delay=0, ridePoints=0, onFinish, onQuit, onCallout }) {
   const char = characterById(characterId)
   const hasPerk = useCallback((id) => perks.includes(id), [perks])
   const difficulty = 1 + Math.min(0.6, (level - 1) * 0.08)
@@ -498,8 +498,8 @@ export default function YardJob({ market, cityId=0, characterId, gear, perks = [
           )}
 
           <div className={`yard-player ${moving ? 'moving' : ''} ${popping ? 'popping' : ''}`} style={{ left: `${player.x}%`, top: `${player.y}%` }}>
-            <span className="pixel-hero-frame" data-hero={char.id} role="img" aria-label={char.name}><GearOverlay characterId={char.id} gear={gear} tool={false}/></span>
-            <span className="yard-tool">{equippedTool?<GearArt id={equippedTool.id} label={equippedTool.name}/>:full?'🚲':tool}</span>
+            <span className="pixel-hero-frame" data-hero={char.id} role="img" aria-label={char.name}><GearOverlay characterId={char.id} gear={gear} marks={gearMarks} tool={false}/></span>
+            <span className="yard-tool">{equippedTool?<GearArt id={equippedTool.id} marks={gearMarks?.[equippedTool.id]} label={equippedTool.name}/>:full?'🚲':tool}</span>
           </div>
         </div>
 

@@ -48,7 +48,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
 
   return <div className="dispatch-home">
     <section className="camp-banner" aria-labelledby="camp-title">
-      <OlympusCamp heroId={active.id} gear={save.gear}/>
+      <OlympusCamp heroId={active.id} gear={save.gear} gearMarks={save.gearMarks}/>
       <div className="camp-copy">
         <div className="eyebrow">MAPLE VALLEY TO OLYMPIA</div>
         <h2 id="camp-title">AGE OF <em>OLYMPUS</em></h2>

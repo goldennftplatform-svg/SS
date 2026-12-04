@@ -1,5 +1,5 @@
 import React from 'react'
-import { GEAR } from '../data/gear.js'
+import { GEAR, gearColors, gearGrade } from '../data/gear.js'
 import './gear.css'
 
 // Pixel silhouettes are also drawn over the on-road rider.
@@ -31,19 +31,23 @@ export const GEAR_SHAPES = {
   ],
 }
 
-export function GearArt({ id, className='', label }) {
+export function GearArt({ id, marks=0, className='', label }) {
   const item = GEAR.find(entry=>entry.id===id)
   if (!item) return null
   const [shadow, fill, shine] = GEAR_SHAPES[item.art??id]
+  const [trim, base, highlight] = gearColors(item,marks)
+  const { level } = gearGrade(marks)
   return <svg className={`gear-art ${className}`} viewBox="0 0 24 24" role={label?'img':undefined} aria-label={label} aria-hidden={!label||undefined} shapeRendering="crispEdges">
-    <path d={shadow} fill="#22172b"/><path d={fill} fill={item.colors[1]}/><path d={shine} fill={item.colors[2]}/>
-    {item.slot==='hat'&&<path d="M5 13h14v1H5z" fill={item.colors[0]}/>}
+    <path d={shadow} fill="#22172b" stroke={level>=3?trim:undefined}/>
+    <path d={fill} fill={base}/><path d={shine} fill={highlight}/>
+    {item.slot==='hat'&&<path d="M5 13h14v1H5z" fill={trim}/>}
+    {level>=5&&<path d="M4 1h1v2h2v1H5v2H4V4H2V3h2zm15 17h1v2h2v1h-2v2h-1v-2h-2v-1h2z" fill={highlight}/>}
   </svg>
 }
 
-export function GearOverlay({ characterId, gear, tool = true }) {
+export function GearOverlay({ characterId, gear, marks, tool = true }) {
   return <span className="gear-overlay" data-gear-hero={characterId} aria-hidden="true">
-    <GearArt id={gear?.hat} className="gear-overlay-hat"/>
-    {tool&&<GearArt id={gear?.tool} className="gear-overlay-tool"/>}
+    <GearArt id={gear?.hat} marks={marks?.[gear?.hat]} className="gear-overlay-hat"/>
+    {tool&&<GearArt id={gear?.tool} marks={marks?.[gear?.tool]} className="gear-overlay-tool"/>}
   </span>
 }

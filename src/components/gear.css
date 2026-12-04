@@ -31,3 +31,20 @@
 .gear-standard { height: 34px; display: grid; align-items: center; }
 .gear-unlocks { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
 .gear-unlocks span { display: flex; align-items: center; gap: 6px; border: 1px solid #c49f65; padding: 4px 8px; color: #ffdf99; font-size: 12px; }
+.gear-workshop { border: 1px solid #a47d53; background: #241b30; padding: clamp(10px,2vw,16px); color: #fff0d0; font: 500 14px/1.4 system-ui,sans-serif; }
+.gear-workshop h4 { font: 400 clamp(11px,2vw,15px)/1.4 var(--font-display); color: #ffd183; margin: 0 0 8px; }
+.gear-workshop p { font: inherit; margin: 7px 0 12px; }
+.gear-balances { display: flex; flex-wrap: wrap; gap: 6px; }
+.gear-balances b { border: 1px solid #807050; color: #e4ffc0; background: #30372c; padding: 5px 8px; font-size: 12px; }
+.gear-target { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; font-weight: 700; }
+.gear-target select { max-width: 100%; min-height: 44px; padding: 6px; color: #fff1d2; background: #1b1427; border: 1px solid #b2936e; font: inherit; }
+.gear-forge-progress { display: grid; grid-template-columns: auto minmax(0,1fr); align-items: center; gap: 3px 8px; margin: 8px 0 12px; }
+.gear-forge-progress strong,.gear-forge-progress span { display: block; }
+.gear-forge-progress span { font-size: 12px; color: #e5cca6; }
+.gear-forge-progress progress { grid-column: 1/-1; width: 100%; height: 9px; accent-color: #c4ec6d; }
+.gear-packs { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(210px,100%),1fr)); gap: 8px; }
+.gear-pack { display: grid; gap: 5px; padding: 9px; border: 1px solid #735779; background: #30243b; }
+.gear-pack > strong { color: #ffdc98; }
+.gear-pack > span { font-size: 12px; margin-bottom: 3px; }
+.gear-pack button { min-height: 44px; padding: 6px 9px; font-size: 17px; }
+.gear-pack button:disabled { opacity: .55; cursor: not-allowed; transform: none; }
