@@ -21,11 +21,12 @@ for(const [expr,name] of [...code.matchAll(/import\("\.\/([^"/]+\.js)"\)/g)]){
   code=code.replace(expr,()=>`import("data:text/javascript;base64,${chunk.toString('base64')}")`)
 }
 const style = await inlineArt(await read(css[1]))
+const effectsLicense = await read('assets/brand/olympus-burst-LICENSE.txt')
 page = await inlineArt(page)
 page = page.replace(js[0], '').replace(css[0], () => `<style>${style}</style>`)
   .replace(/<link[^>]+https:\/\/fonts\.[^>]+>/g, '')
   .replace(/<link rel="(?:manifest|apple-touch-icon)"[^>]*>/g, '')
-  .replace('</body>', () => `<script type="module">${code}</script></body>`)
+  .replace('</body>', () => `<!-- pixelfx reward artwork\n${effectsLicense}-->\n<script type="module">${code}</script></body>`)
 await mkdir('release', { recursive: true })
 await writeFile('release/SCUPH-SAFARI.html', page)
 console.log('Offline edition: release/SCUPH-SAFARI.html')

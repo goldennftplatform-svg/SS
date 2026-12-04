@@ -1,0 +1,46 @@
+.job-receipt dd, .empire-reveal-crest { position: relative; }
+.job-receipt .business-profit, .job-receipt .business-loss { font-size: 18px; }
+
+.empire-reveal {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+  padding: 8px 10px;
+  text-align: left;
+  background: #302637;
+  border-left: 3px solid #e7b66f;
+  color: #ffe6b6;
+}
+
+.empire-reveal-crest { flex: 0 0 auto; }
+.empire-reveal-crest svg, .empire-reveal strong { display: block; }
+
+.olympus-burst {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -59%;
+  width: 112px;
+  height: 108px;
+  pointer-events: none;
+  image-rendering: pixelated;
+  background: url('/assets/brand/olympus-burst.png') no-repeat;
+  visibility: hidden;
+  animation: olympus-burst 1.4167s steps(17, end);
+}
+
+.profit-burst {
+  filter: hue-rotate(43deg);
+  scale: .75;
+  animation-delay: 120ms;
+}
+
+@keyframes olympus-burst {
+  from { background-position-x: 0; visibility: visible; }
+  to { background-position-x: -1904px; visibility: visible; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .olympus-burst { display: none; }
+}

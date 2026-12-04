@@ -1,5 +1,6 @@
 import React from 'react'
 import { createRoot } from 'react-dom/client'
+import { flushSync } from 'react-dom'
 import App from './App.jsx'
 import './styles.css'
 import './styles2.css'
@@ -25,14 +26,35 @@ const startButton = document.getElementById('boot-start')
 const bootStart = performance.getEntriesByName('scuph-boot', 'mark')[0]?.startTime ?? 0
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
-startButton.addEventListener('click', () => {
+startButton.addEventListener('click', async () => {
   audio.wake()
   audio.select()
-  document.getElementById('game-boot').remove()
+  startButton.disabled = true
+  const boot = document.getElementById('game-boot')
+  if (!reducedMotion && boot.animate) {
+    const curtain = document.createElement('div')
+    curtain.className = 'boot-iris'
+    curtain.setAttribute('aria-hidden', 'true')
+    document.body.append(curtain)
+    const close = boot.animate([
+      { clipPath: 'circle(75vmax)' }, { clipPath: 'circle(0vmax)' },
+    ], { duration: 180, easing: 'steps(8, end)', fill: 'forwards' })
+    // The curtain sits under the title until the circle has closed.
+    await close.finished.catch(() => {})
+    flushSync(() => createRoot(root).render(<React.StrictMode><App /></React.StrictMode>))
+    boot.remove()
+    const open = curtain.animate([
+      { width: '0vmax', height: '0vmax' }, { width: '150vmax', height: '150vmax' },
+    ], { duration: 300, easing: 'steps(12, end)', fill: 'forwards' })
+    await open.finished.catch(() => {})
+    curtain.remove()
+  } else {
+    boot.remove()
+    createRoot(root).render(<React.StrictMode><App /></React.StrictMode>)
+  }
   root.inert = false
   root.classList.add('game-ready')
   root.focus({ preventScroll: true })
-  createRoot(root).render(<React.StrictMode><App /></React.StrictMode>)
 }, { once: true })
 
 setTimeout(() => {

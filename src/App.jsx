@@ -29,6 +29,7 @@ import { GEAR, gearForSlot } from './data/gear.js'
 import { MAX_LEVEL, careerRank } from './data/career.js'
 import { buyGearPack } from './game/gearPacks.js'
 import { businessReceipt, businessTotals, recordBusinessJob } from './game/business.js'
+import { headquartersProgress, headquartersTitles } from './game/headquarters.js'
 import { submitDaily } from './game/empireOnline.js'
 import { updateRecurringContract } from './game/contracts.js'
 import { FIELDWORK } from './data/fieldwork.js'
@@ -193,6 +194,7 @@ export default function App() {
       mode:jobConfig.type, day:new Date().toISOString().slice(0,10),profit:rewards.businessReceipt.profit, stars:rewards.stars, late,
     })
     rewards.recurringMessage=recurring.message
+    rewards.customerSigned = recurring.account.active && !save.recurringCustomers[id]?.active
     rewards.businessReceipt.collected+=recurring.bonus
     rewards.businessReceipt.profit+=recurring.bonus
     const businessUpdate = recordBusinessJob(save.business,id,rewards.businessReceipt)
@@ -223,6 +225,8 @@ export default function App() {
     next.packPoints = Math.min(Number.MAX_SAFE_INTEGER,next.packPoints+rewards.packPoints)
     // Missing the departure window costs a regular, not just a worse grade.
     if (late) next = { ...next, territories: { ...next.territories, [id]: Math.max(0, count(next, id) - 1) } }
+    const headquartersStage = headquartersProgress(next).stage
+    if (headquartersStage > headquartersProgress(save).stage) rewards.headquartersUpgrade = headquartersTitles[headquartersStage]
     next.lastCity = id
     if (newBest) next[recordType] = { ...next[recordType], [recordKey]: result.points }
     next.streak = !late && rewards.stars >= 2 ? (save.streak || 1) + 1 : 1
@@ -340,7 +344,8 @@ export default function App() {
           onQuit={() => setScreen('home')} />
       )}
       {screen === 'results' && lastRewards && (
-        <Results rewards={lastRewards} save={save} leveledUp={leveledUp} needsPerk={leveledUp&&perkChoices.length>0} onContinue={afterResults} onLocker={()=>setScreen('locker')} onBusiness={()=>setScreen('business')}
+        <Results rewards={lastRewards} save={save} leveledUp={leveledUp} needsPerk={leveledUp&&perkChoices.length>0} celebrate={!dialogue}
+          onContinue={afterResults} onLocker={()=>setScreen('locker')} onBusiness={()=>setScreen('business')} onHeadquarters={()=>setScreen('empire')}
           onReplay={leveledUp&&perkChoices.length>0?undefined:()=>briefJob(jobConfig.type,jobConfig.lessonId)} />
       )}
       {screen === 'perk' && (

@@ -7,11 +7,13 @@ import CareerBadge from './CareerBadge.jsx'
 import { MAX_LEVEL } from '../data/career.js'
 import { progressToNextLevel } from '../game/engine.js'
 import { businessMargin, businessMoney } from '../game/business.js'
+import './rewardEffects.css'
 
-export default function Results({ rewards, save, leveledUp, needsPerk, onContinue, onReplay, onLocker, onBusiness }) {
+export default function Results({ rewards, save, leveledUp, needsPerk, celebrate, onContinue, onReplay, onLocker, onBusiness, onHeadquarters }) {
   const { stars, coins, bones, xp, repDelta } = rewards
   const progress = progressToNextLevel(save.xp,save.level)
   const receipt = rewards.businessReceipt
+  const milestone = rewards.customerSigned || rewards.headquartersUpgrade
   return (
     <div className="screen results-screen dispatch-results realm-bg realm-golden-acropolis">
       <div className="results-card">
@@ -20,21 +22,31 @@ export default function Results({ rewards, save, leveledUp, needsPerk, onContinu
         <div className="results-banner">{rewards.late ? 'DISPATCH MISSED' : stars === 3 ? 'LEGENDARY SCUPH!' : 'DISPATCH COMPLETE'}</div>
         <div className="stars" aria-label={`${stars} of 3 stars`}>{[0, 1, 2].map((i) => <span key={i} className={i < stars ? 'lit' : ''} aria-hidden="true">★</span>)}</div>
         <p className="results-sub">{rewards.dispatch}</p>
+        {milestone && <section className="empire-reveal" aria-label="Empire milestones">
+          <div className="empire-reveal-crest" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="48" height="48" shapeRendering="crispEdges">
+              <path fill="#98613f" d="M4 3h24v17h-2v4h-4v3h-4v2h-4v-2h-4v-3H6v-4H4z"/>
+              <path fill="#ffcf80" d="M6 5h20v14h-2v4h-4v3h-4v1h-2v-1h-2v-3H8v-4H6z"/>
+              <path fill="#483344" d="M8 7h16v11h-2v4h-4v3h-4v-3h-4v-4H8z"/>
+              <path fill="#cbe889" d="M15 9h2v4h4v2h-3v3h2v2h-2v2h-4v-2h-2v-2h2v-3h-3v-2h4z"/>
+            </svg>
+            {celebrate && <span className="olympus-burst"/>}
+          </div>
+          <div>
+            {rewards.customerSigned && <strong>Recurring customer signed</strong>}
+            {rewards.headquartersUpgrade && <strong>HQ upgraded · {rewards.headquartersUpgrade}</strong>}
+          </div>
+        </section>}
         {rewards.routeCard && <p className="route-receipt">{rewards.routeCard}</p>}
         {rewards.scuphBonus > 0 && <p className="scuph-bonus-prompt"><strong>SCUPH BONUS!</strong> <span>+{rewards.scuphBonus} game coins</span></p>}
         {rewards.trial && <p className="scuph-bonus-prompt"><strong>TRIAL BONUS</strong> <span>{rewards.trialBonus ? `+${rewards.trialBonus} game coins` : 'Finish on time with 2 stars or more to earn it.'}</span></p>}
-        <div className="rewards-grid">
-          <div><span>🪙</span><strong>+{coins}</strong><small>Game coins</small></div>
-          <div><span>✨</span><strong>{xp?`+${xp}`:'MAX'}</strong><small>XP</small></div>
-          <div><span>🏛️</span><strong>{repDelta >= 0 ? '+' : ''}{repDelta.toFixed(1)}</strong><small>Reputation</small></div>
-          <div><span>🦴</span><strong>+{bones}</strong><small>Bones</small></div>
-          {rewards.packPoints>0&&<div><span>⚒</span><strong>+{rewards.packPoints.toLocaleString()}</strong><small>Pack Points</small></div>}
-          {rewards.contractBonus > 0 && <div className="contract-bonus"><span>📜</span><strong>+{rewards.contractBonus}</strong><small>Decree</small></div>}
-        </div>
         {receipt&&<section className="job-receipt" aria-label="Simulated job receipt">
           <h3>Job receipt · simulated USD</h3>
           <dl>
-            <div><dt>Operating profit</dt><dd className={receipt.profit<0?'business-loss':'business-profit'}>{businessMoney(receipt.profit)}</dd></div>
+            <div><dt>Operating profit</dt><dd className={receipt.profit<0?'business-loss':'business-profit'}>
+              {businessMoney(receipt.profit)}
+              {celebrate && receipt.profit > 0 && <span className="olympus-burst profit-burst" aria-hidden="true"/>}
+            </dd></div>
             <div><dt>Collected</dt><dd>{businessMoney(receipt.collected)}</dd></div>
             <div><dt>Costs</dt><dd>{businessMoney(receipt.costs)}</dd></div>
           </dl>
@@ -44,6 +56,14 @@ export default function Results({ rewards, save, leveledUp, needsPerk, onContinu
           {rewards.fieldwork&&<p><strong>{rewards.fieldwork}</strong></p>}
           {rewards.businessMilestones?.map(item=><p key={item.id}><strong>{item.name} reached</strong> · +{item.coins} game coins</p>)}
         </section>}
+        <div className="rewards-grid">
+          <div><span>🪙</span><strong>+{coins}</strong><small>Game coins</small></div>
+          <div><span>✨</span><strong>{xp?`+${xp}`:'MAX'}</strong><small>XP</small></div>
+          <div><span>🏛️</span><strong>{repDelta >= 0 ? '+' : ''}{repDelta.toFixed(1)}</strong><small>Reputation</small></div>
+          <div><span>🦴</span><strong>+{bones}</strong><small>Bones</small></div>
+          {rewards.packPoints>0&&<div><span>⚒</span><strong>+{rewards.packPoints.toLocaleString()}</strong><small>Pack Points</small></div>}
+          {rewards.contractBonus > 0 && <div className="contract-bonus"><span>📜</span><strong>+{rewards.contractBonus}</strong><small>Decree</small></div>}
+        </div>
         <p className="reward-note">{GAME_REWARD_NOTICE}</p>
         <details className="reward-details"><summary>Game reward rules</summary><RewardDisclosure/></details>
         {rewards.promotion?<div className="career-result"><CareerBadge rank={rewards.promotion}/><div>PROMOTION · LEVEL {save.level}<strong>{rewards.promotion.title}</strong></div></div>
@@ -54,6 +74,7 @@ export default function Results({ rewards, save, leveledUp, needsPerk, onContinu
           {onReplay && <button className="btn btn-primary big" onClick={onReplay}>↻ Run it again</button>}
           {!needsPerk&&rewards.packPoints>0&&<button className="ghost-btn" onClick={onLocker}>Open Gear Packs →</button>}
           {!needsPerk&&receipt&&<button className="ghost-btn" onClick={onBusiness}>Business Ledger →</button>}
+          {!needsPerk&&rewards.headquartersUpgrade&&<button className="ghost-btn" onClick={onHeadquarters}>See your upgraded HQ →</button>}
           <button className={onReplay?'ghost-btn':'btn btn-primary big'} onClick={onContinue}>{needsPerk?'Choose your perk →':'Return to Atlas'}</button>
         </div>
       </div>

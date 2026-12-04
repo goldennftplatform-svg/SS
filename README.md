@@ -63,6 +63,10 @@ The Business Profit board ranks current lifetime simulated operating profit, so 
 
 ### Build Your Empire
 
+Run `npx playwright install chromium` once, then `npm run test:e2e` to check the title screen and winning and losing dispatches on desktop and narrow touch layouts.
+
+The reward burst sprite sheet (`public/assets/brand/olympus-burst.png`) is a 12 fps export of [pixelfx’s Collect burst](https://github.com/patch-gg/pixelfx/blob/5294518ce7c72e48b6100a744596e0acf57f2826/src/fx/pickups/collect-burst.js), recolored for Olympus. Its MIT notice ships alongside the sheet.
+
 Daily Dispatch uses a UTC date, a shared Mower Maze layout, and a fixed 18-stripe budget. It works locally without an account. To enable ranked play and campaign backups, apply `docs/empire.sql` to the same Supabase project as `docs/leaderboard.sql`, enable email sign-up and confirmation, configure the hosted game URL as an allowed redirect, and set the two public build variables above. Do not publish a service-role key. If testing locally, use separate build variables for a test project.
 
 Empire profiles use email sign-in and a public nickname. **Back up this campaign** imports the existing browser save into the account; **Restore cloud backup** replaces the selected browser save only after confirmation. Cloud backups are never used as ranking inputs. Ranked submissions contain only the UTC date and mower moves. The database replays those moves, derives the result and keeps one best run per account per day. Verified lifetime profit, weekly profit, margin, dispatch score, and town rankings cover those ranked runs only. Existing campaign earnings and legacy dispatch scores remain in the Business Ledger and Hall of Fame.

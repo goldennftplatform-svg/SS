@@ -1,5 +1,7 @@
 node_modules/
 dist/
+test-results/
+playwright-report/
 .env
 .env.*
 *.log
@@ -7,6 +9,8 @@ dist/
 # Local mood board and exploratory crops; not shipped game assets.
 /public/assets/brand/*
 !/public/assets/brand/scuph-logo.png
+!/public/assets/brand/olympus-burst.png
+!/public/assets/brand/olympus-burst-LICENSE.txt
 /public/assets/characters/*.webp
 /public/assets/ART-MANIFEST.md
 !/public/assets/olympus/

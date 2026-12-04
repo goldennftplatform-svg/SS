@@ -12,6 +12,7 @@
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><text y=%2252%22 font-size=%2252%22>💩</text></svg>" />
     <meta name="description" content="SCUPH SAFARI: The Age of Olympus - a premium retro pixel-art pet-cleanup adventure. One scoop at a time." />
     <title>SCUPH SAFARI — The Age of Olympus</title>
+    <link rel="prefetch" as="image" href="./assets/brand/olympus-burst.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet" />
@@ -54,14 +55,18 @@
       }
       #boot-start:hover { background: #315b39; }
       #boot-start:focus-visible { outline: 2px solid #fff0d5; outline-offset: 4px; }
-      #root.game-ready { animation: cartridge-reveal 260ms ease-out both; }
+      .boot-iris {
+        position: fixed; z-index: 9999; top: 50%; left: 50%; translate: -50% -50%;
+        width: 0; height: 0; border-radius: 50%; box-shadow: 0 0 0 160vmax #141019;
+        pointer-events: none;
+      }
       @keyframes cartridge-read {
         from { transform: translateX(-100%); }
         to { transform: translateX(200%); }
       }
       @keyframes cartridge-reveal { from { opacity: .55; } to { opacity: 1; } }
       @media (prefers-reduced-motion: reduce) {
-        .boot-track::before, #boot-welcome, #root.game-ready { animation: none; }
+        .boot-track::before, #boot-welcome { animation: none; }
       }
     </style>
   </head>

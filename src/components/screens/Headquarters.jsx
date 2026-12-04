@@ -1,6 +1,6 @@
 import React from 'react'
-import { businessMoney, businessTotals } from '../../game/business.js'
-import { cities, count, owned } from '../../game/region.js'
+import { businessMoney } from '../../game/business.js'
+import { headquartersProgress, headquartersTitles } from '../../game/headquarters.js'
 import { characterById } from '../../game/engine.js'
 import CharacterSprite from '../CharacterSprite.jsx'
 
@@ -23,17 +23,13 @@ function Depot({ x, y, tower=false, forge=false }) {
 }
 
 export default function Headquarters({ save, onLedger, onMap, onForge, onCrew }) {
-  const regulars=cities.reduce((sum,town)=>sum+count(save,town.id),0)
-  const branches=cities.filter(town=>owned(save,town.id)).length
-  const customers=Object.values(save.recurringCustomers).filter(entry=>entry?.active).length
-  const { profit }=businessTotals(save.business)
-  const stage=branches>=3&&customers>=2&&profit>=1000?3:branches>=1&&regulars>=10&&profit>=350?2:regulars>=3||profit>=100?1:0
-  const titles=['Bedroom workshop','Neighborhood depot','Regional headquarters','Olympus headquarters']
+  const { regulars, branches, customers, profit, stage } = headquartersProgress(save)
+  const title = headquartersTitles[stage]
   const targets=['Serve 3 regulars or earn $100 profit.','Build 1 branch, reach 10 regulars, and earn $350 profit.','Build 3 branches, sign 2 recurring customers, and earn $1,000 profit.']
   return <section className="empire-panel" aria-labelledby="hq-title">
-    <div className="eyebrow">BUILD YOUR EMPIRE</div><h2 id="hq-title">{titles[stage]}</h2>
+    <div className="eyebrow">BUILD YOUR EMPIRE</div><h2 id="hq-title">{title}</h2>
     <div className="empire-scene">
-    <svg viewBox="0 0 320 132" role="img" aria-label={`${titles[stage]} beneath evergreen foothills`} shapeRendering="crispEdges">
+    <svg viewBox="0 0 320 132" role="img" aria-label={`${title} beneath evergreen foothills`} shapeRendering="crispEdges">
       <defs><pattern id="hq-meadow" width="22" height="10" patternUnits="userSpaceOnUse">
         <path fill="#608166" d="M2 4h7v1H2zm12 3h5v1h-5z"/><path fill="#456957" d="M5 6h8v1H5zm12-4h3v1h-3z"/>
       </pattern></defs>
