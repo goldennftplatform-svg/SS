@@ -2,6 +2,8 @@
 import { SCUPH_ROUTE_TARGET, YARD_PHASES } from '../data/gameData.js'
 import { characterById } from '../game/engine.js'
 import YardScenery from './YardScenery.jsx'
+import { GearArt, GearOverlay } from './GearArt.jsx'
+import { gearForSlot } from '../data/gear.js'
 import { audio } from '../audio/chiptune.js'
 import { getRealmForCity } from '../data/olympusAssets.js'
 
@@ -26,7 +28,7 @@ function makeObjects() {
   return { bushes, poops, strips, leaves }
 }
 
-export default function YardJob({ market, cityId=0, characterId, perks = [], upgrades = {}, level = 1, scoopOnly=false, rush=false, trial=false, delay=0, ridePoints=0, onFinish, onQuit, onCallout }) {
+export default function YardJob({ market, cityId=0, characterId, gear, perks = [], upgrades = {}, level = 1, scoopOnly=false, rush=false, trial=false, delay=0, ridePoints=0, onFinish, onQuit, onCallout }) {
   const char = characterById(characterId)
   const hasPerk = useCallback((id) => perks.includes(id), [perks])
   const difficulty = 1 + Math.min(0.6, (level - 1) * 0.08)
@@ -444,6 +446,7 @@ export default function YardJob({ market, cityId=0, characterId, perks = [], upg
   const tool = { find: '🔍', scoop: '🧹', mow: '🚜', rake: '🍂' }[phase.id]
   const urgent = timeLeft <= 8
   const full = carried >= capacity
+  const equippedTool = !full && phase.id==='scoop' && gearForSlot(gear?.tool,'tool',level)
 
   return (
     <div className={`yard-job action realm-bg ${getRealmForCity(cityId)?.bgClass || "realm-imperial-courtyard"} ${urgent ? 'urgent' : ''} ${tier ? `tier-${['', 'hot', 'storm', 'legend'][tier]}` : ''}`}><div className="realm-overlay" aria-hidden="true"/>
@@ -495,8 +498,8 @@ export default function YardJob({ market, cityId=0, characterId, perks = [], upg
           )}
 
           <div className={`yard-player ${moving ? 'moving' : ''} ${popping ? 'popping' : ''}`} style={{ left: `${player.x}%`, top: `${player.y}%` }}>
-            <span className="pixel-hero-frame" data-hero={char.id} role="img" aria-label={char.name}/>
-            <span className="yard-tool">{full ? '🚲' : tool}</span>
+            <span className="pixel-hero-frame" data-hero={char.id} role="img" aria-label={char.name}><GearOverlay characterId={char.id} gear={gear} tool={false}/></span>
+            <span className="yard-tool">{equippedTool?<GearArt id={equippedTool.id} label={equippedTool.name}/>:full?'🚲':tool}</span>
           </div>
         </div>
 

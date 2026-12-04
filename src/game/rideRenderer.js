@@ -20,10 +20,11 @@ const RIDER = [
 ]
 const RIDER_COLORS={O:'#231827',A:'#f5bb50',D:'#a85a36',F:'#ffe5a0',L:'#b2d657',I:'#f2ffe0',H:'#f77364',R:'#a72b4c'}
 
-export function rideRenderer(canvas, {market,night, gaps, paws, fences, opening, length, lift, jersey}) {
+export function rideRenderer(canvas, {market,night, gaps, paws, fences, opening, length, lift, jersey, hatLayers}) {
   const terrain=scenery(market), motion=window.matchMedia('(prefers-reduced-motion: reduce)')
   const g=canvas.getContext('2d',{alpha:false}), sky=document.createElement('canvas')
   const bg=sky.getContext('2d')
+  const hat=hatLayers?.map(({shape,color})=>({path:new Path2D(shape),color}))
   let w=1,h=1
   function poly(c,ink,...v){c.fillStyle=ink;c.beginPath();c.moveTo(v[0],v[1]);for(let i=2;i<v.length;i+=2)c.lineTo(v[i],v[i+1]);c.closePath();c.fill()}
   function stroke(c,ink,width,...v){c.strokeStyle=ink;c.lineWidth=width;c.beginPath();c.moveTo(v[0],v[1]);for(let i=2;i<v.length;i+=2)c.lineTo(v[i],v[i+1]);c.stroke()}
@@ -183,11 +184,16 @@ export function rideRenderer(canvas, {market,night, gaps, paws, fences, opening,
     RIDER.forEach((row,y)=>{
       for(let x=0;x<row.length;x++){
         const pixel=row[x]
-        if(pixel==='.')continue
+        if(pixel==='.'||(hat&&pixel==='L'))continue
         g.fillStyle=pixel==='R'&&jersey?jersey:RIDER_COLORS[pixel]
         g.fillRect((x-6.5)*2.6,(y-13)*2.6-33,2.6,2.6)
       }
     })
+    if(hat){
+      g.save();g.translate(-14.4,-74);g.scale(1.2,1.2)
+      for(const {path,color} of hat){g.fillStyle=color;g.fill(path)}
+      g.restore()
+    }
     for(const a of [-1,1]){poly(g,'#33574e',a*4,-23,a*14,-22,a*13,-9,a*5,-8);stroke(g,'#d3af75',1.6,a*5,-20,a*13,-19)}
     g.fillStyle='#182d31';g.fillRect(-4,-32,8,12);g.fillStyle=r.t<r.assistUntil?'#a9fff1':'#83cbb1';g.fillRect(-2,-30,4,2+r.cells*2)
     oval(g,'#f39c77',0,-24,2.3,1.3);g.restore()

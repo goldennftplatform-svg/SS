@@ -22,6 +22,7 @@ import { Dialogue, Callout } from './components/Dialogue.jsx'
 import { audio } from './audio/chiptune.js'
 import { buildLines } from './data/dialogue.js'
 import { OLYMPUS_TRIAL_BONUS, SCUPH_ROUTE_BONUS, SCUPH_ROUTE_TARGET } from './data/gameData.js'
+import { GEAR, gearForSlot } from './data/gear.js'
 import { cities, open, owned, count, expand, dividend, canvass, neighbors } from './game/region.js'
 import {
   loadSave, persistSave, applyRewards, buyUpgrade, scoreRoute, scoreYardJob, characterById,
@@ -101,6 +102,16 @@ export default function App() {
     ...current, settings: { ...current.settings, trials: enabled },
   }))
 
+  const equipGear = (slot, id) => {
+    if (slot !== 'hat' && slot !== 'tool') return
+    audio.select()
+    setSave(current => {
+      const item = gearForSlot(id, slot, current.level)
+      if (id !== null && !item) return current
+      return { ...current, gear: { ...current.gear, [slot]: item?.id ?? null } }
+    })
+  }
+
   const completeJob = (result, scorer) => {
     const rewards = scorer(result)
     const recordKey = `${jobConfig.city}:${jobConfig.type}`
@@ -157,6 +168,7 @@ export default function App() {
     next = logEvent(next, `${late ? '⏰' : won ? '🏁' : '🧹'} ${market.name} ${jobConfig.type} · ${rewards.stars}★ · +${rewards.coins}🪙${late ? ' · LATE' : ''}`)
 
     const didLevel = next.level > save.level
+    rewards.gearUnlocks = GEAR.filter(item=>item.level>save.level && item.level<=next.level)
     setLeveledUp(didLevel)
     if (didLevel) setPerkChoices(rollPerkChoices(next))
     else setPerkChoices([])
@@ -226,14 +238,14 @@ export default function App() {
         <>
       {screen==='board-old' && <RiderBoard records={save.routeRecords} back={()=>setScreen('home')} play={playMode}/>}
       {screen === 'route' && jobConfig && (
-        <RouteGame market={cities[jobConfig.city].name} cityId={jobConfig.city} characterId={save.activeCharacter} urgency={jobConfig.urgency} mower={jobConfig.type==='mower'} trial={jobConfig.trial}
+        <RouteGame market={cities[jobConfig.city].name} cityId={jobConfig.city} characterId={save.activeCharacter} gear={save.gear} urgency={jobConfig.urgency} mower={jobConfig.type==='mower'} trial={jobConfig.trial}
           record={(jobConfig.trial?save.trialRecords:save.routeRecords)?.[`${jobConfig.city}:${jobConfig.type}`]}
           upgrades={save.upgrades} level={save.level} onCallout={calloutLine}
           onFinish={(ride) => { setJobConfig({...jobConfig, ride}); setScreen('gate') }}
           onQuit={() => setScreen('home')} />
       )}
       {screen === 'gate' && jobConfig && <RouteArrival city={cities[jobConfig.city]}
-        character={characterById(save.activeCharacter)} ride={jobConfig.ride}
+        character={characterById(save.activeCharacter)} gear={save.gear} ride={jobConfig.ride}
         urgency={jobConfig.urgency} refresh={jobConfig.type==='yard'} trial={jobConfig.trial} onStart={()=>setScreen('yard')}/>}
       {screen==='mower' && <MowerMaze city={jobConfig.city} cityId={jobConfig.city} level={save.level} trial={jobConfig.trial} onQuit={()=>setScreen('home')} onFinish={result=>{
         completeJob({...result,points:result.servicePoints,tip:!result.late && result.servicePoints>=1200?25:0},scoreYardJob)
@@ -241,7 +253,7 @@ export default function App() {
       {screen==='walk' && <PackWalk level={save.level} cityId={jobConfig.city} market={cities[jobConfig.city].name} trial={jobConfig.trial} onQuit={()=>setScreen('home')} onFinish={r=>completeJob(r,scoreRoute)}/>}
       {screen==='fetch' && <FetchRelay cityId={jobConfig.city} trial={jobConfig.trial} onQuit={()=>setScreen('home')} onFinish={r=>completeJob(r,scoreRoute)}/>}
       {screen === 'yard' && jobConfig && (
-        <YardJob market={cities[jobConfig.city].name} cityId={jobConfig.city} characterId={save.activeCharacter} perks={save.perks} upgrades={save.upgrades} level={save.level}
+        <YardJob market={cities[jobConfig.city].name} cityId={jobConfig.city} characterId={save.activeCharacter} gear={save.gear} perks={save.perks} upgrades={save.upgrades} level={save.level}
           scoopOnly={jobConfig.type !== 'yard'} rush={jobConfig.urgency} trial={jobConfig.trial} delay={jobConfig.ride.delay} ridePoints={jobConfig.ride.points} onCallout={calloutLine}
           onFinish={(result) => {
             const ride=jobConfig.ride, points=ride.points+result.delivered*200
@@ -262,7 +274,7 @@ export default function App() {
         <Shell save={save} screen={screen} setScreen={setScreen} onToggleSound={()=>audio.toggleMute()} muted={muted}>
           {screen==='home' && <HomeScreen save={save} cityId={city} onPlay={(mode)=>{ if(open(save,city)) briefJob(mode); else setScreen('map') }} onNavigate={setScreen} onTrialChange={setTrials} />}
           {screen==='map' && <Region save={save} id={city} select={(i)=>{audio.tap(); setCity(i)}} onHQ={()=>setScreen('home')} onBoard={()=>setScreen('fame')} onAcademy={()=>setScreen('academy')} onFlyer={()=>{audio.tap(); setSave(s=>canvass(s,city))}} onJob={briefJob} onShowDialogue={showDialogue} onTrialChange={setTrials} {...gameProps} />}
-          {screen==='characters' && <CharactersScreen save={save} onSelect={(id)=>{audio.select(); setSave(s=>({...s,activeCharacter:id}))}} />}
+          {(screen==='characters'||screen==='locker') && <CharactersScreen save={save} lockerFirst={screen==='locker'} onEquip={equipGear} onSelect={(id)=>{audio.select(); setSave(s=>({...s,activeCharacter:id}))}} />}
           {screen==='academy' && <AcademyScreen save={save} onSave={(s)=>{audio.coin(); setSave(s)}} onMap={()=>setScreen('map')} />}
           {screen==='community' && <CommunityScreen save={save} onFame={()=>setScreen('fame')} />}
           {screen==='fame' && <FameScreen save={save} onPlay={playMode} />}

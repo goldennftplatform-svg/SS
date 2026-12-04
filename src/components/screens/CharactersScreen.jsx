@@ -2,14 +2,17 @@ import React, { useState } from 'react'
 import { CHARACTERS } from '../../data/gameData.js'
 import CharacterSprite from '../CharacterSprite.jsx'
 import { getOlympusCharacter } from '../../data/olympusAssets.js'
+import GearLocker from '../GearLocker.jsx'
 
-export default function CharactersScreen({save,onSelect}){
+export default function CharactersScreen({save,onSelect,onEquip,lockerFirst=false}){
   const [sel,setSel]=useState(save.activeCharacter)
   const active=CHARACTERS.find(c=>c.id===sel)||CHARACTERS[0]
   const o=getOlympusCharacter(active.id)
   const unlocked=save.unlockedCharacters.includes(active.id)
+  const locker=<GearLocker level={save.level} equipped={save.gear} onEquip={onEquip}/>
   return <div>
     <div className="section-title"><h2>Characters</h2><span className="badge">Heroes of Olympus</span></div>
+    {lockerFirst&&locker}
     <div className="grid-2">
       <div className="character-grid">
         {CHARACTERS.map(c=>{ const isUnlocked=save.unlockedCharacters.includes(c.id); const selected=save.activeCharacter===c.id;
@@ -24,7 +27,7 @@ export default function CharactersScreen({save,onSelect}){
       </div>
       <div className="panel-card">
         <div className="eyebrow">CHARACTER PROFILE</div>
-        <div className="portrait-large"><CharacterSprite character={active} pose="victory"/></div>
+        <div className="portrait-large"><CharacterSprite character={active} pose="victory" gear={save.gear}/></div>
         <h3>{active.name}</h3>
         <p><strong>{active.title}</strong></p>
         <p>{active.perk}</p>
@@ -33,5 +36,6 @@ export default function CharactersScreen({save,onSelect}){
         <button className="primary-btn" disabled={!unlocked} onClick={()=>onSelect(active.id)}>{save.activeCharacter===active.id?'Currently Selected':unlocked?'Select Character':'Locked'}</button>
       </div>
     </div>
+    {!lockerFirst&&locker}
   </div>
 }

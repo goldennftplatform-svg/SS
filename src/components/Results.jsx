@@ -1,13 +1,14 @@
 import React from 'react'
 import CharacterSprite from './CharacterSprite.jsx'
 import { characterById } from '../game/engine.js'
+import { GearArt } from './GearArt.jsx'
 
 export default function Results({ rewards, save, leveledUp, onContinue, onReplay }) {
   const { stars, coins, bones, xp, repDelta } = rewards
   return (
     <div className="screen results-screen dispatch-results realm-bg realm-golden-acropolis">
       <div className="results-card">
-        <CharacterSprite character={characterById(save.activeCharacter)} pose="report"/>
+        <CharacterSprite character={characterById(save.activeCharacter)} pose="report" gear={save.gear}/>
         {rewards.trial && <p className="trial-marker">OLYMPUS TRIAL</p>}
         <div className="results-banner">{rewards.late ? 'DISPATCH MISSED' : stars === 3 ? 'LEGENDARY SCUPH!' : 'DISPATCH COMPLETE'}</div>
         <div className="stars" aria-label={`${stars} of 3 stars`}>{[0, 1, 2].map((i) => <span key={i} className={i < stars ? 'lit' : ''} aria-hidden="true">★</span>)}</div>
@@ -24,6 +25,7 @@ export default function Results({ rewards, save, leveledUp, onContinue, onReplay
         </div>
         <div className="revenue-line">Kingdom treasury: <strong>${save.franchiseRevenue}</strong> total</div>
         {leveledUp && <div className="level-up-banner">⚡ LEVEL UP! You're now Level {save.level} — new heroes & services unlocked!</div>}
+        {rewards.gearUnlocks?.length>0&&<div className="gear-unlocks" aria-label="New locker gear">{rewards.gearUnlocks.map(item=><span key={item.id}><GearArt id={item.id}/>Unlocked: {item.name}</span>)}</div>}
         <div className="dispatch-result-actions">
           {onReplay && <button className="btn btn-primary big" onClick={onReplay}>↻ Run it again</button>}
           <button className={onReplay?'ghost-btn':'btn btn-primary big'} onClick={onContinue}>{leveledUp?'Choose your perk →':'Return to Atlas'}</button>

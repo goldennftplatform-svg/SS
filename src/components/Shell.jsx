@@ -16,7 +16,7 @@ export default function Shell({save,screen,setScreen,children,onToggleSound,mute
   return <div className="scuph-shell">
     <aside className="scuph-nav" aria-label="Main navigation">
       <div className="brand-lockup">
-        <h1><img src={BRAND_ART.logo} alt="SCUPH SAFARI" width="212" height="80"/></h1>
+        <h1><img src={BRAND_ART.logo} alt="SCŪPH SAFARI" width="212" height="80"/></h1>
         <div className="kicker">THE AGE OF OLYMPUS</div>
       </div>
       <div className="profile-mini">
@@ -26,7 +26,7 @@ export default function Shell({save,screen,setScreen,children,onToggleSound,mute
         <div className="small" style={{marginTop:6}}>Academy {ap.done}/{ap.total}</div>
       </div>
       <nav className="nav-links">
-        {NAV.map(([id,label])=> <button key={id} className={screen===id?'active':''} onClick={()=>setScreen(id)}>{label}</button>)}
+        {NAV.map(([id,label])=> <button key={id} className={(screen===id || (screen==='locker'&&id==='characters'))?'active':''} onClick={()=>setScreen(id)}>{label}</button>)}
       </nav>
       <div style={{display:'grid',gap:8}}>
         <button className="ghost-btn" onClick={onToggleSound}>{muted?'🔇 Sound off':'🔊 Sound on'}</button>

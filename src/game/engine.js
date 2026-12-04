@@ -1,6 +1,7 @@
 ﻿import { CHARACTERS, SERVICES, XP_PER_LEVEL, pickPerkChoices } from '../data/gameData.js'
 import { open } from './region.js'
 import { evaluateAchievements, ACHIEVEMENTS } from '../data/achievements.js'
+import { gearForSlot } from '../data/gear.js'
 
 const SAVE_KEY = 'scuph-safari-save-v1'
 export const SAVE_VERSION = 2
@@ -29,6 +30,7 @@ export const defaultSave = () => ({
   territories: {},
   routeRecords: {},
   trialRecords: {},
+  gear: { hat: null, tool: null },
   lastCity: 0,
   achievements: [],
   achievementStats: { bestStars: 0, perfectYards: 0 },
@@ -54,6 +56,10 @@ export function migrateSave(raw){
   }
   // normalize known fields
   merged.level = Math.max(1, Number(merged.level)||1)
+  merged.gear = {
+    hat: gearForSlot(s.gear?.hat, 'hat', merged.level)?.id ?? null,
+    tool: gearForSlot(s.gear?.tool, 'tool', merged.level)?.id ?? null,
+  }
   merged.coins = Math.max(0, Number(merged.coins)||0)
   merged.bones = Math.max(0, Number(merged.bones)||0)
   merged.xp = Math.max(0, Number(merged.xp)||0)

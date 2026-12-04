@@ -1,0 +1,33 @@
+.gear-art { display: block; width: 34px; height: 34px; }
+.gear-overlay { position: absolute; inset: 0; pointer-events: none; }
+.gear-overlay .gear-art { position: absolute; height: auto; }
+.gear-overlay .gear-overlay-hat { width: 48%; left: 23%; top: -8%; }
+.gear-overlay[data-gear-hero=duchess-litterly] .gear-overlay-hat { left: 20%; top: 0%; }
+.gear-overlay:is([data-gear-hero=hopscotch],[data-gear-hero=sir-wags],[data-gear-hero=sir-hearthguard]) .gear-overlay-hat { top: 4%; }
+.gear-overlay .gear-overlay-tool { width: 32%; right: 1%; bottom: 9%; }
+.gear-avatar { position: relative; display: inline-block; vertical-align: top; }
+.gear-avatar img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.portrait-large .gear-avatar { width: 128px; height: 128px; }
+.dispatch-results .gear-avatar { width: 82px; height: 82px; }
+.arrival-rider .gear-avatar { position: absolute; width: 83%; height: 114%; left: 4%; bottom: 23%; }
+.arrival-rider .gear-avatar .character-sprite { position: static; width: 100%; height: 100%; }
+.pixel-hero-frame .gear-overlay .gear-overlay-hat { width: 53%; left: 20%; }
+.pixel-hero-frame .gear-overlay .gear-overlay-tool { width: 38%; right: -9%; }
+.yard-tool .gear-art { width: clamp(25px, 4vw, 38px); height: auto; }
+.gear-locker { margin-top: 16px; }
+.gear-locker + .grid-2 { margin-top: 16px; }
+.gear-locker > p { font: 500 14px/1.5 system-ui,sans-serif; }
+.gear-locker fieldset { border: 1px solid #866b52; margin: 12px 0 0; padding: 8px; min-width: 0; }
+.gear-locker legend { padding: 0 6px; color: #ffdb98; }
+.gear-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(125px,100%),1fr)); gap: 6px; }
+.gear-choice {
+  display: grid; align-content: center; justify-items: center; gap: 4px; min-height: 90px;
+  padding: 6px; border: 1px solid #786447; background: #261f32; color: #fff1d2;
+  font: 600 13px/1.3 system-ui,sans-serif; text-align: center;
+}
+.gear-choice small { color: #e5cca6; }
+.gear-choice[aria-pressed=true] { border-color: #c4ec6d; background: #303d33; }
+.gear-choice:disabled { color: #bfb1ad; background: #24212a; cursor: default; }
+.gear-standard { height: 34px; display: grid; align-items: center; }
+.gear-unlocks { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.gear-unlocks span { display: flex; align-items: center; gap: 6px; border: 1px solid #c49f65; padding: 4px 8px; color: #ffdf99; font-size: 12px; }

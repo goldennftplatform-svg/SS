@@ -29,6 +29,8 @@
   <path fill="#bcdf66" d="M9 9h3v2h3v1h5v-1h3V9h3v4h-4v1h-9v-1H9z"/>
   <path fill="#e7f797" d="M10 8h2v2h-2zm14 0h2v2h-2z"/>
   <!-- Drawn letterforms keep the mark independent of web fonts. -->
+  <path fill="#080811" d="M66 4h12v2H66z"/>
+  <path fill="#ffe19a" d="M66 2h12v2H66z"/>
   <use href="#scuph" transform="translate(38 8) scale(2)" fill="#080811"/>
   <use href="#scuph" transform="translate(38 6) scale(2)" fill="#ffe19a"/>
   <path fill="#ffc55d" d="M38 18h10v2H38zm14 0h10v2H52zm16 0h8v2h-8zm12 0h2v2h-2zm14 0h2v2h-2zm10 0h2v2h-2z"/>

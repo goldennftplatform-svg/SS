@@ -1,6 +1,7 @@
 import React from 'react'
+import { GearOverlay } from '../GearArt.jsx'
 
-export default function OlympusCamp({ heroId }) {
+export default function OlympusCamp({ heroId, gear }) {
   return <div className="olympus-camp" aria-hidden="true">
     <svg viewBox="0 0 320 156" preserveAspectRatio="xMidYMid slice" shapeRendering="crispEdges">
       <defs>
@@ -39,6 +40,6 @@ export default function OlympusCamp({ heroId }) {
     </svg>
     <span className="camp-animal camp-scout"><span className="pixel-hero-frame" data-hero="hopscotch"/></span>
     <span className="camp-animal camp-cleo"><span className="pixel-hero-frame" data-hero="duchess-litterly"/></span>
-    <span className="camp-animal camp-lead"><span className="pixel-hero-frame" data-hero={heroId}/></span>
+    <span className="camp-animal camp-lead"><span className="pixel-hero-frame" data-hero={heroId}><GearOverlay characterId={heroId} gear={gear}/></span></span>
   </div>
 }

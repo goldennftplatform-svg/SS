@@ -4,6 +4,7 @@ import { cities, owned, open, count } from '../../game/region.js'
 import { achievementProgress, academyProgress } from '../../game/progression.js'
 import { progressToNextLevel } from '../../game/engine.js'
 import { OLYMPUS } from '../../data/olympusAssets.js'
+import { GEAR } from '../../data/gear.js'
 import { RELAY_LIMIT, TRIAL_RELAY_LIMIT } from '../FetchRelay.jsx'
 import { BlockArt } from '../BlockArt.jsx'
 import OlympusCamp from './OlympusCamp.jsx'
@@ -29,6 +30,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
   const nextCity = cities.find(c=>open(save,c.id)&&!owned(save,c.id)) || cities[cityId] || cities[0]
   const trial = save.settings.trials === true
   const records = trial ? save.trialRecords : save.routeRecords
+  const nextGear = GEAR.find(item=>item.level>save.level)
   useEffect(() => {
     const keydown = (event) => {
       if (event.defaultPrevented || event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
@@ -43,7 +45,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
 
   return <div className="dispatch-home">
     <section className="camp-banner" aria-labelledby="camp-title">
-      <OlympusCamp heroId={active.id}/>
+      <OlympusCamp heroId={active.id} gear={save.gear}/>
       <div className="camp-copy">
         <div className="eyebrow">MAPLE VALLEY TO OLYMPIA</div>
         <h2 id="camp-title">AGE OF <em>OLYMPUS</em></h2>
@@ -76,6 +78,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
     </div>
 
     <div className="camp-links">
+      <button className="ghost-btn" onClick={()=>onNavigate('locker')}>SCUPH Locker{nextGear?` · Lv ${nextGear.level}: ${nextGear.name}`:''}</button>
       <button className="ghost-btn" onClick={()=>onNavigate('academy')}>Free Business Sprint · {ap.done}/{ap.total} lessons</button>
       <button className="ghost-btn" onClick={()=>onNavigate('token')}>$SCUPH Info</button>
     </div>
