@@ -6,6 +6,7 @@ import RewardDisclosure, { GAME_REWARD_NOTICE } from './RewardDisclosure.jsx'
 import CareerBadge from './CareerBadge.jsx'
 import { MAX_LEVEL } from '../data/career.js'
 import { progressToNextLevel } from '../game/engine.js'
+import { businessMargin, businessMoney } from '../game/business.js'
 
 export default function Results({ rewards, save, leveledUp, needsPerk, onContinue, onReplay, onLocker, onBusiness }) {
   const { stars, coins, bones, xp, repDelta } = rewards
@@ -31,13 +32,14 @@ export default function Results({ rewards, save, leveledUp, needsPerk, onContinu
           {rewards.contractBonus > 0 && <div className="contract-bonus"><span>📜</span><strong>+{rewards.contractBonus}</strong><small>Decree</small></div>}
         </div>
         {receipt&&<section className="job-receipt" aria-label="Simulated job receipt">
-          <h3>Simulated job receipt</h3>
+          <h3>Job receipt · simulated USD</h3>
           <dl>
-            <div><dt>Collected</dt><dd>{receipt.collected.toLocaleString()}</dd></div>
-            <div><dt>Costs</dt><dd>{receipt.costs.toLocaleString()}</dd></div>
-            <div><dt>Net profit</dt><dd className={receipt.profit<0?'business-loss':'business-profit'}>{receipt.profit.toLocaleString()}</dd></div>
+            <div><dt>Operating profit</dt><dd className={receipt.profit<0?'business-loss':'business-profit'}>{businessMoney(receipt.profit)}</dd></div>
+            <div><dt>Collected</dt><dd>{businessMoney(receipt.collected)}</dd></div>
+            <div><dt>Costs</dt><dd>{businessMoney(receipt.costs)}</dd></div>
           </dl>
-          <p>Travel {receipt.travel} · Supplies {receipt.supplies} · Rework {receipt.rework}{rewards.late?' · Late: half revenue collected':''}</p>
+          <p>Labor {businessMoney(receipt.labor)} · Travel {businessMoney(receipt.travel)} · Supplies {businessMoney(receipt.supplies)} · Rework {businessMoney(receipt.rework)}</p>
+          <p>Margin: {businessMargin(receipt.profit,receipt.collected)}{rewards.late?' · Late: half revenue collected':''}</p>
           {rewards.businessMilestones?.map(item=><p key={item.id}><strong>{item.name} reached</strong> · +{item.coins} game coins</p>)}
         </section>}
         <p className="reward-note">{GAME_REWARD_NOTICE}</p>

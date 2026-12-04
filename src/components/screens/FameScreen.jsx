@@ -3,13 +3,14 @@ import RiderBoard from '../RiderBoard.jsx'
 import { achievementProgress } from '../../game/progression.js'
 import { modes, riderBests } from '../../game/riders.js'
 import { MAX_LEVEL, careerRank } from '../../data/career.js'
+import { businessTotals } from '../../game/business.js'
 
-export default function FameScreen({save, onPlay}){
+export default function FameScreen({save, onPlay, onBusiness}){
   const ach = achievementProgress(save).filter(a=>a.unlocked)
   const trials = Object.entries(riderBests(save.trialRecords, {}))
   return <div>
     <div className="section-title"><h2>Hall of Fame</h2></div>
-    <RiderBoard records={save.routeRecords} play={onPlay} embedded />
+    <RiderBoard records={save.routeRecords} business={businessTotals(save.business)} play={onPlay} onBusiness={onBusiness} embedded />
     {trials.length>0&&<section className="panel-card" style={{marginTop:16}}>
       <h3>Olympus Trial records</h3>
       <ul className="list-clean">{trials.map(([mode,points])=><li key={mode}>{modes[mode]} · {points.toLocaleString()} pts</li>)}</ul>

@@ -4,11 +4,13 @@ import { CAREER_RANKS, MAX_LEVEL, careerRank } from '../../data/career.js'
 import { GEAR } from '../../data/gear.js'
 import { progressToNextLevel } from '../../game/engine.js'
 import { cities, owned } from '../../game/region.js'
+import { businessMoney, businessTotals } from '../../game/business.js'
 
 export default function CareerScreen({ save, onLocker, onMap, onBusiness }) {
   const rank = careerRank(save.level)
   const progress = progressToNextLevel(save.xp, save.level)
   const branches = cities.filter(city=>owned(save,city.id)).length
+  const { profit } = businessTotals(save.business)
   const next = CAREER_RANKS.find(item=>item.level>save.level)
   return <div className="career-screen">
     <section className="career-hero" aria-labelledby="career-title">
@@ -23,7 +25,7 @@ export default function CareerScreen({ save, onLocker, onMap, onBusiness }) {
         <div className="career-actions"><button className="primary-btn" onClick={onMap}>Open Campaign Map →</button><button className="ghost-btn" onClick={onLocker}>Open Locker</button><button className="ghost-btn" onClick={onBusiness}>Business Ledger</button></div>
       </div>
     </section>
-    <div className="career-stats"><span>{save.routesCompleted} dispatches</span><span>{branches}/{cities.length} branches</span><span>{save.totalStars} stars</span></div>
+    <div className="career-stats"><span>{businessMoney(profit)} simulated profit</span><span>{save.routesCompleted} dispatches</span><span>{branches}/{cities.length} branches</span><span>{save.totalStars} stars</span></div>
     <ol className="career-track" aria-label="Career ranks">{CAREER_RANKS.map((item,index)=>{
       const unlocked=save.level>=item.level
       const milestone=GEAR.find(gear=>gear.level===item.level)

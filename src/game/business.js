@@ -1,11 +1,16 @@
 const JOB_COSTS = {
-  route: { travel:8, supplies:5 },
-  urgent: { travel:12, supplies:9 },
-  yard: { travel:8, supplies:14 },
-  mower: { travel:5, supplies:8 },
-  walk: { travel:4, supplies:4 },
-  fetch: { travel:4, supplies:3 },
+  route: { travel:8, supplies:5, labor:16 },
+  urgent: { travel:12, supplies:9, labor:24 },
+  yard: { travel:8, supplies:14, labor:32 },
+  mower: { travel:5, supplies:8, labor:24 },
+  walk: { travel:4, supplies:4, labor:18 },
+  fetch: { travel:4, supplies:3, labor:14 },
 }
+
+const dollars = new Intl.NumberFormat('en-US', { style:'currency', currency:'USD', trailingZeroDisplay:'stripIfInteger' })
+const percent = new Intl.NumberFormat('en-US', { style:'percent', maximumFractionDigits:1 })
+export const businessMoney = amount => dollars.format(amount)
+export const businessMargin = (profit, collected) => collected > 0 ? percent.format(profit / collected) : '—'
 
 export const BUSINESS_MILESTONES = [
   { id:'first-surplus', name:'First Surplus', profit:100, coins:30 },
@@ -16,11 +21,11 @@ export const BUSINESS_MILESTONES = [
 ]
 
 export function businessReceipt(mode, revenue, late, mistakes) {
-  const { travel, supplies } = JOB_COSTS[mode]
+  const { travel, supplies, labor } = JOB_COSTS[mode]
   const collected = Math.round(revenue*(late ? .5 : 1))
   const rework = Math.min(20, Math.max(0, mistakes)*3)
-  const costs = travel + supplies + rework
-  return { collected, travel, supplies, rework, costs, profit:collected-costs }
+  const costs = travel + supplies + labor + rework
+  return { collected, travel, supplies, labor, rework, costs, profit:collected-costs }
 }
 
 export function businessTotals(business) {

@@ -8,6 +8,7 @@ import colors from '../data/palette.json'
 import { getRealmForCity } from '../data/olympusAssets.js'
 import TrialToggle from './TrialToggle.jsx'
 import { progressToNextLevel } from '../game/engine.js'
+import { businessMoney } from '../game/business.js'
 
 const missions = { yard: '🚜 Yard refresh', route: '⚡ eBike route', urgent: '🚨 Rush cleanup', mower: '🌱 Mower Maze', walk:'🐕 Pack Walk', fetch:'🎾 Fetch Relay' }
 const emojiFor = { yard: '🍂', route: '🚲', urgent: '🚨' }
@@ -160,7 +161,7 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
           <p className="realm-tag">🏛️ {getRealmForCity(id)?.name}</p>
           <p>{count(save, id)} / {c.goal} regular customers</p>
           <progress value={count(save, id)} max={c.goal} />
-          {townBusiness&&<p>Simulated town net: <strong>{(townBusiness.collected-townBusiness.costs).toLocaleString()}</strong> across {townBusiness.jobs} jobs</p>}
+          {townBusiness&&<p>Simulated town profit: <strong>{businessMoney(townBusiness.collected-townBusiness.costs)}</strong> across {townBusiness.jobs} jobs</p>}
           {available ? <>
             <p>{claimed ? `Your network awards ${dividend(save)} bonus game coins per completed job.` : `Win ${c.goal - count(save, id)} more to plant a flag. Each star earns a regular.`}</p>
             {onTrialChange&&<TrialToggle enabled={save.settings.trials===true} onChange={onTrialChange}/>}

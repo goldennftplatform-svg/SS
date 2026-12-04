@@ -1,5 +1,7 @@
 const KEY='scuph-rider-v1', AUTH='scuph-rider-session-v1'
 export const modes={route:'eBike route',urgent:'Rush cleanup',yard:'Yard refresh',mower:'Mower Maze',walk:'Pack Walk',fetch:'Fetch Relay'}
+export const BUSINESS_BOARD = 'business'
+export const leaderboardModes = { [BUSINESS_BOARD]:'Business Profit', ...modes }
 export const validName=n=>typeof n==='string' && /^[A-Za-z0-9][A-Za-z0-9 _-]{1,15}$/.test(n)
 export function profile(){
   try {
@@ -44,24 +46,34 @@ async function session(){
   localStorage.setItem(AUTH,JSON.stringify(next));return next
 }
 let posting=Promise.resolve()
-export async function syncBoard(mode,records){
-  if(!onlineRanks||!Object.hasOwn(modes,mode))return []
+export async function syncBoard(mode,records,profit){
+  if(!onlineRanks||!Object.hasOwn(leaderboardModes,mode))return []
   const post=posting.then(async()=>{
     const p=profile()
     if(!p.name)return
     const s=await session()
     // Read the latest nickname when the queued write begins, so a rename
     // cannot be overwritten by an older sync completing out of order.
-    for(const [m,v] of Object.entries(riderBests(records,p.best)))await api('/rest/v1/rpc/post_rider_best',s.access_token,{m,n:p.name,v})
+    if(mode===BUSINESS_BOARD){
+      if(isBusinessScore(profit))await api('/rest/v1/rpc/post_rider_best',s.access_token,{m:mode,n:p.name,v:profit})
+    }else{
+      for(const [m,v] of Object.entries(riderBests(records,p.best)))await api('/rest/v1/rpc/post_rider_best',s.access_token,{m,n:p.name,v})
+    }
     return s.access_token
   })
   posting=post.catch(()=>{})
   const token=await post
   return api(`/rest/v1/rider_scores?select=nickname,points&mode=eq.${mode}&order=points.desc,nickname.asc&limit=20`,token)
 }
+const isBusinessScore = points => Number.isInteger(points) && points >= -2147483648 && points <= 2147483647
+
 export function challenge(){
   const q=new URLSearchParams(location.hash.slice(1)),name=q.get('rider'),mode=q.get('mode'),raw=q.get('pts')
-  return validName(name)&&Object.hasOwn(modes,mode)&&/^\d{1,4}$/.test(raw)&&Number(raw)<=1425?{nickname:name,mode,points:Number(raw)}:null
+  const points=Number(raw)
+  const validPoints=mode===BUSINESS_BOARD
+    ? /^-?\d{1,10}$/.test(raw)&&isBusinessScore(points)
+    : Object.hasOwn(modes,mode)&&/^\d{1,4}$/.test(raw)&&points<=1425
+  return validName(name)&&validPoints?{nickname:name,mode,points}:null
 }
 export function challengeURL(mode,points){
   const p=profile(),u=new URL(location.href)
