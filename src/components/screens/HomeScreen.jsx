@@ -1,18 +1,21 @@
-import React from 'react'
+import React, { useEffect } from 'react'
 import { CHARACTERS } from '../../data/gameData.js'
 import { cities, owned, open, count } from '../../game/region.js'
 import { achievementProgress, academyProgress } from '../../game/progression.js'
 import { progressToNextLevel } from '../../game/engine.js'
-import { getOlympusPortrait } from '../../data/olympusAssets.js'
+import { OLYMPUS } from '../../data/olympusAssets.js'
 import { RELAY_LIMIT } from '../FetchRelay.jsx'
+import { BlockArt } from '../BlockArt.jsx'
+import OlympusCamp from './OlympusCamp.jsx'
+import './home.css'
 
 const MODES = [
-  {id:'route',name:'eBike Route',desc:'Ride, dodge hazards, collect brass paws, park and scoop.',meta:'Skill + timing'},
-  {id:'urgent',name:'Rush Cleanup',desc:'Urgent dispatch with tighter pressure and faster pace.',meta:'High pressure'},
-  {id:'yard',name:'Yard Refresh',desc:'Full yard service: find, scoop, mow, rake.',meta:'4-phase service'},
-  {id:'mower',name:'Mower Maze',desc:'Slide until hedge. Plan every stripe before fuel runs out.',meta:'Puzzle'},
-  {id:'walk',name:'Pack Walk',desc:'Guide an expanding dog pack through obstacles.',meta:'Formation skill'},
-  {id:'fetch',name:'Fetch Relay',desc:`Send three dogs to recover six relics in ${RELAY_LIMIT} seconds.`,meta:'Parallel strategy'},
+  {id:'route', name:'eBike Route', desc:'Dodge fences, jump gaps, then scoop.', meta:'Timing', art:'bike'},
+  {id:'urgent', name:'Rush Cleanup', desc:'A faster ride and a shorter service clock.', meta:'High pressure', art:'cone'},
+  {id:'yard', name:'Yard Refresh', desc:'Find, scoop, mow, and rake before time runs out.', meta:'Four phases', art:'leaf'},
+  {id:'mower', name:'Mower Maze', desc:'Slide to the next hedge. Make every stripe count.', meta:'Puzzle', art:'grass'},
+  {id:'walk', name:'Pack Walk', desc:'Keep a growing pack together across narrow bridges.', meta:'Formation', art:'worker'},
+  {id:'fetch', name:'Fetch Relay', desc:`Bring six relics home in ${RELAY_LIMIT}s. Chain your returns.`, meta:'Team strategy', art:'truck'},
 ]
 
 export default function HomeScreen({save, cityId, onPlay, onNavigate}){
@@ -23,50 +26,54 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate}){
   const ap = academyProgress(save)
   const campaignDone = cities.filter(c=>owned(save,c.id)).length
   const nextCity = cities.find(c=>open(save,c.id)&&!owned(save,c.id)) || cities[cityId] || cities[0]
-  return <div>
-    <section className="hero-banner">
-      <div>
-        <div className="eyebrow">SCUPH DIGITAL UNIVERSE • MAPLE VALLEY TO OLYMPIA</div>
-        <h2>AGE OF <em>OLYMPUS</em></h2>
-        <p>Eight realms stand between Argos and the Throne of Hercules. Read the road, finish each job before time runs out, and earn a foothold in Olympus.</p>
-        <div className="hero-actions">
-          <button className="primary-btn" onClick={()=>onNavigate('map')}>Start / Continue Adventure</button>
-          <button className="ghost-btn" onClick={()=>onNavigate('academy')}>Free Business Sprint</button>
-          <button className="ghost-btn" onClick={()=>onNavigate('token')}>$SCUPH Info</button>
-        </div>
+  useEffect(() => {
+    const keydown = (event) => {
+      if (event.defaultPrevented || event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
+      if (event.target instanceof Element && event.target.closest('input, select, textarea, [contenteditable], [role=dialog]')) return
+      if (document.querySelector('[role=dialog]')) return
+      const mode = /^[1-6]$/.test(event.key) ? MODES[Number(event.key)-1] : null
+      if (mode) { event.preventDefault(); onPlay(mode.id) }
+    }
+    window.addEventListener('keydown',keydown)
+    return () => window.removeEventListener('keydown',keydown)
+  }, [onPlay])
+
+  return <div className="dispatch-home">
+    <section className="camp-banner" aria-labelledby="camp-title">
+      <OlympusCamp heroId={active.id}/>
+      <div className="camp-copy">
+        <div className="eyebrow">MAPLE VALLEY TO OLYMPIA</div>
+        <h2 id="camp-title">AGE OF <em>OLYMPUS</em></h2>
+        <p>Ride the route. Clear the yard. Build your crew.</p>
+        <button className="primary-btn" onClick={()=>onNavigate('map')}>Open Campaign Map →</button>
       </div>
-      <div className="panel-card">
-        <div className="eyebrow">ACTIVE HERO</div>
-        <div style={{margin:'8px 0'}}><img src={getOlympusPortrait(active.id)} alt={active.name} width="96" height="96" style={{imageRendering:'pixelated'}}/></div>
-        <h3 style={{margin:0}}>{active.name}</h3>
-        <p>{active.title} • {active.perk}</p>
-        <div className="xpbar"><i style={{width:`${xp.pct}%`}}/></div>
-        <p className="small">Level {save.level} • XP {xp.current}/{xp.need}</p>
-        <div className="notice">Next challenge: <strong>{nextCity.name}</strong> • {count(save,nextCity.id)}/{nextCity.goal} regulars.</div>
+      <div className="camp-status">
+        <div><span className="eyebrow">ACTIVE HERO</span><strong>{active.name}</strong><span>{active.title} · {active.perkShort}</span></div>
+        <div><span className="eyebrow">NEXT TOWN</span><strong>{nextCity.name}</strong><span>{count(save,nextCity.id)}/{nextCity.goal} regulars</span></div>
       </div>
     </section>
 
-    <div className="stat-grid">
-      <div className="stat-card"><div className="label">LEVEL</div><div className="value">{save.level}</div></div>
-      <div className="stat-card"><div className="label">COINS</div><div className="value">🪙 {save.coins}</div></div>
+    <div className="stat-grid camp-stats">
+      <div className="stat-card"><div className="label">LEVEL</div><div className="value">{save.level}</div><div className="xpbar" aria-label={`${xp.current} of ${xp.need} XP`}><i style={{width:`${xp.pct}%`}}/></div></div>
+      <div className="stat-card"><div className="label">COINS</div><div className="value"><img src={OLYMPUS.items.coin.icon} alt="" width="22" height="22"/> {save.coins.toLocaleString()}</div></div>
       <div className="stat-card"><div className="label">CAMPAIGN</div><div className="value">{campaignDone}/{cities.length}</div></div>
       <div className="stat-card"><div className="label">ACHIEVEMENTS</div><div className="value">{unlockedAch}/{ach.length}</div></div>
     </div>
 
-    <div className="section-title"><h2>Play a Mode</h2><span className="badge">Existing modes preserved</span></div>
-    <div className="mode-cards">
-      {MODES.map(m=> <div key={m.id} className="mode-card">
-        <div className="meta">{m.meta}</div>
-        <h3>{m.name}</h3>
+    <div className="section-title dispatch-title"><h2>Choose a dispatch</h2><span>Keyboard: <kbd>1</kbd>–<kbd>6</kbd></span></div>
+    <div className="mode-cards dispatch-modes">
+      {MODES.map((m,index)=> <article key={m.id} className="mode-card dispatch-mode" data-mode={m.id}>
+        <div className="dispatch-mode-art" aria-hidden="true"><BlockArt kind={m.art} character={active}/><kbd>{index+1}</kbd></div>
+        <div className="meta">{m.meta}</div><h3>{m.name}</h3>
         <p>{m.desc}</p>
-        <p className="small">Best: {save.routeRecords?.[`${cityId}:${m.id}`]||save.routeRecords?.[`${nextCity.id}:${m.id}`]||0}</p>
-        <button className="primary-btn" onClick={()=>onPlay(m.id)}>Play {m.name}</button>
-      </div>)}
+        <p className="dispatch-best">Town best · {(save.routeRecords?.[`${cityId}:${m.id}`]??0).toLocaleString()} pts</p>
+        <button className="primary-btn" aria-keyshortcuts={String(index+1)} onClick={()=>onPlay(m.id)}>Play {m.name} →</button>
+      </article>)}
     </div>
 
-    <div className="grid-2" style={{marginTop:16}}>
-      <div className="panel-card"><h3>Campaign Progress</h3><p>{campaignDone} realms secured across the South Sound empire. Olympia is the final throne.</p><div className="xpbar"><i style={{width:`${(campaignDone/cities.length)*100}%`}}/></div><p className="small">Next target: {nextCity.name}</p><div className="small" style={{marginTop:8}}>Realms: Gardens of Olympus · Roman Colosseum · Forgotten Temple · Valley of the Gods · Golden Acropolis · Midnight Kingdom · Imperial Courtyard · Throne of Hercules</div><button className="ghost-btn" onClick={()=>onNavigate('map')}>Open Campaign Map</button></div>
-      <div className="panel-card"><h3>Academy Progress</h3><p>Learn real cleanup, safety, route planning, and business fundamentals.</p><div className="xpbar"><i style={{width:`${ap.pct}%`}}/></div><p className="small">{ap.done}/{ap.total} lessons complete</p><button className="ghost-btn" onClick={()=>onNavigate('academy')}>Open Academy</button></div>
+    <div className="camp-links">
+      <button className="ghost-btn" onClick={()=>onNavigate('academy')}>Free Business Sprint · {ap.done}/{ap.total} lessons</button>
+      <button className="ghost-btn" onClick={()=>onNavigate('token')}>$SCUPH Info</button>
     </div>
   </div>
 }

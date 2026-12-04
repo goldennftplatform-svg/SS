@@ -35,19 +35,19 @@
 .courtyard-ground {position:absolute;inset:27% 0 0;width:100%;height:73%;image-rendering:pixelated}
 .yard-job .yard-player {filter:drop-shadow(0 3px 0 #142c32a0)}
 .yard-job .yard-player::before {inset:auto 17% 3%;height:9%;background:#17303499;animation:none}
-.yard-hero-frame {
+.pixel-hero-frame {
   --frame-row:0%;
   display:block;position:relative;margin:auto;width:66.666%;height:100%;
   background:url('/assets/olympus/sheets/argos-golden.png') no-repeat 0 var(--frame-row)/400% 500%;
   image-rendering:pixelated;animation:yard-sprite .72s steps(1) infinite;
 }
-.yard-hero-frame[data-hero="hopscotch"]{background-image:url('/assets/olympus/sheets/scout-shepherd.png')}
-.yard-hero-frame[data-hero="duchess-litterly"]{background-image:url('/assets/olympus/sheets/cleo-tabby.png')}
-.yard-hero-frame[data-hero="sir-wags"]{background-image:url('/assets/olympus/sheets/brutus-pit.png')}
-.yard-hero-frame[data-hero="sir-hearthguard"]{background-image:url('/assets/olympus/sheets/titan-bulldog.png')}
-.yard-hero-frame[data-hero="captain-sunbeam"]{background-image:url('/assets/olympus/sheets/corgi-caesar.png')}
-.yard-player.moving .yard-hero-frame {--frame-row:25%;animation-duration:.36s}
-.yard-player.popping .yard-hero-frame {--frame-row:75%;animation-duration:.16s}
+.pixel-hero-frame[data-hero="hopscotch"]{background-image:url('/assets/olympus/sheets/scout-shepherd.png')}
+.pixel-hero-frame[data-hero="duchess-litterly"]{background-image:url('/assets/olympus/sheets/cleo-tabby.png')}
+.pixel-hero-frame[data-hero="sir-wags"]{background-image:url('/assets/olympus/sheets/brutus-pit.png')}
+.pixel-hero-frame[data-hero="sir-hearthguard"]{background-image:url('/assets/olympus/sheets/titan-bulldog.png')}
+.pixel-hero-frame[data-hero="captain-sunbeam"]{background-image:url('/assets/olympus/sheets/corgi-caesar.png')}
+.yard-player.moving .pixel-hero-frame {--frame-row:25%;animation-duration:.36s}
+.yard-player.popping .pixel-hero-frame {--frame-row:75%;animation-duration:.16s}
 @keyframes yard-sprite {
   25%{background-position:33.333% var(--frame-row);transform:translateY(-2px)}
   50%{background-position:66.666% var(--frame-row)}
@@ -97,4 +97,4 @@
 .mow-board {touch-action:none;user-select:none}.pack-trail,.mow-pad button{touch-action:manipulation;user-select:none}
 .mow-board .trim{animation:clip-grass .2s ease-out}.mow-pad button:active,.ride-controls button:active{transform:translateY(2px);filter:brightness(1.16)}
 @keyframes clip-grass{from{box-shadow:inset 0 0 0 4px #84F000}to{box-shadow:inset 0 0 0 0 transparent}}
-@media(prefers-reduced-motion:reduce){.mow-board .trim,.yard-hero-frame{animation:none}}
+@media(prefers-reduced-motion:reduce){.mow-board .trim,.pixel-hero-frame{animation:none}}

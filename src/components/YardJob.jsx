@@ -492,7 +492,7 @@ export default function YardJob({ market, cityId=0, characterId, perks = [], upg
           )}
 
           <div className={`yard-player ${moving ? 'moving' : ''} ${popping ? 'popping' : ''}`} style={{ left: `${player.x}%`, top: `${player.y}%` }}>
-            <span className="yard-hero-frame" data-hero={char.id} role="img" aria-label={char.name}/>
+            <span className="pixel-hero-frame" data-hero={char.id} role="img" aria-label={char.name}/>
             <span className="yard-tool">{full ? '🚲' : tool}</span>
           </div>
         </div>
