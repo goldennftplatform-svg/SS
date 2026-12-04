@@ -5,19 +5,23 @@ import { audio } from '../audio/chiptune.js'
 import { getRealmForCity } from '../data/olympusAssets.js'
 
 const LENGTH = 75
-const GAPS = [14, 36, 59]
+const GAPS = [14, 38, 64]
 const PAWS = [-.7, .7, 0]
 // Work fences can't be jumped. Each leaves one full bike-width open.
-const FENCES = [{ at: 8, side: 1 }, { at: 24, side: 1 }, { at: 30, side: -1 }, { at: 47, side: -1 }, { at: 52, side: 1 }, { at: 68, side: -1 }]
+const FENCES = [{ at: 6, side: 1 }, { at: 20, side: -1 }, { at: 30, side: 1 }, { at: 44, side: -1 }, { at: 56, side: 1 }, { at: 70, side: -1 }]
+const MIRRORED_FENCES = FENCES.map(fence => ({ ...fence, side: -fence.side }))
+const MIRRORED_PAWS = PAWS.map(lane => -lane)
 const lift = t => t > 0 && t < .95 ? 4 * (t/.95) * (1-t/.95) : 0
 const clamp = v => Math.max(-1, Math.min(1,v))
 const progress = d => `${d / LENGTH * 100}%`
 
 export default function RouteGame({ market, cityId=0, characterId, urgency, upgrades, level, record, mower, onFinish, onQuit }) {
   const char = characterById(characterId)
-  const speed = (urgency ? 6.4 : 5.2) + Math.min(1.8,(level-1)*.08 + (upgrades.bike || 0)*.22)
-  const opening = urgency ? .55 : .45
-  const clearance = urgency ? .74 : .60
+  const speed = (urgency ? 7.1 : 5.9) + Math.min(1.8,(level-1)*.08 + (upgrades.bike || 0)*.22)
+  const opening = urgency ? .62 : .50
+  const clearance = urgency ? .82 : .70
+  const fences = cityId % 2 ? MIRRORED_FENCES : FENCES
+  const paws = cityId % 2 ? MIRRORED_PAWS : PAWS
   const run = useRef({ distance:0, x:0, t:0, jump:-10, gaps:0, badges:0, mistakes:0, gapIndex:0, coneIndex:0, message:'',cells:2,assistUntil:0,bonus:0 }).current
   const assist=()=>{if(started && run.cells>0 && run.t>=run.assistUntil){run.cells--;run.assistUntil=run.t+2}}
   const keys = useRef({})
@@ -25,11 +29,11 @@ export default function RouteGame({ market, cityId=0, characterId, urgency, upgr
   const [, frame] = useState(0)
   const canvas=useRef(null), painter=useRef(null)
   useEffect(()=>{
-    const draw=rideRenderer(canvas.current,{market,night:urgency,gaps:GAPS,paws:PAWS,fences:FENCES,opening,length:LENGTH,lift,jersey:char.id==='sir-scoops'?'#39675b':char.color})
+    const draw=rideRenderer(canvas.current,{market,night:urgency,gaps:GAPS,paws,fences,opening,length:LENGTH,lift,jersey:char.id==='sir-scoops'?'#39675b':char.color})
     painter.current=draw;draw(run)
     const observer=new ResizeObserver(()=>draw(run));observer.observe(canvas.current)
     return ()=>{observer.disconnect();painter.current=null}
-  },[run,urgency,opening,char,market])
+  },[run,urgency,opening,char,market,paws,fences])
   const finish = useRef(onFinish); finish.current = onFinish
   const hop = () => {
     if(!started)return
@@ -59,7 +63,7 @@ export default function RouteGame({ market, cityId=0, characterId, urgency, upgr
       run.distance+=dt*speed*(boosted?1.38:1)
       const height=lift(run.t-run.jump)
       if (run.distance>=GAPS[run.gapIndex]) {
-        const lane=PAWS[run.gapIndex++]
+        const lane=paws[run.gapIndex++]
         if (height>=clearance) {
           run.gaps++
           const paw=height>.80 && Math.abs(lane-run.x)<.24
@@ -71,7 +75,7 @@ export default function RouteGame({ market, cityId=0, characterId, urgency, upgr
         run.messageUntil=run.t+1.1
         run.fx={time:run.t,lane:run.x,height,kind:height<clearance?'hit':height>.80&&Math.abs(lane-run.x)<.24?'paw':'clear'}
       }
-      const fence=FENCES[run.coneIndex]
+      const fence=fences[run.coneIndex]
       if (fence && run.distance>=fence.at) {
         run.coneIndex++
         if (run.x*fence.side<opening) {run.mistakes++;run.message=`HIT: work fence #${run.coneIndex} · opening was ${fence.side>0?'RIGHT':'LEFT'}`;run.messageUntil=run.t+1.25;run.hitUntil=run.t+.45;audio.hurt()}
@@ -87,11 +91,12 @@ export default function RouteGame({ market, cityId=0, characterId, urgency, upgr
     }
     id=requestAnimationFrame(tick)
     return ()=>{cancelAnimationFrame(id);window.removeEventListener('keydown',down);window.removeEventListener('keyup',up);window.removeEventListener('blur',blur)}
-  },[started,run,speed,opening,clearance])
+  },[started,run,speed,opening,clearance,paws,fences])
   const gap=GAPS[run.gapIndex], eta=(gap-run.distance)/(speed*(run.t<run.assistUntil?1.38:1))
-  const fence=FENCES[run.coneIndex], steerNext=fence && fence.at<(gap??Infinity)
+  const fence=fences[run.coneIndex], steerNext=fence && fence.at<(gap??Infinity)
   const jumpNow=!steerNext && eta<=.67 && eta>0
-  const side=['left','right','center'][run.gapIndex]
+  const lane=paws[run.gapIndex]
+  const side=lane<0?'left':lane>0?'right':'center'
   const district=Math.min(2,Math.floor(run.distance/25))
   const realm = getRealmForCity(cityId)?.bgClass || (urgency?"realm-midnight-kingdom":"realm-gardens-olympus")
   return <div className={`ride-game block-${district} realm-bg ${realm} ${urgency?'urgent':''}`}><div className="realm-overlay" aria-hidden="true"/>
@@ -102,7 +107,7 @@ export default function RouteGame({ market, cityId=0, characterId, urgency, upgr
       <span className="ride-mini-house" style={{left:'98%'}}>🏡</span><b className="ride-mini-bike" style={{left:progress(run.distance)}}>🚲</b>
     </div></div>
     <div className="stop-order"><small>SCUPH DISPATCH · LEG 1/2 · {['Gardens Path','Marble Steps','Olympus View'][district]}</small>
-      <strong>{!started?'Steer past fences. Jump the gaps. Time to SCUPH.':steerNext?`Fence ahead · stay ${fence.side>0?'RIGHT ▶':'◀ LEFT'}`:jumpNow?'Jump now!':gap?`Gap ahead · bonus paw ${side}`:'Customer’s gate ahead'}</strong>
+      <strong>{!started?'Read the barricades. Time your jumps.':steerNext?`Fence ahead · stay ${fence.side>0?'RIGHT ▶':'◀ LEFT'}`:jumpNow?'Jump now!':gap?`Gap ahead · bonus paw ${side}`:'Customer’s gate ahead'}</strong>
       <span>{!started?'Arrows steer · Space jumps · Shift boosts. Clear a gap on assist for +25.':`Next: ${Math.ceil(Math.max(0,(steerNext?fence.at:gap??LENGTH)-run.distance))} m · ${run.gaps*75+run.badges*50+run.bonus} pts · Delay −${Math.min(run.mistakes,4)} ${mower?'stripes':'sec'}`}{record>0 && ` · Best ${record}`}</span></div>
     <div className="ride-viewport"><canvas className="courier-scene" ref={canvas} aria-label="South Sound bike ride. Follow dispatch cues to steer and jump."/>
       {run.messageUntil>run.t&&<div className="ride-banner">{run.message}</div>}

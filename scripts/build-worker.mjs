@@ -9,6 +9,10 @@ for(const name of await readdir('dist/assets')){
   const url='./assets/'+name
   if(name.endsWith('.js')&&!files.includes(url))files.push(url)
 }
+for(const folder of ['backgrounds','characters','items','sheets']){
+  const path=`assets/olympus/${folder}`
+  for(const name of (await readdir(`dist/${path}`)).sort())files.push(`./${path}/${name}`)
+}
 for(const file of files.slice(1))hash.update(await readFile('dist/'+file))
 await writeFile('dist/sw.js',`
 const prefix='scuph-safari:'+self.registration.scope+':'

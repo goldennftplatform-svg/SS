@@ -9,7 +9,7 @@ const BUSHES = 5, STRIPS = 6, LEAVES = 6
 const TARGETS = BUSHES + BUSHES + STRIPS + LEAVES
 const PHASE_BONUS = YARD_PHASES.length * 40
 const MAX_SCORE = BUSHES * 5 + BUSHES * 25 + STRIPS * 15 + LEAVES * 15 + PHASE_BONUS + 60
-const PICKUP_RADIUS = 6.5
+const PICKUP_RADIUS = 5.5
 const TRUCK = { x: 50, y: 92 }
 const COMBO_WINDOW = 2400
 const TIERS = [6, 12, 18]
@@ -29,10 +29,10 @@ function makeObjects() {
 export default function YardJob({ market, cityId=0, characterId, perks = [], upgrades = {}, level = 1, scoopOnly=false, rush=false, delay=0, ridePoints=0, onFinish, onQuit, onCallout }) {
   const char = characterById(characterId)
   const hasPerk = useCallback((id) => perks.includes(id), [perks])
-  const difficulty = 1 + Math.min(0.4, (level - 1) * 0.06)
+  const difficulty = 1 + Math.min(0.6, (level - 1) * 0.08)
   const speed = (34 + (upgrades.bike || 0) * 2.5 + (char.perkEffect.speed || 1) * 4) * (1 + (level - 1) * 0.015)
   const capacity = 3 + (hasPerk('magnet-bag') ? 2 : 0) + Math.min(2, upgrades.bag || 0)
-  const SHIFT = Math.round(((scoopOnly ? rush ? 18 : 23 : 52) + (hasPerk('rally-timer') ? 7 : 0)) / (1 + Math.min(0.25, (level - 1) * 0.04))) - delay
+  const SHIFT = Math.round(((scoopOnly ? (rush ? 16 : 20) : 46) + (hasPerk('rally-timer') ? 7 : 0)) / (1 + Math.min(0.25, (level - 1) * 0.04))) - delay
 
   const [objects, setObjects] = useState(()=>{
     const o=makeObjects()
@@ -82,6 +82,9 @@ export default function YardJob({ market, cityId=0, characterId, perks = [], upg
   const hazardHitRef = useRef(false)
   const fullWarnRef = useRef(0)
   const bannerTimer = useRef(null)
+  useEffect(() => () => {
+    for (const timer of [popTimer, bagTimer, chaosTimer, bannerTimer]) clearTimeout(timer.current)
+  }, [])
 
   const commit = useCallback((next) => { objectsRef.current = next; setObjects(next) }, [])
 
@@ -340,9 +343,9 @@ export default function YardJob({ market, cityId=0, characterId, perks = [], upg
         } else {
           mistakesRef.current += 1
           setMistakes(mistakesRef.current)
-          setTimeLeft((t) => Math.max(0, t - 2))
-          if (hasPerk('combo-keeper')) flashBanner(chaos.type === 'sprinkler' ? '💦 SPLASHED! -2s · chain held' : '🟤 MUD! -2s · chain held')
-          else breakCombo(chaos.type === 'sprinkler' ? '💦 SPLASHED! -2s · combo lost' : '🟤 MUD! -2s · combo lost')
+          setTimeLeft((t) => Math.max(0, t - 3))
+          if (hasPerk('combo-keeper')) flashBanner(chaos.type === 'sprinkler' ? '💦 SPLASHED! -3s · chain held' : '🟤 MUD! -3s · chain held')
+          else breakCombo(chaos.type === 'sprinkler' ? '💦 SPLASHED! -3s · combo lost' : '🟤 MUD! -3s · combo lost')
         }
       }
 
@@ -382,7 +385,7 @@ export default function YardJob({ market, cityId=0, characterId, perks = [], upg
     if (phaseIndex === 0 || ended) return
     const id = setInterval(() => {
       if (chaos || phaseLockRef.current || finishedRef.current) return
-      if (Math.random() > 0.55 * difficulty) return
+      if (Math.random() > 0.7 * difficulty) return
       const types = ['sprinkler', 'dog', 'gust', 'mud']
       const type = types[Math.floor(Math.random() * types.length)]
       hazardHitRef.current = false
@@ -397,11 +400,11 @@ export default function YardJob({ market, cityId=0, characterId, perks = [], upg
           chaosRef.current.active = false
           mistakesRef.current += 1
           setMistakes(mistakesRef.current)
-          setTimeLeft((t) => Math.max(0, t - 3))
-          if (hasPerk('combo-keeper')) flashBanner('🐕 DOG BIT! -3s · chain held')
-          else breakCombo('🐕 DOG BIT! -3s · combo lost')
+          setTimeLeft((t) => Math.max(0, t - 4))
+          if (hasPerk('combo-keeper')) flashBanner('🐕 DOG BIT! -4s · chain held')
+          else breakCombo('🐕 DOG BIT! -4s · combo lost')
           clearChaos()
-        }, 2200)
+        }, 1800)
       } else if (type === 'gust') {
         const cur = objectsRef.current
         commit({
@@ -417,7 +420,7 @@ export default function YardJob({ market, cityId=0, characterId, perks = [], upg
         flashBanner(type === 'sprinkler' ? '💦 SPRINKLER ZONE! Avoid the water' : '🟤 MUD PATCH! Slow going', 1800)
         chaosTimer.current = window.setTimeout(clearChaos, 3200)
       }
-    }, Math.max(2600, 4400 / difficulty))
+    }, Math.max(2200, 3600 / difficulty))
     return () => clearInterval(id)
   }, [breakCombo, chaos, clearChaos, commit, difficulty, ended, flashBanner, hasPerk, onCallout, phaseIndex])
 

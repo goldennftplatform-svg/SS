@@ -3,7 +3,7 @@ import { BlockArt } from './BlockArt.jsx'
 import { getOlympusPortrait } from '../data/olympusAssets.js'
 
 export function ScoopKnight({ pose = 'ride' }) {
-  const src = getOlympusPortrait('sir-scoops') || '/assets/olympus/characters/argos-golden.png'
+  const src = getOlympusPortrait('sir-scoops') || './assets/olympus/characters/argos-golden.png'
   return <img src={src} alt="Argos the Golden" className={`scoop-knight knight-${pose} pixel-art`} draggable="false" />
 }
 

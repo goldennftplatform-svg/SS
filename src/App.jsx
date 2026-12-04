@@ -233,9 +233,9 @@ export default function App() {
         completeJob({...result,points:result.servicePoints,tip:!result.late && result.servicePoints>=1200?25:0},scoreYardJob)
       }}/>}
       {screen==='walk' && <PackWalk level={save.level} cityId={jobConfig.city} market={cities[jobConfig.city].name} onQuit={()=>setScreen('home')} onFinish={r=>completeJob(r,scoreRoute)}/>} 
-      {screen==='fetch' && <FetchRelay onQuit={()=>setScreen('home')} onFinish={r=>completeJob(r,scoreRoute)}/>} 
+      {screen==='fetch' && <FetchRelay cityId={jobConfig.city} onQuit={()=>setScreen('home')} onFinish={r=>completeJob(r,scoreRoute)}/>}
       {screen === 'yard' && jobConfig && (
-        <YardJob market={cities[jobConfig.city].name} characterId={save.activeCharacter} perks={save.perks} upgrades={save.upgrades} level={save.level}
+        <YardJob market={cities[jobConfig.city].name} cityId={jobConfig.city} characterId={save.activeCharacter} perks={save.perks} upgrades={save.upgrades} level={save.level}
           scoopOnly={jobConfig.type !== 'yard'} rush={jobConfig.urgency} delay={jobConfig.ride.delay} ridePoints={jobConfig.ride.points} onCallout={calloutLine}
           onFinish={(result) => {
             const ride=jobConfig.ride, points=ride.points+result.delivered*200

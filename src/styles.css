@@ -19,7 +19,7 @@
   --font-display: 'Press Start 2P', 'VT323', monospace;
   --font-body: 'VT323', 'Nunito', monospace;
   --px: 2px;
-}}
+}
 
 * { box-sizing: border-box; }
 html, body, #root { height: 100%; margin: 0; }

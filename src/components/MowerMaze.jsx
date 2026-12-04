@@ -14,7 +14,7 @@ export default function MowerMaze({city,cityId,level,onFinish,onQuit}) {
   const busy=useRef(false),timer=useRef(),act=useRef(),done=useRef(false)
   const queued=useRef(null),gesture=useRef(null)
   const [turnArrow,setTurnArrow]=useState('')
-  const fuel=26-Math.min(4,level-1)
+  const fuel=20-Math.min(2,Math.floor((level-1)/3))
   act.current=(dx,dy)=>{
     if(done.current)return
     if(busy.current){queued.current=[dx,dy];setTurnArrow(dx<0?'←':dx>0?'→':dy<0?'↑':'↓');return}

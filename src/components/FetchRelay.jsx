@@ -4,6 +4,8 @@ import {audio} from '../audio/chiptune.js'
 import { getRealmForCity } from '../data/olympusAssets.js'
 
 const names=['Maple','Pepper','Fern'],colors=['#ffe49c','#abe5ff','#ffbda9']
+export const RELAY_LIMIT = 35
+const TIP_AT = 12
 export default function FetchRelay({cityId=0,onQuit,onFinish}){
   const park=useRef(),finish=useRef(onFinish);finish.current=onFinish
   const game=useRef({jobs:[null,null,null],bank:new Set(),time:0,started:false,elapsed:0}).current
@@ -23,9 +25,9 @@ export default function FetchRelay({cityId=0,onQuit,onFinish}){
             if(job.back){game.bank.add(job.toy);game.jobs[i]=null;audio.coin();say(`${names[i]} delivered relic ${job.toy+1}!`)}
             else{job.back=true;p.send(i,kennels[i]);say(`${names[i]} has relic ${job.toy+1} and is heading home.`)}
           })
-          if(game.bank.size===6||game.time>=60){
-            const count=game.bank.size,late=count<6,bonus=late?0:Math.max(0,Math.floor(60-game.time))
-            finish.current({points:count*150+bonus*10,late,tip:bonus>=15?25:0,performance:count/6,mistakes:6-count,serviceLabel:`${count}/6 relics fetched · ${Math.ceil(game.time)}s`});return
+          if(game.bank.size===6||game.time>=RELAY_LIMIT){
+            const count=game.bank.size,late=count<6,bonus=late?0:Math.max(0,Math.floor(RELAY_LIMIT-game.time))
+            finish.current({points:count*150+bonus*10,late,tip:bonus>=TIP_AT?25:0,performance:count/6,mistakes:6-count,serviceLabel:`${count}/6 relics fetched · ${Math.ceil(game.time)}s`});return
           }
         }
         game.elapsed+=dt;if(game.elapsed>=1/30){game.elapsed=0;paint(v=>v+1)}
@@ -45,7 +47,7 @@ export default function FetchRelay({cityId=0,onQuit,onFinish}){
   }
   return <section className={`mow-mode pack-walk realm-bg ${getRealmForCity(cityId)?.bgClass || "realm-roman-colosseum"}`}><div className="realm-overlay" aria-hidden="true"/><header><button onClick={onQuit}>← Map</button><b>SCUPH · DOG PARK</b></header><main>
     <small>OLYMPUS TEAM TRIAL</small><h1>Relic Relay</h1>
-    <div className="mow-stats"><b>🎾 {game.bank.size}/6 home</b><b>{Math.ceil(60-game.time)}s left</b></div>
+    <div className="mow-stats"><b>🎾 {game.bank.size}/6 home</b><b>{Math.max(0,Math.ceil(RELAY_LIMIT-game.time))}s left</b></div>
     <svg viewBox="0 0 210 150" style={{display:'block',width:'min(100%,65vh)',margin:'auto',background:'#6b985b',borderRadius:10}} aria-label="Fenced relic arena">
       {beds.map(([x,z,w,h])=><g key={x}><rect x={10*x} y={10*z} width={10*w} height={10*h} rx="2" fill="#38583f" stroke="#e0bc88" strokeWidth="2"/><path d={`M${10*x+7} ${10*z+4}v${10*h-8}`} stroke="#70925d" strokeDasharray="4 3"/></g>)}
       <rect x="8" y="98" width="30" height="43" rx="8" fill="#c6aa77"/><text x="12" y="106" fontSize="6">HOME</text>
@@ -55,6 +57,6 @@ export default function FetchRelay({cityId=0,onQuit,onFinish}){
     </svg>
     <div>{names.map((name,i)=><button key={name} aria-pressed={dog===i} onClick={()=>pick(i)}>{dog===i?'▸ ':''}{name} · {game.jobs[i]?.back?'returning':game.jobs[i]?'fetching':'ready'}</button>)}</div>
     <div>{toys.map((_,i)=><button key={i} disabled={!park.current||busy(i)||!!game.jobs[dog]} onClick={()=>send(i)}>Relic {i+1}</button>)}</div>
-    <p role="status">{status}</p><small>Bring all six relics home in 60s. Finish with 15s to spare for a tip.</small>
+    <p role="status">{status}</p><small>Bring all six relics home in {RELAY_LIMIT}s. Finish with {TIP_AT}s to spare for a tip.</small>
   </main></section>
 }

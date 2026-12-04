@@ -141,16 +141,16 @@ export function pickPerkChoices(owned = [], count = 3) {
 // Age of Olympus: character portraits/sprites live in public/assets/olympus/characters.
 // IDs preserved for save compatibility. Sprite sheets/animations are planned slots.
 export const CHARACTER_ART = {
-  'sir-scoops': '/assets/olympus/characters/argos-golden.svg',
-  'hopscotch': '/assets/olympus/characters/scout-shepherd.svg',
-  'duchess-litterly': '/assets/olympus/characters/cleo-tabby.svg',
-  'sir-wags': '/assets/olympus/characters/brutus-pit.svg',
-  'sir-hearthguard': '/assets/olympus/characters/titan-bulldog.svg',
-  'captain-sunbeam': '/assets/olympus/characters/corgi-caesar.svg',
+  'sir-scoops': './assets/olympus/characters/argos-golden.png',
+  'hopscotch': './assets/olympus/characters/scout-shepherd.png',
+  'duchess-litterly': './assets/olympus/characters/cleo-tabby.png',
+  'sir-wags': './assets/olympus/characters/brutus-pit.png',
+  'sir-hearthguard': './assets/olympus/characters/titan-bulldog.png',
+  'captain-sunbeam': './assets/olympus/characters/corgi-caesar.png',
 }
 
 export const BRAND_ART = {
-  logo: '/assets/brand/scuph-logo.png',
+  logo: './assets/brand/scuph-logo.png',
   keyArt: null,
   rally: null, // legacy asset removed from Olympus direction
   lineup: null, // legacy asset removed from Olympus direction
