@@ -1,0 +1,26 @@
+.community-screen { max-width: 1080px; margin-inline: auto; }
+.community-screen .section-title h2 { font-size: clamp(17px, 3vw, 29px); }
+.community-feature { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+.community-feature h3 { font-size: clamp(12px, 2vw, 17px); margin: 8px 0; }
+.community-feature p { font: 500 15px/1.5 system-ui, sans-serif; }
+.trophy-preview {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 320 / 176;
+  margin: 12px 0;
+  background: #1a1828;
+  border: 1px solid #84614c;
+}
+.trophy-preview img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+.trophy-preview picture { display: block; width: 100%; }
+.trophy-preview p { padding: 12px; text-align: center; }
+.trophy-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.trophy-actions a { display: inline-flex; align-items: center; text-decoration: none; }
+.trophy-actions > *, .community-rival button { min-height: 44px; font-size: 18px; }
+.trophy-caption { width: 100%; padding: 8px; font: inherit; }
+.community-achievements { margin-top: 16px; }
+.community-achievements .character-grid { margin-top: 14px; gap: 10px; }
+.community-achievements .character-card { padding: 12px; border-width: 1px; }
+.community-achievements h4 { margin: 6px 0; font: 700 15px system-ui,sans-serif; }
+.community-achievements .small { margin: 4px 0 10px; font: 500 13px/1.4 system-ui,sans-serif; }
+@media(max-width:720px) { .community-feature { grid-template-columns: minmax(0,1fr); } }
