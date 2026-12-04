@@ -4,9 +4,10 @@ import { cities, owned, open, count } from '../../game/region.js'
 import { achievementProgress, academyProgress } from '../../game/progression.js'
 import { progressToNextLevel } from '../../game/engine.js'
 import { OLYMPUS } from '../../data/olympusAssets.js'
-import { RELAY_LIMIT } from '../FetchRelay.jsx'
+import { RELAY_LIMIT, TRIAL_RELAY_LIMIT } from '../FetchRelay.jsx'
 import { BlockArt } from '../BlockArt.jsx'
 import OlympusCamp from './OlympusCamp.jsx'
+import TrialToggle from '../TrialToggle.jsx'
 import './home.css'
 
 const MODES = [
@@ -18,7 +19,7 @@ const MODES = [
   {id:'fetch', name:'Fetch Relay', desc:`Bring six relics home in ${RELAY_LIMIT}s. Chain your returns.`, meta:'Team strategy', art:'truck'},
 ]
 
-export default function HomeScreen({save, cityId, onPlay, onNavigate}){
+export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialChange}){
   const active = CHARACTERS.find(c=>c.id===save.activeCharacter)||CHARACTERS[0]
   const xp = progressToNextLevel(save.xp, save.level)
   const ach = achievementProgress(save)
@@ -26,6 +27,8 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate}){
   const ap = academyProgress(save)
   const campaignDone = cities.filter(c=>owned(save,c.id)).length
   const nextCity = cities.find(c=>open(save,c.id)&&!owned(save,c.id)) || cities[cityId] || cities[0]
+  const trial = save.settings.trials === true
+  const records = trial ? save.trialRecords : save.routeRecords
   useEffect(() => {
     const keydown = (event) => {
       if (event.defaultPrevented || event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
@@ -61,12 +64,13 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate}){
     </div>
 
     <div className="section-title dispatch-title"><h2>Choose a dispatch</h2><span>Keyboard: <kbd>1</kbd>–<kbd>6</kbd></span></div>
+    <TrialToggle enabled={trial} onChange={onTrialChange}/>
     <div className="mode-cards dispatch-modes">
       {MODES.map((m,index)=> <article key={m.id} className="mode-card dispatch-mode" data-mode={m.id}>
         <div className="dispatch-mode-art" aria-hidden="true"><BlockArt kind={m.art} character={active}/><kbd>{index+1}</kbd></div>
         <div className="meta">{m.meta}</div><h3>{m.name}</h3>
-        <p>{m.desc}</p>
-        <p className="dispatch-best">Town best · {(save.routeRecords?.[`${cityId}:${m.id}`]??0).toLocaleString()} pts</p>
+        <p>{trial&&m.id==='fetch'?`Bring six relics home in ${TRIAL_RELAY_LIMIT}s. Chain your returns.`:m.desc}</p>
+        <p className="dispatch-best">{trial?'Trial best':'Town best'} · {records?.[`${cityId}:${m.id}`]?.toLocaleString()??'—'}</p>
         <button className="primary-btn" aria-keyshortcuts={String(index+1)} onClick={()=>onPlay(m.id)}>Play {m.name} →</button>
       </article>)}
     </div>

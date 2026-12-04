@@ -67,6 +67,31 @@ body { background: radial-gradient(circle at top, #2a1d52 0%, #120d1f 45%, #0c09
 .muted { color:var(--muted); }
 .notice { padding:12px 14px; border-radius:14px; background:#f3c96914; border:1px solid #f3c96944; color:var(--cream); font-weight:700; }
 .token-disclaimer { border-color:#ff726955; background:#ff726912; }
+.trial-toggle {
+  display:flex;align-items:center;gap:10px;min-height:44px;margin:8px 0;padding:6px 10px;
+  background:#241b33;border:1px solid #aa8462;color:#fff1d2;font:500 14px/1.3 system-ui;cursor:pointer;
+}
+.trial-toggle input {width:19px;height:19px;accent-color:#bbee66}
+.trial-toggle span {display:grid;gap:3px}
+.trial-toggle span small {font:500 12px/1.3 system-ui;color:#e2c9a1;letter-spacing:0}
+.trial-toggle:has(:checked) {border-color:#bbee66;background:#293321}
+.trial-marker {color:#d4fa8f;font:800 11px/1.4 system-ui;letter-spacing:.07em}
+.screen.dispatch-results {position:relative;isolation:isolate;padding-block:12px;background:#22192b}
+.dispatch-results .results-card {
+  width:min(540px,94%);padding:clamp(12px,4vw,24px);background:#22192b;
+  color:#fff1d2;border:3px solid #edb759;font-family:system-ui,sans-serif;
+}
+.dispatch-results .results-banner {font-size:clamp(13px,3vw,21px);line-height:1.5;color:#ffce6b}
+.dispatch-results .results-sub {color:#d8eea1}
+.dispatch-results .route-receipt {font-size:13px;line-height:1.45}
+.dispatch-results .stars {margin:0;color:#ffd061;line-height:1.25}
+.dispatch-results .stars span {display:inline-block}
+.dispatch-results .level-up-banner {color:#271e2a}
+.dispatch-results .rewards-grid {grid-template-columns:repeat(auto-fit,minmax(74px,1fr));gap:4px}
+.dispatch-results .rewards-grid strong {font-size:clamp(9px,2vw,13px)}
+.dispatch-result-actions {display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.dispatch-result-actions button {min-height:44px}
+@media(prefers-reduced-motion:reduce){.dispatch-results .stars span,.dispatch-results .level-up-banner{animation:none}}
 .academy-steps{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
 .academy-steps button[aria-pressed=true]{border-color:var(--lime);color:var(--lime)}
 .academy-join{display:inline-block;text-decoration:none}

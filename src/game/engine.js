@@ -28,11 +28,12 @@ export const defaultSave = () => ({
   contract: null,
   territories: {},
   routeRecords: {},
+  trialRecords: {},
   lastCity: 0,
   achievements: [],
   achievementStats: { bestStars: 0, perfectYards: 0 },
   academy: {},
-  settings: { seenIntro: false },
+  settings: { seenIntro: false, trials: false },
 })
 
 export function migrateSave(raw){
@@ -45,6 +46,7 @@ export function migrateSave(raw){
     upgrades: { ...base.upgrades, ...(s.upgrades || {}) },
     territories: { ...base.territories, ...(s.territories || {}) },
     routeRecords: { ...base.routeRecords, ...(s.routeRecords || {}) },
+    trialRecords: { ...base.trialRecords, ...(s.trialRecords || {}) },
     achievements: Array.isArray(s.achievements) ? s.achievements : base.achievements,
     achievementStats: { ...base.achievementStats, ...(s.achievementStats || {}) },
     academy: { ...base.academy, ...(s.academy || {}) },

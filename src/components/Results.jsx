@@ -1,17 +1,20 @@
 import React from 'react'
-import { ScoopKnight } from './CharacterSprite.jsx'
+import CharacterSprite from './CharacterSprite.jsx'
+import { characterById } from '../game/engine.js'
 
-export default function Results({ rewards, save, leveledUp, onContinue }) {
+export default function Results({ rewards, save, leveledUp, onContinue, onReplay }) {
   const { stars, coins, bones, xp, repDelta } = rewards
   return (
-    <div className="screen results-screen realm-bg realm-golden-acropolis">
+    <div className="screen results-screen dispatch-results realm-bg realm-golden-acropolis">
       <div className="results-card">
-        {save.activeCharacter === 'sir-scoops' && <ScoopKnight pose="report"/>}
-        <div className="results-banner">{rewards.late ? 'WINDOW MISSED' : stars === 3 ? 'LEGENDARY SCUPH!' : 'REALM CLEARED!'}</div>
-        <div className="stars">{[0, 1, 2].map((i) => <span key={i} className={i < stars ? 'lit' : ''}>★</span>)}</div>
+        <CharacterSprite character={characterById(save.activeCharacter)} pose="report"/>
+        {rewards.trial && <p className="trial-marker">OLYMPUS TRIAL</p>}
+        <div className="results-banner">{rewards.late ? 'DISPATCH MISSED' : stars === 3 ? 'LEGENDARY SCUPH!' : 'DISPATCH COMPLETE'}</div>
+        <div className="stars" aria-label={`${stars} of 3 stars`}>{[0, 1, 2].map((i) => <span key={i} className={i < stars ? 'lit' : ''} aria-hidden="true">★</span>)}</div>
         <p className="results-sub">{rewards.dispatch}</p>
         {rewards.routeCard && <p className="route-receipt">{rewards.routeCard}</p>}
         {rewards.scuphBonus > 0 && <p className="scuph-bonus-prompt"><strong>SCUPH BONUS!</strong> <span>+{rewards.scuphBonus} game coins</span></p>}
+        {rewards.trial && <p className="scuph-bonus-prompt"><strong>TRIAL BONUS</strong> <span>{rewards.trialBonus ? `+${rewards.trialBonus} game coins` : 'Finish on time with 2 stars or more to earn it.'}</span></p>}
         <div className="rewards-grid">
           <div><span>🪙</span><strong>+{coins}</strong><small>Coins</small></div>
           <div><span>✨</span><strong>+{xp}</strong><small>XP</small></div>
@@ -21,7 +24,10 @@ export default function Results({ rewards, save, leveledUp, onContinue }) {
         </div>
         <div className="revenue-line">Kingdom treasury: <strong>${save.franchiseRevenue}</strong> total</div>
         {leveledUp && <div className="level-up-banner">⚡ LEVEL UP! You're now Level {save.level} — new heroes & services unlocked!</div>}
-        <button className="btn btn-primary big" onClick={onContinue}>{leveledUp?'Continue →':'Return to Atlas'}</button>
+        <div className="dispatch-result-actions">
+          {onReplay && <button className="btn btn-primary big" onClick={onReplay}>↻ Run it again</button>}
+          <button className={onReplay?'ghost-btn':'btn btn-primary big'} onClick={onContinue}>{leveledUp?'Choose your perk →':'Return to Atlas'}</button>
+        </div>
       </div>
     </div>
   )

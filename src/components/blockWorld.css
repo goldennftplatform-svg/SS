@@ -76,6 +76,7 @@
 .rider-board .rider-records button[aria-pressed=true]{border-color:#84f000;color:#dcffab}
 .rider-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
 .pack-trail{display:block;width:min(100%,43vh);margin:0 auto 5px;border:3px solid #FFC53D;border-radius:8px;background:#28633B}
+.pack-timing{display:block;width:min(100%,43vh);height:8px;margin:0 auto 6px;accent-color:#bbee66}
 .relay-arena{display:block;width:min(100%,60vh);margin:0 auto 10px;border:3px solid #FFC53D;box-shadow:0 4px #1a1627}
 .relay-mode main{max-width:560px}
 .relay-hud,.relay-chain{padding:6px 10px;background:#1a1724;color:#fff1d2;border:1px solid #b28d53}

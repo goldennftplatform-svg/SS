@@ -158,3 +158,4 @@ export const BRAND_ART = {
 }
 export const SCUPH_ROUTE_TARGET = 1200
 export const SCUPH_ROUTE_BONUS = 25
+export const OLYMPUS_TRIAL_BONUS = 40

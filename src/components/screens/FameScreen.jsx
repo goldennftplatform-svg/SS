@@ -1,12 +1,18 @@
 import React from 'react'
 import RiderBoard from '../RiderBoard.jsx'
 import { achievementProgress } from '../../game/progression.js'
+import { modes, riderBests } from '../../game/riders.js'
 
 export default function FameScreen({save, onPlay}){
   const ach = achievementProgress(save).filter(a=>a.unlocked)
+  const trials = Object.entries(riderBests(save.trialRecords, {}))
   return <div>
     <div className="section-title"><h2>Hall of Fame</h2></div>
     <RiderBoard records={save.routeRecords} play={onPlay} embedded />
+    {trials.length>0&&<section className="panel-card" style={{marginTop:16}}>
+      <h3>Olympus Trial records</h3>
+      <ul className="list-clean">{trials.map(([mode,points])=><li key={mode}>{modes[mode]} · {points.toLocaleString()} pts</li>)}</ul>
+    </section>}
     <div className="panel-card" style={{marginTop:16}}>
       <h3>Career record</h3><p className="small">Level {save.level} · {save.routesCompleted} jobs · {save.totalStars} stars · {ach.length} achievements</p>
       {ach.length>0&&<ul className="list-clean">{ach.map(a=><li key={a.id}>{a.icon} {a.name}</li>)}</ul>}

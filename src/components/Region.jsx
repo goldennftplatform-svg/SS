@@ -6,6 +6,7 @@ import Install from './Install.jsx'
 import './region.css'
 import colors from '../data/palette.json'
 import { getRealmForCity } from '../data/olympusAssets.js'
+import TrialToggle from './TrialToggle.jsx'
 
 const missions = { yard: '🚜 Yard refresh', route: '⚡ eBike route', urgent: '🚨 Rush cleanup', mower: '🌱 Mower Maze', walk:'🐕 Pack Walk', fetch:'🎾 Fetch Relay' }
 const emojiFor = { yard: '🍂', route: '🚲', urgent: '🚨' }
@@ -24,7 +25,7 @@ function district(c) {
 }
 const polygons = cities.map(district)
 
-export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard,onShowDialogue, onAcademy, muted, onToggleSound, embedded=false }) {
+export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard,onShowDialogue, onAcademy, onTrialChange, muted, onToggleSound, embedded=false }) {
   const [zoom, setZoom] = useState(1)
   const box = useRef(null)
   const c = cities[id]
@@ -158,6 +159,7 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
           <progress value={count(save, id)} max={c.goal} />
           {available ? <>
             <p>{claimed ? `Your network pays ${dividend(save)} bonus coins per completed job.` : `Win ${c.goal - count(save, id)} more to plant a flag. Each star earns a regular.`}</p>
+            {onTrialChange&&<TrialToggle enabled={save.settings.trials===true} onChange={onTrialChange}/>}
             {Object.entries(missions).sort(([a], [b]) => Number(b === c.special) - Number(a === c.special)).map(([type, label]) => (
               <button key={type} onClick={() => onJob(type)}>{label}{type === c.special ? ' · Local demand +1' : ''} →</button>
             ))}

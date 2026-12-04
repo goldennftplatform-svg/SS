@@ -21,7 +21,7 @@ import PerkScreen from './components/PerkScreen.jsx'
 import { Dialogue, Callout } from './components/Dialogue.jsx'
 import { audio } from './audio/chiptune.js'
 import { buildLines } from './data/dialogue.js'
-import { SCUPH_ROUTE_BONUS, SCUPH_ROUTE_TARGET } from './data/gameData.js'
+import { OLYMPUS_TRIAL_BONUS, SCUPH_ROUTE_BONUS, SCUPH_ROUTE_TARGET } from './data/gameData.js'
 import { cities, open, owned, count, expand, dividend, canvass, neighbors } from './game/region.js'
 import {
   loadSave, persistSave, applyRewards, buyUpgrade, scoreRoute, scoreYardJob, characterById,
@@ -81,13 +81,13 @@ export default function App() {
     if (!open(save, city)) return
     const market = cities[city]
     const jobType = type
-    const config = { city, type: jobType, urgency: type === 'urgent' }
+    const config = { city, type: jobType, urgency: type === 'urgent', trial: save.settings.trials === true }
     setJobConfig(config)
     audio.select()
     if(['mower','walk','fetch'].includes(type)){setScreen(type);return}
-    const seen = save.dialogueSeen?.includes('dispatch')
+    if (save.dialogueSeen?.includes('dispatch')) { setScreen('route'); return }
     const lines = [
-      ...(seen ? [] : buildLines('dispatch', { city: market.name, job: jobType === 'mower'?'grove clearing':jobType === 'yard' ? 'courtyard service' : jobType==='walk'?'pack patrol':jobType==='fetch'?'relic relay':'chariot run' })),
+      ...buildLines('dispatch', { city: market.name, job: jobType === 'yard' ? 'courtyard service' : 'chariot run' }),
       ...buildLines('routeStart', {}),
     ]
     afterDialogue.current = () => {
@@ -97,10 +97,17 @@ export default function App() {
     setDialogue({ lines, key: 'dispatch' })
   }
 
+  const setTrials = (enabled) => setSave(current => ({
+    ...current, settings: { ...current.settings, trials: enabled },
+  }))
+
   const completeJob = (result, scorer) => {
     const rewards = scorer(result)
     const recordKey = `${jobConfig.city}:${jobConfig.type}`
-    const previousBest = save.routeRecords?.[recordKey] || 0
+    const recordType = jobConfig.trial ? 'trialRecords' : 'routeRecords'
+    const previousBest = save[recordType]?.[recordKey]
+    const newBest = !result.late && (previousBest == null || result.points > previousBest)
+    rewards.trial = jobConfig.trial
     {
       rewards.coins += result.tip
       rewards.routeCard = jobConfig.type==='fetch'
@@ -111,10 +118,10 @@ export default function App() {
         ? `${result.serviceLabel} · ${result.points} lawn pts${result.tip?' · +25 coins for efficient mowing':''}`
         : `Ride ${jobConfig.ride.points} + service ${result.points-jobConfig.ride.points} = ${result.points} pts · ${result.delivered}/5 piles hauled · ${result.late ? 'Service incomplete · ' : ''}${result.badges}/3 brass paws`
       if (jobConfig.ride && !result.late) rewards.scuphBonus = result.tip
-      rewards.routeCard += !result.late && result.points > previousBest ? ' · New town best!' : previousBest ? ` · Town best: ${previousBest}` : ''
+      rewards.routeCard += newBest ? ` · New ${jobConfig.trial?'trial':'town'} best!` : previousBest!=null ? ` · Best: ${previousBest}` : ''
     }
     const late = !!result.late
-    if(!late){
+    if(!late && !jobConfig.trial){
       recordScore(jobConfig.type,result.points)
       if(onlineRanks && profile().name)syncBoard(jobConfig.type,save.routeRecords).catch(()=>{})
     }
@@ -128,7 +135,8 @@ export default function App() {
     const market = cities[id]
     const bonus = dividend(save)
     const streakBonus = !late && (save.streak || 1) >= 3 ? 15 : 0
-    rewards.coins += bonus + streakBonus
+    rewards.trialBonus = jobConfig.trial && !late && rewards.stars >= 2 ? OLYMPUS_TRIAL_BONUS : 0
+    rewards.coins += bonus + streakBonus + rewards.trialBonus
 
     const contract = updateContract(save, cities, {
       city: id, type: jobConfig.type, jobType: market.special, stars: rewards.stars,
@@ -141,7 +149,7 @@ export default function App() {
     // Missing the departure window costs a regular, not just a worse grade.
     if (late) next = { ...next, territories: { ...next.territories, [id]: Math.max(0, count(next, id) - 1) } }
     next.lastCity = id
-    if (!late && result.points > previousBest) next.routeRecords = { ...next.routeRecords, [recordKey]: result.points }
+    if (newBest) next[recordType] = { ...next[recordType], [recordKey]: result.points }
     next.streak = !late && rewards.stars >= 2 ? (save.streak || 1) + 1 : 1
     const won = !owned(save, id) && owned(next, id)
     const newMarkets = neighbors(id).filter((i) => !open(save, i) && open(next, i)).map((i) => cities[i].name)
@@ -156,15 +164,13 @@ export default function App() {
     setSave(next)
     audio.coin()
 
-    const reaction = rewards.stars === 3 ? 'perfect' : rewards.stars === 2 ? 'good' : 'rough'
     const lines = [
-      ...(late ? buildLines('late', { city: market.name }) : buildLines(reaction, { city: market.name })),
       ...(won ? buildLines(id === 19 ? 'olympia' : 'branch', { city: market.name }) : []),
       ...(contract.completed ? buildLines('contract', { goal: contract.label, reward: contract.reward }) : []),
     ]
     if (won) audio.fanfare()
-    afterDialogue.current = () => setScreen('results')
-    setDialogue({ lines, key: reaction })
+    setScreen('results')
+    if (lines.length) setDialogue({ lines, key: 'dispatch' })
   }
 
   const buy = (id, def) => {
@@ -220,23 +226,23 @@ export default function App() {
         <>
       {screen==='board-old' && <RiderBoard records={save.routeRecords} back={()=>setScreen('home')} play={playMode}/>}
       {screen === 'route' && jobConfig && (
-        <RouteGame market={cities[jobConfig.city].name} cityId={jobConfig.city} characterId={save.activeCharacter} urgency={jobConfig.urgency} mower={jobConfig.type==='mower'}
-          record={save.routeRecords?.[`${jobConfig.city}:${jobConfig.type}`]}
+        <RouteGame market={cities[jobConfig.city].name} cityId={jobConfig.city} characterId={save.activeCharacter} urgency={jobConfig.urgency} mower={jobConfig.type==='mower'} trial={jobConfig.trial}
+          record={(jobConfig.trial?save.trialRecords:save.routeRecords)?.[`${jobConfig.city}:${jobConfig.type}`]}
           upgrades={save.upgrades} level={save.level} onCallout={calloutLine}
           onFinish={(ride) => { setJobConfig({...jobConfig, ride}); setScreen('gate') }}
           onQuit={() => setScreen('home')} />
       )}
       {screen === 'gate' && jobConfig && <RouteArrival city={cities[jobConfig.city]}
         character={characterById(save.activeCharacter)} ride={jobConfig.ride}
-        urgency={jobConfig.urgency} refresh={jobConfig.type==='yard'} onStart={()=>setScreen('yard')}/>}
-      {screen==='mower' && <MowerMaze city={jobConfig.city} cityId={jobConfig.city} level={save.level} onQuit={()=>setScreen('home')} onFinish={result=>{
+        urgency={jobConfig.urgency} refresh={jobConfig.type==='yard'} trial={jobConfig.trial} onStart={()=>setScreen('yard')}/>}
+      {screen==='mower' && <MowerMaze city={jobConfig.city} cityId={jobConfig.city} level={save.level} trial={jobConfig.trial} onQuit={()=>setScreen('home')} onFinish={result=>{
         completeJob({...result,points:result.servicePoints,tip:!result.late && result.servicePoints>=1200?25:0},scoreYardJob)
       }}/>}
-      {screen==='walk' && <PackWalk level={save.level} cityId={jobConfig.city} market={cities[jobConfig.city].name} onQuit={()=>setScreen('home')} onFinish={r=>completeJob(r,scoreRoute)}/>} 
-      {screen==='fetch' && <FetchRelay cityId={jobConfig.city} onQuit={()=>setScreen('home')} onFinish={r=>completeJob(r,scoreRoute)}/>}
+      {screen==='walk' && <PackWalk level={save.level} cityId={jobConfig.city} market={cities[jobConfig.city].name} trial={jobConfig.trial} onQuit={()=>setScreen('home')} onFinish={r=>completeJob(r,scoreRoute)}/>}
+      {screen==='fetch' && <FetchRelay cityId={jobConfig.city} trial={jobConfig.trial} onQuit={()=>setScreen('home')} onFinish={r=>completeJob(r,scoreRoute)}/>}
       {screen === 'yard' && jobConfig && (
         <YardJob market={cities[jobConfig.city].name} cityId={jobConfig.city} characterId={save.activeCharacter} perks={save.perks} upgrades={save.upgrades} level={save.level}
-          scoopOnly={jobConfig.type !== 'yard'} rush={jobConfig.urgency} delay={jobConfig.ride.delay} ridePoints={jobConfig.ride.points} onCallout={calloutLine}
+          scoopOnly={jobConfig.type !== 'yard'} rush={jobConfig.urgency} trial={jobConfig.trial} delay={jobConfig.ride.delay} ridePoints={jobConfig.ride.points} onCallout={calloutLine}
           onFinish={(result) => {
             const ride=jobConfig.ride, points=ride.points+result.delivered*200
             completeJob({...result, points, badges:ride.badges, urgency:jobConfig.urgency, tip:!result.late && points>=SCUPH_ROUTE_TARGET?SCUPH_ROUTE_BONUS:0,
@@ -245,7 +251,8 @@ export default function App() {
           onQuit={() => setScreen('home')} />
       )}
       {screen === 'results' && lastRewards && (
-        <Results rewards={lastRewards} save={save} leveledUp={leveledUp} onContinue={afterResults} />
+        <Results rewards={lastRewards} save={save} leveledUp={leveledUp} onContinue={afterResults}
+          onReplay={leveledUp?undefined:()=>briefJob(jobConfig.type)} />
       )}
       {screen === 'perk' && (
         <PerkScreen choices={perkChoices} newLevel={save.level} onPick={pickPerk} />
@@ -253,8 +260,8 @@ export default function App() {
         </>
       ) : (
         <Shell save={save} screen={screen} setScreen={setScreen} onToggleSound={()=>audio.toggleMute()} muted={muted}>
-          {screen==='home' && <HomeScreen save={save} cityId={city} onPlay={(mode)=>{ if(open(save,city)) briefJob(mode); else setScreen('map') }} onNavigate={setScreen} />}
-          {screen==='map' && <Region save={save} id={city} select={(i)=>{audio.tap(); setCity(i)}} onHQ={()=>setScreen('home')} onBoard={()=>setScreen('fame')} onAcademy={()=>setScreen('academy')} onFlyer={()=>{audio.tap(); setSave(s=>canvass(s,city))}} onJob={briefJob} onShowDialogue={showDialogue} {...gameProps} />}
+          {screen==='home' && <HomeScreen save={save} cityId={city} onPlay={(mode)=>{ if(open(save,city)) briefJob(mode); else setScreen('map') }} onNavigate={setScreen} onTrialChange={setTrials} />}
+          {screen==='map' && <Region save={save} id={city} select={(i)=>{audio.tap(); setCity(i)}} onHQ={()=>setScreen('home')} onBoard={()=>setScreen('fame')} onAcademy={()=>setScreen('academy')} onFlyer={()=>{audio.tap(); setSave(s=>canvass(s,city))}} onJob={briefJob} onShowDialogue={showDialogue} onTrialChange={setTrials} {...gameProps} />}
           {screen==='characters' && <CharactersScreen save={save} onSelect={(id)=>{audio.select(); setSave(s=>({...s,activeCharacter:id}))}} />}
           {screen==='academy' && <AcademyScreen save={save} onSave={(s)=>{audio.coin(); setSave(s)}} onMap={()=>setScreen('map')} />}
           {screen==='community' && <CommunityScreen save={save} onFame={()=>setScreen('fame')} />}

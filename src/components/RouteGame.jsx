@@ -15,11 +15,11 @@ const lift = t => t > 0 && t < .95 ? 4 * (t/.95) * (1-t/.95) : 0
 const clamp = v => Math.max(-1, Math.min(1,v))
 const progress = d => `${d / LENGTH * 100}%`
 
-export default function RouteGame({ market, cityId=0, characterId, urgency, upgrades, level, record, mower, onFinish, onQuit }) {
+export default function RouteGame({ market, cityId=0, characterId, urgency, upgrades, level, record, mower, trial=false, onFinish, onQuit }) {
   const char = characterById(characterId)
-  const speed = (urgency ? 7.1 : 5.9) + Math.min(1.8,(level-1)*.08 + (upgrades.bike || 0)*.22)
-  const opening = urgency ? .62 : .50
-  const clearance = urgency ? .82 : .70
+  const speed = (urgency ? 7.1 : 5.9) + Math.min(1.8,(level-1)*.08 + (upgrades.bike || 0)*.22) + (trial ? .6 : 0)
+  const opening = (urgency ? .62 : .50) + (trial ? .06 : 0)
+  const clearance = (urgency ? .82 : .70) + (trial ? .07 : 0)
   const fences = cityId % 2 ? MIRRORED_FENCES : FENCES
   const paws = cityId % 2 ? MIRRORED_PAWS : PAWS
   const run = useRef({ distance:0, x:0, t:0, jump:-10, gaps:0, badges:0, mistakes:0, gapIndex:0, coneIndex:0, message:'',cells:2,assistUntil:0,bonus:0 }).current
@@ -94,7 +94,7 @@ export default function RouteGame({ market, cityId=0, characterId, urgency, upgr
   },[started,run,speed,opening,clearance,paws,fences])
   const gap=GAPS[run.gapIndex], eta=(gap-run.distance)/(speed*(run.t<run.assistUntil?1.38:1))
   const fence=fences[run.coneIndex], steerNext=fence && fence.at<(gap??Infinity)
-  const jumpNow=!steerNext && eta<=.67 && eta>0
+  const jumpNow=!steerNext && eta<=.475*(1+Math.sqrt(1-clearance)) && eta>0
   const lane=paws[run.gapIndex]
   const side=lane<0?'left':lane>0?'right':'center'
   const district=Math.min(2,Math.floor(run.distance/25))
@@ -106,7 +106,7 @@ export default function RouteGame({ market, cityId=0, characterId, urgency, upgr
       {GAPS.map(at=><span key={at} className="ride-mini-house" style={{left:progress(at)}}>∧</span>)}
       <span className="ride-mini-house" style={{left:'98%'}}>🏡</span><b className="ride-mini-bike" style={{left:progress(run.distance)}}>🚲</b>
     </div></div>
-    <div className="stop-order"><small>SCUPH DISPATCH · LEG 1/2 · {['Gardens Path','Marble Steps','Olympus View'][district]}</small>
+    <div className="stop-order"><small>{trial?'OLYMPUS TRIAL':'SCUPH DISPATCH'} · LEG 1/2 · {['Gardens Path','Marble Steps','Olympus View'][district]}</small>
       <strong>{!started?'Read the barricades. Time your jumps.':steerNext?`Fence ahead · stay ${fence.side>0?'RIGHT ▶':'◀ LEFT'}`:jumpNow?'Jump now!':gap?`Gap ahead · bonus paw ${side}`:'Customer’s gate ahead'}</strong>
       <span>{!started?'Arrows steer · Space jumps · Shift boosts. Clear a gap on assist for +25.':`Next: ${Math.ceil(Math.max(0,(steerNext?fence.at:gap??LENGTH)-run.distance))} m · ${run.gaps*75+run.badges*50+run.bonus} pts · Delay −${Math.min(run.mistakes,4)} ${mower?'stripes':'sec'}`}{record>0 && ` · Best ${record}`}</span></div>
     <div className="ride-viewport"><canvas className="courier-scene" ref={canvas} aria-label="South Sound bike ride. Follow dispatch cues to steer and jump."/>

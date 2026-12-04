@@ -5,6 +5,7 @@ import { getRealmForCity } from '../data/olympusAssets.js'
 
 const names=['Maple','Pepper','Fern'],colors=['#ffe49c','#abe5ff','#ffbda9']
 export const RELAY_LIMIT = 35
+export const TRIAL_RELAY_LIMIT = 28
 const TIP_AT = 12
 const CHAIN_WINDOW = 3
 const CHAIN_POINTS = 25
@@ -18,7 +19,10 @@ function Relic({ number, color = '#f5db65' }) {
   </g>
 }
 
-export default function FetchRelay({cityId=0,onQuit,onFinish}){
+export default function FetchRelay({cityId=0,trial=false,onQuit,onFinish}){
+  const limit=trial?TRIAL_RELAY_LIMIT:RELAY_LIMIT
+  const chainWindow=trial?2.25:CHAIN_WINDOW
+  const tipThreshold=trial?8:TIP_AT
   const park=useRef(),finish=useRef(onFinish);finish.current=onFinish
   const game=useRef({jobs:[null,null,null],bank:new Set(),time:0,started:false,elapsed:0,lastDelivery:-Infinity,chain:0,chainBonus:0}).current
   const [dog,pick]=useState(0),[status,say]=useState('Opening the park…'),[,paint]=useState(0)
@@ -36,7 +40,7 @@ export default function FetchRelay({cityId=0,onQuit,onFinish}){
             if(Math.hypot(pos.x-x,pos.z-z)>.85)return
             if(job.back){
               game.bank.add(job.toy);game.jobs[i]=null
-              const linked=game.time-game.lastDelivery<=CHAIN_WINDOW
+              const linked=game.time-game.lastDelivery<=chainWindow
               game.chain=linked?game.chain+1:1
               game.lastDelivery=game.time
               if(linked) game.chainBonus+=CHAIN_POINTS
@@ -51,9 +55,9 @@ export default function FetchRelay({cityId=0,onQuit,onFinish}){
               say(`Relic ${job.toy+1} is available again. Try another dog.`)
             }
           })
-          if(game.bank.size===6||game.time>=RELAY_LIMIT){
-            const count=game.bank.size,late=count<6,bonus=late?0:Math.max(0,Math.floor(RELAY_LIMIT-game.time))
-            finish.current({points:count*150+bonus*10+game.chainBonus,late,tip:bonus>=TIP_AT?25:0,performance:count/6,mistakes:6-count,serviceLabel:`${count}/6 relics fetched · ${Math.ceil(game.time)}s`});return
+          if(game.bank.size===toys.length||game.time>=limit){
+            const count=game.bank.size,late=count<toys.length,bonus=late?0:Math.max(0,Math.floor(limit-game.time))
+            finish.current({points:count*150+bonus*10+game.chainBonus,late,tip:bonus>=tipThreshold?25:0,performance:count/toys.length,mistakes:toys.length-count,serviceLabel:`${count}/${toys.length} relics fetched · ${Math.ceil(game.time)}s`});return
           }
         }
         if(game.started){game.elapsed+=dt;if(game.elapsed>=1/30){game.elapsed=0;paint(v=>v+1)}}
@@ -62,10 +66,10 @@ export default function FetchRelay({cityId=0,onQuit,onFinish}){
       id=requestAnimationFrame(frame)
     }).catch(()=>{if(active)say('The park could not open. Return to the map and try again.')})
     return()=>{active=false;cancelAnimationFrame(id);park.current?.close();park.current=null}
-  },[game])
+  },[game,limit,tipThreshold,chainWindow])
   const assigned=toys.map((_,n)=>game.jobs.findIndex(j=>j?.toy===n))
   const readyDog=game.jobs[dog]?game.jobs.findIndex(j=>!j):dog
-  const chainTime=Math.max(0,CHAIN_WINDOW-(game.time-game.lastDelivery))
+  const chainTime=Math.max(0,chainWindow-(game.time-game.lastDelivery))
   const activeDogs=game.jobs.filter(Boolean).length
   function send(n){
     const runner=game.jobs[dog]?game.jobs.findIndex(j=>!j):dog
@@ -77,10 +81,10 @@ export default function FetchRelay({cityId=0,onQuit,onFinish}){
     paint(v=>v+1)
   }
   return <section className={`mow-mode pack-walk relay-mode realm-bg ${getRealmForCity(cityId)?.bgClass || "realm-roman-colosseum"}`}><div className="realm-overlay" aria-hidden="true"/><header><button onClick={onQuit}>← Map</button><b>SCUPH · DOG PARK</b></header><main>
-    <small>OLYMPUS TEAM TRIAL</small><h1>Relic Relay</h1>
-    <div className="mow-stats relay-hud"><b>{game.bank.size}/{toys.length} home</b><b>{activeDogs}/3 running</b><b className={RELAY_LIMIT-game.time<=8?'relay-low':''}>{Math.max(0,Math.ceil(RELAY_LIMIT-game.time))}s left</b></div>
+    <small>{trial?'OLYMPUS TRIAL':'TEAM DISPATCH'}</small><h1>Relic Relay</h1>
+    <div className="mow-stats relay-hud"><b>{game.bank.size}/{toys.length} home</b><b>{activeDogs}/3 running</b><b className={limit-game.time<=8?'relay-low':''}>{Math.max(0,Math.ceil(limit-game.time))}s left</b></div>
     <div className="relay-chain"><span>{chainTime>0?`${game.chain}× chain`:'Relay chain'}</span>
-      <progress aria-label="Time left to chain a delivery" value={chainTime} max={CHAIN_WINDOW}/>
+      <progress aria-label="Time left to chain a delivery" value={chainTime} max={chainWindow}/>
       <span>+{game.chainBonus} pts</span>
     </div>
     <svg viewBox="0 0 210 150" className="relay-arena" aria-label="Fenced relic arena">
@@ -112,6 +116,6 @@ export default function FetchRelay({cityId=0,onQuit,onFinish}){
       const state=banked?'Home':runner<0?'Field':game.jobs[runner].back?'Carried':'Marked'
       return <button key={i} disabled={!park.current||state!=='Field'||readyDog<0} data-state={state} aria-label={`Relic ${i+1}, ${state}`} onClick={()=>send(i)}><strong>{i+1}</strong><small>{state}</small></button>
     })}</div>
-    <p role="status">{status}</p><small>Bring six relics home in {RELAY_LIMIT}s. Link returns within {CHAIN_WINDOW}s for +{CHAIN_POINTS} points. Finish with {TIP_AT}s left for a tip.</small>
+    <p role="status">{status}</p><small>Bring six relics home in {limit}s. Link returns within {chainWindow}s for +{CHAIN_POINTS} points. Finish with {tipThreshold}s left for a tip.</small>
   </main></section>
 }

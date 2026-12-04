@@ -54,7 +54,7 @@ function Property({ night }) {
   </svg>
 }
 
-export default function RouteArrival({ city, character, ride, urgency, refresh, onStart }) {
+export default function RouteArrival({ city, character, ride, urgency, refresh, trial, onStart }) {
   const [entering, setEntering] = useState(false)
   const timer = useRef(null)
   const realm = getRealmForCity(city.id)
@@ -84,7 +84,7 @@ export default function RouteArrival({ city, character, ride, urgency, refresh, 
         </div>
       </div>
       <div className="arrival-brief">
-        <small>DISPATCH · LEG 1 COMPLETE</small>
+        <small>{trial?'OLYMPUS TRIAL':'DISPATCH'} · LEG 1 COMPLETE</small>
         <h2 id="arrival-title">At the customer’s gate</h2>
         <p>{refresh?'Inspect, scoop, mow, and rake. Unload at your parked bike.':'Collect five piles and unload them at your parked bike.'}</p>
         <div className="arrival-stats"><span>{ride.points} ride pts</span><span>{ride.delay?`${ride.delay}s off the service clock`:'Full service time'}</span></div>

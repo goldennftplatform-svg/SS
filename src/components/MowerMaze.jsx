@@ -4,17 +4,27 @@ import { getRealmForCity } from '../data/olympusAssets.js'
 
 // A stripe runs until a hedge or edge. Reflections keep the same solvability.
 const lawn=['..#...','......','......','...#..','#....#','#.##.#']
+const SIZE=lawn.length
 const keys={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1],a:[-1,0],d:[1,0],w:[0,-1],s:[0,1]}
 const total=lawn.join('').replaceAll('#','').length
-export default function MowerMaze({city,cityId,level,onFinish,onQuit}) {
-  const rows=city%2?lawn.map(row=>[...row].reverse().join('')):lawn
-  const initial=city%2?5:0
+const layouts=[{rows:lawn,initial:0}]
+for(let turn=1;turn<4;turn++){
+  const previous=layouts[turn-1]
+  layouts.push({
+    rows:previous.rows.map((_, y) => previous.rows.map((_, x) => previous.rows[SIZE-1-x][y]).join('')),
+    initial:(previous.initial%SIZE)*SIZE+SIZE-1-Math.floor(previous.initial/SIZE),
+  })
+}
+export default function MowerMaze({city,cityId,level,trial=false,onFinish,onQuit}) {
+  const layout=layouts[trial?1+city%3:0]
+  const rows=city%2?layout.rows.map(row=>[...row].reverse().join('')):layout.rows
+  const initial=city%2?Math.floor(layout.initial/SIZE)*SIZE+SIZE-1-layout.initial%SIZE:layout.initial
   const [pos,setPos]=useState(initial),[cut,setCut]=useState(()=>new Set([initial])),[moves,setMoves]=useState(0)
   const [hint,setHint]=useState('Pick a direction. The chariot stops at a hedge or wall.')
   const busy=useRef(false),timer=useRef(),act=useRef(),done=useRef(false)
   const queued=useRef(null),gesture=useRef(null)
   const [turnArrow,setTurnArrow]=useState('')
-  const fuel=20-Math.min(2,Math.floor((level-1)/3))
+  const fuel=trial?17:20-Math.min(2,Math.floor((level-1)/3))
   act.current=(dx,dy)=>{
     if(done.current)return
     if(busy.current){queued.current=[dx,dy];setTurnArrow(dx<0?'←':dx>0?'→':dy<0?'↑':'↓');return}
@@ -50,7 +60,7 @@ export default function MowerMaze({city,cityId,level,onFinish,onQuit}) {
     window.addEventListener('keydown',key);return()=>{clearInterval(timer.current);window.removeEventListener('keydown',key)}
   },[])
   return <section className={`mow-mode realm-bg ${getRealmForCity(cityId??city)?.bgClass || "realm-gardens-olympus"}`}><div className="realm-overlay" aria-hidden="true"/><header><button onClick={onQuit}>← Map</button><b>SCUPH · MOWER MAZE</b></header>
-    <main><small>LAWN PUZZLE · FINISH IN 20 STRIPES FOR +25 COINS</small><h1>Clear the sacred grove.</h1>
+    <main><small>{trial?'OLYMPUS TRIAL · 17 STRIPES TOTAL':'LAWN PUZZLE · FINISH IN 20 STRIPES FOR +25 COINS'}</small><h1>Clear the sacred grove.</h1>
     <div className="mow-stats"><b>🌱 {cut.size}/{total} cut</b><b>⚡ {fuel-moves} stripes left</b></div>
     <div className="mow-board" aria-label="Grove puzzle" onPointerDown={e=>{if(!e.isPrimary)return;e.currentTarget.setPointerCapture(e.pointerId);gesture.current=[e.clientX,e.clientY]}}
       onPointerCancel={()=>{gesture.current=null}} onPointerMove={e=>{if(!e.isPrimary||!gesture.current)return;const dx=e.clientX-gesture.current[0],dy=e.clientY-gesture.current[1];if(Math.max(Math.abs(dx),Math.abs(dy))<16)return;gesture.current=null;act.current(...(Math.abs(dx)>Math.abs(dy)?[Math.sign(dx),0]:[0,Math.sign(dy)]))}} onPointerUp={()=>{gesture.current=null}}>

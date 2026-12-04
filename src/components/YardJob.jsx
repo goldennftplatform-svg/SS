@@ -26,13 +26,14 @@ function makeObjects() {
   return { bushes, poops, strips, leaves }
 }
 
-export default function YardJob({ market, cityId=0, characterId, perks = [], upgrades = {}, level = 1, scoopOnly=false, rush=false, delay=0, ridePoints=0, onFinish, onQuit, onCallout }) {
+export default function YardJob({ market, cityId=0, characterId, perks = [], upgrades = {}, level = 1, scoopOnly=false, rush=false, trial=false, delay=0, ridePoints=0, onFinish, onQuit, onCallout }) {
   const char = characterById(characterId)
   const hasPerk = useCallback((id) => perks.includes(id), [perks])
   const difficulty = 1 + Math.min(0.6, (level - 1) * 0.08)
   const speed = (34 + (upgrades.bike || 0) * 2.5 + (char.perkEffect.speed || 1) * 4) * (1 + (level - 1) * 0.015)
   const capacity = 3 + (hasPerk('magnet-bag') ? 2 : 0) + Math.min(2, upgrades.bag || 0)
-  const SHIFT = Math.round(((scoopOnly ? (rush ? 16 : 20) : 46) + (hasPerk('rally-timer') ? 7 : 0)) / (1 + Math.min(0.25, (level - 1) * 0.04))) - delay
+  const trialTime = trial ? (scoopOnly ? 2 : 4) : 0
+  const SHIFT = Math.round(((scoopOnly ? (rush ? 16 : 20) : 46) + (hasPerk('rally-timer') ? 7 : 0)) / (1 + Math.min(0.25, (level - 1) * 0.04))) - delay - trialTime
 
   const [objects, setObjects] = useState(()=>{
     const o=makeObjects()
@@ -368,9 +369,11 @@ export default function YardJob({ market, cityId=0, characterId, perks = [], upg
     const set = (key, down) => { if (map[key]) keysRef.current[map[key]] = down }
     const down = (e) => { set(e.key, true); if (['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', ' '].includes(e.key)) e.preventDefault() }
     const up = (e) => set(e.key, false)
+    const clear = () => { keysRef.current = {} }
     window.addEventListener('keydown', down)
     window.addEventListener('keyup', up)
-    return () => { window.removeEventListener('keydown', down); window.removeEventListener('keyup', up) }
+    window.addEventListener('blur', clear)
+    return () => { window.removeEventListener('keydown', down); window.removeEventListener('keyup', up); window.removeEventListener('blur', clear) }
   }, [])
 
   // combo tiers
@@ -385,7 +388,7 @@ export default function YardJob({ market, cityId=0, characterId, perks = [], upg
     if (phaseIndex === 0 || ended) return
     const id = setInterval(() => {
       if (chaos || phaseLockRef.current || finishedRef.current) return
-      if (Math.random() > 0.7 * difficulty) return
+      if (Math.random() > (trial ? 0.8 : 0.7) * difficulty) return
       const types = ['sprinkler', 'dog', 'gust', 'mud']
       const type = types[Math.floor(Math.random() * types.length)]
       hazardHitRef.current = false
@@ -422,7 +425,7 @@ export default function YardJob({ market, cityId=0, characterId, perks = [], upg
       }
     }, Math.max(2200, 3600 / difficulty))
     return () => clearInterval(id)
-  }, [breakCombo, chaos, clearChaos, commit, difficulty, ended, flashBanner, hasPerk, onCallout, phaseIndex])
+  }, [breakCombo, chaos, clearChaos, commit, difficulty, ended, flashBanner, hasPerk, onCallout, phaseIndex, trial])
 
   const onChaosDog = () => {
     if (chaos?.type !== 'dog') return
@@ -455,7 +458,7 @@ export default function YardJob({ market, cityId=0, characterId, perks = [], upg
         </div>
       </div>
 
-      <div className="departure-bar"><i style={{ width: `${(timeLeft / SHIFT) * 100}%` }} /><span>{urgent ? '⏰ DEPARTURE IMMINENT!' : `NEXT CHARIOT DEPARTS IN ${timeLeft}s · SCUPH SMART`}</span></div>
+      <div className="departure-bar"><i style={{ width: `${(timeLeft / SHIFT) * 100}%` }} /><span>{urgent ? '⏰ DEPARTURE IMMINENT!' : `${trial?'OLYMPUS TRIAL':'NEXT CHARIOT'} · ${timeLeft}s LEFT`}</span></div>
       <div className="pressure-bar">
         <div className="combo-meter"><span>🔥 CHAIN {combo}</span><i style={{ width: `${comboClock * 100}%` }} /></div>
         <div className={`bag-meter ${full ? 'full' : ''} ${bagFlash ? 'flash' : ''}`}><span>🎒 {carried}/{capacity}</span><small>{full ? 'UNLOAD AT CHARIOT!' : 'carry limit'}</small></div>
@@ -508,7 +511,7 @@ export default function YardJob({ market, cityId=0, characterId, perks = [], upg
         <div className="perk-strip">{perks.length === 0 ? <span className="no-perks">No perks yet — level up to earn one!</span> : perks.map((id) => <span key={id} className="perk-chip">{id.replace(/-/g, ' ')}</span>)}</div>
       </div>
 
-      <div className="yard-dpad">
+      <div className="yard-dpad" onPointerCancel={() => { keysRef.current = {} }}>
         <button onPointerDown={() => hold('up', true)} onPointerUp={() => hold('up', false)} onPointerLeave={() => hold('up', false)}>▲</button>
         <div>
           <button onPointerDown={() => hold('left', true)} onPointerUp={() => hold('left', false)} onPointerLeave={() => hold('left', false)}>◀</button>
