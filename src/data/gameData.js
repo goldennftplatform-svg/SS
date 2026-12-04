@@ -150,7 +150,7 @@ export const CHARACTER_ART = {
 }
 
 export const BRAND_ART = {
-  logo: './assets/brand/olympus-wordmark.svg',
+  logo: './assets/brand/olympus-crest.svg',
   keyArt: null,
   rally: null, // legacy asset removed from Olympus direction
   lineup: null, // legacy asset removed from Olympus direction
