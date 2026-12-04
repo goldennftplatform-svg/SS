@@ -1,6 +1,7 @@
 import React,{useEffect,useRef,useState} from 'react'
 import {audio} from '../audio/chiptune.js'
 import { getRealmForCity } from '../data/olympusAssets.js'
+import { WALK_PACK_PREMIUM, WALK_SLOW_LABOR } from '../game/dispatchChoices.js'
 
 const dogs=[
   {name:'Maple',coat:'#bc8251',pull:9,pace:3.4},
@@ -18,6 +19,7 @@ const icons={puddle:'💧',squirrel:'🐿️',bridge:'🌉'}
 const lanes=[25,50,75]
 const BRIDGE_HALF_WIDTH=14
 const HAZARD_RADIUS=20
+const WHISTLES=5
 const reverseTrail=trail.map(([kind,at])=>[kind,100-at])
 function Pup({dog,x,y}){
   return <g transform={`translate(${x} ${y})`} aria-label={dog.name}>
@@ -31,16 +33,21 @@ function Pup({dog,x,y}){
   </g>
 }
 export default function PackWalk({level,market,cityId=0,trial=false,onFinish,onQuit}){
-  const r=useRef({time:0,leg:0,elapsed:0,lane:1,x:[50],clear:0,heel:false,used:false,feedback:'',finished:false}).current
-  const [started,start]=useState(false),[,paint]=useState(0)
+  const r=useRef({time:0,leg:0,elapsed:0,lane:1,x:[50],clear:0,bridgesClear:0,whistles:WHISTLES,heel:false,used:false,feedback:'',finished:false}).current
+  const [plan,start]=useState(null),[,paint]=useState(0)
+  const started=plan!==null
   const finish=useRef(onFinish);finish.current=onFinish
-  const duration=3.3-Math.min(.5,(level-1)*.07)-(r.x.length-1)*.16-(trial ? .35 : 0)
+  const duration=3.3-Math.min(.5,(level-1)*.07)-(r.x.length-1)*.16-(trial ? .35 : 0)+(plan==='steady'?.8:0)
   const bridgeHalfWidth=BRIDGE_HALF_WIDTH-(trial?1.5:0)
   const required=trial?7:6
   const course=trial&&cityId%2?reverseTrail:trail
   const draw=()=>paint(v=>v+1)
   const steer=delta=>{if(started&&!r.finished){r.lane=Math.max(0,Math.min(2,r.lane+delta));draw()}}
-  const recall=()=>{if(started&&!r.finished&&!r.used){r.used=true;r.heel=true;r.until=r.time+1.4;audio.select();draw()}}
+  const recall=()=>{
+    if(!started||r.finished||r.used||(!trial&&r.whistles===0))return
+    if(!trial)r.whistles--
+    r.used=true;r.heel=true;r.until=r.time+1.4;audio.select();draw()
+  }
   useEffect(()=>{
     if(!started||r.finished)return
     const down=e=>{if(!['ArrowLeft','ArrowRight','a','d',' '].includes(e.key))return;e.preventDefault();if(e.repeat)return
@@ -57,12 +64,17 @@ export default function PackWalk({level,market,cityId=0,trial=false,onFinish,onQ
       })
       if(r.elapsed>=duration){
         const bad=r.x.findIndex(x=>kind==='bridge'?Math.abs(x-at)>bridgeHalfWidth:Math.abs(x-at)<HAZARD_RADIUS)
-        if(bad===-1){r.clear++;r.feedback=r.heel&&kind==='bridge'?'Tight formation! Every paw on the boards · +150 pts':'Clean pass · +150 pts';audio.coin()}
+        if(bad===-1){
+          r.clear++
+          if(kind==='bridge')r.bridgesClear++
+          r.feedback=r.heel&&kind==='bridge'?'Tight formation! Every paw on the boards · +150 pts':'Clean pass · +150 pts';audio.coin()
+        }
         else {r.feedback=`${dogs[bad].name} ${kind==='bridge'?'stepped off the boards':kind==='squirrel'?'chased a squirrel':'splashed a puddle'} · no points`;audio.hurt()}
         r.elapsed=0;r.leg++;r.used=false;r.heel=false
         if(r.leg===course.length){
           r.finished=true;const late=r.clear<required
           finish.current({late,points:r.clear*150,mistakes:course.length-r.clear,performance:r.clear/course.length,
+            packPlan:trial?null:plan,cleanPasses:r.clear,bridgesClear:r.bridgesClear,
             serviceLabel:`${r.x.length} dogs walked · ${r.clear}/${course.length} clean passes`,tip:r.clear>=8?25:0});return
         }
         if([2,4,6].includes(r.leg)){r.feedback+=` · ${dogs[r.x.length].name} joined!`;r.x.push(lead);audio.dog()}
@@ -71,12 +83,13 @@ export default function PackWalk({level,market,cityId=0,trial=false,onFinish,onQ
     }
     id=requestAnimationFrame(tick)
     return()=>{cancelAnimationFrame(id);window.removeEventListener('keydown',down)}
-  },[started,r,duration,bridgeHalfWidth,required,course])
+  },[started,r,duration,bridgeHalfWidth,required,course,plan,trial])
   const [kind,at]=course[Math.min(r.leg,course.length-1)],dir=kind==='bridge'?(at<50?'LEFT':'RIGHT'):(at<50?'RIGHT':'LEFT')
   const y=8+59*Math.min(1,r.elapsed/duration)
   return <section className={`mow-mode pack-walk realm-bg ${getRealmForCity(cityId)?.bgClass || "realm-valley-gods"}`}><div className="realm-overlay" aria-hidden="true"/><header><button onClick={onQuit}>← Map</button><b>SCUPH · PACK WALK</b></header><main>
     <small>{market} / {trial?'OLYMPUS TRIAL':'DOG WALKING'}</small><h1>Lead the pack through Olympus.</h1>
     <div className="mow-stats"><b>🐾 {r.x.length}/4 dogs</b><b>{r.clear}/9 clean passes</b></div>
+    {!trial&&<p className="dispatch-budget">Whistles {r.whistles}/{WHISTLES} · Bridges {r.bridgesClear}/3 · ${WALK_PACK_PREMIUM} premium for all bridges and 8 clean passes</p>}
     <p className="pack-order">{!started?'Guide Maple home. Three more dogs join along the trail.':`${icons[kind]} ${kind==='bridge'?'Narrow bridge':kind==='squirrel'?'Squirrel ahead':'Puddle ahead'} · move ${dir}${kind==='bridge'&&r.x.length>1?' · call heel just before crossing':''}`}</p>
     {started&&<progress className="pack-timing" aria-label="Time until the obstacle" value={Math.max(0,duration-r.elapsed)} max={duration}/>}
     <svg className="pack-trail" viewBox="0 0 100 90" role="img" aria-label={`Trail with ${r.x.length} leashed dogs. ${kind} ahead.`}
@@ -92,7 +105,10 @@ export default function PackWalk({level,market,cityId=0,trial=false,onFinish,onQ
     </svg>
     <small>{dogs.slice(0,r.x.length).map(d=>d.name).join(' · ')}</small>
     <p role="status">{r.feedback||'Avoid puddles and squirrels. Fit every pup on the bridge.'}</p>
-    {!started?<button onClick={()=>start(true)}>Leash up & walk →</button>:<div className="mow-pad"><button aria-label="Walk left" onClick={()=>steer(-1)}>←</button><button disabled={r.used} onClick={recall}>{r.heel?'Pack at heel':r.used?'Whistle resting':'📣 Heel!'}</button><button aria-label="Walk right" onClick={()=>steer(1)}>→</button></div>}
-    <p>Tap a lane or steer with ← →. Space calls dogs close for 1.4s, once per obstacle. Clear {required} for a clean run; 8 earn the tip.</p>
+    {!started?trial?<button onClick={()=>start('brisk')}>Leash up & walk →</button>:<div className="dispatch-options">
+      <button onClick={()=>start('brisk')}><strong>Brisk walk →</strong><small>Standard labor · less time to line up</small></button>
+      <button onClick={()=>start('steady')}><strong>Steady walk →</strong><small>More time at each obstacle · ${WALK_SLOW_LABOR} extra labor</small></button>
+    </div>:<div className="mow-pad"><button aria-label="Walk left" onClick={()=>steer(-1)}>←</button><button disabled={r.used||(!trial&&r.whistles===0)} onClick={recall}>{r.heel?'Pack at heel':r.used?'Whistle resting':!trial&&r.whistles===0?'No whistles left':'📣 Heel!'}</button><button aria-label="Walk right" onClick={()=>steer(1)}>→</button></div>}
+    <p>Tap a lane or steer with ← →. Space calls dogs close for 1.4s, once per obstacle.{!trial?' Save whistles for bridges and squirrels when the pack is wide.':''} Clear {required} for a clean run; 8 earn the tip.</p>
   </main></section>
 }

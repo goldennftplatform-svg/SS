@@ -29,6 +29,7 @@ import { GEAR, gearForSlot } from './data/gear.js'
 import { MAX_LEVEL, careerRank } from './data/career.js'
 import { buyGearPack } from './game/gearPacks.js'
 import { businessReceipt, businessTotals, recordBusinessJob } from './game/business.js'
+import { dispatchAdjustments } from './game/dispatchChoices.js'
 import { headquartersProgress, headquartersTitles } from './game/headquarters.js'
 import { submitDaily } from './game/empireOnline.js'
 import { updateRecurringContract } from './game/contracts.js'
@@ -189,7 +190,8 @@ export default function App() {
     const id = jobConfig.city
     const market = cities[id]
     const errors = (result.mistakes ?? 0) + (jobConfig.ride?.mistakes ?? 0)
-    rewards.businessReceipt = businessReceipt(jobConfig.type,rewards.revenue,late,errors)
+    const adjustments = dispatchAdjustments(jobConfig.type, result, jobConfig.ride)
+    rewards.businessReceipt = businessReceipt(jobConfig.type,rewards.revenue,late,errors,adjustments)
     const recurring=updateRecurringContract(save.recurringCustomers[id],{
       mode:jobConfig.type, day:new Date().toISOString().slice(0,10),profit:rewards.businessReceipt.profit, stars:rewards.stars, late,
     })
@@ -319,7 +321,7 @@ export default function App() {
       {screen==='daily'&&daily&&<MowerMaze city={daily.city} level={1} daily={daily} onFinish={finishDaily} onQuit={()=>setScreen('empire')}/>}
       {screen==='board-old' && <RiderBoard records={save.routeRecords} business={businessTotals(save.business)} onBusiness={()=>setScreen('business')} back={()=>setScreen('home')} play={playMode}/>}
       {screen === 'route' && jobConfig && (
-        <RouteGame market={cities[jobConfig.city].name} cityId={jobConfig.city} characterId={save.activeCharacter} gear={save.gear} gearMarks={save.gearMarks} urgency={jobConfig.urgency} mower={jobConfig.type==='mower'} trial={jobConfig.trial}
+        <RouteGame market={cities[jobConfig.city].name} cityId={jobConfig.city} characterId={save.activeCharacter} gear={save.gear} gearMarks={save.gearMarks} urgency={jobConfig.urgency} trial={jobConfig.trial} chooseRoute={jobConfig.type==='route'&&!jobConfig.trial}
           record={(jobConfig.trial?save.trialRecords:save.routeRecords)?.[`${jobConfig.city}:${jobConfig.type}`]}
           upgrades={save.upgrades} level={save.level} onCallout={calloutLine}
           onFinish={(ride) => { setJobConfig({...jobConfig, ride}); setScreen('gate') }}

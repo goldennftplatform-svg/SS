@@ -14,11 +14,11 @@ import TrialToggle from '../TrialToggle.jsx'
 import './home.css'
 
 const MODES = [
-  {id:'route', name:'eBike Route', desc:'Dodge fences, jump gaps, then scoop.', meta:'Timing', art:'bike'},
+  {id:'route', name:'eBike Route', desc:'Take the main road or risk a tighter shortcut to save time and travel costs.', meta:'Risk & timing', art:'bike'},
   {id:'urgent', name:'Rush Cleanup', desc:'A faster ride and a shorter service clock.', meta:'High pressure', art:'cone'},
   {id:'yard', name:'Yard Refresh', desc:'Find, scoop, mow, and rake before time runs out.', meta:'Four phases', art:'leaf'},
-  {id:'mower', name:'Mower Maze', desc:'Slide to the next hedge. Make every stripe count.', meta:'Puzzle', art:'grass'},
-  {id:'walk', name:'Pack Walk', desc:'Keep a growing pack together across narrow bridges.', meta:'Formation', art:'worker'},
+  {id:'mower', name:'Mower Maze', desc:'Plan your stripes, clear new lawns, and stay under the fuel budget.', meta:'Route planning', art:'grass'},
+  {id:'walk', name:'Pack Walk', desc:'Pick your pace and save whistles for the bridges. A tight pack earns a premium.', meta:'Pace & formation', art:'worker'},
   {id:'fetch', name:'Fetch Relay', desc:`Bring six relics home in ${RELAY_LIMIT}s. Chain your returns.`, meta:'Team strategy', art:'truck'},
 ]
 

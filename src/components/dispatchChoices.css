@@ -1,0 +1,21 @@
+.dispatch-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+}
+
+.dispatch-options button {
+  min-width: 0;
+  min-height: 54px;
+  white-space: normal;
+}
+
+.dispatch-options strong, .dispatch-options small, .mow-pad button small { display: block; }
+.dispatch-options small, .mow-pad button small, .dispatch-budget {
+  font: 600 12px/1.35 system-ui, sans-serif;
+}
+.dispatch-options small { margin-top: 4px; }
+.dispatch-budget { color: #e3f2aa; }
+.mow-board .mow-preview { outline: 2px dashed #dbe896; outline-offset: -3px; }
+.mow-board .mow-stop { outline-style: solid; }

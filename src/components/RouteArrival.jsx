@@ -87,7 +87,7 @@ export default function RouteArrival({ city, character, gear, gearMarks, ride, u
         <small>{trial?'OLYMPUS TRIAL':'DISPATCH'} · LEG 1 COMPLETE</small>
         <h2 id="arrival-title">At the customer’s gate</h2>
         <p>{refresh?'Inspect, scoop, mow, and rake. Unload at your parked bike.':'Collect five piles and unload them at your parked bike.'}</p>
-        <div className="arrival-stats"><span>{ride.points} ride pts</span><span>{ride.delay?`${ride.delay}s off the service clock`:'Full service time'}</span></div>
+        <div className="arrival-stats"><span>{ride.points} ride pts</span><span>{ride.delay<0?`+${-ride.delay}s on the service clock`:ride.delay>0?`${ride.delay}s off the service clock`:'Full service time'}</span></div>
         <p className="scuph-bonus-prompt"><strong>SCUPH BONUS</strong> <span>Finish on time with {SCUPH_ROUTE_TARGET.toLocaleString()} combined points for +{SCUPH_ROUTE_BONUS} game coins.</span></p>
         <button className="btn btn-primary" disabled={entering} onClick={enter}>{entering?'Opening the gate…':'Open gate & start service →'}</button>
       </div>

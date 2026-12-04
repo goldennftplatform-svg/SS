@@ -5,6 +5,7 @@ import App from './App.jsx'
 import './styles.css'
 import './styles2.css'
 import './components/blockWorld.css'
+import './components/dispatchChoices.css'
 import { audio } from './audio/chiptune.js'
 import { challenge, profile } from './game/riders.js'
 

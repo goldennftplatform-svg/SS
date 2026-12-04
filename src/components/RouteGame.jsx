@@ -5,6 +5,7 @@ import { audio } from '../audio/chiptune.js'
 import { getRealmForCity } from '../data/olympusAssets.js'
 import { gearColors, gearForSlot, gearGrade } from '../data/gear.js'
 import { GEAR_SHAPES } from './GearArt.jsx'
+import { SHORTCUT_REPAIR, SHORTCUT_SAVINGS } from '../game/dispatchChoices.js'
 
 const LENGTH = 75
 const GAPS = [14, 38, 64]
@@ -13,16 +14,23 @@ const PAWS = [-.7, .7, 0]
 const FENCES = [{ at: 6, side: 1 }, { at: 20, side: -1 }, { at: 30, side: 1 }, { at: 44, side: -1 }, { at: 56, side: 1 }, { at: 70, side: -1 }]
 const MIRRORED_FENCES = FENCES.map(fence => ({ ...fence, side: -fence.side }))
 const MIRRORED_PAWS = PAWS.map(lane => -lane)
+const SHORTCUT_GAPS = [12, 29, 48]
+const SHORTCUT_FENCES = [5, 18, 24, 36, 42, 55].map((at, index) => ({ at, side: FENCES[index].side }))
+const MIRRORED_SHORTCUT_FENCES = SHORTCUT_FENCES.map(fence => ({ ...fence, side: -fence.side }))
 const lift = t => t > 0 && t < .95 ? 4 * (t/.95) * (1-t/.95) : 0
 const clamp = v => Math.max(-1, Math.min(1,v))
-const progress = d => `${d / LENGTH * 100}%`
+const serviceDelay = (mistakes, shortcut) => Math.min(4, shortcut ? 2*mistakes-3 : mistakes)
 
-export default function RouteGame({ market, cityId=0, characterId, gear, gearMarks, urgency, upgrades, level, record, mower, trial=false, onFinish, onQuit }) {
+export default function RouteGame({ market, cityId=0, characterId, gear, gearMarks, urgency, upgrades, level, record, trial=false, chooseRoute=false, onFinish, onQuit }) {
   const char = characterById(characterId)
+  const [shortcut, setShortcut] = useState(false)
+  const length = shortcut ? 61 : LENGTH
+  const gaps = shortcut ? SHORTCUT_GAPS : GAPS
+  const progress = distance => `${distance / length * 100}%`
   const speed = (urgency ? 7.1 : 5.9) + Math.min(1.8,(level-1)*.08 + (upgrades.bike || 0)*.22) + (trial ? .6 : 0)
-  const opening = (urgency ? .62 : .50) + (trial ? .06 : 0)
-  const clearance = (urgency ? .82 : .70) + (trial ? .07 : 0)
-  const fences = cityId % 2 ? MIRRORED_FENCES : FENCES
+  const opening = (urgency ? .62 : .50) + (trial ? .06 : 0) + (shortcut ? .16 : 0)
+  const clearance = (urgency ? .82 : .70) + (trial ? .07 : 0) + (shortcut ? .16 : 0)
+  const fences = shortcut ? (cityId % 2 ? MIRRORED_SHORTCUT_FENCES : SHORTCUT_FENCES) : (cityId % 2 ? MIRRORED_FENCES : FENCES)
   const paws = cityId % 2 ? MIRRORED_PAWS : PAWS
   const run = useRef({ distance:0, x:0, t:0, jump:-10, gaps:0, badges:0, mistakes:0, gapIndex:0, coneIndex:0, message:'',cells:2,assistUntil:0,bonus:0 }).current
   const assist=()=>{if(started && run.cells>0 && run.t>=run.assistUntil){run.cells--;run.assistUntil=run.t+2}}
@@ -36,11 +44,11 @@ export default function RouteGame({ market, cityId=0, characterId, gear, gearMar
     const colors=hat&&gearColors(hat,hatMarks)
     const hatLayers=hat&&GEAR_SHAPES[hat.art??hat.id].map((shape,index)=>({shape,color:index===0?'#22172b':colors[index],
       outline:index===0&&gearGrade(hatMarks).level>=3?colors[0]:null}))
-    const draw=rideRenderer(canvas.current,{market,night:urgency,gaps:GAPS,paws,fences,opening,length:LENGTH,lift,hatLayers,jersey:char.id==='sir-scoops'?null:char.color})
+    const draw=rideRenderer(canvas.current,{market,night:urgency,gaps,paws,fences,opening,length,lift,hatLayers,jersey:char.id==='sir-scoops'?null:char.color})
     painter.current=draw;draw(run)
     const observer=new ResizeObserver(()=>draw(run));observer.observe(canvas.current)
     return ()=>{observer.disconnect();painter.current=null}
-  },[run,urgency,opening,char,market,paws,fences,hat,hatMarks])
+  },[run,urgency,opening,char,market,paws,fences,gaps,length,hat,hatMarks])
   const finish = useRef(onFinish); finish.current = onFinish
   const hop = () => {
     if(!started)return
@@ -69,7 +77,7 @@ export default function RouteGame({ market, cityId=0, characterId, gear, gearMar
       const boosted=run.t<run.assistUntil
       run.distance+=dt*speed*(boosted?1.38:1)
       const height=lift(run.t-run.jump)
-      if (run.distance>=GAPS[run.gapIndex]) {
+      if (run.distance>=gaps[run.gapIndex]) {
         const lane=paws[run.gapIndex++]
         if (height>=clearance) {
           run.gaps++
@@ -88,8 +96,9 @@ export default function RouteGame({ market, cityId=0, characterId, gear, gearMar
         if (run.x*fence.side<opening) {run.mistakes++;run.message=`HIT: work fence #${run.coneIndex} · opening was ${fence.side>0?'RIGHT':'LEFT'}`;run.messageUntil=run.t+1.25;run.hitUntil=run.t+.45;audio.hurt()}
         if(run.x*fence.side<opening)run.fx={time:run.t,lane:run.x,height,kind:'hit'}
       }
-      if (run.distance>=LENGTH) {
-        finish.current({ points:run.gaps*75+run.badges*50+run.bonus, gaps:run.gaps, badges:run.badges, mistakes:run.mistakes, delay:Math.min(4,run.mistakes) })
+      if (run.distance>=length) {
+        finish.current({ points:run.gaps*75+run.badges*50+run.bonus, gaps:run.gaps, badges:run.badges,
+          mistakes:run.mistakes, shortcut, delay:serviceDelay(run.mistakes,shortcut) })
       } else {
         painter.current?.(run)
         if(now-hud>=80){frame(v=>v+1);hud=now}
@@ -98,27 +107,31 @@ export default function RouteGame({ market, cityId=0, characterId, gear, gearMar
     }
     id=requestAnimationFrame(tick)
     return ()=>{cancelAnimationFrame(id);window.removeEventListener('keydown',down);window.removeEventListener('keyup',up);window.removeEventListener('blur',blur)}
-  },[started,run,speed,opening,clearance,paws,fences])
-  const gap=GAPS[run.gapIndex], eta=(gap-run.distance)/(speed*(run.t<run.assistUntil?1.38:1))
+  },[started,run,speed,opening,clearance,paws,fences,gaps,length,shortcut])
+  const gap=gaps[run.gapIndex], eta=(gap-run.distance)/(speed*(run.t<run.assistUntil?1.38:1))
   const fence=fences[run.coneIndex], steerNext=fence && fence.at<(gap??Infinity)
   const jumpNow=!steerNext && eta<=.475*(1+Math.sqrt(1-clearance)) && eta>0
   const lane=paws[run.gapIndex]
   const side=lane<0?'left':lane>0?'right':'center'
-  const district=Math.min(2,Math.floor(run.distance/25))
+  const district=Math.min(2,Math.floor(run.distance/length*3))
+  const clockDelay=serviceDelay(run.mistakes,shortcut)
   const realm = getRealmForCity(cityId)?.bgClass || (urgency?"realm-midnight-kingdom":"realm-gardens-olympus")
   return <div className={`ride-game block-${district} realm-bg ${realm} ${urgency?'urgent':''}`}><div className="realm-overlay" aria-hidden="true"/>
-    <div className="ride-hud"><button className="hud-quit" onClick={onQuit}>← Map</button><strong>{market}</strong><span className="ride-hud-right">⚡ Chariot → {mower?'Mow':'Scoop'}</span></div>
+    <div className="ride-hud"><button className="hud-quit" onClick={onQuit}>← Map</button><strong>{market}</strong><span className="ride-hud-right">⚡ Chariot → Scoop</span></div>
     <div className="ride-minimap"><div className="ride-mini-track">
       <i className="ride-mini-fill" style={{width:progress(run.distance)}}/>
-      {GAPS.map(at=><span key={at} className="ride-mini-house" style={{left:progress(at)}}>∧</span>)}
+      {gaps.map(at=><span key={at} className="ride-mini-house" style={{left:progress(at)}}>∧</span>)}
       <span className="ride-mini-house" style={{left:'98%'}}>🏡</span><b className="ride-mini-bike" style={{left:progress(run.distance)}}>🚲</b>
     </div></div>
-    <div className="stop-order"><small>{trial?'OLYMPUS TRIAL':'SCUPH DISPATCH'} · LEG 1/2 · {['Gardens Path','Marble Steps','Olympus View'][district]}</small>
-      <strong>{!started?'Read the barricades. Time your jumps.':steerNext?`Fence ahead · stay ${fence.side>0?'RIGHT ▶':'◀ LEFT'}`:jumpNow?'Jump now!':gap?`Gap ahead · bonus paw ${side}`:'Customer’s gate ahead'}</strong>
-      <span>{!started?'Arrows steer · Space jumps · Shift boosts. Clear a gap on assist for +25.':`Next: ${Math.ceil(Math.max(0,(steerNext?fence.at:gap??LENGTH)-run.distance))} m · ${run.gaps*75+run.badges*50+run.bonus} pts · Delay −${Math.min(run.mistakes,4)} ${mower?'stripes':'sec'}`}{record>0 && ` · Best ${record}`}</span></div>
+    <div className="stop-order"><small>{trial?'OLYMPUS TRIAL':shortcut?'RIDGE SHORTCUT':'SCUPH DISPATCH'} · LEG 1/2 · {['Gardens Path','Marble Steps','Olympus View'][district]}</small>
+      <strong>{!started?(chooseRoute?'Choose your route to the customer.':'Read the barricades. Time your jumps.'):steerNext?`Fence ahead · stay ${fence.side>0?'RIGHT ▶':'◀ LEFT'}`:jumpNow?'Jump now!':gap?`Gap ahead · bonus paw ${side}`:'Customer’s gate ahead'}</strong>
+      <span>{!started?'Arrows steer · Space jumps · Shift boosts. Clear a gap on assist for +25.':`Next: ${Math.ceil(Math.max(0,(steerNext?fence.at:gap??length)-run.distance))} m · ${run.gaps*75+run.badges*50+run.bonus} pts · Service clock ${clockDelay>0?'−':'+'}${Math.abs(clockDelay)}s`}{record>0 && ` · Best ${record}`}</span></div>
     <div className="ride-viewport"><canvas className="courier-scene" ref={canvas} aria-label="South Sound bike ride. Follow dispatch cues to steer and jump."/>
       {run.messageUntil>run.t&&<div className="ride-banner">{run.message}</div>}
-      <div className="ride-controls">{!started?<button className="ride-scoop" onClick={()=>start(true)}>🚲 Ride to {market} →</button>:<>
+      <div className="ride-controls">{!started?chooseRoute?<div className="dispatch-options">
+        <button onClick={()=>start(true)}><strong>🚲 Main road →</strong><small>Wider openings · standard service clock</small></button>
+        <button onClick={()=>{setShortcut(true);start(true)}}><strong>⚡ Ridge shortcut →</strong><small>Tighter jumps · +3s clean · saves ${SHORTCUT_SAVINGS} travel · ${SHORTCUT_REPAIR} repair per hit</small></button>
+      </div>:<button className="ride-scoop" onClick={()=>start(true)}>🚲 Ride to {market} →</button>:<>
         <button onClick={assist} disabled={!run.cells || run.t<run.assistUntil}>⚡ {run.t<run.assistUntil?'Boosting':`Boost ×${run.cells}`}</button>
         {['left','jump','right'].map(dir=>dir==='jump'?<button key={dir} className={`ride-jump ${jumpNow?'lit':''}`} onClick={hop}>↑ Jump</button>:<button key={dir} aria-label={`Steer ${dir}`} onPointerDown={e=>{e.currentTarget.setPointerCapture(e.pointerId);keys.current['arrow'+dir]=true}} onLostPointerCapture={()=>{keys.current['arrow'+dir]=false}}>{dir==='left'?'◀':'▶'}</button>)}
       </>}</div>

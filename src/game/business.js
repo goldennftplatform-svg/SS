@@ -26,12 +26,12 @@ export const BUSINESS_MILESTONES = [
   { id:'regional-business', name:'Regional Business', profit:6000, coins:350 },
 ]
 
-export function businessReceipt(mode, revenue, late, mistakes) {
+export function businessReceipt(mode, revenue, late, mistakes, adjustments = []) {
   const { travel, supplies, labor } = JOB_COSTS[mode]
-  const collected = Math.round(revenue*(late ? .5 : 1))
+  const collected = Math.round(revenue*(late ? .5 : 1)) + adjustments.reduce((sum, item) => sum + (item.kind === 'revenue' ? item.amount : 0), 0)
   const rework = Math.min(20, Math.max(0, mistakes)*3)
-  const costs = travel + supplies + labor + rework
-  return { collected, travel, supplies, labor, rework, costs, profit:collected-costs }
+  const costs = travel + supplies + labor + rework + adjustments.reduce((sum, item) => sum + (item.kind === 'cost' ? item.amount : 0), 0)
+  return { collected, travel, supplies, labor, rework, adjustments, costs, profit:collected-costs }
 }
 
 export function businessTotals(business) {

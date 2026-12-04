@@ -3,7 +3,9 @@ import test from 'node:test'
 import { dailyDispatch, mowPath } from '../src/game/dailyDispatch.js'
 import { migrateSave } from '../src/game/engine.js'
 import { updateRecurringContract } from '../src/game/contracts.js'
-import { businessTotals, businessWeek, recordBusinessJob } from '../src/game/business.js'
+import { businessReceipt, businessTotals, businessWeek, recordBusinessJob } from '../src/game/business.js'
+import { campaignLawn } from '../src/game/campaignLawns.js'
+import { dispatchAdjustments, MOWER_PAR } from '../src/game/dispatchChoices.js'
 
 function shortestRun({ rows, initial, fuel }) {
   let target=0n
@@ -32,6 +34,24 @@ test('all daily seeds are deterministic and solvable within the shared fuel budg
     assert.equal(shortestRun(dispatch),16)
   }
   assert.equal(seeds.size,8)
+})
+
+test('all campaign lawn layouts and their mirrors have a 16-stripe solution', () => {
+  for (let city = 0; city < 6; city++) {
+    assert.equal(shortestRun({ ...campaignLawn(city), fuel: MOWER_PAR }), MOWER_PAR)
+  }
+})
+
+test('dispatch decisions change simulated profit and flow into the ledger', () => {
+  const receipt = (mode, result, ride) => businessReceipt(mode, 155, !!result.late, 0, dispatchAdjustments(mode, result, ride))
+  assert.equal(receipt('route', {}, { shortcut: true, mistakes: 0 }).profit, receipt('route', {}).profit + 4)
+  assert.equal(receipt('route', {}, { shortcut: true, mistakes: 2 }).profit, receipt('route', {}).profit - 2)
+  assert.equal(receipt('mower', { stripes: 18 }).profit, receipt('mower', { stripes: 16 }).profit - 6)
+  const walk = receipt('walk', { packPlan: 'steady', cleanPasses: 8, bridgesClear: 3 })
+  assert.equal(walk.profit, receipt('walk', {}).profit + 3)
+  assert.equal(receipt('walk', { packPlan: 'brisk', late: true, cleanPasses: 8, bridgesClear: 3 }).adjustments.length, 0)
+  const { business } = recordBusinessJob({ towns:{}, milestones:[] }, 0, walk)
+  assert.equal(businessTotals(business).profit, walk.profit)
 })
 
 test('a recurring customer requires distinct profitable jobs and pays once per later day',()=>{

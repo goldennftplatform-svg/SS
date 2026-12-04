@@ -18,13 +18,17 @@ test.beforeEach(async ({ page }) => {
   })
 })
 
-async function startDispatch(page, isMobile) {
+async function startCampaign(page, isMobile) {
   await page.goto('/')
   await expect(page.getByRole('heading', { name: 'Hello, House of Cedar Fox.' })).toBeVisible()
   await expect(page.locator('.scuph-shell')).toHaveCount(0)
   const start = page.getByRole('button', { name: /start game/i })
   if (isMobile) await start.tap()
   else await start.press('Enter')
+}
+
+async function startDispatch(page, isMobile) {
+  await startCampaign(page, isMobile)
   await page.getByRole('button', { name: /play mower maze/i }).click()
   await expect(page.getByRole('heading', { name: 'Clear the sacred grove.' })).toBeVisible()
 }
@@ -72,5 +76,47 @@ test('a loss shows its receipt without celebratory effects', async ({ page, isMo
   await startDispatch(page, isMobile)
   await mow(page, isMobile, Array.from({ length: 20 }, (_, i) => i % 2 ? ['left', 0] : ['right', 1]))
   await expect(page.getByRole('region', { name: 'Simulated job receipt' }).locator('.business-loss')).toBeVisible()
+  await expect(page.getByText(/Fuel over budget.*\$12 to profit/)).toBeVisible()
   await expect(page.locator('.olympus-burst')).toHaveCount(0)
+})
+
+test('the ridge shortcut changes the course, service clock, and receipt', async ({ page, isMobile }) => {
+  await page.clock.install()
+  await startCampaign(page, isMobile)
+  await page.getByRole('button', { name: /play ebike route/i }).click()
+  await expect(page.getByRole('button', { name: /main road/i })).toBeVisible()
+  await page.getByRole('button', { name: /ridge shortcut/i }).click()
+  await expect(page.locator('.stop-order')).toContainText('RIDGE SHORTCUT')
+  await page.clock.runFor(11000)
+  await expect(page.getByText('4s off the service clock')).toBeVisible()
+  await page.getByRole('button', { name: /open gate/i }).click()
+  await page.clock.runFor(24000)
+  await expect(page.getByText(/Shortcut travel savings.*\+\$4 to profit/)).toBeVisible()
+  await expect(page.getByText(/Shortcut repairs.*\$27 to profit/)).toBeVisible()
+})
+
+test('a steady walk earns the pack premium with a five-whistle budget', async ({ page, isMobile }) => {
+  await page.clock.install()
+  await startCampaign(page, isMobile)
+  await page.getByRole('button', { name: /play pack walk/i }).click()
+  await page.getByRole('button', { name: /steady walk/i }).click()
+  const course = [0, 2, 2, 2, 0, 0, 0, 2, 2]
+  const timer = page.getByRole('progressbar', { name: 'Time until the obstacle' })
+  const remaining = () => timer.evaluate(progress => Math.ceil(progress.value * 1000))
+  let lane = 1
+  for (const [leg, target] of course.entries()) {
+    while (lane !== target) {
+      await page.getByRole('button', { name: lane < target ? 'Walk right' : 'Walk left' }).click()
+      lane += Math.sign(target - lane)
+    }
+    if ([3, 4, 5, 7, 8].includes(leg)) {
+      await page.clock.runFor(Math.max(0, (await remaining()) - 900))
+      await page.getByRole('button', { name: /heel!/i }).click()
+      await expect(page.getByRole('button', { name: /pack at heel/i })).toBeDisabled()
+    }
+    await page.clock.runFor((await remaining()) + 60)
+    if (leg < course.length - 1) await expect(page.getByText(`${leg+1}/9 clean passes`)).toBeVisible()
+  }
+  await expect(page.getByText(/Steady-pace labor.*\$9 to profit/)).toBeVisible()
+  await expect(page.getByText(/Pack cohesion premium.*\+\$12 to profit/)).toBeVisible()
 })

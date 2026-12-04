@@ -51,6 +51,9 @@ export default function Results({ rewards, save, leveledUp, needsPerk, celebrate
             <div><dt>Costs</dt><dd>{businessMoney(receipt.costs)}</dd></div>
           </dl>
           <p>Labor {businessMoney(receipt.labor)} · Travel {businessMoney(receipt.travel)} · Supplies {businessMoney(receipt.supplies)} · Rework {businessMoney(receipt.rework)}</p>
+          {receipt.adjustments.map(item => <p key={item.label}>
+            <strong>{item.label}</strong> · {item.amount < 0 || item.kind === 'revenue' ? '+' : '−'}{businessMoney(Math.abs(item.amount))} to profit
+          </p>)}
           <p>Margin: {businessMargin(receipt.profit,receipt.collected)}{rewards.late?' · Late: half revenue collected':''}</p>
           {rewards.recurringMessage&&<p>{rewards.recurringMessage}</p>}
           {rewards.fieldwork&&<p><strong>{rewards.fieldwork}</strong></p>}
