@@ -31,7 +31,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate}){
         <p>Eight realms stand between Argos and the Throne of Hercules. Read the road, finish each job before time runs out, and earn a foothold in Olympus.</p>
         <div className="hero-actions">
           <button className="primary-btn" onClick={()=>onNavigate('map')}>Start / Continue Adventure</button>
-          <button className="ghost-btn" onClick={()=>onNavigate('academy')}>Train in Academy</button>
+          <button className="ghost-btn" onClick={()=>onNavigate('academy')}>Free Business Sprint</button>
           <button className="ghost-btn" onClick={()=>onNavigate('token')}>$SCUPH Info</button>
         </div>
       </div>

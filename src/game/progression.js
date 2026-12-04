@@ -10,9 +10,8 @@ export function completeAcademyLesson(save, moduleId, lessonId, xpReward = 35) {
   const already = !!lessons[lessonId]
   lessons[lessonId] = true
   const moduleDef = ACADEMY_MODULES.find(m => m.id === moduleId)
-  const doneCount = Object.values(lessons).filter(Boolean).length
   mod.lessons = lessons
-  mod.completed = !!moduleDef && doneCount >= moduleDef.lessons.length
+  mod.completed = !!moduleDef && moduleDef.lessons.every(lesson => lessons[lesson.id])
   academy[moduleId] = mod
   next.academy = academy
   if (!already) {
@@ -25,7 +24,7 @@ export function completeAcademyLesson(save, moduleId, lessonId, xpReward = 35) {
 
 export function academyProgress(save){
   const total = ACADEMY_MODULES.reduce((a,m)=>a+m.lessons.length,0)
-  const done = ACADEMY_MODULES.reduce((a,m)=>a+Object.values(save.academy?.[m.id]?.lessons||{}).filter(Boolean).length,0)
+  const done = ACADEMY_MODULES.reduce((a,m)=>a+m.lessons.filter(lesson=>save.academy?.[m.id]?.lessons?.[lesson.id]).length,0)
   return { done, total, pct: total?Math.round(done/total*100):0 }
 }
 

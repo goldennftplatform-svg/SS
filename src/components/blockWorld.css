@@ -72,6 +72,22 @@
 .rider-board form{display:grid;gap:10px}.rider-board li{text-align:left;padding:8px;border-bottom:1px solid #28633B}.rider-board li b{float:right}.rider-board h2{font-size:18px;margin-top:24px}
 .pack-trail{display:block;width:min(100%,43vh);margin:0 auto 5px;border:3px solid #FFC53D;border-radius:8px;background:#28633B}
 .relay-arena{display:block;width:min(100%,60vh);margin:0 auto 10px;border:3px solid #FFC53D;box-shadow:0 4px #1a1627}
+.relay-mode main{max-width:560px}
+.relay-hud,.relay-chain{padding:6px 10px;background:#1a1724;color:#fff1d2;border:1px solid #b28d53}
+.relay-hud .relay-low{color:#ff9d81}
+.relay-chain{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;margin:4px 0 8px;font-size:13px;color:#e8cc85}
+.relay-chain progress{width:100%;height:8px;accent-color:#aee16a}
+.relay-pickup{cursor:pointer}
+.relay-team,.relay-relics{display:grid;gap:4px;margin:6px 0}
+.relay-team{grid-template-columns:repeat(3,minmax(0,1fr))}
+.relay-relics{grid-template-columns:repeat(6,minmax(0,1fr))}
+.relay-mode .relay-team button,.relay-mode .relay-relics button{min-width:0;padding:4px;display:grid;place-items:center;background:#22213a;color:#fff1d2;border-color:#b28d53;border-radius:0}
+.relay-mode .relay-team button{border-top:3px solid var(--runner-color)}
+.relay-mode .relay-team button[aria-pressed=true]{background:#394b3b;color:#eeffcf;border-color:#aee16a}
+.relay-mode .relay-relics button[data-state=Field]:enabled{background:#f5db65;color:#232139}
+.relay-mode .relay-relics button[data-state=Home]{background:#31574a;border-color:#9ac38b}
+.relay-mode .relay-team button:disabled,.relay-mode .relay-relics button:disabled{opacity:1;cursor:default}
+.relay-mode .relay-team small,.relay-mode .relay-relics small{font:inherit;font-size:clamp(9px,2.6vw,11px);letter-spacing:0;color:inherit}
 .pack-walk main{padding-top:8px}.pack-walk p{margin:8px 0}.pack-order{padding:5px;background:#1A1712;color:#FFC53D}.pack-walk .mow-pad button:disabled{opacity:.65}
 .mow-board {touch-action:none;user-select:none}.pack-trail,.mow-pad button{touch-action:manipulation;user-select:none}
 .mow-board .trim{animation:clip-grass .2s ease-out}.mow-pad button:active,.ride-controls button:active{transform:translateY(2px);filter:brightness(1.16)}

@@ -24,7 +24,7 @@ function district(c) {
 }
 const polygons = cities.map(district)
 
-export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard,onShowDialogue, muted, onToggleSound, embedded=false }) {
+export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard,onShowDialogue, onAcademy, muted, onToggleSound, embedded=false }) {
   const [zoom, setZoom] = useState(1)
   const box = useRef(null)
   const c = cities[id]
@@ -65,6 +65,7 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
           <Install />
           <button onClick={onBoard}>🏆 Rider leaderboard</button>
           <button onClick={onHQ}>Crew & HQ ↗</button>
+          {onAcademy&&<button onClick={onAcademy}>Free Business Sprint ↗</button>}
         </div>
       </header>
 
