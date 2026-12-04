@@ -5,6 +5,8 @@ import { achievementProgress, academyProgress } from '../../game/progression.js'
 import { progressToNextLevel } from '../../game/engine.js'
 import { OLYMPUS } from '../../data/olympusAssets.js'
 import { GEAR } from '../../data/gear.js'
+import { MAX_LEVEL, careerRank } from '../../data/career.js'
+import CareerBadge from '../CareerBadge.jsx'
 import { RELAY_LIMIT, TRIAL_RELAY_LIMIT } from '../FetchRelay.jsx'
 import { BlockArt } from '../BlockArt.jsx'
 import OlympusCamp from './OlympusCamp.jsx'
@@ -31,6 +33,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
   const trial = save.settings.trials === true
   const records = trial ? save.trialRecords : save.routeRecords
   const nextGear = GEAR.find(item=>item.level>save.level)
+  const rank = careerRank(save.level)
   useEffect(() => {
     const keydown = (event) => {
       if (event.defaultPrevented || event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
@@ -59,12 +62,16 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
     </section>
 
     <div className="stat-grid camp-stats">
-      <div className="stat-card"><div className="label">LEVEL</div><div className="value">{save.level}</div><div className="xpbar" aria-label={`${xp.current} of ${xp.need} XP`}><i style={{width:`${xp.pct}%`}}/></div></div>
+      <div className="stat-card"><div className="label">LEVEL</div><div className="value">{save.level}/{MAX_LEVEL}</div><div className="xpbar" aria-label={xp.label}><i style={{width:`${xp.pct}%`}}/></div></div>
       <div className="stat-card"><div className="label">GAME COINS</div><div className="value"><img src={OLYMPUS.items.coin.icon} alt="" width="22" height="22"/> {save.coins.toLocaleString()}</div></div>
       <div className="stat-card"><div className="label">CAMPAIGN</div><div className="value">{campaignDone}/{cities.length}</div></div>
       <div className="stat-card"><div className="label">ACHIEVEMENTS</div><div className="value">{unlockedAch}/{ach.length}</div></div>
     </div>
 
+    <div className="career-preview">
+      <div><CareerBadge rank={rank}/><span>{rank.title} · {xp.label}</span></div>
+      <button className="ghost-btn" onClick={()=>onNavigate('career')}>Career ranks →</button>
+    </div>
     <div className="section-title dispatch-title"><h2>Choose a dispatch</h2><span>Keyboard: <kbd>1</kbd>–<kbd>6</kbd></span></div>
     <TrialToggle enabled={trial} onChange={onTrialChange}/>
     <div className="mode-cards dispatch-modes">

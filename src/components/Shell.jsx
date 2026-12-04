@@ -3,6 +3,7 @@ import { progressToNextLevel } from '../game/engine.js'
 import { BRAND_ART, CHARACTERS } from '../data/gameData.js'
 import { getOlympusPortrait } from '../data/olympusAssets.js'
 import { achievementProgress, academyProgress } from '../game/progression.js'
+import { careerRank } from '../data/career.js'
 
 const NAV = [
   ['home','PLAY'],['map','CAMPAIGN MAP'],['characters','CHARACTERS'],['academy','ACADEMY'],['community','COMMUNITY'],['fame','HALL OF FAME'],['token','$SCUPH']
@@ -20,7 +21,8 @@ export default function Shell({save,screen,setScreen,children,onToggleSound,mute
       </div>
       <div className="profile-mini">
         <div className="row"><strong style={{display:"flex",alignItems:"center",gap:8}}><img src={getOlympusPortrait(active.id)} alt="" width="28" height="28" style={{imageRendering:"pixelated"}}/> {active.name}</strong><span>Lv {save.level}</span></div>
-        <div className="xpbar" aria-label="XP progress"><i style={{width:`${xp.pct}%`}}/></div>
+        <button className="rank-nav" onClick={()=>{setScreen('career');window.scrollTo(0,0)}} aria-label={`Career ranks: ${careerRank(save.level).title}`}>{careerRank(save.level).title} ↗</button>
+        <div className="xpbar" aria-label={xp.label}><i style={{width:`${xp.pct}%`}}/></div>
         <div className="row" style={{marginTop:8}}><span>{save.coins.toLocaleString()} game coins</span><span>🦴 {save.bones}</span><span>🏆 {ach}</span></div>
         <div className="small" style={{marginTop:6}}>Academy {ap.done}/{ap.total}</div>
       </div>

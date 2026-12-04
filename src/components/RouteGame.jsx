@@ -32,7 +32,7 @@ export default function RouteGame({ market, cityId=0, characterId, gear, urgency
   const canvas=useRef(null), painter=useRef(null)
   const hat=gearForSlot(gear?.hat,'hat',level)
   useEffect(()=>{
-    const hatLayers=hat&&GEAR_SHAPES[hat.id].map((shape,index)=>({shape,color:index===0?'#22172b':hat.colors[index]}))
+    const hatLayers=hat&&GEAR_SHAPES[hat.art??hat.id].map((shape,index)=>({shape,color:index===0?'#22172b':hat.colors[index]}))
     const draw=rideRenderer(canvas.current,{market,night:urgency,gaps:GAPS,paws,fences,opening,length:LENGTH,lift,hatLayers,jersey:char.id==='sir-scoops'?null:char.color})
     painter.current=draw;draw(run)
     const observer=new ResizeObserver(()=>draw(run));observer.observe(canvas.current)

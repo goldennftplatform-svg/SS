@@ -110,7 +110,6 @@ export const STORY_BEATS = [
   { level: 5, title: 'Scuph Franchise', text: 'You built this from a bedroom dream into a Maple Valley crew.' },
 ]
 
-export const XP_PER_LEVEL = (level) => 100 + (level - 1) * 60
 
 // Yard Job phases - a full customer visit, not just a drive-by scoop.
 export const YARD_PHASES = [

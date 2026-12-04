@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import { ACADEMY_MODULES } from '../../data/academy.js'
+import { MAX_LEVEL } from '../../data/career.js'
 import { academyProgress, completeAcademyLesson } from '../../game/progression.js'
 
 export default function AcademyScreen({save,onSave,onMap}){
@@ -44,7 +45,7 @@ export default function AcademyScreen({save,onSave,onMap}){
         <div style={{marginTop:12}}><strong>Quiz:</strong> {lesson.quiz.q}{lesson.quiz.options.map((o,i)=><label key={i} style={{display:'block',margin:'6px 0'}}><input type="radio" name="q" checked={quizPick===i} onChange={()=>setQuizPick(i)}/> {o}</label>)}</div>
         <div style={{marginTop:12}}><strong>Scenario:</strong> {lesson.scenario}{lesson.scenarioOptions.map((o,i)=><label key={i} style={{display:'block',margin:'6px 0'}}><input type="radio" name="s" checked={scenarioPick===i} onChange={()=>setScenarioPick(i)}/> {o}</label>)}</div>
         <div style={{display:'flex',gap:8,marginTop:12,alignItems:'center'}}>
-          {done?<span className="badge">Completed</span>:<button className="primary-btn" onClick={submit} disabled={quizPick==null||scenarioPick==null}>Complete Lesson (+35 XP)</button>}
+          {done?<span className="badge">Completed</span>:<button className="primary-btn" onClick={submit} disabled={quizPick==null||scenarioPick==null}>{save.level<MAX_LEVEL?'Complete Lesson (+35 XP)':'Complete Lesson'}</button>}
           {done&&activeLesson+1<mod.lessons.length&&<button className="primary-btn" onClick={()=>selectLesson(mod.id,activeLesson+1)}>Next stop →</button>}
           {done&&mod.id==='business'&&activeLesson===mod.lessons.length-1&&<button className="primary-btn" onClick={onMap}>Practice on the map →</button>}
         </div>

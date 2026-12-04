@@ -1,7 +1,8 @@
-﻿import { CHARACTERS, SERVICES, XP_PER_LEVEL, pickPerkChoices } from '../data/gameData.js'
+﻿import { CHARACTERS, SERVICES, pickPerkChoices } from '../data/gameData.js'
 import { open } from './region.js'
 import { evaluateAchievements, ACHIEVEMENTS } from '../data/achievements.js'
 import { gearForSlot } from '../data/gear.js'
+import { MAX_LEVEL, xpForLevel } from '../data/career.js'
 
 const SAVE_KEY = 'scuph-safari-save-v1'
 export const SAVE_VERSION = 2
@@ -55,7 +56,7 @@ export function migrateSave(raw){
     settings: { ...base.settings, ...(s.settings || {}) },
   }
   // normalize known fields
-  merged.level = Math.max(1, Number(merged.level)||1)
+  merged.level = Math.min(MAX_LEVEL, Math.max(1, Math.floor(Number(merged.level))||1))
   merged.gear = {
     hat: gearForSlot(s.gear?.hat, 'hat', merged.level)?.id ?? null,
     tool: gearForSlot(s.gear?.tool, 'tool', merged.level)?.id ?? null,
@@ -63,6 +64,7 @@ export function migrateSave(raw){
   merged.coins = Math.max(0, Number(merged.coins)||0)
   merged.bones = Math.max(0, Number(merged.bones)||0)
   merged.xp = Math.max(0, Number(merged.xp)||0)
+  if (merged.level === MAX_LEVEL) merged.xp = 0
   merged.reputation = Math.max(0, Math.min(5, Number(merged.reputation)||0))
   merged.streak = Math.max(1, Number(merged.streak)||1)
   if(!CHARACTERS.some(c=>c.id===merged.activeCharacter)) merged.activeCharacter = base.activeCharacter
@@ -109,8 +111,26 @@ export function upgradeCost(upgrade, currentLevel) {
 }
 
 export function progressToNextLevel(xp, level) {
-  const need = XP_PER_LEVEL(level)
-  return { current: xp, need, pct: Math.min(100, (xp / need) * 100) }
+  if (level >= MAX_LEVEL) return { current: 0, need: 0, pct: 100, label: 'MAX LEVEL' }
+  const need = xpForLevel(level)
+  return { current: xp, need, pct: Math.min(100, (xp / need) * 100), label:`${xp.toLocaleString()} / ${need.toLocaleString()} XP` }
+}
+
+export function advanceXp(next, amount) {
+  if (next.level >= MAX_LEVEL) return next
+  const previousLevel = next.level
+  next.xp += amount
+  while (next.level < MAX_LEVEL && next.xp >= xpForLevel(next.level)) {
+    next.xp -= xpForLevel(next.level)
+    next.level += 1
+  }
+  if (next.level === MAX_LEVEL) next.xp = 0
+  if (next.level > previousLevel) {
+    const unlockedHere = item => item.unlockLevel > previousLevel && item.unlockLevel <= next.level
+    next.unlockedCharacters = [...new Set([...next.unlockedCharacters, ...CHARACTERS.filter(unlockedHere).map(c=>c.id)])]
+    next.unlockedServices = [...new Set([...next.unlockedServices, ...SERVICES.filter(unlockedHere).map(s=>s.id)])]
+  }
+  return next
 }
 
 export function scoreRoute({ performance, urgency = false, character, mistakes = 0 }) {
@@ -154,7 +174,6 @@ export function applyRewards(save, rewards) {
   const next = migrateSave({ ...save, upgrades: { ...save.upgrades }, achievementStats: { ...save.achievementStats } })
   next.coins += rewards.coins
   next.bones += rewards.bones
-  next.xp += rewards.xp
   next.totalStars += rewards.stars
   next.routesCompleted += 1
   if (rewards.yard) next.yardJobsCompleted = (next.yardJobsCompleted || 0) + 1
@@ -163,17 +182,7 @@ export function applyRewards(save, rewards) {
   next.achievementStats.bestStars = Math.max(next.achievementStats.bestStars||0, rewards.stars||0)
   if(rewards.yard && rewards.stars===3) next.achievementStats.perfectYards = (next.achievementStats.perfectYards||0)+1
 
-  const need = XP_PER_LEVEL(next.level)
-  if (next.xp >= need) {
-    next.xp -= need
-    next.level += 1
-    const newlyUnlocked = CHARACTERS.filter((c) => c.unlockLevel === next.level).map((c) => c.id)
-    next.unlockedCharacters = [...new Set([...next.unlockedCharacters, ...newlyUnlocked])]
-    const newServices = SERVICES.filter((s) => s.unlockLevel === next.level).map((s) => s.id)
-    next.unlockedServices = [...new Set([...next.unlockedServices, ...newServices])]
-    next.levelUpFlash = true
-  }
-  return unlockAchievements(next)
+  return unlockAchievements(advanceXp(next,rewards.xp))
 }
 
 export function makeContract(save, cities) {

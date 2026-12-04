@@ -34,7 +34,7 @@ export const GEAR_SHAPES = {
 export function GearArt({ id, className='', label }) {
   const item = GEAR.find(entry=>entry.id===id)
   if (!item) return null
-  const [shadow, fill, shine] = GEAR_SHAPES[id]
+  const [shadow, fill, shine] = GEAR_SHAPES[item.art??id]
   return <svg className={`gear-art ${className}`} viewBox="0 0 24 24" role={label?'img':undefined} aria-label={label} aria-hidden={!label||undefined} shapeRendering="crispEdges">
     <path d={shadow} fill="#22172b"/><path d={fill} fill={item.colors[1]}/><path d={shine} fill={item.colors[2]}/>
     {item.slot==='hat'&&<path d="M5 13h14v1H5z" fill={item.colors[0]}/>}

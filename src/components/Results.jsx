@@ -3,9 +3,13 @@ import CharacterSprite from './CharacterSprite.jsx'
 import { characterById } from '../game/engine.js'
 import { GearArt } from './GearArt.jsx'
 import RewardDisclosure, { GAME_REWARD_NOTICE } from './RewardDisclosure.jsx'
+import CareerBadge from './CareerBadge.jsx'
+import { MAX_LEVEL } from '../data/career.js'
+import { progressToNextLevel } from '../game/engine.js'
 
-export default function Results({ rewards, save, leveledUp, onContinue, onReplay }) {
+export default function Results({ rewards, save, leveledUp, needsPerk, onContinue, onReplay }) {
   const { stars, coins, bones, xp, repDelta } = rewards
+  const progress = progressToNextLevel(save.xp,save.level)
   return (
     <div className="screen results-screen dispatch-results realm-bg realm-golden-acropolis">
       <div className="results-card">
@@ -19,7 +23,7 @@ export default function Results({ rewards, save, leveledUp, onContinue, onReplay
         {rewards.trial && <p className="scuph-bonus-prompt"><strong>TRIAL BONUS</strong> <span>{rewards.trialBonus ? `+${rewards.trialBonus} game coins` : 'Finish on time with 2 stars or more to earn it.'}</span></p>}
         <div className="rewards-grid">
           <div><span>🪙</span><strong>+{coins}</strong><small>Game coins</small></div>
-          <div><span>✨</span><strong>+{xp}</strong><small>XP</small></div>
+          <div><span>✨</span><strong>{xp?`+${xp}`:'MAX'}</strong><small>XP</small></div>
           <div><span>🏛️</span><strong>{repDelta >= 0 ? '+' : ''}{repDelta.toFixed(1)}</strong><small>Reputation</small></div>
           <div><span>🦴</span><strong>+{bones}</strong><small>Bones</small></div>
           {rewards.contractBonus > 0 && <div className="contract-bonus"><span>📜</span><strong>+{rewards.contractBonus}</strong><small>Decree</small></div>}
@@ -27,11 +31,13 @@ export default function Results({ rewards, save, leveledUp, onContinue, onReplay
         <div className="revenue-line">Simulated treasury: <strong>{save.franchiseRevenue.toLocaleString()}</strong></div>
         <p className="reward-note">{GAME_REWARD_NOTICE}</p>
         <details className="reward-details"><summary>Game reward rules</summary><RewardDisclosure/></details>
-        {leveledUp && <div className="level-up-banner">⚡ LEVEL UP! You're now Level {save.level} — new heroes & services unlocked!</div>}
+        {rewards.promotion?<div className="career-result"><CareerBadge rank={rewards.promotion}/><div>PROMOTION · LEVEL {save.level}<strong>{rewards.promotion.title}</strong></div></div>
+          :leveledUp&&<div className="level-up-banner">LEVEL UP · {save.level} / {MAX_LEVEL}</div>}
+        <p className="reward-note">Career · {progress.label}</p>
         {rewards.gearUnlocks?.length>0&&<div className="gear-unlocks" aria-label="New locker gear">{rewards.gearUnlocks.map(item=><span key={item.id}><GearArt id={item.id}/>Unlocked: {item.name}</span>)}</div>}
         <div className="dispatch-result-actions">
           {onReplay && <button className="btn btn-primary big" onClick={onReplay}>↻ Run it again</button>}
-          <button className={onReplay?'ghost-btn':'btn btn-primary big'} onClick={onContinue}>{leveledUp?'Choose your perk →':'Return to Atlas'}</button>
+          <button className={onReplay?'ghost-btn':'btn btn-primary big'} onClick={onContinue}>{needsPerk?'Choose your perk →':'Return to Atlas'}</button>
         </div>
       </div>
     </div>

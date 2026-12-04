@@ -9,6 +9,7 @@ import FetchRelay from './components/FetchRelay.jsx'
 import RiderBoard from './components/RiderBoard.jsx'
 import Shell from './components/Shell.jsx'
 import HomeScreen from './components/screens/HomeScreen.jsx'
+import CareerScreen from './components/screens/CareerScreen.jsx'
 import CharactersScreen from './components/screens/CharactersScreen.jsx'
 import AcademyScreen from './components/screens/AcademyScreen.jsx'
 import CommunityScreen from './components/screens/CommunityScreen.jsx'
@@ -23,6 +24,7 @@ import { audio } from './audio/chiptune.js'
 import { buildLines } from './data/dialogue.js'
 import { OLYMPUS_TRIAL_BONUS, SCUPH_ROUTE_BONUS, SCUPH_ROUTE_TARGET } from './data/gameData.js'
 import { GEAR, gearForSlot } from './data/gear.js'
+import { MAX_LEVEL, careerRank } from './data/career.js'
 import { cities, open, owned, count, expand, dividend, canvass, neighbors } from './game/region.js'
 import {
   loadSave, persistSave, applyRewards, buyUpgrade, scoreRoute, scoreYardJob, characterById,
@@ -40,6 +42,7 @@ export default function App() {
   const [lastRewards, setLastRewards] = useState(null)
   const [leveledUp, setLeveledUp] = useState(false)
   const [perkChoices, setPerkChoices] = useState([])
+  const [perkReturn, setPerkReturn] = useState('map')
   const [dialogue, setDialogue] = useState(null)
   const [callout, setCallout] = useState(null)
   const [muted, setMuted] = useState(audio.muted)
@@ -114,6 +117,7 @@ export default function App() {
 
   const completeJob = (result, scorer) => {
     const rewards = scorer(result)
+    if (save.level >= MAX_LEVEL) rewards.xp = 0
     const recordKey = `${jobConfig.city}:${jobConfig.type}`
     const recordType = jobConfig.trial ? 'trialRecords' : 'routeRecords'
     const previousBest = save[recordType]?.[recordKey]
@@ -169,6 +173,8 @@ export default function App() {
 
     const didLevel = next.level > save.level
     rewards.gearUnlocks = GEAR.filter(item=>item.level>save.level && item.level<=next.level)
+    const promotedRank = careerRank(next.level)
+    rewards.promotion = promotedRank !== careerRank(save.level) ? promotedRank : null
     setLeveledUp(didLevel)
     if (didLevel) setPerkChoices(rollPerkChoices(next))
     else setPerkChoices([])
@@ -194,14 +200,24 @@ export default function App() {
   const afterResults = () => {
     if (leveledUp && perkChoices.length > 0) {
       audio.fanfare()
-      showDialogue('levelUp', { level: save.level }, () => setScreen('perk'))
+      setPerkReturn('map')
+      setScreen('perk')
     } else setScreen('map')
   }
 
   const pickPerk = (id) => {
     audio.select()
-    setSave((s) => grantPerk(s, id))
-    setScreen('map')
+    if (id) setSave((s) => grantPerk(s, id))
+    setScreen(perkReturn)
+  }
+
+  const saveLesson = (next) => {
+    setSave(next)
+    if (next.level <= save.level) { audio.coin(); return }
+    audio.fanfare()
+    setPerkChoices(rollPerkChoices(next))
+    setPerkReturn('academy')
+    setScreen('perk')
   }
 
   const reset = () => {
@@ -263,8 +279,8 @@ export default function App() {
           onQuit={() => setScreen('home')} />
       )}
       {screen === 'results' && lastRewards && (
-        <Results rewards={lastRewards} save={save} leveledUp={leveledUp} onContinue={afterResults}
-          onReplay={leveledUp?undefined:()=>briefJob(jobConfig.type)} />
+        <Results rewards={lastRewards} save={save} leveledUp={leveledUp} needsPerk={leveledUp&&perkChoices.length>0} onContinue={afterResults}
+          onReplay={leveledUp&&perkChoices.length>0?undefined:()=>briefJob(jobConfig.type)} />
       )}
       {screen === 'perk' && (
         <PerkScreen choices={perkChoices} newLevel={save.level} onPick={pickPerk} />
@@ -273,9 +289,10 @@ export default function App() {
       ) : (
         <Shell save={save} screen={screen} setScreen={setScreen} onToggleSound={()=>audio.toggleMute()} muted={muted}>
           {screen==='home' && <HomeScreen save={save} cityId={city} onPlay={(mode)=>{ if(open(save,city)) briefJob(mode); else setScreen('map') }} onNavigate={setScreen} onTrialChange={setTrials} />}
+          {screen==='career' && <CareerScreen save={save} onLocker={()=>setScreen('locker')} onMap={()=>setScreen('map')}/>}
           {screen==='map' && <Region save={save} id={city} select={(i)=>{audio.tap(); setCity(i)}} onHQ={()=>setScreen('home')} onBoard={()=>setScreen('fame')} onAcademy={()=>setScreen('academy')} onFlyer={()=>{audio.tap(); setSave(s=>canvass(s,city))}} onJob={briefJob} onShowDialogue={showDialogue} onTrialChange={setTrials} {...gameProps} />}
           {(screen==='characters'||screen==='locker') && <CharactersScreen save={save} lockerFirst={screen==='locker'} onEquip={equipGear} onSelect={(id)=>{audio.select(); setSave(s=>({...s,activeCharacter:id}))}} />}
-          {screen==='academy' && <AcademyScreen save={save} onSave={(s)=>{audio.coin(); setSave(s)}} onMap={()=>setScreen('map')} />}
+          {screen==='academy' && <AcademyScreen save={save} onSave={saveLesson} onMap={()=>setScreen('map')} />}
           {screen==='community' && <CommunityScreen save={save} onFame={()=>setScreen('fame')} />}
           {screen==='fame' && <FameScreen save={save} onPlay={playMode} />}
           {screen==='token' && <TokenScreen />}

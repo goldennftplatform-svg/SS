@@ -7,6 +7,7 @@ import './region.css'
 import colors from '../data/palette.json'
 import { getRealmForCity } from '../data/olympusAssets.js'
 import TrialToggle from './TrialToggle.jsx'
+import { progressToNextLevel } from '../game/engine.js'
 
 const missions = { yard: '🚜 Yard refresh', route: '⚡ eBike route', urgent: '🚨 Rush cleanup', mower: '🌱 Mower Maze', walk:'🐕 Pack Walk', fetch:'🎾 Fetch Relay' }
 const emojiFor = { yard: '🍂', route: '🚲', urgent: '🚨' }
@@ -36,6 +37,7 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
   const nextChar = CHARACTERS.find((x) => x.unlockLevel > save.level)
   const nextService = SERVICES.find((x) => x.unlockLevel > save.level)
   const nextUnlock = nextChar || nextService
+  const careerXp = progressToNextLevel(save.xp,save.level)
   const campaignPct = Math.round((branches.length / cities.length) * 100)
   const contract = save.contract
   const contractCity = contract ? cities[contract.city] : null
@@ -76,7 +78,7 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
           <div className="tracker-bar"><i style={{ width: `${campaignPct}%` }} /></div>
           <b>{branches.length}/{cities.length} branches · {campaignPct}%</b>
         </div>
-        <div className="tracker-chip"><span>⭐</span><b>Lv {save.level}</b><small>XP {save.xp}</small></div>
+        <div className="tracker-chip"><span>⭐</span><b>Lv {save.level}</b><small>{careerXp.label}</small></div>
         <div className="tracker-chip"><span>🪙</span><b>{save.coins}</b><small>game coins</small></div>
         <div className="tracker-chip"><span>🌟</span><b>{save.reputation.toFixed(1)}</b><small>reputation</small></div>
         <div className="tracker-chip"><span>🔥</span><b>{save.streak || 1}×</b><small>streak</small></div>
@@ -168,7 +170,7 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
 
           {nextUnlock && <><hr /><small>NEXT UNLOCK · LEVEL {nextUnlock.unlockLevel}</small>
             <div className="unlock-row"><span>{nextChar ? nextChar.sprite : nextService.icon}</span><b>{nextChar?.name || nextService.name}</b></div>
-            <div className="unlock-bar"><i style={{ width: `${Math.min(100, (save.xp / (100 + (save.level - 1) * 60)) * 100)}%` }} /></div></>}
+            <div className="unlock-bar"><i style={{ width: `${careerXp.pct}%` }} /></div></>}
 
           <hr /><small>RECENT DISPATCHES</small>
           <ul className="event-log">

@@ -1,6 +1,7 @@
 ﻿import { ACHIEVEMENTS } from '../data/achievements.js'
 import { ACADEMY_MODULES } from '../data/academy.js'
-import { migrateSave, unlockAchievements } from './engine.js'
+import { advanceXp, migrateSave, unlockAchievements } from './engine.js'
+import { MAX_LEVEL } from '../data/career.js'
 
 export function completeAcademyLesson(save, moduleId, lessonId, xpReward = 35) {
   const next = migrateSave(save)
@@ -15,9 +16,10 @@ export function completeAcademyLesson(save, moduleId, lessonId, xpReward = 35) {
   academy[moduleId] = mod
   next.academy = academy
   if (!already) {
-    next.xp += xpReward
+    const earnedXp = next.level < MAX_LEVEL ? xpReward : 0
+    advanceXp(next, earnedXp)
     next.coins += 10
-    next.eventLog = [{ text:`🎓 Academy: ${moduleDef?.title || moduleId} lesson complete · +${xpReward} XP`, at:Date.now() }, ...(next.eventLog||[])].slice(0,6)
+    next.eventLog = [{ text:`🎓 Academy: ${moduleDef?.title || moduleId} lesson complete · ${earnedXp?`+${earnedXp} XP`:'+10 game coins'}`, at:Date.now() }, ...(next.eventLog||[])].slice(0,6)
   }
   return unlockAchievements(next)
 }

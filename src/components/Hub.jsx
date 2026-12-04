@@ -27,7 +27,7 @@ export default function Hub({ save, onMap, onBuyUpgrade, onSelectCharacter, onRe
 
       <div className="xp-bar-wrap">
         <div className="xp-bar" style={{ width: `${progress.pct}%` }} />
-        <span className="xp-label">XP {progress.current}/{progress.need}</span>
+        <span className="xp-label">{progress.label}</span>
       </div>
 
       <main className="hub-body">

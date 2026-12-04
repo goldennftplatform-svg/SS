@@ -4,6 +4,11 @@ export const GEAR = [
   { id:'imperial-laurel', slot:'hat', name:'Imperial Laurel', level:6, colors:['#97522e','#e6a43b','#fff096'] },
   { id:'obsidian-scoop', slot:'tool', name:'Obsidian Scooper', level:8, colors:['#584779','#9298bb','#b7fa77'] },
   { id:'champion-crown', slot:'hat', name:'Crown of Olympus', level:10, colors:['#bd752f','#ffcc4f','#ffdfee'] },
+  { id:'crew-chief-cap', slot:'hat', art:'dispatch-cap', name:'Crew Chief Cap', level:15, colors:['#654c92','#bd99ef','#fff2ca'] },
+  { id:'captain-spade', slot:'tool', art:'golden-shovel', name:'Captain’s Brass Spade', level:25, colors:['#955b46','#ecc98b','#fff1d1'] },
+  { id:'emerald-laurel', slot:'hat', art:'imperial-laurel', name:'Emerald Laurel', level:35, colors:['#2b6b5e','#6cdda2','#e6ffd2'] },
+  { id:'architect-scoop', slot:'tool', art:'obsidian-scoop', name:'Architect’s Opal Scooper', level:45, colors:['#624573','#d8acf4','#fff0f3'] },
+  { id:'founder-crown', slot:'hat', art:'champion-crown', name:'Founder’s Crown', level:50, colors:['#8d5366','#fff09e','#97ffdc'] },
 ]
 
 export function gearForSlot(id, slot, level) {
