@@ -10,9 +10,10 @@ export async function createScuphFixture({ rpcUrl = 'https://api.devnet.solana.c
   const connection = new Connection(rpcUrl, 'confirmed')
   const mint = await createMint(connection, payer, payer.publicKey, null, DEVNET_SCUPH_DECIMALS)
   const treasury = await getOrCreateAssociatedTokenAccount(connection, payer, mint, treasuryOwner.publicKey)
-  await mintTo(connection, payer, mint, treasury.address, payer, DEVNET_SCUPH_AMOUNT)
+  const source = await getOrCreateAssociatedTokenAccount(connection, payer, mint, payer.publicKey)
+  await mintTo(connection, payer, mint, source.address, payer, DEVNET_SCUPH_AMOUNT)
   return { mint: mint.toBase58(), treasuryTokenAccount: treasury.address.toBase58(), treasuryOwner: treasuryOwner.publicKey.toBase58(),
-    decimals: DEVNET_SCUPH_DECIMALS, amount: DEVNET_SCUPH_AMOUNT.toString() }
+    sourceTokenAccount: source.address.toBase58(), decimals: DEVNET_SCUPH_DECIMALS, amount: DEVNET_SCUPH_AMOUNT.toString() }
 }
 
 export function scuphRail({ rpcUrl = 'https://api.devnet.solana.com', source, mint, treasuryTokenAccount }) {
