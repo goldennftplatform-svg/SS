@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 import { COLLECTION_NAME, SUPPLY, collectionSummary, petFor, rarityBands } from '../data/petCollection.js'
 import PetPortrait from './PetPortrait.jsx'
+import MintFlowPreview from './MintFlowPreview.jsx'
 import './petCollection.css'
 
 const FEATURED = [1, 2, 3, 4, 777, 2222]
@@ -39,6 +40,8 @@ export default function PetCollection() {
       <button className="mint-lock" disabled aria-describedby="mint-lock-note">🔒 Mint locked · Stage 2</button>
       <p id="mint-lock-note">The mint opens at a Stage 2 milestone. The threshold, price, and chain details are set by the team and are not announced here.</p>
     </div>
+
+    <MintFlowPreview pet={pet} />
 
     <div className="pet-stage">
       <div className="pet-card" style={{ '--tier': pet.tier.color }}>

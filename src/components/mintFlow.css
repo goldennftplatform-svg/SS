@@ -1,0 +1,39 @@
+.mint-flow { margin-top: 14px; padding: 12px; border: 1px dashed #8f7992; background: #1d1726; }
+.mint-flow-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.mint-flow-head h4 { margin: 4px 0 0; color: #ffe6b6; font: 400 clamp(13px, 2vw, 17px)/1.3 var(--font-display); }
+.mint-flow-badge { padding: 5px 8px; border: 1px solid #78677c; background: #2b2433; color: #c9bccb; font: 800 10px/1.2 ui-monospace, monospace; letter-spacing: .06em; }
+.mint-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin: 12px 0; padding: 0; list-style: none; }
+.mint-steps li { min-width: 0; padding: 6px 4px; border: 1px solid #4d4055; background: #211a2a; color: #b9a9b8; text-align: center; font: 700 11px/1.3 ui-monospace, monospace; }
+.mint-steps li span { display: block; margin-bottom: 2px; color: #8f7992; font-size: 10px; }
+.mint-steps li.active { border-color: #e8b95f; background: #2f2538; color: #ffe6b6; }
+.mint-steps li.active span { color: #e8b95f; }
+.mint-steps li.done { border-color: #7f9a5a; color: #d7e6b8; }
+.mint-steps li.done span { color: #9dbb74; }
+.mint-panel { padding: 10px; border: 1px solid #463a4d; background: #241d2b; }
+.mint-panel h5 { margin: 0 0 6px; color: #f0d49e; font: 400 13px/1.3 var(--font-display); }
+.mint-panel > p { margin: 0 0 8px; font: 600 12px/1.5 system-ui, sans-serif; color: #d9cbcf; }
+.mint-sources { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.mint-sources button { display: grid; justify-items: center; align-content: start; gap: 4px; min-width: 0; min-height: 96px; padding: 10px 6px; border: 1px solid #5d4e66; background: #1b1624; color: #f2ddba; font: inherit; cursor: pointer; }
+.mint-sources button:hover, .mint-sources button:focus-visible { background: #2a2232; }
+.mint-sources button.selected { padding: 9px 5px; border: 2px solid #e8b95f; background: #30263a; }
+.mint-sources svg { display: block; width: 36px; height: 36px; }
+.mint-sources strong { font: 800 12px/1.2 system-ui, sans-serif; overflow-wrap: anywhere; }
+.mint-sources small { color: #bfb0bd; font: 600 10px/1.2 system-ui, sans-serif; }
+.mint-rows { display: grid; gap: 4px; margin: 0; }
+.mint-rows div { display: flex; justify-content: space-between; gap: 10px; padding: 4px 0; border-bottom: 1px solid #463a4d; font: 600 12px/1.35 system-ui, sans-serif; }
+.mint-rows dt { flex: 0 0 auto; color: #b9a9b8; }
+.mint-rows dd { min-width: 0; margin: 0; text-align: right; color: #f2ddba; overflow-wrap: anywhere; }
+.mint-rows dd small { color: #b9a9b8; font-size: 10px; }
+.mint-delivered { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 12px; align-items: center; }
+.mint-delivered > .pet-portrait { border: 1px solid #6d5a70; }
+.mint-delivered .mint-rows { width: 100%; }
+.mint-flow-foot { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.mint-flow-foot button { min-height: 44px; }
+.mint-flow > .pet-small { margin-top: 8px; }
+@media (max-width: 520px) {
+  .mint-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mint-sources { grid-template-columns: 1fr; }
+  .mint-sources button { grid-template-columns: 36px minmax(0, 1fr); justify-items: start; align-items: center; min-height: 56px; }
+  .mint-sources button svg { grid-row: span 2; }
+  .mint-delivered { grid-template-columns: 72px minmax(0, 1fr); }
+}

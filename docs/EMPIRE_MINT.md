@@ -81,21 +81,34 @@ Key rules enforced by the state machine:
 
 ## Mint contract shape
 
-Recommended: a small ERC-721 with OpenZeppelin components.
+**The collection is ERC-721 on Robinhood Chain.** Each companion is one unique
+token with one owner, so ERC-721 is the right standard; ERC-1155 is only for
+fungible editions and does not fit a 2,222-piece companion collection.
 
+Recommended implementation: a small contract built on OpenZeppelin's
+`ERC721`, `ERC721Metadata`, `EIP712`, `Pausable`, and `AccessControl`.
+
+Required interfaces and behavior:
+
+- ERC-165, ERC-721, and ERC-721Metadata (`name`, `symbol`, `tokenURI`).
+- Optional: ERC-721Enumerable only if the extra gas is acceptable; an indexer
+  can provide the same data off-chain. ERC-2981 royalties are optional and not
+  guaranteed to be honored by marketplaces.
 - `maxSupply = 2222`, no public mint function.
 - `mint(to, tokenId, nonce, signature)` verifies an EIP-712 authorization from
   the mint signer, marks the nonce used, and mints to `to`.
 - Token ids are assigned by the order service from the remaining pool.
 - `tokenURI` points to permanent metadata (IPFS or Arweave), not a mutable
   server that can change traits later.
-- Admin functions: pause, rotate signer, withdraw nothing (there is nothing to
-  withdraw; payments are on Solana).
-- Optional ERC-2981 royalties, but do not promise marketplace enforcement.
+- Admin functions: pause, rotate signer. There is nothing to withdraw because
+  payments happen on Solana.
 - Events: `Minted(orderId hash, to, tokenId, nonce)`.
 
-The signer key must live in a KMS or hardware-backed signer, never in the game
-bundle or a GitHub secret used by the frontend build.
+Robinhood Chain specifics: gas is paid in ETH on an Ethereum-based L2, so the
+mint treasury holds ETH there. Verify the current chain id, RPC, explorer, and
+gas token against Robinhood's documentation before deployment. The signer key
+must live in a KMS or hardware-backed signer, never in the game bundle or a
+GitHub secret used by the frontend build.
 
 ## Payment matching on Solana
 
@@ -120,6 +133,11 @@ Wallet linking should be a signature, not a pasted address.
 4. The game verifies the payload with a public key baked into the build. The
    game client never receives a private key and never needs a wallet
    connection.
+
+Wallet entry points: LITEcrib on desktop and TRIXmoji for ETH rails are the
+proposed front doors. Each needs its own wallet-standard integration, chain
+configuration, and a confirmed custody model. Until those exist, they are
+preview labels only and the game connects to nothing.
 
 This keeps the current "informational, no wallets in the game" posture while
 still letting holders see their collection status.
