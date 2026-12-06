@@ -2,6 +2,7 @@ import React from 'react'
 import { createRoot } from 'react-dom/client'
 import { flushSync } from 'react-dom'
 import App from './App.jsx'
+import SepoliaMint from './components/SepoliaMint.jsx'
 import './styles.css'
 import './styles2.css'
 import './components/blockWorld.css'
@@ -17,7 +18,7 @@ if(import.meta.env.PROD && /^https?:$/.test(location.protocol) && 'serviceWorker
       setInterval(() => reg.update().catch(() => {}), 60 * 60 * 1000)
     }).catch(console.warn)
     navigator.serviceWorker.addEventListener('message', (e) => {
-      if (e.data?.type === 'scuph-update') location.reload()
+      if (e.data?.type === 'scuph-update' && new URLSearchParams(location.search).get('testmint') !== '1') location.reload()
     })
   })
 }
@@ -58,7 +59,12 @@ startButton.addEventListener('click', async () => {
   root.focus({ preventScroll: true })
 }, { once: true })
 
-setTimeout(() => {
+if (new URLSearchParams(location.search).get('testmint') === '1') {
+  document.getElementById('game-boot').remove()
+  root.inert = false
+  root.classList.add('game-ready')
+  createRoot(root).render(<SepoliaMint />)
+} else setTimeout(() => {
   const house = profile().name
   if (house) document.getElementById('boot-greeting').textContent = `Hello, House of ${house}.`
   if (challenge()) startButton.textContent = 'Open friend challenge →'

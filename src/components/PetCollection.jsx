@@ -40,7 +40,8 @@ export default function PetCollection() {
 
     <div className="pet-gate">
       <button className="mint-lock" disabled aria-describedby="mint-lock-note">🔒 Mint locked · Stage 2</button>
-      <p id="mint-lock-note">First: launch $SCUPH on Solana. Then: mint a Robinhood Chain ERC-721 for {COMPANION_PRICE_LABEL} or pay a quoted amount of native SOL. No payments are open here.</p>
+      <p id="mint-lock-note">After $SCUPH launches: {COMPANION_PRICE_LABEL} for an Ethereum mainnet Ethscription. Paying with SOL will buy the same amount of $SCUPH. Mainnet checkout is closed.</p>
+      <a className="primary-btn" href={`?testmint=1&pet=${selected}`}>Connect &amp; mint on Sepolia →</a>
     </div>
 
     <MintFlowPreview pet={pet} currency={currency} setCurrency={setCurrency} />
@@ -89,10 +90,10 @@ export default function PetCollection() {
           <h4>Olympus Companion #{pet.id}</h4>
           <dl className="mint-receipt">
             <div><dt>Collectible</dt><dd>1 {pet.species.name} · {pet.tier.name}</dd></div>
-            <div><dt>Delivery</dt><dd>Robinhood Chain · planned</dd></div>
+            <div><dt>Delivery</dt><dd>Ethereum Ethscription · planned</dd></div>
             <div><dt>Payment</dt><dd>{currency === 'SOL' ? 'Native SOL' : '$SCUPH'} on Solana · planned</dd></div>
             <div><dt>Delivery gas</dt><dd>Sponsored by the collection · planned</dd></div>
-            <div><dt>Price</dt><dd>{currency === 'SOL' ? 'Quoted per order · SOL price not set' : COMPANION_PRICE_LABEL}</dd></div>
+            <div><dt>Price</dt><dd>{currency === 'SOL' ? `SOL quote to buy ${COMPANION_PRICE_LABEL}` : COMPANION_PRICE_LABEL}</dd></div>
             <div><dt>Status</dt><dd>Preview only</dd></div>
           </dl>
           <p className="pet-small">This is a mock receipt. No order is created and no funds move.</p>
@@ -133,13 +134,13 @@ export default function PetCollection() {
     </div>
 
     <details className="pet-how">
-      <summary>How a Solana payment could deliver a Robinhood Chain NFT</summary>
+      <summary>How a Solana payment delivers on-chain art</summary>
       <ol>
-        <li>Choose {COMPANION_PRICE_LABEL} or a native SOL quote, then pay the collection treasury on Solana.</li>
-        <li>An order service verifies the payment, then mints your companion on Robinhood Chain.</li>
-        <li>The NFT is delivered to the Robinhood Chain address you provide, with delivery gas paid by the collection.</li>
+        <li>Pay {COMPANION_PRICE_LABEL} directly or approve a SOL quote to buy that amount for the treasury.</li>
+        <li>The service verifies the treasury received the $SCUPH for your order.</li>
+        <li>The gas wallet inscribes your portrait directly to your Ethereum address.</li>
       </ol>
-      <p>This is a custodial, two-chain order, not a swap. SOL does not turn into an NFT by itself. It needs a payment watcher, a mint service, a funded gas treasury, refunds and support, and legal review. Robinhood Chain is an Ethereum-based L2, so its gas is ETH-based, not SOL. None of this is live in the game.</p>
+      <p>The ETH gas tank is funded separately. Only the Sepolia rehearsal is available today.</p>
     </details>
 
     <p className="pet-disclosure">Olympus Companions are planned digital collectibles. They have no promised value, no cash redemption, and no gameplay effect. This preview is not an offer, a sale, or investment advice.</p>

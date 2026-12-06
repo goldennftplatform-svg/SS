@@ -3,7 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test rehearsal.test.mjs",
+    "checkout:devnet": "node depositServer.mjs",
+    "fixture:scuph": "node devnetScuphCli.mjs",
+    "test": "node --test rehearsal.test.mjs depositOrders.test.mjs",
     "deploy:sepolia": "node sepolia.mjs deploy",
     "deliver:sepolia": "node sepolia.mjs deliver",
     "quote:sol": "node sepolia.mjs quote-sol",
@@ -11,6 +13,8 @@
   },
   "devDependencies": {
     "@openzeppelin/contracts": "5.4.0",
+    "@solana/spl-token": "0.4.14",
+    "@solana/web3.js": "1.98.4",
     "ethers": "6.15.0",
     "hardhat": "2.26.5",
     "solc": "0.8.30"

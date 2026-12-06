@@ -27,6 +27,7 @@ jobs:
         env:
           VITE_RANKS_URL: ${{ vars.VITE_RANKS_URL }}
           VITE_RANKS_KEY: ${{ vars.VITE_RANKS_KEY }}
+          VITE_TEST_CHECKOUT_URL: ${{ vars.VITE_TEST_CHECKOUT_URL }}
       - run: node scripts/testnet-metadata.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

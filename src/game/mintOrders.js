@@ -47,7 +47,7 @@ function enter(order, state, patch = {}, now = order.updatedAt, note) {
 
 export function createMintOrder({ id, house = '', recipient, amount, currency, now = Date.now(), ttl = ORDER_TTL }) {
   if (!ORDER_ID.test(id ?? '')) throw new Error('Invalid order id.')
-  if (!ADDRESS.test(recipient ?? '')) throw new Error('Enter a valid Robinhood Chain address.')
+  if (!ADDRESS.test(recipient ?? '')) throw new Error('Enter a valid Ethereum-compatible address.')
   if (!Number.isSafeInteger(amount) || amount <= 0) throw new Error('Order amount must be a positive integer.')
   if (!CURRENCIES.has(currency)) throw new Error('Unsupported payment currency.')
   if (!Number.isFinite(now) || !Number.isFinite(ttl) || ttl <= 0) throw new Error('Invalid order timing.')

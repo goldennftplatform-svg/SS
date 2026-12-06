@@ -7,13 +7,13 @@ const STEPS = [
   { id: 'connect', label: 'Connect', title: 'Connect your wallet' },
   { id: 'verify', label: 'Verify', title: 'Confirm your companion' },
   { id: 'pay', label: 'Pay', title: 'Pay in $SCUPH or native SOL' },
-  { id: 'deliver', label: 'Mint', title: 'Deliver on Robinhood Chain' },
+  { id: 'deliver', label: 'Inscribe', title: 'Inscribe on Ethereum' },
 ]
 
 const SOURCES = [
   { id: 'litecrib', name: 'LITEcrib', detail: 'Desktop wallet', art: 'desktop' },
   { id: 'trixmoji', name: 'TRIXmoji', detail: 'ETH rails', art: 'coin' },
-  { id: 'address', name: 'Robinhood address', detail: 'Paste it manually', art: 'wallet' },
+  { id: 'address', name: 'Ethereum address', detail: 'Paste it manually', art: 'wallet' },
 ]
 
 function SourceArt({ kind }) {
@@ -77,7 +77,7 @@ export default function MintFlowPreview({ pet, currency, setCurrency }) {
         <dl className="mint-rows">
           <div><dt>House</dt><dd>Your saved House name</dd></div>
           <div><dt>Wallet</dt><dd>{chosen?.name ?? 'Wallet'} · 0x1234…abcd <small>(example)</small></dd></div>
-          <div><dt>Network</dt><dd>Robinhood Chain</dd></div>
+          <div><dt>Network</dt><dd>Ethereum mainnet · planned</dd></div>
           <div><dt>Signature</dt><dd>Preview only · not requested</dd></div>
         </dl>
       </>}
@@ -89,13 +89,13 @@ export default function MintFlowPreview({ pet, currency, setCurrency }) {
         </div>
         <dl className="mint-rows">
           <div><dt>Pay in</dt><dd>{currency === 'SOL' ? 'Native SOL' : '$SCUPH'} on Solana</dd></div>
-          <div><dt>Price per ERC-721</dt><dd>{currency === 'SOL' ? 'Exact SOL quote before payment · price not set' : COMPANION_PRICE_LABEL}</dd></div>
+          <div><dt>Price per Ethscription</dt><dd>{currency === 'SOL' ? `Exact SOL quote before payment to buy ${COMPANION_PRICE_LABEL}` : COMPANION_PRICE_LABEL}</dd></div>
           <div><dt>Reference</dt><dd>Unique per order</dd></div>
-          <div><dt>Delivery gas</dt><dd>Mint treasury · ETH on Robinhood Chain</dd></div>
+          <div><dt>Delivery gas</dt><dd>Collection gas tank · ETH on Ethereum</dd></div>
         </dl>
       </>}
       {step === 3 && <>
-        <p>After the payment is final, the mint signer authorizes one token and the treasury pays delivery gas.</p>
+        <p>After the $SCUPH payment is final, the gas wallet sends the portrait as Ethereum calldata directly to the recipient.</p>
         <div className="mint-delivered">
           <PetPortrait pet={pet} />
           <dl className="mint-rows">

@@ -1,5 +1,74 @@
 # Olympus Companions mint: cross-chain architecture
 
+## Current mint: Ethereum Ethscriptions (supersedes the RH design below)
+
+Open [Connect & mint on Sepolia](https://goldennftplatform-svg.github.io/SS/?testmint=1).
+The test page uses TRIXmoji's Sepolia connector, accepts an injected Ethereum
+wallet, estimates gas on the actual PNG calldata and submits a zero-value
+transaction directly to the recipient. No NFT contract is involved. Fund the
+connected test sponsor address with Sepolia ETH; it may also be the recipient.
+The receipt links to Sepolia Etherscan and the Ethscriptions index; a mined
+receipt alone does not verify protocol recognition. Each test edition is named
+by companion number, sponsor and recipient. It is not part of the mainnet supply.
+
+**Settlement:** every sale must credit the collection **45,000 $SCUPH**.
+Direct payment transfers that amount. SOL checkout must quote a bounded maximum
+SOL input and purchase the same 45,000 $SCUPH for the treasury. If no route
+exists, the quote expires or output is insufficient, do not inscribe. Production
+requires a launched token with liquidity, an actual swap route and a backend
+that verifies finalized treasury token balance changes for each unique order.
+The browser simulates both payment paths and performs no real Solana swap.
+Only the connected wallet's Sepolia transaction is real. Never treat a browser
+simulation or a bare SOL deposit as evidence of a mainnet purchase.
+
+### Backend-first SOL test checkout
+
+The intended buyer experience is now a plain deposit flow:
+
+1. The backend reserves a companion and generates a fresh devnet SOL deposit
+   address.
+2. The buyer sends the displayed exact SOL amount to that address. No memo,
+   wallet swap flow, or ETH is required from the buyer.
+3. The backend watches finalized devnet transactions, sweeps the deposit to
+   the collection treasury, and records the payment once.
+4. For the fixture, the backend transfers exactly 45,000 test `$SCUPH` from
+   the devnet fixture source to the fixture treasury token account. Only after
+   that token settlement does the Sepolia gas wallet inscribe the art.
+
+Create the test token and its funded source wallet with:
+
+```powershell
+$env:DEVNET_SCUPH_SOURCE_KEY = '<JSON array for a funded devnet keypair>'
+npm run fixture:scuph
+```
+
+Then configure `DEVNET_SCUPH_SOURCE_KEY`, `DEVNET_SCUPH_CONFIG`,
+`SOL_DEVNET_TREASURY`, `SOL_PRICE_LAMPORTS`, `SEPOLIA_SPONSOR_KEY`,
+`SEPOLIA_RPC_URL`, and `TRIX_SEPOLIA_RPC_URL`, plus `CHECKOUT_ORIGIN`.
+Start the private operator service with `npm run checkout:devnet`. It prints
+the Sepolia gas-tank address. Set the Pages `VITE_TEST_CHECKOUT_URL` variable
+only when this service is deployed behind HTTPS with authentication and rate
+limits; do not expose the raw Node service to the public internet.
+
+The fixture is deliberately not mainnet `$SCUPH` and does not pretend to have
+liquidity. Production replaces the fixture settlement with a backend-controlled
+exact-output SOL→`$SCUPH` purchase, verifies the finalized token credit, and
+keeps the same order state machine. A plain SOL deposit never authorizes art by
+itself.
+
+`mint/scuphSwap.mjs` prepares an **unsigned**, exact-output Jupiter purchase using
+native SOL, a buyer-approved maximum swap input (network fees are separate) and
+the collection's `$SCUPH` token account as destination. It rejects missing routes,
+wrong output and excessive input. This operator adapter is not called by the
+test page. Before production, bind the unsigned message to a persisted order,
+verify the treasury token account and decimals against Solana, and reconcile
+the signed transaction and actual finalized `$SCUPH` credit before delivery.
+
+## Archived: previous ERC-721 prototype
+
+The remaining sections document the earlier contract rehearsal. Its native-SOL
+direct-payment commands and RH design are **not** the current mint path.
+
 Status: ERC-721 contract and executable Sepolia rehearsal. **No production contract is deployed, no order
 service is running, and no payment is accepted.** The `$SCUPH` page stays a
 locked preview until the items under "What is needed to go live" exist.

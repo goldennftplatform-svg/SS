@@ -4,6 +4,28 @@ import hardhat from 'hardhat'
 import { BrowserProvider, Wallet, ZeroAddress, encodeBase58, id } from 'ethers'
 import { deploy, metadataRoot, mockAuthorization, signPaidOrder } from './rehearsal.mjs'
 import { matchSolTransfer, solQuote } from './nativeSol.mjs'
+import { buildSolPurchase } from './scuphSwap.mjs'
+import { settleTestOrder } from '../src/game/testSettlement.js'
+
+test('SOL checkout buys exactly the same treasury credit and rejects a bare deposit', async () => {
+  assert.throws(() => settleTestOrder('SOL', [{ kind: 'transfer', currency: 'SOL', amount: 45000 }]))
+  const params = { decimals: 6, treasurySigner: encodeBase58(id('treasury signer')), treasuryTokenAccount: encodeBase58(id('destination')),
+    apiKey: 'test', maxLamports: '1005' }
+  const quote = { swapMode: 'ExactOut', slippageBps: 50, inputMint: 'So11111111111111111111111111111111111111112',
+    outputMint: '5CtD6uGSjSXj4jmGZZ3eBjymfvekinm2ksinCtaXTRiX', outAmount: '45000000000',
+    inAmount: '1000', otherAmountThreshold: '1005', routePlan: [{}] }
+  const request = async (url, options) => {
+    if (url.includes('/quote?')) {
+      assert.equal(new URL(url).searchParams.get('amount'), quote.outAmount)
+      return { ok: true, json: async () => quote }
+    }
+    assert.equal(JSON.parse(options.body).destinationTokenAccount, params.treasuryTokenAccount)
+    assert.equal(JSON.parse(options.body).userPublicKey, params.treasurySigner)
+    return { ok: true, json: async () => ({ swapTransaction: 'unsigned fixture', lastValidBlockHeight: 100 }) }
+  }
+  assert.equal((await buildSolPurchase(params, request)).scuphBaseUnits, quote.outAmount)
+  await assert.rejects(buildSolPurchase({ ...params, maxLamports: '1004' }, request))
+})
 
 test('a mock 45,000 SCUPH order sponsors one ERC-721 for an unfunded buyer', async () => {
   const provider = new BrowserProvider(hardhat.network.provider)

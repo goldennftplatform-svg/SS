@@ -5,6 +5,7 @@ playwright-report/
 .env
 .env.*
 *.log
+mint/*.sqlite*
 
 # Local mood board and exploratory crops; not shipped game assets.
 /public/assets/brand/*
