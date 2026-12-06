@@ -1,5 +1,6 @@
 import React from 'react'
 import RewardDisclosure, { GAME_REWARD_NOTICE } from '../RewardDisclosure.jsx'
+import PetCollection from '../PetCollection.jsx'
 
 const COIN = {
   name: '$SCUPH',
@@ -43,5 +44,7 @@ export default function TokenScreen(){
         <p className="small">$SCUPH can be volatile, hard to sell, or lose all value. There is no promise of returns, liquidity, or future utility. Holding it does not grant equity, ownership, revenue sharing, profit rights, or a claim on the SCUPH service business. Nothing on this page is investment advice.</p>
       </div>
     </div>
+
+    <PetCollection />
   </div>
 }

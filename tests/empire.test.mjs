@@ -6,6 +6,8 @@ import { updateRecurringContract } from '../src/game/contracts.js'
 import { businessReceipt, businessTotals, businessWeek, recordBusinessJob } from '../src/game/business.js'
 import { campaignLawn } from '../src/game/campaignLawns.js'
 import { dispatchAdjustments, MOWER_PAR } from '../src/game/dispatchChoices.js'
+import { SUPPLY, collectionSummary, petFor } from '../src/data/petCollection.js'
+import { petAscii, petPixels, pixelRuns } from '../src/game/petArt.js'
 
 function shortestRun({ rows, initial, fuel }) {
   let target=0n
@@ -82,4 +84,27 @@ test('existing campaign balances, ledger entries and unlocks survive migration',
   const current=recordBusinessJob(next.business,0,{collected:60,costs:30,profit:30},'2026-11-30').business
   assert.deepEqual(current.weekly,{week:'2026-11-30',profit:30})
   assert.equal(recordBusinessJob(current,0,{collected:15,costs:20,profit:-5},'2026-12-07').business.weekly.profit,-5)
+})
+
+test('the companion collection is deterministic, bounded, and pet-heavy', () => {
+  assert.deepEqual(petFor(1234), petFor(1234))
+  assert.equal(petFor(0).id, 1)
+  assert.equal(petFor(99999).id, SUPPLY)
+  const summary = collectionSummary()
+  assert.ok(summary.pets / SUPPLY > .78)
+  for (const name of ['Fox','Rabbit','Raccoon','Capybara','Axolotl','Parrot','Otter','Mythic']) assert.ok(summary.species[name] > 0)
+  assert.equal(petFor(1).name, 'Maple')
+  assert.equal(petFor(2222).tier.name, 'Mythic')
+  assert.ok(Object.values(summary.tiers).every(count => count > 0))
+})
+
+test('companion art is a deterministic 40x40 pixel portrait', () => {
+  const pet = petFor(42)
+  const pixels = petPixels(pet)
+  assert.equal(pixels.length, 40)
+  assert.ok(pixels.every(row => row.length === 40))
+  assert.ok(pixels.flat().filter(Boolean).length > 300)
+  assert.ok(pixelRuns(pixels).length > 20)
+  assert.deepEqual(petPixels(petFor(42)), pixels)
+  assert.equal(petAscii(pet).split('\n').length, 40)
 })

@@ -61,6 +61,12 @@ For the optional shared top 20, apply `docs/leaderboard.sql` to a Supabase proje
 
 The Business Profit board ranks current lifetime simulated operating profit, so a loss can lower a rider’s standing. Reapply `docs/leaderboard.sql` if upgrading an existing shared board. Real payments and payouts are outside the leaderboard.
 
+### Olympus Companions preview
+
+The `$SCUPH` page includes a Stage 2 preview of **Olympus Companions**, a planned 2,222-piece generative pixel collection. The art and metadata are deterministic from the token ID (`src/data/petCollection.js` and `src/game/petArt.js`); dogs and cats make up roughly 85% of the supply. The mint button is locked and the mint receipt is a mock: there is no wallet connection, payment, mint, or NFT delivery in the game.
+
+A cross-chain sale would be a custodial order, not a swap: a buyer pays `$SCUPH` or SOL on Solana, an order service verifies the payment, and a mint service delivers the NFT on Robinhood Chain with sponsored gas. That needs a backend, a funded gas treasury, refunds and support, and legal review before it is real.
+
 ### Build Your Empire
 
 Run `npx playwright install chromium` once, then `npm run test:e2e` to check the title screen and winning and losing dispatches on desktop and narrow touch layouts.

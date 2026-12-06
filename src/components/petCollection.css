@@ -1,0 +1,82 @@
+.pet-collection { margin-top: 16px; }
+.pet-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+.pet-heading h3 { margin: 4px 0 6px; font-size: clamp(18px, 3vw, 30px); }
+.pet-heading p { max-width: 58ch; margin: 0; }
+.pet-supply { flex: 0 0 auto; padding: 6px 10px; border: 1px solid #8f7992; background: #241d2e; color: #e8cf9f; font: 800 12px/1.2 ui-monospace, monospace; letter-spacing: .06em; }
+
+.pet-gate { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 16px 0; padding: 12px; border: 1px solid #6d5a70; background: #211a2a; }
+.pet-gate p { flex: 1 1 260px; margin: 0; }
+.mint-lock { min-height: 48px; padding: 10px 16px; border: 1px solid #78677c; background: #2b2433; color: #b8abb9; font: 800 14px/1.2 ui-monospace, monospace; cursor: not-allowed; }
+.mint-lock:disabled { opacity: 1; }
+
+.pet-stage { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 16px; }
+.pet-card { display: grid; grid-template-columns: minmax(120px, 42%) minmax(0, 1fr); gap: 12px; padding: 10px; background: #1b1624; border: 2px solid var(--tier, #8f7992); box-shadow: 4px 4px #0d0a12; }
+.pet-art { align-self: center; min-width: 0; }
+.pet-portrait { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+.pet-card-copy { min-width: 0; }
+.pet-card-top { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+.pet-id { font: 800 12px/1 ui-monospace, monospace; color: #d8c7a4; }
+.pet-tier { padding: 3px 7px; border: 1px solid var(--tier, #8f7992); color: var(--tier, #e8cf9f); font: 800 10px/1.2 ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; }
+.pet-card h4 { margin: 8px 0 2px; font: 400 clamp(13px, 2vw, 18px)/1.3 var(--font-display); color: #ffe6b6; overflow-wrap: anywhere; }
+.pet-card-copy > p { margin: 0 0 8px; font-size: 12px; }
+.pet-traits { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.pet-traits li { display: flex; justify-content: space-between; gap: 8px; padding: 3px 0; border-bottom: 1px solid #3d3244; font: 600 11px/1.3 system-ui, sans-serif; }
+.pet-traits li span { color: #b9a9b8; }
+.pet-traits li strong { color: #f2ddba; text-align: right; overflow-wrap: anywhere; }
+
+.pet-actions { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.pet-actions button { min-height: 44px; }
+.pet-nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.pet-nav button { text-align: center; padding: 8px; }
+.pet-jump { display: flex; flex-wrap: wrap; align-items: end; gap: 8px; }
+.pet-jump label { display: grid; gap: 4px; flex: 1 1 130px; font: 700 12px/1.3 system-ui, sans-serif; }
+.pet-jump input { min-height: 40px; width: 100%; box-sizing: border-box; padding: 6px 8px; background: #191524; color: #fff2dc; border: 1px solid #8f7992; font: inherit; }
+.pet-small { margin: 0; color: #bfb0bd; font: 600 11px/1.4 system-ui, sans-serif; }
+
+.mint-preview { margin-top: 14px; padding: 12px; border: 1px dashed #d9b06b; background: #241d2b; }
+.mint-preview-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.mint-preview-head button { min-height: 36px; padding: 6px 10px; }
+.mint-preview-body { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 14px; align-items: start; margin-top: 10px; }
+.mint-art { border: 1px solid #6d5a70; }
+.mint-preview h4 { margin: 0 0 8px; color: #ffe6b6; font: 400 15px/1.3 var(--font-display); }
+.mint-receipt { margin: 0; display: grid; gap: 4px; }
+.mint-receipt div { display: flex; justify-content: space-between; gap: 12px; padding: 4px 0; border-bottom: 1px solid #463a4d; font: 600 12px/1.35 system-ui, sans-serif; }
+.mint-receipt dt { color: #b9a9b8; }
+.mint-receipt dd { margin: 0; text-align: right; color: #f2ddba; }
+
+.pet-gallery { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; margin-top: 16px; }
+.pet-thumb { display: grid; gap: 4px; padding: 4px; background: #1b1624; border: 1px solid #4d4055; color: #d8c7a4; font: 800 10px/1 ui-monospace, monospace; cursor: pointer; }
+.pet-thumb .pet-portrait { transition: transform .12s ease; }
+.pet-thumb:hover .pet-portrait, .pet-thumb:focus-visible .pet-portrait { transform: scale(1.04); }
+.pet-thumb.selected { border: 2px solid var(--tier, #d9b06b); padding: 3px; }
+.pet-thumb span { text-align: center; }
+
+.pet-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 18px; }
+.pet-stats h4 { margin: 0 0 8px; color: #ffe6b6; font: 400 14px/1.3 var(--font-display); }
+.pet-dist-bar { display: flex; height: 14px; overflow: hidden; border: 1px solid #4d4055; background: #191524; }
+.pet-dist-bar span { display: block; height: 100%; }
+.pet-legend { list-style: none; margin: 8px 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3px 10px; font: 600 11px/1.4 system-ui, sans-serif; }
+.pet-legend li { display: flex; align-items: center; gap: 5px; min-width: 0; }
+.pet-legend li i { flex: 0 0 auto; width: 8px; height: 8px; }
+.pet-legend li b { margin-left: auto; color: #e8cf9f; }
+.pet-legend-tiers { grid-template-columns: 1fr; }
+
+.pet-how { margin-top: 14px; padding: 10px; border: 1px solid #4d4055; background: #1c1724; font: 600 12px/1.5 system-ui, sans-serif; }
+.pet-how summary { cursor: pointer; color: #f0d49e; font-weight: 800; }
+.pet-how ol { margin: 8px 0; padding-left: 20px; }
+.pet-how li { margin: 4px 0; }
+.pet-how p { margin: 6px 0 0; color: #bfb0bd; }
+.pet-disclosure { margin: 14px 0 0; padding-top: 10px; border-top: 1px solid #4d4055; color: #bfb0bd; font: 600 11px/1.5 system-ui, sans-serif; }
+
+@media (max-width: 760px) {
+  .pet-stage, .pet-stats { grid-template-columns: 1fr; }
+  .pet-card { grid-template-columns: minmax(100px, 38%) minmax(0, 1fr); }
+  .pet-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .mint-preview-body { grid-template-columns: 90px minmax(0, 1fr); }
+}
+@media (max-width: 420px) {
+  .pet-card { grid-template-columns: 1fr; }
+  .pet-art { max-width: 220px; margin: auto; }
+  .mint-preview-body { grid-template-columns: 1fr; }
+  .mint-art { max-width: 140px; }
+}
