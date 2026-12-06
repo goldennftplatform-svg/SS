@@ -97,7 +97,7 @@ function Backdrop({ kind, id }) {
 export default function PetPortrait({ pet, className = '' }) {
   const id = useId().replace(/:/g, '')
   const runs = pixelRuns(petPixels(pet))
-  return <svg className={`pet-portrait ${className}`.trim()} viewBox={`0 0 ${GRID} ${GRID}`}
+  return <svg xmlns="http://www.w3.org/2000/svg" className={`pet-portrait ${className}`.trim()} viewBox={`0 0 ${GRID} ${GRID}`}
     shapeRendering="crispEdges" role="img"
     aria-label={`${pet.name}, ${pet.species.name}, ${pet.breed.name}, ${pet.tier.name} rarity`}>
     <Backdrop kind={pet.background.id} id={id} />

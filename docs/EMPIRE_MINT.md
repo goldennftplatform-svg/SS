@@ -1,6 +1,6 @@
 # Olympus Companions mint: cross-chain architecture
 
-Status: design + tested order rules. **No mint contract is deployed, no order
+Status: ERC-721 contract and executable Sepolia rehearsal. **No production contract is deployed, no order
 service is running, and no payment is accepted.** The `$SCUPH` page stays a
 locked preview until the items under "What is needed to go live" exist.
 
@@ -12,7 +12,7 @@ is a custodial swap with a mint attached, and it is easy to lose money.
 Build it as a **custodial order service with a pre-funded gas treasury**:
 
 1. The buyer creates an order in the game and supplies a Robinhood Chain address.
-2. The buyer pays `$SCUPH` (preferred) or SOL on Solana, tagged with a unique
+2. After `$SCUPH` launches, the buyer pays exactly **45,000 `$SCUPH` per NFT** on Solana, tagged with a unique
    order reference.
 3. A watcher confirms that exact payment on Solana.
 4. The mint signer authorizes one mint for that order.
@@ -79,14 +79,48 @@ Key rules enforced by the state machine:
 - A failed mint ends in a refund path, never a second mint.
 - Repeating the same payment event is idempotent.
 
+## Run the rehearsal
+
+From `SCUPH-SAFARI/mint` with Node 22, run `npm ci` and `npm test`. This
+compiles with the pinned Solidity compiler and executes the Sepolia contract
+on a disposable local EVM. The sponsor deploys and submits the mint. The buyer
+starts and ends with zero ETH. No `$SCUPH`, SOL, faucet, or private keys are
+needed for this test.
+
+For **public Ethereum Sepolia** (11155111), configure these environment variables
+in your local shell or secret manager, never in Vite or Pages:
+
+| Variable | Meaning |
+| --- | --- |
+| `SEPOLIA_RPC_URL` | Ethereum Sepolia RPC (`TRIX_SEPOLIA_RPC_URL` also supported) |
+| `SEPOLIA_SPONSOR_KEY` | Dedicated test account funded with Sepolia ETH; pays deployment and delivery gas and owns the test deployment |
+| `SEPOLIA_ATTESTOR_KEY` | Dedicated test signing key; no ETH needed |
+
+1. Run `npm run deploy:sepolia` once. Save the printed address as `SEPOLIA_CONTRACT`.
+2. Set `RECIPIENT` to a test EVM wallet, `TOKEN_ID` to an unminted ID from 1–2222,
+   and `MOCK_ORDER_ID` to a unique reference, e.g. `demo-maple-0001`.
+3. Run `npm run deliver:sepolia`. This operator-only command creates the exact
+   mock payment, signs the order, submits the mint and checks its delivery event.
+   If interrupted, reuse the **same** order and token. Never create another order
+   solely because confirmation timed out. Inspect the printed transaction on
+   `https://sepolia.etherscan.io` and import the contract address and token ID
+   into the recipient's wallet on Sepolia.
+
+The fixture never queries Solana. Ethereum Sepolia is **not** Robinhood Chain:
+this verifies the EVM contract and gas sponsorship, not RH chain configuration or
+Solana finality. Pages publishes test metadata for all 2,222 tokens under
+`testnet/companions/{id}.json`. Each includes the same SVG portrait as the gallery.
+These mutable, explicitly testnet-labelled files are not production metadata.
+
 ## Mint contract shape
 
 **The collection is ERC-721 on Robinhood Chain.** Each companion is one unique
-token with one owner, so ERC-721 is the right standard; ERC-1155 is only for
-fungible editions and does not fit a 2,222-piece companion collection.
+token with one owner.
 
-Recommended implementation: a small contract built on OpenZeppelin's
-`ERC721`, `ERC721Metadata`, `EIP712`, `Pausable`, and `AccessControl`.
+`mint/OlympusCompanions.sol` uses OpenZeppelin ERC-721, EIP-712, Pausable
+and two-step ownership. Only the testnet subclass is used by rehearsal tools.
+The RH deployment template takes a separate admin, attestor, metadata root
+(ending `/`), collection name and symbol. Never reuse the rehearsal attestor on RH.
 
 Required interfaces and behavior:
 
@@ -95,14 +129,14 @@ Required interfaces and behavior:
   can provide the same data off-chain. ERC-2981 royalties are optional and not
   guaranteed to be honored by marketplaces.
 - `maxSupply = 2222`, no public mint function.
-- `mint(to, tokenId, nonce, signature)` verifies an EIP-712 authorization from
+- `deliver(orderId, recipient, tokenId, nonce, signature)` verifies an EIP-712 authorization from
   the mint signer, marks the nonce used, and mints to `to`.
 - Token ids are assigned by the order service from the remaining pool.
 - `tokenURI` points to permanent metadata (IPFS or Arweave), not a mutable
   server that can change traits later.
 - Admin functions: pause, rotate signer. There is nothing to withdraw because
   payments happen on Solana.
-- Events: `Minted(orderId hash, to, tokenId, nonce)`.
+- Events: `Delivered(orderId hash, recipient, tokenId)` and the ERC-721 `Transfer`.
 
 Robinhood Chain specifics: gas is paid in ETH on an Ethereum-based L2, so the
 mint treasury holds ETH there. Verify the current chain id, RPC, explorer, and
@@ -205,7 +239,7 @@ promised value.
 5. A backend host and secrets, plus a staging environment.
 6. A wallet-linking page and signed holder payloads.
 7. Legal review, terms, refund policy, and sanctions screening.
-8. A decision on the Stage 2 gate, mint price, and whether Stage 3 ever opens.
+8. Manual Stage 2 opening after the `$SCUPH` launch and RH deployment; Stage 3 remains conditional on mint-out.
 
 Until then, the collection stays a preview with no wallet connection, no
 payment, and no promised value.

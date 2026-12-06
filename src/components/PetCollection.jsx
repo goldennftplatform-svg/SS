@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import { COMPANION_PRICE_LABEL } from '../data/mintPrice.js'
 import { COLLECTION_NAME, SUPPLY, collectionSummary, petFor, rarityBands } from '../data/petCollection.js'
 import PetPortrait from './PetPortrait.jsx'
 import MintFlowPreview from './MintFlowPreview.jsx'
@@ -38,7 +39,7 @@ export default function PetCollection() {
 
     <div className="pet-gate">
       <button className="mint-lock" disabled aria-describedby="mint-lock-note">🔒 Mint locked · Stage 2</button>
-      <p id="mint-lock-note">The mint opens at a Stage 2 milestone. The threshold, price, and chain details are set by the team and are not announced here.</p>
+      <p id="mint-lock-note">First: launch $SCUPH on Solana. Then: launch the Robinhood Chain ERC-721 collection at {COMPANION_PRICE_LABEL} each. The Sepolia rehearsal simulates payment. No payments are open here.</p>
     </div>
 
     <MintFlowPreview pet={pet} />
@@ -90,7 +91,7 @@ export default function PetCollection() {
             <div><dt>Delivery</dt><dd>Robinhood Chain · planned</dd></div>
             <div><dt>Payment</dt><dd>$SCUPH on Solana · planned</dd></div>
             <div><dt>Delivery gas</dt><dd>Sponsored by the collection · planned</dd></div>
-            <div><dt>Price</dt><dd>Not announced</dd></div>
+            <div><dt>Price</dt><dd>{COMPANION_PRICE_LABEL}</dd></div>
             <div><dt>Status</dt><dd>Preview only</dd></div>
           </dl>
           <p className="pet-small">This is a mock receipt. No order is created and no funds move.</p>
@@ -133,7 +134,7 @@ export default function PetCollection() {
     <details className="pet-how">
       <summary>How a Solana payment could deliver a Robinhood Chain NFT</summary>
       <ol>
-        <li>You pay in $SCUPH or SOL on Solana to the collection treasury.</li>
+        <li>You pay {COMPANION_PRICE_LABEL} on Solana to the collection treasury.</li>
         <li>An order service verifies the payment, then mints your companion on Robinhood Chain.</li>
         <li>The NFT is delivered to the Robinhood Chain address you provide, with delivery gas paid by the collection.</li>
       </ol>

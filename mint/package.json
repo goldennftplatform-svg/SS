@@ -1,0 +1,16 @@
+{
+  "name": "olympus-companions-testnet",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test rehearsal.test.mjs",
+    "deploy:sepolia": "node sepolia.mjs deploy",
+    "deliver:sepolia": "node sepolia.mjs deliver"
+  },
+  "devDependencies": {
+    "@openzeppelin/contracts": "5.4.0",
+    "ethers": "6.15.0",
+    "hardhat": "2.26.5",
+    "solc": "0.8.30"
+  }
+}

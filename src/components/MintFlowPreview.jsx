@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import { COMPANION_PRICE_LABEL } from '../data/mintPrice.js'
 import PetPortrait from './PetPortrait.jsx'
 import './mintFlow.css'
 
@@ -84,7 +85,7 @@ export default function MintFlowPreview({ pet }) {
         <p>The order service watches Solana for your payment. The browser never confirms it.</p>
         <dl className="mint-rows">
           <div><dt>Pay in</dt><dd>$SCUPH on Solana</dd></div>
-          <div><dt>Price</dt><dd>Not announced</dd></div>
+          <div><dt>Price per ERC-721</dt><dd>{COMPANION_PRICE_LABEL}</dd></div>
           <div><dt>Reference</dt><dd>Unique per order</dd></div>
           <div><dt>Delivery gas</dt><dd>Mint treasury · ETH on Robinhood Chain</dd></div>
         </dl>
