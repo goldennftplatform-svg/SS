@@ -108,51 +108,60 @@ export function petPixels(pet) {
     set(x, 37, C.shadow)
   }
 
+  // Ears behind the head: the head covers the base so there is no seam.
+  const ears = pet.breed.ears
+  const ear = (side, phase) => {
+    const x = side < 0 ? 11 : 29
+    const dir = side < 0 ? -1 : 1
+    if (ears === 'floppy') {
+      if (phase !== 'front') return
+      ellipse(x + dir * 2, headY + 3, 4, 6, C.outline)
+      ellipse(x + dir * 2, headY + 3, 3, 5, C.shadow)
+      ellipse(x + dir * 2, headY + 5, 2, 3, C.base)
+    } else if (ears === 'pointy' || ears === 'huge') {
+      if (phase !== 'back') return
+      const big = ears === 'huge'
+      const inner = side < 0 ? 18 : 22
+      const outer = side < 0 ? 7 : 33
+      const apex = side < 0 ? (big ? 5 : 9) : (big ? 35 : 31)
+      const apexY = big ? -1 : 1
+      const lean = side < 0 ? 1 : -1
+      triangle([outer, headY - 2], [inner, headY - 5], [apex, apexY], C.outline)
+      triangle([outer + lean * 2, headY - 3], [inner - lean, headY - 5], [apex + lean, apexY + 3], C.shadow)
+      triangle([outer + lean * 3, headY - 3], [inner - lean * 2, headY - 5], [apex + lean * 2, apexY + 4], C.cream)
+    } else if (ears === 'round') {
+      if (phase !== 'back') return
+      ellipse(x, headY - 6, 4, 3, C.outline)
+      ellipse(x, headY - 6, 3, 2, C.shadow)
+      ellipse(x, headY - 6, 2, 1, C.base)
+    } else if (ears === 'long') {
+      if (phase !== 'back') return
+      ellipse(x + dir * 3, 7, 3, 9, C.outline)
+      ellipse(x + dir * 3, 7, 2, 8, C.shadow)
+      ellipse(x + dir * 3, 5, 1, 4, C.cream)
+    } else if (ears === 'gill') {
+      if (phase !== 'front') return
+      for (let i = 0; i < 3; i++) {
+        ellipse(x + dir * (4 + i), headY - 4 + i * 3, 2, 1.5, C.outline)
+        ellipse(x + dir * (4 + i), headY - 4 + i * 3, 1, 1, C.light)
+      }
+    } else if (ears === 'tuft') {
+      if (phase !== 'back') return
+      triangle([x, headY - 5], [x + dir * 2, 2], [x + dir * -3, headY - 1], C.outline)
+      triangle([x, headY - 4], [x + dir * 1, 4], [x + dir * -2, headY - 1], C.shadow)
+    }
+  }
+  ear(-1, 'back')
+  ear(1, 'back')
+
   // Head
   ellipse(20, headY, headRx, headRy, C.outline)
   ellipse(20, headY - 1, headRx - 1, headRy - 1, C.base)
   ellipse(17, headY - 3, headRx - 4, headRy - 4, C.light)
   ellipse(24, headY + 4, 5, 3, C.shadow)
 
-  // Ears
-  const ears = pet.breed.ears
-  const ear = (side) => {
-    const x = side < 0 ? 11 : 29
-    const dir = side < 0 ? -1 : 1
-    if (ears === 'floppy') {
-      ellipse(x + dir * 2, headY + 3, 4, 6, C.outline)
-      ellipse(x + dir * 2, headY + 3, 3, 5, C.shadow)
-      ellipse(x + dir * 2, headY + 5, 2, 3, C.base)
-    } else if (ears === 'pointy' || ears === 'huge') {
-      const big = ears === 'huge'
-      const inner = side < 0 ? 16 : 24
-      const outer = side < 0 ? 7 : 33
-      const apex = side < 0 ? (big ? 4 : 9) : (big ? 36 : 31)
-      const apexY = big ? -1 : 0
-      const lean = side < 0 ? 1 : -1
-      triangle([outer, headY - 4], [inner, headY - 8], [apex, apexY], C.outline)
-      triangle([outer + lean * 2, headY - 5], [inner - lean, headY - 8], [apex + lean, apexY + 3], C.shadow)
-      triangle([outer + lean * 3, headY - 5], [inner - lean * 2, headY - 8], [apex + lean * 2, apexY + 4], C.cream)
-    } else if (ears === 'round') {
-      ellipse(x, headY - 6, 4, 3, C.outline)
-      ellipse(x, headY - 6, 3, 2, C.shadow)
-      ellipse(x, headY - 6, 2, 1, C.base)
-    } else if (ears === 'long') {
-      ellipse(x + dir * 3, 7, 3, 9, C.outline)
-      ellipse(x + dir * 3, 7, 2, 8, C.shadow)
-      ellipse(x + dir * 3, 5, 1, 4, C.cream)
-    } else if (ears === 'gill') {
-      for (let i = 0; i < 3; i++) {
-        ellipse(x + dir * (4 + i), headY - 4 + i * 3, 2, 1.5, C.outline)
-        ellipse(x + dir * (4 + i), headY - 4 + i * 3, 1, 1, C.light)
-      }
-    } else if (ears === 'tuft') {
-      triangle([x, headY - 5], [x + dir * 2, 2], [x + dir * -3, headY - 1], C.outline)
-      triangle([x, headY - 4], [x + dir * 1, 4], [x + dir * -2, headY - 1], C.shadow)
-    }
-  }
-  ear(-1)
-  ear(1)
+  ear(-1, 'front')
+  ear(1, 'front')
 
   // Cheek fur gives cats a wider face than dogs.
   if (kind === 'feline') {
