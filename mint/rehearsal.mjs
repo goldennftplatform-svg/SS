@@ -35,8 +35,13 @@ export async function mockAuthorization({ orderId, recipient, tokenId, contract,
   const signature = encodeBase58(id(`mock payment:${orderId}`))
   const seen = paymentSeen(order, { signature, amount, currency })
   const paid = confirmPayment(seen, { signature, confirmations: 1, finalized: true })
+  return signPaidOrder(paid, { tokenId, contract, chainId, attestor })
+}
+
+export async function signPaidOrder(paid, { tokenId, contract, chainId, attestor }) {
+  if (![31337, 11155111].includes(chainId)) throw new Error('Rehearsal signing is testnet only')
   const mint = authorizeMint(paid, { tokenId, nonce: tokenId, contract, chainId })
   const payload = mintAuthorization(mint)
   const signed = await attestor.signTypedData(payload.domain, payload.types, payload.message)
-  return { mint, args: [orderId, recipient, tokenId, tokenId, signed] }
+  return { mint, args: [paid.id, paid.recipient, tokenId, tokenId, signed] }
 }

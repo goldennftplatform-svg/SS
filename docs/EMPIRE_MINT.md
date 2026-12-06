@@ -12,8 +12,7 @@ is a custodial swap with a mint attached, and it is easy to lose money.
 Build it as a **custodial order service with a pre-funded gas treasury**:
 
 1. The buyer creates an order in the game and supplies a Robinhood Chain address.
-2. After `$SCUPH` launches, the buyer pays exactly **45,000 `$SCUPH` per NFT** on Solana, tagged with a unique
-   order reference.
+2. After `$SCUPH` launches, the buyer chooses **45,000 `$SCUPH`** or **an exact quote in native SOL** per NFT on Solana. Each payment is tagged with a unique order reference. The SOL route pays the collection directly; it does not purchase or transfer `$SCUPH`.
 3. A watcher confirms that exact payment on Solana.
 4. The mint signer authorizes one mint for that order.
 5. The mint contract on Robinhood Chain mints to the buyer's address, and the
@@ -111,6 +110,35 @@ this verifies the EVM contract and gas sponsorship, not RH chain configuration o
 Solana finality. Pages publishes test metadata for all 2,222 tokens under
 `testnet/companions/{id}.json`. Each includes the same SVG portrait as the gallery.
 These mutable, explicitly testnet-labelled files are not production metadata.
+
+### Pay with native SOL on devnet
+
+Use the same deployed Sepolia test contract, EVM recipient and sponsor settings
+as above. This second route verifies a **real Solana devnet native transfer**
+before signing. No SPL token, wrapped SOL, bridge, or recipient ETH is needed.
+The sponsor still pays Sepolia ETH; the SOL payer pays the Solana network fee.
+
+1. Set `SOL_DEVNET_TREASURY` to a receiving **wallet you control on devnet**,
+   `SOL_ORDER_ID` to a fresh reference, and `SOL_PRICE_LAMPORTS` to the
+   operator's test price as a positive integer (1 SOL = 1,000,000,000 lamports).
+   No production SOL price or exchange-rate source is configured.
+2. Set `TOKEN_ID`, `RECIPIENT` and `SEPOLIA_CONTRACT`. Run `npm run quote:sol`
+   in `mint/`. It prints the exact SOL amount, treasury, memo and expiry.
+   Keep these order settings unchanged. Do not quote the same token to two buyers:
+   this operator rehearsal checks availability but does not reserve inventory.
+3. From a funded **devnet** Solana CLI wallet, run
+   `solana transfer --url devnet --allow-unfunded-recipient --with-memo "<printed memo>" <treasury> <printed SOL amount>`.
+   Never pay this rehearsal on mainnet. Set `SOL_PAYMENT_SIGNATURE` to the returned
+   signature and `SOL_QUOTE_EXPIRES_MS` to the printed expiry.
+4. Run `npm run deliver:sol`. The operator reads the finalized transaction on
+   devnet, checks success, amount, destination, memo and the 30-minute payment
+   window, and submits the Sepolia delivery. If the transaction isn't finalized
+   yet, retry the same command; do not pay twice. Finalization can be checked
+   after expiry if the transaction landed inside the window.
+
+The production service must issue and persist its own quotes, reserve the token,
+consume each finalized payment once, and reconcile late, failed or duplicate
+payments before enabling public checkout.
 
 ## Mint contract shape
 

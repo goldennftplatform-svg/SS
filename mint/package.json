@@ -5,7 +5,9 @@
   "scripts": {
     "test": "node --test rehearsal.test.mjs",
     "deploy:sepolia": "node sepolia.mjs deploy",
-    "deliver:sepolia": "node sepolia.mjs deliver"
+    "deliver:sepolia": "node sepolia.mjs deliver",
+    "quote:sol": "node sepolia.mjs quote-sol",
+    "deliver:sol": "node sepolia.mjs deliver-sol"
   },
   "devDependencies": {
     "@openzeppelin/contracts": "5.4.0",

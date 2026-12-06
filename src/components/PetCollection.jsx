@@ -14,6 +14,7 @@ const SPECIES_COLORS = {
 export default function PetCollection() {
   const [selected, setSelected] = useState(1)
   const [preview, setPreview] = useState(false)
+  const [currency, setCurrency] = useState('SCUPH')
   const [jump, setJump] = useState('')
   const pet = petFor(selected)
   const summary = collectionSummary()
@@ -39,10 +40,10 @@ export default function PetCollection() {
 
     <div className="pet-gate">
       <button className="mint-lock" disabled aria-describedby="mint-lock-note">🔒 Mint locked · Stage 2</button>
-      <p id="mint-lock-note">First: launch $SCUPH on Solana. Then: launch the Robinhood Chain ERC-721 collection at {COMPANION_PRICE_LABEL} each. The Sepolia rehearsal simulates payment. No payments are open here.</p>
+      <p id="mint-lock-note">First: launch $SCUPH on Solana. Then: mint a Robinhood Chain ERC-721 for {COMPANION_PRICE_LABEL} or pay a quoted amount of native SOL. No payments are open here.</p>
     </div>
 
-    <MintFlowPreview pet={pet} />
+    <MintFlowPreview pet={pet} currency={currency} setCurrency={setCurrency} />
 
     <div className="pet-stage">
       <div className="pet-card" style={{ '--tier': pet.tier.color }}>
@@ -89,9 +90,9 @@ export default function PetCollection() {
           <dl className="mint-receipt">
             <div><dt>Collectible</dt><dd>1 {pet.species.name} · {pet.tier.name}</dd></div>
             <div><dt>Delivery</dt><dd>Robinhood Chain · planned</dd></div>
-            <div><dt>Payment</dt><dd>$SCUPH on Solana · planned</dd></div>
+            <div><dt>Payment</dt><dd>{currency === 'SOL' ? 'Native SOL' : '$SCUPH'} on Solana · planned</dd></div>
             <div><dt>Delivery gas</dt><dd>Sponsored by the collection · planned</dd></div>
-            <div><dt>Price</dt><dd>{COMPANION_PRICE_LABEL}</dd></div>
+            <div><dt>Price</dt><dd>{currency === 'SOL' ? 'Quoted per order · SOL price not set' : COMPANION_PRICE_LABEL}</dd></div>
             <div><dt>Status</dt><dd>Preview only</dd></div>
           </dl>
           <p className="pet-small">This is a mock receipt. No order is created and no funds move.</p>
@@ -134,7 +135,7 @@ export default function PetCollection() {
     <details className="pet-how">
       <summary>How a Solana payment could deliver a Robinhood Chain NFT</summary>
       <ol>
-        <li>You pay {COMPANION_PRICE_LABEL} on Solana to the collection treasury.</li>
+        <li>Choose {COMPANION_PRICE_LABEL} or a native SOL quote, then pay the collection treasury on Solana.</li>
         <li>An order service verifies the payment, then mints your companion on Robinhood Chain.</li>
         <li>The NFT is delivered to the Robinhood Chain address you provide, with delivery gas paid by the collection.</li>
       </ol>

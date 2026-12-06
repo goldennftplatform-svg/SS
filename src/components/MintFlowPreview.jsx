@@ -6,7 +6,7 @@ import './mintFlow.css'
 const STEPS = [
   { id: 'connect', label: 'Connect', title: 'Connect your wallet' },
   { id: 'verify', label: 'Verify', title: 'Confirm your companion' },
-  { id: 'pay', label: 'Pay', title: 'Pay in $SCUPH' },
+  { id: 'pay', label: 'Pay', title: 'Pay in $SCUPH or native SOL' },
   { id: 'deliver', label: 'Mint', title: 'Deliver on Robinhood Chain' },
 ]
 
@@ -40,7 +40,7 @@ function SourceArt({ kind }) {
   </svg>
 }
 
-export default function MintFlowPreview({ pet }) {
+export default function MintFlowPreview({ pet, currency, setCurrency }) {
   const [step, setStep] = useState(0)
   const [source, setSource] = useState(null)
   const current = STEPS[step]
@@ -83,9 +83,13 @@ export default function MintFlowPreview({ pet }) {
       </>}
       {step === 2 && <>
         <p>The order service watches Solana for your payment. The browser never confirms it.</p>
+        <div role="group" aria-label="Preview payment currency">
+          {['SCUPH', 'SOL'].map(value => <button key={value} className="ghost-btn" aria-pressed={currency === value}
+            onClick={() => setCurrency(value)}>{value === 'SOL' ? 'Native SOL' : '$SCUPH'}</button>)}
+        </div>
         <dl className="mint-rows">
-          <div><dt>Pay in</dt><dd>$SCUPH on Solana</dd></div>
-          <div><dt>Price per ERC-721</dt><dd>{COMPANION_PRICE_LABEL}</dd></div>
+          <div><dt>Pay in</dt><dd>{currency === 'SOL' ? 'Native SOL' : '$SCUPH'} on Solana</dd></div>
+          <div><dt>Price per ERC-721</dt><dd>{currency === 'SOL' ? 'Exact SOL quote before payment · price not set' : COMPANION_PRICE_LABEL}</dd></div>
           <div><dt>Reference</dt><dd>Unique per order</dd></div>
           <div><dt>Delivery gas</dt><dd>Mint treasury · ETH on Robinhood Chain</dd></div>
         </dl>
