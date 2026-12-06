@@ -3,6 +3,8 @@
 export const GRID = 40
 
 const EYE_WHITE = '#fff8e8'
+const NOSE_PINK = '#dd8f92'
+const NOSE_DARK = '#2a1c26'
 
 function makeGrid() {
   return Array.from({ length: GRID }, () => Array(GRID).fill(null))
@@ -11,6 +13,8 @@ function makeGrid() {
 export function petPixels(pet) {
   const cells = makeGrid()
   const C = pet.coat.colors
+  const kind = pet.species.kind
+  const build = pet.breed.build
   const eye = pet.eyes.color
   const eye2 = pet.eyes.second ?? eye
   const set = (x, y, color) => {
@@ -47,42 +51,41 @@ export function petPixels(pet) {
       }
     }
   }
-  const line = (x, y, length, color, horizontal = true) => {
-    if (horizontal) rect(x, y, length, 1, color)
-    else rect(x, y, 1, length, color)
-  }
 
-  const build = pet.breed.build
-  const headR = build === 'round' ? [11, 10] : build === 'tall' ? [10, 10] : [10, 9]
-  const bodyR = build === 'long' ? [10, 5] : build === 'round' ? [9, 7] : [8, 6]
-  const headY = 17
+  const headY = 15
+  const headRx = build === 'round' ? 11 : kind === 'amphibian' || kind === 'rodent' ? 11 : 10
+  const headRy = kind === 'amphibian' || kind === 'rodent' ? 8 : 9
   const bodyY = build === 'long' ? 33 : 32
+  const bodyRx = build === 'long' ? 10 : build === 'round' ? 9 : 8
+  const bodyRy = build === 'long' ? 5 : build === 'round' ? 7 : 6
 
-  // Ground shadow
-  ellipse(20, 38, 11, 2, '#00000033')
+  // Shadow
+  ellipse(20, 39, 11, 1, '#120d1a')
+  ellipse(20, 38, 10, 1, '#00000055')
 
-  // Tail behind the body
+  // Tail, behind everything
   const tail = pet.breed.tail
   if (tail === 'curl') {
     ellipse(30, 33, 4, 3, C.outline)
-    ellipse(30, 32, 3, 2, C.base)
-    ellipse(33, 29, 2, 2, C.outline)
-    ellipse(33, 29, 1, 1, C.light)
-    ellipse(32, 26, 2, 2, C.outline)
-    ellipse(32, 26, 1, 1, C.cream)
+    ellipse(30, 33, 3, 2, C.base)
+    ellipse(33, 30, 3, 2, C.outline)
+    ellipse(33, 30, 2, 1, C.base)
+    ellipse(32, 27, 2, 2, C.outline)
+    ellipse(32, 27, 1, 1, C.cream)
   } else if (tail === 'plume' || tail === 'bushy') {
-    ellipse(31, 31, tail === 'bushy' ? 5 : 4, 6, C.outline)
-    ellipse(31, 31, tail === 'bushy' ? 4 : 3, 5, C.base)
-    ellipse(32, 27, 2, 2, C.cream)
+    const wide = tail === 'bushy' ? 5 : 4
+    ellipse(30, 31, wide, 6, C.outline)
+    ellipse(30, 31, wide - 1, 5, C.base)
+    ellipse(31, 27, 2, 2, C.cream)
+    ellipse(29, 34, 2, 2, C.light)
   } else if (tail === 'ringed') {
-    ellipse(31, 32, 4, 5, C.outline)
-    ellipse(31, 32, 3, 4, C.base)
-    rect(29, 29, 4, 1, C.shadow)
-    rect(29, 32, 4, 1, C.shadow)
-    rect(29, 35, 4, 1, C.shadow)
+    ellipse(30, 32, 4, 5, C.outline)
+    ellipse(30, 32, 3, 4, C.base)
+    for (const y of [29, 32, 35]) rect(28, y, 5, 1, C.shadow)
   } else if (tail === 'fin') {
     ellipse(30, 33, 4, 4, C.outline)
     ellipse(30, 33, 3, 3, C.light)
+    rect(29, 31, 1, 4, C.shadow)
   } else if (tail === 'puff') {
     ellipse(30, 34, 3, 3, C.outline)
     ellipse(30, 34, 2, 2, C.cream)
@@ -91,115 +94,171 @@ export function petPixels(pet) {
     ellipse(29, 34, 2, 1, C.base)
   }
 
-  // Body and legs
-  ellipse(20, bodyY, bodyR[0], bodyR[1], C.outline)
-  ellipse(20, bodyY - 1, bodyR[0] - 1, bodyR[1] - 1, C.base)
-  ellipse(20, bodyY + 2, bodyR[0] - 3, bodyR[1] - 3, C.cream)
-  rect(14, bodyY + 1, 4, 6, C.outline)
-  rect(15, bodyY + 1, 2, 5, C.base)
-  rect(22, bodyY + 1, 4, 6, C.outline)
-  rect(23, bodyY + 1, 2, 5, C.base)
-  rect(15, bodyY + 6, 2, 1, C.cream)
-  rect(23, bodyY + 6, 2, 1, C.cream)
+  // Body, seated
+  ellipse(20, bodyY, bodyRx, bodyRy, C.outline)
+  ellipse(20, bodyY - 1, bodyRx - 1, bodyRy - 1, C.base)
+  ellipse(20, bodyY + 2, bodyRx - 3, bodyRy - 3, C.cream)
+  ellipse(26, bodyY, 3, 4, C.shadow)
+  ellipse(14, bodyY, 2, 4, C.light)
+
+  // Front paws with toes
+  for (const x of [15, 23]) {
+    ellipse(x, 36, 3, 2, C.outline)
+    ellipse(x, 36, 2, 1, C.cream)
+    set(x, 37, C.shadow)
+  }
 
   // Head
-  ellipse(20, headY, headR[0], headR[1], C.outline)
-  ellipse(20, headY - 1, headR[0] - 1, headR[1] - 1, C.base)
-  ellipse(18, headY - 3, 5, 4, C.light)
+  ellipse(20, headY, headRx, headRy, C.outline)
+  ellipse(20, headY - 1, headRx - 1, headRy - 1, C.base)
+  ellipse(17, headY - 3, headRx - 4, headRy - 4, C.light)
+  ellipse(24, headY + 4, 5, 3, C.shadow)
 
   // Ears
   const ears = pet.breed.ears
-  if (ears === 'floppy') {
-    ellipse(9, headY + 2, 4, 6, C.outline)
-    ellipse(9, headY + 2, 3, 5, C.shadow)
-    ellipse(31, headY + 2, 4, 6, C.outline)
-    ellipse(31, headY + 2, 3, 5, C.shadow)
-  } else if (ears === 'pointy' || ears === 'huge') {
-    const big = ears === 'huge'
-    triangle([13, 11], [big ? 4 : 8, big ? 0 : 3], [18, 9], C.outline)
-    triangle([14, 10], [big ? 7 : 10, big ? 2 : 5], [17, 9], C.shadow)
-    triangle([27, 11], [big ? 36 : 32, big ? 0 : 3], [22, 9], C.outline)
-    triangle([26, 10], [big ? 33 : 30, big ? 2 : 5], [23, 9], C.shadow)
-  } else if (ears === 'round') {
-    ellipse(11, headY - 6, 4, 3, C.outline)
-    ellipse(11, headY - 6, 3, 2, C.shadow)
-    ellipse(29, headY - 6, 4, 3, C.outline)
-    ellipse(29, headY - 6, 3, 2, C.shadow)
-  } else if (ears === 'long') {
-    ellipse(14, 7, 3, 9, C.outline)
-    ellipse(14, 7, 2, 8, C.shadow)
-    ellipse(26, 7, 3, 9, C.outline)
-    ellipse(26, 7, 2, 8, C.shadow)
-    ellipse(14, 4, 1, 3, C.cream)
-    ellipse(26, 4, 1, 3, C.cream)
-  } else if (ears === 'gill') {
-    for (const [side, base] of [[-1, 11], [1, 29]]) {
+  const ear = (side) => {
+    const x = side < 0 ? 11 : 29
+    const dir = side < 0 ? -1 : 1
+    if (ears === 'floppy') {
+      ellipse(x + dir * 2, headY + 3, 4, 6, C.outline)
+      ellipse(x + dir * 2, headY + 3, 3, 5, C.shadow)
+      ellipse(x + dir * 2, headY + 5, 2, 3, C.base)
+    } else if (ears === 'pointy' || ears === 'huge') {
+      const big = ears === 'huge', wide = kind === 'feline' ? 2 : 0
+      const tip = [x + dir * (big ? 7 : 4), big ? 0 : kind === 'feline' ? 2 : 4]
+      triangle([x - wide, headY - 5], tip, [x + dir * -3 + wide, headY + 2], C.outline)
+      triangle([x - wide + 1, headY - 4], [tip[0] - dir, tip[1] + 2], [x + dir * -2 + wide, headY + 1], C.shadow)
+      triangle([x - wide + 2, headY - 3], [tip[0] - dir * 2, tip[1] + 3], [x + dir * -1 + wide, headY], C.cream)
+    } else if (ears === 'round') {
+      ellipse(x, headY - 6, 4, 3, C.outline)
+      ellipse(x, headY - 6, 3, 2, C.shadow)
+      ellipse(x, headY - 6, 2, 1, C.base)
+    } else if (ears === 'long') {
+      ellipse(x + dir * 3, 7, 3, 9, C.outline)
+      ellipse(x + dir * 3, 7, 2, 8, C.shadow)
+      ellipse(x + dir * 3, 5, 1, 4, C.cream)
+    } else if (ears === 'gill') {
       for (let i = 0; i < 3; i++) {
-        ellipse(base + side * (6 + i), headY - 4 + i * 3, 3, 2, C.outline)
-        ellipse(base + side * (6 + i), headY - 4 + i * 3, 2, 1, C.light)
+        ellipse(x + dir * (4 + i), headY - 4 + i * 3, 2, 1.5, C.outline)
+        ellipse(x + dir * (4 + i), headY - 4 + i * 3, 1, 1, C.light)
       }
+    } else if (ears === 'tuft') {
+      triangle([x, headY - 5], [x + dir * 2, 2], [x + dir * -3, headY - 1], C.outline)
+      triangle([x, headY - 4], [x + dir * 1, 4], [x + dir * -2, headY - 1], C.shadow)
     }
-  } else if (ears === 'tuft') {
-    triangle([14, 10], [12, 3], [18, 9], C.outline)
-    triangle([26, 10], [28, 3], [22, 9], C.outline)
-    rect(13, 4, 1, 4, C.light)
-    rect(27, 4, 1, 4, C.light)
+  }
+  ear(-1)
+  ear(1)
+
+  // Cheek fur gives cats a wider face than dogs.
+  if (kind === 'feline') {
+    for (const side of [-1, 1]) {
+      const x = side < 0 ? 9 : 31
+      triangle([x, headY + 1], [x + side * -3, headY + 5], [x + side * 1, headY + 7], C.outline)
+      triangle([x, headY + 2], [x + side * -2, headY + 5], [x + side * 1, headY + 6], C.base)
+    }
   }
 
   // Markings
   const markings = pet.breed.markings
   if (markings === 'mask') {
-    rect(11, headY - 3, 18, 4, C.shadow)
-    rect(12, headY - 2, 7, 2, C.cream)
-    rect(21, headY - 2, 7, 2, C.cream)
+    ellipse(15, headY - 1, 6, 4, C.shadow)
+    ellipse(25, headY - 1, 6, 4, C.shadow)
+    rect(19, headY - 4, 2, 3, C.cream)
+    ellipse(15, headY - 1, 3, 2, C.cream)
+    ellipse(25, headY - 1, 3, 2, C.cream)
   } else if (markings === 'stripe') {
-    for (let i = 0; i < 3; i++) rect(16 + i * 3, headY - 9, 1, 6, C.shadow)
-    rect(17, headY - 3, 6, 1, C.shadow)
+    for (let i = 0; i < 3; i++) rect(16 + i * 3, headY - 8, 1, 5, C.shadow)
+    rect(17, headY - 2, 6, 1, C.shadow)
   } else if (markings === 'patches') {
-    ellipse(14, headY - 4, 3, 2, C.light)
-    ellipse(26, headY + 2, 3, 2, C.light)
-    ellipse(17, bodyY - 1, 3, 2, C.light)
+    ellipse(13, headY - 4, 3, 2, C.light)
+    ellipse(27, headY + 2, 3, 2, C.light)
+    ellipse(16, bodyY - 1, 3, 2, C.light)
   } else if (markings === 'spots') {
-    for (const [x, y] of [[14, 12], [25, 13], [17, 22], [24, 21], [16, 31], [24, 33]]) ellipse(x, y, 1, 1, C.shadow)
+    for (const [x, y] of [[13, 10], [26, 11], [16, 20], [25, 19], [15, 31], [25, 33]]) ellipse(x, y, 1, 1, C.shadow)
   }
 
-  // Muzzle, nose, mouth
-  ellipse(20, headY + 6, 5, 4, C.cream)
-  rect(19, headY + 4, 2, 2, C.outline)
-  set(20, headY + 6, C.outline)
-  set(19, headY + 7, C.outline)
-  set(21, headY + 7, C.outline)
-  if (pet.species.kind !== 'bird') {
-    line(14, headY + 6, 4, C.cream)
-    line(22, headY + 6, 4, C.cream)
-  }
-
-  // Eyes
-  for (const [x, color] of [[14, eye], [23, eye2]]) {
-    rect(x, headY - 2, 3, 3, C.outline)
-    set(x + 1, headY - 1, color)
-    set(x + 1, headY - 2, EYE_WHITE)
+  // Muzzle and nose
+  const muzzleY = headY + 5
+  if (kind === 'bird') {
+    triangle([18, headY + 2], [22, headY + 2], [20, headY + 8], '#e8a24b')
+    triangle([19, headY + 3], [21, headY + 3], [20, headY + 6], '#f6c16e')
+    set(20, headY + 7, '#b56c33')
+  } else if (kind === 'feline') {
+    ellipse(20, muzzleY, 4, 3, C.cream)
+    triangle([18, muzzleY - 1], [21, muzzleY - 1], [19.5, muzzleY + 2], NOSE_PINK)
+    set(19, muzzleY + 3, C.outline)
+    set(21, muzzleY + 3, C.outline)
+    set(20, muzzleY + 2, C.outline)
+    set(19, muzzleY + 4, C.outline)
+    set(21, muzzleY + 4, C.outline)
+  } else if (kind === 'canine') {
+    ellipse(20, muzzleY, 5, 4, C.cream)
+    rect(19, muzzleY - 2, 3, 2, NOSE_DARK)
+    set(19, muzzleY - 2, '#6b5260')
+    set(20, muzzleY, C.outline)
+    set(18, muzzleY + 1, C.outline)
+    set(19, muzzleY + 2, C.outline)
+    set(20, muzzleY + 1, C.outline)
+    set(21, muzzleY + 2, C.outline)
+    set(22, muzzleY + 1, C.outline)
+    rect(19, muzzleY + 3, 2, 2, '#d9828d')
+    set(19, muzzleY + 3, '#f2b5bb')
+  } else if (kind === 'rabbit') {
+    ellipse(20, muzzleY, 3, 2, C.cream)
+    rect(19, muzzleY - 1, 2, 1, NOSE_PINK)
+    rect(19, muzzleY + 1, 1, 2, EYE_WHITE)
+    rect(21, muzzleY + 1, 1, 2, EYE_WHITE)
+  } else if (kind === 'rodent') {
+    ellipse(20, muzzleY, 6, 3, C.cream)
+    rect(18, muzzleY - 2, 5, 2, NOSE_DARK)
+    rect(19, muzzleY + 1, 3, 1, C.outline)
+  } else if (kind === 'amphibian') {
+    ellipse(20, muzzleY, 4, 2, C.cream)
+    set(18, muzzleY, C.outline)
+    set(22, muzzleY, C.outline)
+    for (const x of [16, 17, 18, 19, 20, 21, 22, 23]) set(x, muzzleY + 2, C.outline)
+    set(15, muzzleY + 1, C.outline)
+    set(24, muzzleY + 1, C.outline)
+  } else if (kind === 'mustelid') {
+    ellipse(20, muzzleY, 4, 3, C.cream)
+    rect(19, muzzleY - 1, 2, 2, NOSE_DARK)
+    rect(18, muzzleY + 1, 5, 1, C.outline)
+  } else {
+    ellipse(20, muzzleY, 4, 3, C.cream)
+    rect(19, muzzleY - 1, 2, 1, NOSE_DARK)
+    rect(18, muzzleY + 1, 5, 1, C.outline)
   }
 
   // Whiskers
-  if (pet.species.kind === 'feline' || pet.species.kind === 'mustelid') {
-    line(9, headY + 6, 5, C.cream)
-    line(9, headY + 8, 5, C.cream)
-    line(26, headY + 6, 5, C.cream)
-    line(26, headY + 8, 5, C.cream)
+  if (kind === 'feline' || kind === 'mustelid') {
+    rect(7, muzzleY - 1, 6, 1, C.cream)
+    rect(7, muzzleY + 2, 6, 1, C.cream)
+    rect(27, muzzleY - 1, 6, 1, C.cream)
+    rect(27, muzzleY + 2, 6, 1, C.cream)
   }
 
-  // Beak for birds
-  if (pet.species.kind === 'bird') {
-    triangle([19, headY + 4], [21, headY + 4], [20, headY + 9], '#e8a24b')
+  // Eyes
+  const eyeY = headY - 3
+  const eyeStyle = kind === 'feline' ? 'slit' : kind === 'rodent' ? 'sleepy' : 'round'
+  const drawEye = (x, color) => {
+    rect(x + 1, eyeY, 2, 1, C.outline)
+    rect(x, eyeY + 1, 4, 2, C.outline)
+    rect(x + 1, eyeY + 3, 2, 1, C.outline)
+    rect(x + 1, eyeY + 1, 2, 2, color)
+    set(x + 1, eyeY + 1, EYE_WHITE)
+    if (eyeStyle === 'slit') set(x + 2, eyeY + 2, '#241a26')
+    if (eyeStyle === 'sleepy') rect(x + 1, eyeY + 1, 2, 1, C.shadow)
   }
+  drawEye(13, eye)
+  drawEye(24, eye2)
 
   // Collar and tag
   if (pet.collar.color) {
-    rect(13, 27, 14, 2, C.outline)
-    rect(13, 27, 14, 1, pet.collar.color)
-    rect(19, 29, 3, 3, '#f4d06f')
-    set(20, 30, '#fff2b8')
+    rect(13, 26, 14, 2, C.outline)
+    rect(13, 26, 14, 1, pet.collar.color)
+    rect(19, 28, 3, 3, '#f4d06f')
+    set(20, 29, '#fff2b8')
   }
 
   // Accessories
@@ -216,32 +275,54 @@ export function petPixels(pet) {
     rect(23, 34, 4, 2, C.outline)
     rect(24, 34, 2, 1, accessory.color)
   } else if (accessory.id === 'flower') {
-    const petals = [[28, 9], [32, 9], [30, 7], [30, 11]]
-    for (const [x, y] of petals) rect(x, y, 2, 2, accessory.color)
-    rect(30, 9, 2, 2, '#f4d06f')
+    for (const [x, y] of [[29, 8], [33, 8], [31, 6], [31, 10]]) rect(x, y, 2, 2, accessory.color)
+    rect(31, 8, 2, 2, '#f4d06f')
   } else if (accessory.id === 'goggles') {
-    rect(11, 12, 18, 2, '#3a3240')
-    ellipse(16, 15, 3, 3, C.outline)
-    ellipse(16, 15, 2, 2, accessory.color)
-    ellipse(24, 15, 3, 3, C.outline)
-    ellipse(24, 15, 2, 2, accessory.color)
-    set(15, 14, '#ffffffaa')
-    set(23, 14, '#ffffffaa')
+    rect(11, eyeY - 1, 18, 2, '#3a3240')
+    for (const x of [14, 23]) {
+      ellipse(x, eyeY + 1, 4, 3, C.outline)
+      ellipse(x, eyeY + 1, 3, 2, accessory.color)
+      set(x - 1, eyeY, '#ffffffcc')
+    }
+    rect(18, eyeY, 4, 1, '#3a3240')
   } else if (accessory.id === 'star') {
-    for (const [x, y] of [[19, 30], [21, 30], [20, 29], [20, 31], [20, 30]]) rect(x, y, 1, 1, accessory.color)
+    for (const [x, y] of [[19, 31], [21, 31], [20, 30], [20, 32], [20, 31]]) rect(x, y, 1, 1, accessory.color)
   } else if (accessory.id === 'leaf') {
-    ellipse(30, 10, 3, 2, '#5d7d43')
-    ellipse(30, 10, 2, 1, accessory.color)
-    rect(28, 11, 1, 3, '#5d7d43')
+    ellipse(31, 9, 3, 2, '#5d7d43')
+    ellipse(31, 9, 2, 1, accessory.color)
+    rect(29, 10, 1, 3, '#5d7d43')
   } else if (accessory.id === 'crown') {
-    rect(14, 8, 12, 2, C.outline)
-    rect(14, 8, 12, 1, accessory.color)
-    for (const x of [15, 19, 23]) triangle([x, 8], [x + 2, 8], [x + 1, 4], accessory.color)
-    set(20, 8, '#fff2b8')
+    rect(14, 7, 12, 2, C.outline)
+    rect(14, 7, 12, 1, accessory.color)
+    for (const x of [15, 19, 23]) triangle([x, 7], [x + 2, 7], [x + 1, 3], accessory.color)
+    set(20, 7, '#fff2b8')
   } else if (accessory.id === 'halo') {
     ellipse(20, 4, 7, 2, '#ffe9a0')
     clearEllipse(20, 4, 5, 1)
     for (const [x, y] of [[13, 4], [27, 4], [20, 2]]) set(x, y, '#fff6c8')
+  }
+
+  // Hand-set mythic flourishes
+  if (pet.species.id === 'mythic') {
+    if (pet.breed.id === 'phoenix') {
+      for (const [x, y] of [[16, 4], [18, 2], [20, 3], [22, 2], [24, 4], [19, 6], [21, 6]]) {
+        set(x, y, '#f6a14a')
+        set(x, y + 1, '#ffd36a')
+      }
+    } else if (pet.breed.id === 'golden-hound') {
+      for (const [x, y] of [[11, 10], [12, 9], [10, 12], [29, 10], [28, 9], [30, 12]]) set(x, y, '#b6d76a')
+      for (const [x, y] of [[7, 6], [33, 5], [6, 22], [34, 21]]) set(x, y, '#ffe9a0')
+    } else if (pet.breed.id === 'cerberus') {
+      for (const [side, x] of [[-1, 8], [1, 32]]) {
+        ellipse(x, 27, 4, 4, C.outline)
+        ellipse(x, 27, 3, 3, C.shadow)
+        triangle([x - 3, 25], [x - 4, 21], [x - 1, 24], C.outline)
+        triangle([x + 3, 25], [x + 4, 21], [x + 1, 24], C.outline)
+        set(x + side, 26, eye)
+        set(x - side, 26, eye2)
+        set(x, 28, NOSE_DARK)
+      }
+    }
   }
 
   return cells
