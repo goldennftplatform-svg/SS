@@ -124,11 +124,15 @@ export function petPixels(pet) {
       ellipse(x + dir * 2, headY + 3, 3, 5, C.shadow)
       ellipse(x + dir * 2, headY + 5, 2, 3, C.base)
     } else if (ears === 'pointy' || ears === 'huge') {
-      const big = ears === 'huge', wide = kind === 'feline' ? 2 : 0
-      const tip = [x + dir * (big ? 7 : 4), big ? 0 : kind === 'feline' ? 2 : 4]
-      triangle([x - wide, headY - 5], tip, [x + dir * -3 + wide, headY + 2], C.outline)
-      triangle([x - wide + 1, headY - 4], [tip[0] - dir, tip[1] + 2], [x + dir * -2 + wide, headY + 1], C.shadow)
-      triangle([x - wide + 2, headY - 3], [tip[0] - dir * 2, tip[1] + 3], [x + dir * -1 + wide, headY], C.cream)
+      const big = ears === 'huge'
+      const inner = side < 0 ? 16 : 24
+      const outer = side < 0 ? 7 : 33
+      const apex = side < 0 ? (big ? 4 : 9) : (big ? 36 : 31)
+      const apexY = big ? -1 : 0
+      const lean = side < 0 ? 1 : -1
+      triangle([outer, headY - 4], [inner, headY - 8], [apex, apexY], C.outline)
+      triangle([outer + lean * 2, headY - 5], [inner - lean, headY - 8], [apex + lean, apexY + 3], C.shadow)
+      triangle([outer + lean * 3, headY - 5], [inner - lean * 2, headY - 8], [apex + lean * 2, apexY + 4], C.cream)
     } else if (ears === 'round') {
       ellipse(x, headY - 6, 4, 3, C.outline)
       ellipse(x, headY - 6, 3, 2, C.shadow)
