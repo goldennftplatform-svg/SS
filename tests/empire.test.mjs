@@ -19,7 +19,23 @@ test('every companion has a continuous neck and solid pointed ear bases', () => 
     const pixels = petPixels(pet)
     assert.ok(pixels.slice(20, 32).every(row => row[20]), `Open neck on #${id}`)
     if (['pointy', 'huge'].includes(pet.breed.ears)) {
-      assert.ok(pixels[13].slice(7, 34).every(Boolean), `Open ear base on #${id}`)
+      for (const row of pixels.slice(10, 16)) {
+        assert.ok(row.slice(11, 30).every(Boolean), `Open ear base on #${id}`)
+      }
+    }
+  }
+})
+
+test('Maple’s ears taper into the cheeks without a shelf or notch', () => {
+  const rows = petPixels(petFor(1)).slice(10, 19)
+  for (const row of rows) {
+    const left = row.findIndex(Boolean)
+    const right = row.findLastIndex(Boolean)
+    assert.ok(row.slice(left, right + 1).every(Boolean))
+  }
+  for (let y = 1; y < rows.length; y++) {
+    for (const edge of ['findIndex', 'findLastIndex']) {
+      assert.ok(Math.abs(rows[y][edge](Boolean) - rows[y - 1][edge](Boolean)) <= 1)
     }
   }
 })

@@ -128,15 +128,18 @@ export function petPixels(pet) {
     } else if (ears === 'pointy' || ears === 'huge') {
       if (phase !== 'back') return
       const big = ears === 'huge'
-      const inner = side < 0 ? 18 : 22
-      const outer = side < 0 ? 7 : 33
-      const apex = side < 0 ? (big ? 5 : 9) : (big ? 35 : 31)
-      const apexY = big ? 0 : 1
-      const lean = side < 0 ? 1 : -1
-      triangle([outer, headY - 2], [inner, headY - 5], [apex, apexY], C.outline)
-      rect(side < 0 ? outer + 1 : outer - 3, headY - 2, 3, 1, C.shadow)
-      triangle([outer + lean * 2, headY - 3], [inner - lean, headY - 5], [apex + lean, apexY + 3], C.shadow)
-      triangle([outer + lean * 3, headY - 3], [inner - lean * 2, headY - 5], [apex + lean * 2, apexY + 4], C.cream)
+      // Share the temple edge with the cheek instead of ending on a flat ear base.
+      const point = (leftX, y) => [side < 0 ? leftX : 40 - leftX, y]
+      const temple = point(big ? 7 : 9, 10)
+      const brow = point(18, 9)
+      const cheek = point(11, 18)
+      triangle(point(big ? 5 : 9, big ? 0 : 1), temple, brow, C.outline)
+      triangle(temple, cheek, brow, C.outline)
+      const fold = point(big ? 8 : 10, 10)
+      const innerBrow = point(17, 9)
+      triangle(point(big ? 6 : 10, 3), fold, innerBrow, C.shadow)
+      triangle(fold, point(12, 17), innerBrow, C.base)
+      triangle(point(big ? 7 : 11, 5), point(big ? 9 : 11, 10), point(16, 9), C.cream)
     } else if (ears === 'round') {
       if (phase !== 'back') return
       ellipse(x, headY - 6, 4, 3, C.outline)
