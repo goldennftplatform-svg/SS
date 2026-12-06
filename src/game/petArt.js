@@ -127,6 +127,9 @@ export function petPixels(pet) {
       const apexY = big ? -1 : 1
       const lean = side < 0 ? 1 : -1
       triangle([outer, headY - 2], [inner, headY - 5], [apex, apexY], C.outline)
+      if (pet.breed.id === 'shiba') {
+        rect(side < 0 ? outer + 1 : outer - 3, headY - 2, 3, 1, C.shadow)
+      }
       triangle([outer + lean * 2, headY - 3], [inner - lean, headY - 5], [apex + lean, apexY + 3], C.shadow)
       triangle([outer + lean * 3, headY - 3], [inner - lean * 2, headY - 5], [apex + lean * 2, apexY + 4], C.cream)
     } else if (ears === 'round') {
