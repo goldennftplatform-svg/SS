@@ -13,6 +13,17 @@ import {
   mintFailed, requestRefund, recordRefund, expireOrder, cancelOrder, mintAuthorization,
 } from '../src/game/mintOrders.js'
 
+test('every companion has a continuous neck and solid pointed ear bases', () => {
+  for (let id = 1; id <= SUPPLY; id++) {
+    const pet = petFor(id)
+    const pixels = petPixels(pet)
+    assert.ok(pixels.slice(20, 32).every(row => row[20]), `Open neck on #${id}`)
+    if (['pointy', 'huge'].includes(pet.breed.ears)) {
+      assert.ok(pixels[13].slice(7, 34).every(Boolean), `Open ear base on #${id}`)
+    }
+  }
+})
+
 function shortestRun({ rows, initial, fuel }) {
   let target=0n
   rows.join('').split('').forEach((tile,index)=>{if(tile==='.')target|=1n<<BigInt(index)})

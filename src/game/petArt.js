@@ -13,7 +13,9 @@ function makeGrid() {
 export function petPixels(pet) {
   const cells = makeGrid()
   const C = pet.coat.colors
-  const kind = pet.species.kind
+  const kind = pet.species.id === 'mythic'
+    ? (pet.breed.id === 'phoenix' ? 'feline' : 'canine')
+    : pet.species.kind
   const build = pet.breed.build
   const eye = pet.eyes.color
   const eye2 = pet.eyes.second ?? eye
@@ -41,14 +43,6 @@ export function petPixels(pet) {
       const hasNeg = d1 < 0 || d2 < 0 || d3 < 0
       const hasPos = d1 > 0 || d2 > 0 || d3 > 0
       if (!(hasNeg && hasPos)) set(x, y, color)
-    }
-  }
-  const clearEllipse = (cx, cy, rx, ry) => {
-    for (let y = Math.floor(cy - ry); y <= Math.ceil(cy + ry); y++) {
-      for (let x = Math.floor(cx - rx); x <= Math.ceil(cx + rx); x++) {
-        if (x < 0 || x >= GRID || y < 0 || y >= GRID) continue
-        if (((x - cx) / rx) ** 2 + ((y - cy) / ry) ** 2 <= 1) cells[y][x] = null
-      }
     }
   }
 
@@ -101,6 +95,19 @@ export function petPixels(pet) {
   ellipse(26, bodyY, 3, 4, C.shadow)
   ellipse(14, bodyY, 2, 4, C.light)
 
+  // The ruff overlaps both silhouettes, even on a long-bodied pet with no collar.
+  ellipse(20, 25, 6, 6, C.outline)
+  ellipse(20, 25, 5, 5, C.shadow)
+  ellipse(19, 27, 3, 3, C.cream)
+  if (kind === 'bird') {
+    for (const side of [-1, 1]) {
+      const wing = 20 + side * 6
+      ellipse(wing, 30, 3, 6, C.outline)
+      ellipse(wing, 29, 2, 4, C.base)
+      rect(wing - 1, 28, 2, 3, C.light)
+    }
+  }
+
   // Front paws with toes
   for (const x of [15, 23]) {
     ellipse(x, 36, 3, 2, C.outline)
@@ -124,12 +131,10 @@ export function petPixels(pet) {
       const inner = side < 0 ? 18 : 22
       const outer = side < 0 ? 7 : 33
       const apex = side < 0 ? (big ? 5 : 9) : (big ? 35 : 31)
-      const apexY = big ? -1 : 1
+      const apexY = big ? 0 : 1
       const lean = side < 0 ? 1 : -1
       triangle([outer, headY - 2], [inner, headY - 5], [apex, apexY], C.outline)
-      if (pet.breed.id === 'shiba') {
-        rect(side < 0 ? outer + 1 : outer - 3, headY - 2, 3, 1, C.shadow)
-      }
+      rect(side < 0 ? outer + 1 : outer - 3, headY - 2, 3, 1, C.shadow)
       triangle([outer + lean * 2, headY - 3], [inner - lean, headY - 5], [apex + lean, apexY + 3], C.shadow)
       triangle([outer + lean * 3, headY - 3], [inner - lean * 2, headY - 5], [apex + lean * 2, apexY + 4], C.cream)
     } else if (ears === 'round') {
@@ -138,20 +143,34 @@ export function petPixels(pet) {
       ellipse(x, headY - 6, 3, 2, C.shadow)
       ellipse(x, headY - 6, 2, 1, C.base)
     } else if (ears === 'long') {
+      if (pet.breed.id === 'lop') {
+        if (phase !== 'front') return
+        ellipse(x + dir, 14, 3, 8, C.outline)
+        ellipse(x + dir, 14, 2, 7, C.base)
+        ellipse(x + dir, 15, 1, 5, C.shadow)
+        return
+      }
       if (phase !== 'back') return
-      ellipse(x + dir * 3, 7, 3, 9, C.outline)
-      ellipse(x + dir * 3, 7, 2, 8, C.shadow)
-      ellipse(x + dir * 3, 5, 1, 4, C.cream)
+      ellipse(x, 9, 3, 8, C.outline)
+      ellipse(x, 9, 2, 7, C.base)
+      ellipse(x, 8, 1, 5, C.cream)
     } else if (ears === 'gill') {
       if (phase !== 'front') return
+      ellipse(x + dir * 2, headY, 3, 4, C.shadow)
       for (let i = 0; i < 3; i++) {
         ellipse(x + dir * (4 + i), headY - 4 + i * 3, 2, 1.5, C.outline)
         ellipse(x + dir * (4 + i), headY - 4 + i * 3, 1, 1, C.light)
       }
     } else if (ears === 'tuft') {
       if (phase !== 'back') return
-      triangle([x, headY - 5], [x + dir * 2, 2], [x + dir * -3, headY - 1], C.outline)
-      triangle([x, headY - 4], [x + dir * 1, 4], [x + dir * -2, headY - 1], C.shadow)
+      if (kind === 'bird') {
+        const root = side < 0 ? 18 : 21
+        triangle([root, 9], [root + 2, 9], [root + 5, side < 0 ? 1 : 3], C.shadow)
+        triangle([root, 8], [root + 1, 8], [root + 5, side < 0 ? 1 : 3], C.light)
+      } else {
+        triangle([x, headY], [x + dir * 2, 2], [x - dir * 5, headY - 5], C.outline)
+        triangle([x - dir, headY - 2], [x + dir, 5], [x - dir * 4, headY - 5], C.shadow)
+      }
     }
   }
   ear(-1, 'back')
@@ -313,8 +332,12 @@ export function petPixels(pet) {
     for (const x of [15, 19, 23]) triangle([x, 7], [x + 2, 7], [x + 1, 3], accessory.color)
     set(20, 7, '#fff2b8')
   } else if (accessory.id === 'halo') {
-    ellipse(20, 4, 7, 2, '#ffe9a0')
-    clearEllipse(20, 4, 5, 1)
+    rect(16, 2, 9, 1, '#ffe9a0')
+    rect(16, 6, 9, 1, '#e7b75f')
+    for (const x of [13, 25]) {
+      rect(x, 3, 3, 1, '#ffe9a0')
+      rect(x, 5, 3, 1, '#e7b75f')
+    }
     for (const [x, y] of [[13, 4], [27, 4], [20, 2]]) set(x, y, '#fff6c8')
   }
 
