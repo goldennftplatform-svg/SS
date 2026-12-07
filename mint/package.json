@@ -6,7 +6,7 @@
     "checkout:devnet": "node depositServer.mjs",
     "fixture:scuph": "node devnetScuphCli.mjs",
     "mint:test-scuph": "node devnetScuphCli.mjs topup",
-    "test": "node --test rehearsal.test.mjs depositOrders.test.mjs",
+    "test": "node --test rehearsal.test.mjs depositOrders.test.mjs onchainContract.test.mjs",
     "deploy:sepolia": "node sepolia.mjs deploy",
     "deploy:mainnet": "node productionDeploy.mjs",
     "deliver:sepolia": "node sepolia.mjs deliver",
