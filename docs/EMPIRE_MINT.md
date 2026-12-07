@@ -2,6 +2,22 @@
 
 ## Current mint: Ethereum ERC-721 (supersedes the RH and native-Ethscription designs below)
 
+## Season release policy
+
+- **Season 1 — Launch:** `$SCUPH` launches and the SCŪPH SAFARI campaign is
+  playable.
+- **Season 2 — Companions:** the mint gate opens only after the backend verifies
+  a `$20,000` `$SCUPH` market-cap milestone. The threshold is a server-side
+  policy flag, not a value trusted from the browser.
+- **Season 3 — Become the Companion:** only after all 2,222 ERC-721 tokens are
+  minted, the backend can return a signed ownership payload that lets a holder
+  equip the companion as a cosmetic character option.
+
+Season 3 does not change rewards, balances, rankings, or business performance.
+Ownership is verified against the ERC-721 contract; a pasted address or client
+toggle cannot unlock it. If the market-cap source is unavailable, Season 2
+stays locked. If mint-out is not reached, Season 3 stays locked.
+
 Open [Connect & mint on Sepolia](https://goldennftplatform-svg.github.io/SS/?testmint=1).
 The test contract is deployed at
 `0x3AD9F561c1c9120b66ce03ed45aebB9A8938CBC5` on Sepolia. The backend uses

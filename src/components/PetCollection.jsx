@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import { COMPANION_PRICE_LABEL } from '../data/mintPrice.js'
+import { SEASON_STAGES, SEASON_GATE_NOTICE } from '../data/seasonStages.js'
 import { COLLECTION_NAME, SUPPLY, collectionSummary, petFor, rarityBands } from '../data/petCollection.js'
 import PetPortrait from './PetPortrait.jsx'
 import MintFlowPreview from './MintFlowPreview.jsx'
@@ -40,8 +41,13 @@ export default function PetCollection() {
 
     <div className="pet-gate">
       <button className="mint-lock" disabled aria-describedby="mint-lock-note">🔒 Mint locked · Stage 2</button>
-      <p id="mint-lock-note">After $SCUPH launches: {COMPANION_PRICE_LABEL} for one Ethereum mainnet ERC-721. Paying with SOL will buy the same amount of $SCUPH. Mainnet checkout is closed.</p>
+      <p id="mint-lock-note"><strong>{SEASON_STAGES.season2.label}:</strong> opens at a verified ${SEASON_STAGES.season2.marketCapUsd.toLocaleString()} $SCUPH market cap. Then {COMPANION_PRICE_LABEL} for one Ethereum mainnet ERC-721. Paying with SOL will buy the same amount of $SCUPH. Mainnet checkout is closed.</p>
       <a className="primary-btn" href={`?testmint=1&pet=${selected}`}>Connect &amp; mint on Sepolia →</a>
+    </div>
+
+    <div className="notice" style={{marginTop:12}}>
+      <strong>{SEASON_STAGES.season3.label}:</strong> {SEASON_STAGES.season3.detail}
+      <br /><small>{SEASON_GATE_NOTICE}</small>
     </div>
 
     <MintFlowPreview pet={pet} currency={currency} setCurrency={setCurrency} />
