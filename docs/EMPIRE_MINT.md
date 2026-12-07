@@ -45,6 +45,10 @@ npm run fixture:scuph
 Then configure `DEVNET_SCUPH_SOURCE_KEY`, `DEVNET_SCUPH_CONFIG`,
 `SOL_DEVNET_TREASURY`, `SOL_PRICE_LAMPORTS`, `SEPOLIA_SPONSOR_KEY`,
 `SEPOLIA_RPC_URL`, and `TRIX_SEPOLIA_RPC_URL`, plus `CHECKOUT_ORIGIN`.
+Set `SOLANA_RPC_URL` to your Helius **devnet** endpoint, for example
+`https://devnet.helius-rpc.com/?api-key=...`; do not commit that URL or paste it
+into chat. Mainnet uses a separate Helius mainnet endpoint and a separate
+database/wallet configuration.
 Start the private operator service with `npm run checkout:devnet`. It prints
 the Sepolia gas-tank address. Set the Pages `VITE_TEST_CHECKOUT_URL` variable
 only when this service is deployed behind HTTPS with authentication and rate

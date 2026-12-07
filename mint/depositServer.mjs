@@ -12,7 +12,9 @@ function required(name) {
 }
 const seed = required('DEVNET_DEPOSIT_SEED')
 if (!/^[a-f0-9]{64}$/i.test(seed)) throw Error('DEVNET_DEPOSIT_SEED must be 32 random bytes in hex')
-const sol = new Connection('https://api.devnet.solana.com', 'finalized')
+const solRpc = required('SOLANA_RPC_URL')
+if (!/helius|devnet|mainnet-beta/i.test(solRpc)) throw Error('Use an explicit Helius Solana RPC URL for checkout')
+const sol = new Connection(solRpc, 'finalized')
 const treasury = new PublicKey(required('SOL_DEVNET_TREASURY'))
 const evm = new JsonRpcProvider(process.env.SEPOLIA_RPC_URL || required('TRIX_SEPOLIA_RPC_URL'))
 const gasWallet = new Wallet(required('SEPOLIA_SPONSOR_KEY'), evm)

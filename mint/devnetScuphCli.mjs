@@ -12,7 +12,7 @@ if (process.argv[2] === 'topup') {
   const result = JSON.parse(await readFile(configPath, 'utf8'))
   const amount = BigInt(process.env.DEVNET_SCUPH_TOPUP || '0')
   if (amount <= 0n || amount > 1_000_000_000n) throw Error('DEVNET_SCUPH_TOPUP must be 1..1,000,000,000 whole test tokens')
-  const connection = new Connection('https://api.devnet.solana.com', 'confirmed')
+  const connection = new Connection(process.env.SOLANA_RPC_URL || 'https://api.devnet.solana.com', 'confirmed')
   const ata = await getAssociatedTokenAddress(new PublicKey(result.mint), payer.publicKey)
   const before = await getAccount(connection, ata)
   const signature = await mintTo(connection, payer, new PublicKey(result.mint), ata, payer, amount * 10n ** 6n)

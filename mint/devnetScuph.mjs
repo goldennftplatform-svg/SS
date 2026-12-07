@@ -5,7 +5,7 @@ import { Transaction } from '@solana/web3.js'
 export const DEVNET_SCUPH_DECIMALS = 6
 export const DEVNET_SCUPH_AMOUNT = 45_000n * 10n ** BigInt(DEVNET_SCUPH_DECIMALS)
 
-export async function createScuphFixture({ rpcUrl = 'https://api.devnet.solana.com', payer, treasuryOwner = Keypair.generate() }) {
+export async function createScuphFixture({ rpcUrl = process.env.SOLANA_RPC_URL || 'https://api.devnet.solana.com', payer, treasuryOwner = Keypair.generate() }) {
   const { createMint, mintTo } = await import('@solana/spl-token')
   const connection = new Connection(rpcUrl, 'confirmed')
   const mint = await createMint(connection, payer, payer.publicKey, null, DEVNET_SCUPH_DECIMALS)
@@ -16,7 +16,7 @@ export async function createScuphFixture({ rpcUrl = 'https://api.devnet.solana.c
     sourceTokenAccount: source.address.toBase58(), decimals: DEVNET_SCUPH_DECIMALS, amount: DEVNET_SCUPH_AMOUNT.toString() }
 }
 
-export function scuphRail({ rpcUrl = 'https://api.devnet.solana.com', source, mint, treasuryTokenAccount }) {
+export function scuphRail({ rpcUrl = process.env.SOLANA_RPC_URL || 'https://api.devnet.solana.com', source, mint, treasuryTokenAccount }) {
   const connection = new Connection(rpcUrl, 'confirmed')
   const mintKey = new PublicKey(mint)
   const destination = new PublicKey(treasuryTokenAccount)
@@ -35,7 +35,7 @@ export function scuphRail({ rpcUrl = 'https://api.devnet.solana.com', source, mi
   }
 }
 
-export async function readScuphBalance({ rpcUrl = 'https://api.devnet.solana.com', mint, owner }) {
+export async function readScuphBalance({ rpcUrl = process.env.SOLANA_RPC_URL || 'https://api.devnet.solana.com', mint, owner }) {
   const connection = new Connection(rpcUrl, 'confirmed')
   const ata = await getAssociatedTokenAddress(new PublicKey(mint), new PublicKey(owner))
   try { return (await getAccount(connection, ata)).amount } catch { return 0n }

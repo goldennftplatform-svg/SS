@@ -43,7 +43,7 @@ export function matchSolTransfer(quote, signature, tx) {
 export async function verifyDevnetPayment(quote, signature) {
   if (!/^[1-9A-HJ-NP-Za-km-z]{64,88}$/.test(signature)) throw new Error('Invalid Solana signature')
   async function rpc(method, params = []) {
-    const res = await fetch('https://api.devnet.solana.com', { method: 'POST',
+    const res = await fetch(process.env.SOLANA_RPC_URL || 'https://api.devnet.solana.com', { method: 'POST',
       headers: { 'content-type': 'application/json' }, body: JSON.stringify({ jsonrpc: '2.0', id: 1, method, params }) })
     if (!res.ok) throw new Error(`Devnet RPC: HTTP ${res.status}`)
     const response = await res.json()
