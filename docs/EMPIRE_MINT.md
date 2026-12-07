@@ -18,6 +18,25 @@ Ownership is verified against the ERC-721 contract; a pasted address or client
 toggle cannot unlock it. If the market-cap source is unavailable, Season 2
 stays locked. If mint-out is not reached, Season 3 stays locked.
 
+## Mainnet launch gate
+
+Production deployment is intentionally a dry-run-first operation. The deployer
+script estimates gas unless `CONFIRM_MAINNET_DEPLOY=YES` is explicitly set:
+
+```powershell
+$env:MAINNET_RPC_URL = '<private Helius mainnet URL>'
+$env:MAINNET_DEPLOYER_KEY = '<fresh deployer key, local only>'
+$env:MAINNET_ADMIN_SAFE = '0x1A203Cb038A310F575f3dAb5F84fd60e0B30ec5a'
+$env:MAINNET_ATTESTOR = '<fresh attestor address>'
+$env:MAINNET_METADATA_ROOT = 'ipfs://<immutable-root>/'
+npm run deploy:mainnet
+```
+
+The production contract is constructed with the Safe as administrator, so no
+unprotected ownership handoff is needed. Mainnet checkout remains disabled
+until the `$SCUPH` CA, finalized settlement adapter, signed intents, HTTPS
+deployment, and the 50-mint launch cap are configured.
+
 Open [Connect & mint on Sepolia](https://goldennftplatform-svg.github.io/SS/?testmint=1).
 The test contract is deployed at
 `0x3AD9F561c1c9120b66ce03ed45aebB9A8938CBC5` on Sepolia. The backend uses

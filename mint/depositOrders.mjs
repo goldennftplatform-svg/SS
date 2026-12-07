@@ -60,7 +60,8 @@ export async function openOrder(db, rails, { pet, recipient, id = randomUUID(), 
   try {
     const open = db.prepare("SELECT reserved FROM orders WHERE state IN ('awaiting_sol','deposited','sweeping','settled','submitted')").all()
     if (db.prepare("SELECT count(*) AS n FROM orders WHERE state != 'expired'").get().n >= rails.limit) throw Error('Test order limit reached')
-    if (open.reduce((total, row) => total + BigInt(row.reserved), fee) > balance) throw Error('Gas tank needs a refill before taking another deposit')
+    const reserve = BigInt(rails.gasReserve ?? 0)
+    if (open.reduce((total, row) => total + BigInt(row.reserved), fee + reserve) > balance) throw Error('Gas tank needs a refill before taking another deposit')
     if (db.prepare("SELECT id FROM orders WHERE pet=? AND state != 'expired'").get(pet)) throw Error('This companion is already reserved. Pick another.')
     db.prepare(`INSERT INTO orders (id,pet,recipient,deposit,amount,created,expires,state,reserved,data)
       VALUES(?,?,?,?,?,?,?,'awaiting_sol',?,?)`).run(id, pet, recipient, deposit, rails.lamports, now, now + ORDER_TTL, String(fee), data)

@@ -8,6 +8,7 @@
     "mint:test-scuph": "node devnetScuphCli.mjs topup",
     "test": "node --test rehearsal.test.mjs depositOrders.test.mjs",
     "deploy:sepolia": "node sepolia.mjs deploy",
+    "deploy:mainnet": "node productionDeploy.mjs",
     "deliver:sepolia": "node sepolia.mjs deliver",
     "quote:sol": "node sepolia.mjs quote-sol",
     "deliver:sol": "node sepolia.mjs deliver-sol"

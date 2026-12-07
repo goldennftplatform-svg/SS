@@ -50,9 +50,10 @@ if (mintMode === 'erc721' && await evm.getCode(contractAddress) === '0x') {
 }
 const lamports = Number(required('SOL_PRICE_LAMPORTS'))
 if (!Number.isSafeInteger(lamports) || lamports < await sol.getMinimumBalanceForRentExemption(0)) throw Error('Set a test price high enough to fund a fresh devnet address')
-const limit = Number(process.env.TEST_ORDER_LIMIT || 10)
+const limit = Number(process.env.ORDER_LIMIT || process.env.TEST_ORDER_LIMIT || 10)
 if (!Number.isSafeInteger(limit) || limit < 1) throw Error('Invalid test order limit')
 const feeCap = parseUnits(process.env.MAX_GAS_GWEI || '5', 'gwei')
+const gasReserve = parseUnits(process.env.MIN_GAS_RESERVE_ETH || '0', 'ether')
 const db = orderStore(process.env.CHECKOUT_DB || 'test-checkout.sqlite')
 let sponsorNonce = null
 async function nextSponsorNonce() {
@@ -81,7 +82,7 @@ async function price(to, data) {
     maxPriorityFeePerGas: fees.maxPriorityFeePerGas ?? 0n }
 }
 const rails = {
-  seed: Buffer.from(seed, 'hex'), lamports, limit,
+  seed: Buffer.from(seed, 'hex'), lamports, limit, gasReserve,
   async verifyIntent({ id, pet, recipient, signature, intentExpires }, now) {
     if (!requireOrderIntent) return
     if (typeof signature !== 'string' || !/^0x[0-9a-f]+$/i.test(signature)) {
