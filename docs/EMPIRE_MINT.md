@@ -1,15 +1,16 @@
 # Olympus Companions mint: cross-chain architecture
 
-## Current mint: Ethereum Ethscriptions (supersedes the RH design below)
+## Current mint: Ethereum ERC-721 (supersedes the RH and native-Ethscription designs below)
 
 Open [Connect & mint on Sepolia](https://goldennftplatform-svg.github.io/SS/?testmint=1).
-The test page uses TRIXmoji's Sepolia connector, accepts an injected Ethereum
-wallet, estimates gas on the actual PNG calldata and submits a zero-value
-transaction directly to the recipient. No NFT contract is involved. Fund the
-connected test sponsor address with Sepolia ETH; it may also be the recipient.
-The receipt links to Sepolia Etherscan and the Ethscriptions index; a mined
-receipt alone does not verify protocol recognition. Each test edition is named
-by companion number, sponsor and recipient. It is not part of the mainnet supply.
+The test contract is deployed at
+`0x3AD9F561c1c9120b66ce03ed45aebB9A8938CBC5` on Sepolia. The backend uses
+TRIXmoji's wallet rails for operator setup, signs EIP-712 delivery
+authorizations, and submits `deliver(orderId, recipient, tokenId, nonce,
+signature)` from the refillable sponsor gas wallet. The recipient needs no ETH.
+The contract exposes ERC-165, ERC-721 and ERC-721Metadata; `tokenURI()` points
+to the permanent companion metadata. This is the path that OpenSea can index
+as a standard collection with token IDs.
 
 **Settlement:** every sale must credit the collection **45,000 $SCUPH**.
 Direct payment transfers that amount. SOL checkout must quote a bounded maximum

@@ -130,13 +130,13 @@ export default function SepoliaMint() {
     <a href="./">← Back to SCŪPH Safari</a>
     <p className="eyebrow">OLYMPUS COMPANIONS · ETHEREUM SEPOLIA</p>
     <h1>Test mint</h1>
-    <p>Inscribe the actual portrait on Sepolia. No mainnet payments. The $SCUPH purchase is simulated until launch.</p>
+    <p>Mint the actual ERC-721 portrait on Sepolia. No mainnet payments. The $SCUPH purchase is simulated until launch.</p>
     <div ref={art} style={{width:150}}><PetPortrait pet={pet}/></div>
     <p><strong>{pet.name}</strong> · {pet.breed.name}</p>
     <label>Companion # <input disabled={busy} type="number" min="1" max={SUPPLY} value={number} onChange={e=>{setNumber(e.target.value);setPlan(null);setRow(null)}}/></label>
     <DepositCheckout petId={tokenId}/>
-    <h2>Wallet-only test mint</h2>
-    <p>Skip the SOL deposit and simulate checkout. Connect your test gas wallet to pay the Sepolia fee yourself.</p>
+    <h2>Operator wallet diagnostic</h2>
+    <p>The normal test uses the backend deposit flow above. This optional diagnostic directly tests the gas wallet and is not the buyer checkout.</p>
     <fieldset disabled={busy} style={{display:'grid', gap:12}}>
       <label>Simulated checkout <select value={currency} onChange={e=>{setCurrency(e.target.value);setPlan(null)}}>
         <option value="SCUPH">{COMPANION_PRICE_LABEL} directly</option>
@@ -150,7 +150,7 @@ export default function SepoliaMint() {
         <button className="ghost-btn" disabled={!validId} onClick={()=>run(review)}>Review gas &amp; recipient</button></>}
       {plan && <div><p>Simulated settlement: {plan.settlement.inputCurrency === 'SOL' ? 'SOL → ' : ''}{COMPANION_PRICE_LABEL} credited to treasury.</p>
         <p>#{pet.id} → {plan.tx.to}<br/>Gas tank: {ether(plan.balance)} Sepolia ETH<br/>Requested gas allowance: {ether(plan.maxCost)} Sepolia ETH</p>
-        <button className="primary-btn" onClick={()=>run(mint)}>Mint test Ethscription</button></div>}
+        <button className="primary-btn" onClick={()=>run(mint)}>Mint test ERC-721</button></div>}
       {row && <div>{validHash(row.hash) ? <p><a href={`https://sepolia.etherscan.io/tx/${row.hash}`}>View transaction</a> · <a href={`https://sepolia.ethscriptions.com/ethscriptions/${row.hash}`}>View Ethscription</a></p>
         : <label>Recover wallet transaction hash <input id="recovery-hash"/></label>}
         <button className="ghost-btn" disabled={!account} onClick={()=>run(checkReceipt)}>Check receipt</button></div>}

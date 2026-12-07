@@ -2,7 +2,7 @@ import http from 'node:http'
 import { readFile } from 'node:fs/promises'
 import { gzipSync } from 'node:zlib'
 import { Connection, Keypair, PublicKey, SystemProgram, Transaction } from '@solana/web3.js'
-import { JsonRpcProvider, Wallet, encodeBase58, hexlify, keccak256, parseUnits, sha256 } from 'ethers'
+import { Interface, JsonRpcProvider, Wallet, encodeBase58, hexlify, keccak256, parseUnits, sha256 } from 'ethers'
 import { advanceOrder, depositWallet, matchDeposit, openOrder, orderStore, publicOrder } from './depositOrders.mjs'
 import { scuphRail } from './devnetScuph.mjs'
 
@@ -18,6 +18,15 @@ const sol = new Connection(solRpc, 'finalized')
 const treasury = new PublicKey(required('SOL_DEVNET_TREASURY'))
 const evm = new JsonRpcProvider(process.env.SEPOLIA_RPC_URL || required('TRIX_SEPOLIA_RPC_URL'))
 const gasWallet = new Wallet(required('SEPOLIA_SPONSOR_KEY'), evm)
+const mintMode = process.env.SEPOLIA_MINT_MODE || 'erc721'
+const attestor = new Wallet(required('SEPOLIA_ATTESTOR_KEY'))
+const contractAddress = process.env.SEPOLIA_CONTRACT
+if (mintMode === 'erc721' && !/^0x[0-9a-f]{40}$/i.test(contractAddress || '')) {
+  throw Error('Configure SEPOLIA_CONTRACT for ERC-721 delivery')
+}
+const contractInterface = new Interface([
+  'function deliver(string orderId,address recipient,uint256 tokenId,uint256 nonce,bytes signature)',
+])
 if ((await evm.getNetwork()).chainId !== 11155111n ||
     await sol.getGenesisHash() !== 'EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG') throw Error('Expected Sepolia and Solana devnet')
 const lamports = Number(required('SOL_PRICE_LAMPORTS'))
@@ -60,8 +69,21 @@ const rails = {
     const uri = JSON.parse(file).image.replace(';base64,', `;name=olympus-sepolia-${pet}-${id};base64,`)
     const bytes = Buffer.from(uri)
     const compressed = gzipSync(bytes)
-    const data = hexlify(bytes.length <= compressed.length * 10 ? compressed : bytes)
-    return { data, ...await price(recipient, data) }
+    let data = hexlify(bytes.length <= compressed.length * 10 ? compressed : bytes)
+    let to = recipient
+    if (mintMode === 'erc721') {
+      const domain = { name: 'Olympus Companions', version: '1', chainId: 11155111,
+        verifyingContract: contractAddress }
+      const types = { Mint: [
+        { name: 'orderId', type: 'string' }, { name: 'recipient', type: 'address' },
+        { name: 'tokenId', type: 'uint256' }, { name: 'nonce', type: 'uint256' },
+      ] }
+      const message = { orderId: id, recipient, tokenId: pet, nonce: pet }
+      const signature = await attestor.signTypedData(domain, types, message)
+      data = contractInterface.encodeFunctionData('deliver', [id, recipient, pet, pet, signature])
+      to = contractAddress
+    }
+    return { data, ...await price(to, data) }
   },
   async payment(row) {
     const entries = await sol.getSignaturesForAddress(new PublicKey(row.deposit), { limit: 10 }, 'finalized')
@@ -101,10 +123,11 @@ const rails = {
   },
   async sign(row) {
     if (row.simulatedScuph !== 45000 || !row.payment || !row.sweepSig) throw Error('Missing test settlement')
-    const { balance, fee, ...gas } = await price(row.recipient, row.data)
+    const to = mintMode === 'erc721' ? contractAddress : row.recipient
+    const { balance, fee, ...gas } = await price(to, row.data)
     if (balance < fee) return null
     const nonce = await nextSponsorNonce()
-    const raw = await gasWallet.signTransaction({ chainId: 11155111, type: 2, nonce, to: row.recipient, value: 0, data: row.data, ...gas })
+    const raw = await gasWallet.signTransaction({ chainId: 11155111, type: 2, nonce, to, value: 0, data: row.data, ...gas })
     return { nonce, raw, hash: keccak256(raw) }
   },
   async submitOrRecover(row) {

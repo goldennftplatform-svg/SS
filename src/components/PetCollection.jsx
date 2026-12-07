@@ -40,7 +40,7 @@ export default function PetCollection() {
 
     <div className="pet-gate">
       <button className="mint-lock" disabled aria-describedby="mint-lock-note">🔒 Mint locked · Stage 2</button>
-      <p id="mint-lock-note">After $SCUPH launches: {COMPANION_PRICE_LABEL} for an Ethereum mainnet Ethscription. Paying with SOL will buy the same amount of $SCUPH. Mainnet checkout is closed.</p>
+      <p id="mint-lock-note">After $SCUPH launches: {COMPANION_PRICE_LABEL} for one Ethereum mainnet ERC-721. Paying with SOL will buy the same amount of $SCUPH. Mainnet checkout is closed.</p>
       <a className="primary-btn" href={`?testmint=1&pet=${selected}`}>Connect &amp; mint on Sepolia →</a>
     </div>
 
@@ -90,7 +90,7 @@ export default function PetCollection() {
           <h4>Olympus Companion #{pet.id}</h4>
           <dl className="mint-receipt">
             <div><dt>Collectible</dt><dd>1 {pet.species.name} · {pet.tier.name}</dd></div>
-            <div><dt>Delivery</dt><dd>Ethereum Ethscription · planned</dd></div>
+            <div><dt>Delivery</dt><dd>Ethereum ERC-721 · planned</dd></div>
             <div><dt>Payment</dt><dd>{currency === 'SOL' ? 'Native SOL' : '$SCUPH'} on Solana · planned</dd></div>
             <div><dt>Delivery gas</dt><dd>Sponsored by the collection · planned</dd></div>
             <div><dt>Price</dt><dd>{currency === 'SOL' ? `SOL quote to buy ${COMPANION_PRICE_LABEL}` : COMPANION_PRICE_LABEL}</dd></div>
@@ -134,11 +134,11 @@ export default function PetCollection() {
     </div>
 
     <details className="pet-how">
-      <summary>How a Solana payment delivers on-chain art</summary>
+      <summary>How a Solana payment delivers an OpenSea-compatible ERC-721</summary>
       <ol>
         <li>Pay {COMPANION_PRICE_LABEL} directly or approve a SOL quote to buy that amount for the treasury.</li>
         <li>The service verifies the treasury received the $SCUPH for your order.</li>
-        <li>The gas wallet inscribes your portrait directly to your Ethereum address.</li>
+        <li>The gas wallet submits the ERC-721 mint directly to your Ethereum address.</li>
       </ol>
       <p>The ETH gas tank is funded separately. Only the Sepolia rehearsal is available today.</p>
     </details>

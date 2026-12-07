@@ -134,7 +134,7 @@ test('the $SCUPH page previews the pet collection behind a locked mint', async (
   await page.getByRole('button', { name: /preview the mint/i }).click()
   const preview = page.getByRole('region', { name: 'Mint preview' })
   await expect(preview).toContainText('Preview only')
-  await expect(preview).toContainText('Ethereum Ethscription · planned')
+  await expect(preview).toContainText('Ethereum ERC-721 · planned')
   await expect(preview).toContainText('$SCUPH on Solana · planned')
   await expect(preview).toContainText('No order is created and no funds move.')
   const fits = await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)

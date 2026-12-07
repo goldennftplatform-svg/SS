@@ -7,7 +7,7 @@ const STEPS = [
   { id: 'connect', label: 'Connect', title: 'Connect your wallet' },
   { id: 'verify', label: 'Verify', title: 'Confirm your companion' },
   { id: 'pay', label: 'Pay', title: 'Pay in $SCUPH or native SOL' },
-  { id: 'deliver', label: 'Inscribe', title: 'Inscribe on Ethereum' },
+  { id: 'deliver', label: 'Mint', title: 'Mint ERC-721 on Ethereum' },
 ]
 
 const SOURCES = [
@@ -89,13 +89,13 @@ export default function MintFlowPreview({ pet, currency, setCurrency }) {
         </div>
         <dl className="mint-rows">
           <div><dt>Pay in</dt><dd>{currency === 'SOL' ? 'Native SOL' : '$SCUPH'} on Solana</dd></div>
-          <div><dt>Price per Ethscription</dt><dd>{currency === 'SOL' ? `Exact SOL quote before payment to buy ${COMPANION_PRICE_LABEL}` : COMPANION_PRICE_LABEL}</dd></div>
+          <div><dt>Price per ERC-721</dt><dd>{currency === 'SOL' ? `Exact SOL quote before payment to buy ${COMPANION_PRICE_LABEL}` : COMPANION_PRICE_LABEL}</dd></div>
           <div><dt>Reference</dt><dd>Unique per order</dd></div>
           <div><dt>Delivery gas</dt><dd>Collection gas tank · ETH on Ethereum</dd></div>
         </dl>
       </>}
       {step === 3 && <>
-        <p>After the $SCUPH payment is final, the gas wallet sends the portrait as Ethereum calldata directly to the recipient.</p>
+        <p>After the $SCUPH payment is final, the gas wallet submits the authorized ERC-721 mint and sends the token directly to the recipient.</p>
         <div className="mint-delivered">
           <PetPortrait pet={pet} />
           <dl className="mint-rows">
