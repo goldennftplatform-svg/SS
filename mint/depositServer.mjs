@@ -3,7 +3,7 @@ import { isIP } from 'node:net'
 import { readFile } from 'node:fs/promises'
 import { gzipSync } from 'node:zlib'
 import { Connection, Keypair, PublicKey, SystemProgram, Transaction } from '@solana/web3.js'
-import { Interface, JsonRpcProvider, Wallet, encodeBase58, hexlify, keccak256, parseUnits, sha256 } from 'ethers'
+import { Interface, JsonRpcProvider, Wallet, encodeBase58, getAddress, hexlify, keccak256, parseUnits, sha256, verifyTypedData } from 'ethers'
 import { advanceOrder, depositWallet, matchDeposit, openOrder, orderStore, publicOrder } from './depositOrders.mjs'
 import { scuphRail } from './devnetScuph.mjs'
 
@@ -28,6 +28,21 @@ if (mintMode === 'erc721' && !/^0x[0-9a-f]{40}$/i.test(contractAddress || '')) {
 const contractInterface = new Interface([
   'function deliver(string orderId,address recipient,uint256 tokenId,uint256 nonce,bytes signature)',
 ])
+const requireOrderIntent = process.env.REQUIRE_ORDER_INTENT === '1'
+const intentDomain = {
+  name: 'Olympus Checkout',
+  version: '1',
+  chainId: 11155111,
+  verifyingContract: contractAddress || '0x0000000000000000000000000000000000000000',
+}
+const intentTypes = {
+  OrderIntent: [
+    { name: 'orderId', type: 'string' },
+    { name: 'pet', type: 'uint256' },
+    { name: 'recipient', type: 'address' },
+    { name: 'expiresAt', type: 'uint256' },
+  ],
+}
 if ((await evm.getNetwork()).chainId !== 11155111n ||
     await sol.getGenesisHash() !== 'EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG') throw Error('Expected Sepolia and Solana devnet')
 if (mintMode === 'erc721' && await evm.getCode(contractAddress) === '0x') {
@@ -67,6 +82,19 @@ async function price(to, data) {
 }
 const rails = {
   seed: Buffer.from(seed, 'hex'), lamports, limit,
+  async verifyIntent({ id, pet, recipient, signature, intentExpires }, now) {
+    if (!requireOrderIntent) return
+    if (typeof signature !== 'string' || !/^0x[0-9a-f]+$/i.test(signature)) {
+      throw Error('Sign the checkout authorization with the recipient wallet')
+    }
+    if (!Number.isSafeInteger(intentExpires) || intentExpires < now + 30_000 || intentExpires > now + 15 * 60_000) {
+      throw Error('Checkout authorization expired or has an invalid expiry')
+    }
+    const recovered = getAddress(verifyTypedData(intentDomain, intentTypes, {
+      orderId: id, pet, recipient, expiresAt: intentExpires,
+    }, signature))
+    if (recovered !== recipient) throw Error('Checkout authorization does not match the recipient')
+  },
   async quote(pet, recipient, id) {
     if (await evm.getCode(recipient) !== '0x') throw Error('Use a standard Ethereum receiving wallet')
     const file = await readFile(new URL(`../dist/testnet/companions/${pet}.json`, import.meta.url), 'utf8')
@@ -200,7 +228,7 @@ const service = http.createServer(async (req, res) => {
     send(404, { error: 'Not found' })
   } catch (error) {
     console.error('Checkout request failed:', error.code || error.name)
-    const known = /^(Test order limit|Gas tank needs|This companion|Invalid companion|Use a standard|Sepolia gas)/
+    const known = /^(Test order limit|Gas tank needs|This companion|Invalid companion|Use a standard|Sepolia gas|Sign the checkout|Checkout authorization)/
     send(409, { error: known.test(error.message) ? error.message : 'Could not open order. Verify the recipient or contact the test operator.' })
   }
 })

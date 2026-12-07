@@ -44,10 +44,11 @@ export function publicOrder(row) {
     solanaNetwork: 'devnet', ethereumNetwork: 'sepolia' }
 }
 
-export async function openOrder(db, rails, { pet, recipient, id = randomUUID() }, now = Date.now()) {
+export async function openOrder(db, rails, { pet, recipient, id = randomUUID(), signature, intentExpires }, now = Date.now()) {
   if (!Number.isInteger(pet) || pet < 1 || pet > MAX_SUPPLY || getAddress(recipient) === ZeroAddress) throw Error('Invalid companion or Ethereum recipient')
   recipient = getAddress(recipient)
   if (!/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i.test(id)) throw Error('Invalid order reference')
+  if (rails.verifyIntent) await rails.verifyIntent({ id, pet, recipient, signature, intentExpires }, now)
   const existing = db.prepare('SELECT * FROM orders WHERE id=?').get(id)
   if (existing) {
     if (existing.pet !== pet || existing.recipient !== recipient) throw Error('Order details changed')

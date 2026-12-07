@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react'
 
 const key = 'scuph.devnet.deposit-order.v1'
 const endpoint = import.meta.env.VITE_TEST_CHECKOUT_URL
+const intentContract = import.meta.env.VITE_CHECKOUT_INTENT_CONTRACT
 const phases = {
   awaiting_sol: 'Waiting for finalized devnet SOL',
   deposited: 'Deposit received',
@@ -17,6 +18,37 @@ async function api(path, options) {
   const result = await res.json()
   if (!res.ok) throw Error(result.error || 'Checkout unavailable')
   return result
+}
+async function signIntent(request) {
+  const provider = globalThis.ethereum
+  if (!provider?.request) throw Error('Connect the Ethereum recipient wallet to authorize this reservation.')
+  const accounts = await provider.request({ method: 'eth_requestAccounts' })
+  const account = accounts?.[0]
+  if (!account || account.toLowerCase() !== request.recipient.toLowerCase()) {
+    throw Error('The connected wallet must match the Ethereum recipient.')
+  }
+  if (!/^0x[0-9a-f]{40}$/i.test(intentContract || '')) {
+    throw Error('Checkout authorization is not configured on this site yet.')
+  }
+  const chainHex = await provider.request({ method: 'eth_chainId' })
+  if (BigInt(chainHex) !== 11155111n) {
+    throw Error('Switch the recipient wallet to Ethereum Sepolia before authorizing checkout.')
+  }
+  const expiresAt = Date.now() + 10 * 60 * 1000
+  const typed = {
+    types: { EIP712Domain: [
+      { name: 'name', type: 'string' }, { name: 'version', type: 'string' },
+      { name: 'chainId', type: 'uint256' }, { name: 'verifyingContract', type: 'address' },
+    ], OrderIntent: [
+      { name: 'orderId', type: 'string' }, { name: 'pet', type: 'uint256' },
+      { name: 'recipient', type: 'address' }, { name: 'expiresAt', type: 'uint256' },
+    ] },
+    primaryType: 'OrderIntent',
+    domain: { name: 'Olympus Checkout', version: '1', chainId: BigInt(chainHex).toString(), verifyingContract: intentContract },
+    message: { orderId: request.id, pet: request.pet, recipient: request.recipient, expiresAt },
+  }
+  const signature = await provider.request({ method: 'eth_signTypedData_v4', params: [account, JSON.stringify(typed)] })
+  return { ...request, signature, intentExpires: expiresAt }
 }
 export default function DepositCheckout({ petId }) {
   const [recipient, setRecipient] = useState('')
@@ -42,10 +74,11 @@ export default function DepositCheckout({ petId }) {
     setBusy(true)
     try {
       const existing = JSON.parse(localStorage.getItem(key) || 'null')
-      const request = existing ?? { pet: petId, recipient: recipient.trim(), id: crypto.randomUUID() }
-      if (!/^0x[0-9a-f]{40}$/i.test(request.recipient)) throw Error('Enter the Ethereum address that should receive the art.')
-      localStorage.setItem(key, JSON.stringify(request))
-      const latest = await api('', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(request) })
+       const request = existing ?? { pet: petId, recipient: recipient.trim(), id: crypto.randomUUID() }
+       if (!/^0x[0-9a-f]{40}$/i.test(request.recipient)) throw Error('Enter the Ethereum address that should receive the art.')
+       const authorized = request.signature ? request : await signIntent(request)
+       localStorage.setItem(key, JSON.stringify(authorized))
+       const latest = await api('', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(authorized) })
       setOrder(latest); setMessage('')
     } catch (error) { setMessage(error.message) }
     finally { setBusy(false) }

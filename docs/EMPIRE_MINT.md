@@ -69,7 +69,9 @@ database/wallet configuration.
 Start the private operator service with `npm run checkout:devnet`. It prints
 the Sepolia gas-tank address. Set the Pages `VITE_TEST_CHECKOUT_URL` variable
 only when this service is deployed behind HTTPS with authentication and rate
-limits; do not expose the raw Node service to the public internet.
+limits; do not expose the raw Node service to the public internet. Set
+`VITE_CHECKOUT_INTENT_CONTRACT` to the deployed ERC-721 address and enable
+`REQUIRE_ORDER_INTENT=1` on the backend so unsigned reservations are rejected.
 
 The fixture is deliberately not mainnet `$SCUPH` and does not pretend to have
 liquidity. Production replaces the fixture settlement with a backend-controlled
