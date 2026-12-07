@@ -1,4 +1,5 @@
 import http from 'node:http'
+import { isIP } from 'node:net'
 import { readFile } from 'node:fs/promises'
 import { gzipSync } from 'node:zlib'
 import { Connection, Keypair, PublicKey, SystemProgram, Transaction } from '@solana/web3.js'
@@ -29,6 +30,9 @@ const contractInterface = new Interface([
 ])
 if ((await evm.getNetwork()).chainId !== 11155111n ||
     await sol.getGenesisHash() !== 'EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG') throw Error('Expected Sepolia and Solana devnet')
+if (mintMode === 'erc721' && await evm.getCode(contractAddress) === '0x') {
+  throw Error('Configured ERC-721 contract has no deployed bytecode')
+}
 const lamports = Number(required('SOL_PRICE_LAMPORTS'))
 if (!Number.isSafeInteger(lamports) || lamports < await sol.getMinimumBalanceForRentExemption(0)) throw Error('Set a test price high enough to fund a fresh devnet address')
 const limit = Number(process.env.TEST_ORDER_LIMIT || 10)
@@ -139,11 +143,41 @@ const rails = {
 }
 
 const origin = process.env.CHECKOUT_ORIGIN || 'http://localhost:5174'
+const requestWindowMs = 60_000
+const requestLimit = Number(process.env.CHECKOUT_RATE_LIMIT_PER_MINUTE || 30)
+if (!Number.isSafeInteger(requestLimit) || requestLimit < 1) throw Error('Invalid checkout rate limit')
+const requestCounters = new Map()
+function clientAddress(req) {
+  // Do not trust forwarded headers unless a trusted reverse proxy has already
+  // stripped and replaced them. The direct socket address is authoritative.
+  return req.socket.remoteAddress || 'unknown'
+}
+function allowRequest(req) {
+  const now = Date.now()
+  const key = `${clientAddress(req)}:${req.method === 'POST' ? 'write' : 'read'}`
+  const previous = requestCounters.get(key)
+  if (!previous || now - previous.started >= requestWindowMs) {
+    requestCounters.set(key, { started: now, count: 1 })
+    return true
+  }
+  previous.count += 1
+  return previous.count <= requestLimit
+}
+setInterval(() => {
+  const cutoff = Date.now() - requestWindowMs
+  for (const [key, value] of requestCounters) if (value.started < cutoff) requestCounters.delete(key)
+}, requestWindowMs).unref()
 const service = http.createServer(async (req, res) => {
   res.setHeader('cache-control', 'no-store')
   res.setHeader('content-type', 'application/json')
+  res.setHeader('x-content-type-options', 'nosniff')
+  res.setHeader('referrer-policy', 'no-referrer')
   function send(code, object) { res.writeHead(code); res.end(JSON.stringify(object)) }
   if (req.headers.origin && req.headers.origin !== origin) return send(403, { error: 'Origin not allowed' })
+  if (!isIP(clientAddress(req)) || !allowRequest(req)) {
+    res.setHeader('retry-after', '60')
+    return send(429, { error: 'Too many checkout requests. Try again shortly.' })
+  }
   res.setHeader('access-control-allow-origin', origin)
   res.setHeader('access-control-allow-methods', 'GET, POST, OPTIONS')
   res.setHeader('access-control-allow-headers', 'Content-Type')

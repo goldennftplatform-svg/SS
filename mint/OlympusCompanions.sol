@@ -20,6 +20,7 @@ contract OlympusCompanions is ERC721, EIP712, Ownable2Step, Pausable {
     mapping(bytes32 => bytes32) public deliveryRecord;
     mapping(uint256 => bool) public usedNonce;
     event Delivered(bytes32 indexed orderHash, address indexed recipient, uint256 indexed tokenId);
+    event AttestorUpdated(address indexed previousAttestor, address indexed newAttestor);
 
     constructor(address admin, address signer, string memory root, string memory collectionName, string memory ticker)
         ERC721(collectionName, ticker) EIP712("Olympus Companions", "1") Ownable(admin)
@@ -31,7 +32,15 @@ contract OlympusCompanions is ERC721, EIP712, Ownable2Step, Pausable {
 
     function setAttestor(address signer) external onlyOwner {
         require(signer != address(0), "missing signer");
+        emit AttestorUpdated(attestor, signer);
         attestor = signer;
+    }
+
+    // Ownership is intentionally held by a multisig in production. Preventing
+    // renunciation avoids an accidental permanent loss of the pause/config
+    // controls that protect the collection.
+    function renounceOwnership() public override onlyOwner {
+        revert("renunciation disabled");
     }
 
     function pauseMint() external onlyOwner { _pause(); }
