@@ -26,6 +26,15 @@ const limit = Number(process.env.TEST_ORDER_LIMIT || 10)
 if (!Number.isSafeInteger(limit) || limit < 1) throw Error('Invalid test order limit')
 const feeCap = parseUnits(process.env.MAX_GAS_GWEI || '5', 'gwei')
 const db = orderStore(process.env.CHECKOUT_DB || 'test-checkout.sqlite')
+let sponsorNonce = null
+async function nextSponsorNonce() {
+  const pending = BigInt(await evm.getTransactionCount(gasWallet.address, 'pending'))
+  const saved = db.prepare('SELECT max(nonce) AS nonce FROM orders WHERE nonce IS NOT NULL').get().nonce
+  const floor = saved == null ? 0n : BigInt(saved) + 1n
+  sponsorNonce = sponsorNonce == null ? (pending > floor ? pending : floor) : sponsorNonce
+  if (sponsorNonce < pending) sponsorNonce = pending
+  return sponsorNonce++
+}
 const scuphConfig = JSON.parse(await readFile(process.env.DEVNET_SCUPH_CONFIG || 'devnet-scuph.json', 'utf8'))
 if (!scuphConfig.mint || !scuphConfig.treasuryTokenAccount) throw Error('Configure devnet $SCUPH fixture first')
 const scuphSource = Keypair.fromSecretKey(Uint8Array.from(JSON.parse(required('DEVNET_SCUPH_SOURCE_KEY'))))
@@ -94,7 +103,7 @@ const rails = {
     if (row.simulatedScuph !== 45000 || !row.payment || !row.sweepSig) throw Error('Missing test settlement')
     const { balance, fee, ...gas } = await price(row.recipient, row.data)
     if (balance < fee) return null
-    const nonce = await evm.getTransactionCount(gasWallet.address, 'pending')
+    const nonce = await nextSponsorNonce()
     const raw = await gasWallet.signTransaction({ chainId: 11155111, type: 2, nonce, to: row.recipient, value: 0, data: row.data, ...gas })
     return { nonce, raw, hash: keccak256(raw) }
   },
@@ -145,7 +154,7 @@ async function tick() {
     const rows = db.prepare("SELECT * FROM orders WHERE state IN ('awaiting_sol','deposited','sweeping','settled','submitted') ORDER BY created").all()
     for (const row of rows) {
       try { await advanceOrder(db, rails, row) }
-      catch (error) { console.error('Order queued:', row.id, row.state, error.code || error.name) }
+      catch (error) { console.error('Order queued:', row.id, row.state, error.code || error.name, error.message) }
     }
   } finally { setTimeout(tick, 10000) }
 }
