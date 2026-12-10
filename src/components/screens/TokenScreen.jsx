@@ -10,7 +10,7 @@ const COIN = {
   trix: 'https://trix.market/coin/5CtD6uGSjSXj4jmGZZ3eBjymfvekinm2ksinCtaXTRiX',
 }
 
-export default function TokenScreen(){
+export default function TokenScreen({ onPlayWorld }){
   const copy = async () => { try { await navigator.clipboard.writeText(COIN.mint) } catch {} }
   return <div className="token-screen">
     <div className="section-title"><h2>Game Rewards &amp; $SCUPH</h2></div>
@@ -47,6 +47,14 @@ export default function TokenScreen(){
       </div>
 
       <WalletLinkPanel />
+      <section className="panel-card companion-world-launch">
+        <div>
+          <div className="eyebrow">PLAYABLE COMPANION WORLD · FREE SAMPLE</div>
+          <h3>Take a Companion on patrol</h3>
+          <p>Explore a tiny Olympus yard, sniff out five golden pawprints, and bring your Companion home. No NFT or wallet required.</p>
+        </div>
+        <button className="primary-btn" onClick={onPlayWorld}>PLAY SAMPLE WORLD →</button>
+      </section>
       <PetCollection />
   </div>
 }

@@ -17,6 +17,7 @@ import AcademyScreen from './components/screens/AcademyScreen.jsx'
 import CommunityScreen from './components/screens/CommunityScreen.jsx'
 import FameScreen from './components/screens/FameScreen.jsx'
 import TokenScreen from './components/screens/TokenScreen.jsx'
+import CompanionWorld from './components/CompanionWorld.jsx'
 import {BUSINESS_BOARD,challenge,recordScore,syncBoard,profile,onlineRanks} from './game/riders.js'
 import YardJob from './components/YardJob.jsx'
 import Results from './components/Results.jsx'
@@ -319,12 +320,13 @@ export default function App() {
   }
 
   const playMode = (mode)=>{ setScreen('map'); if(open(save,city)) briefJob(mode) }
-  const screenIsGame = ['route','gate','yard','mower','walk','fetch','daily','results','perk','board-old'].includes(screen)
+  const screenIsGame = ['route','gate','yard','mower','walk','fetch','daily','results','perk','board-old','companion-world'].includes(screen)
   return (
     <div className="app">
       {screenIsGame ? (
         <>
       {screen==='daily'&&daily&&<MowerMaze city={daily.city} level={1} daily={daily} onFinish={finishDaily} onQuit={()=>setScreen('empire')}/>}
+      {screen === 'companion-world' && <CompanionWorld tokenId={save.companionPfp || 2} onQuit={() => setScreen('token')} />}
       {screen==='board-old' && <RiderBoard records={save.routeRecords} business={businessTotals(save.business)} onBusiness={()=>setScreen('business')} back={()=>setScreen('home')} play={playMode}/>}
       {screen === 'route' && jobConfig && (
         <RouteGame market={cities[jobConfig.city].name} cityId={jobConfig.city} characterId={save.activeCharacter} gear={save.gear} gearMarks={save.gearMarks} urgency={jobConfig.urgency} trial={jobConfig.trial} chooseRoute={jobConfig.type==='route'&&!jobConfig.trial}
@@ -373,7 +375,7 @@ export default function App() {
           {screen==='academy' && <AcademyScreen save={save} onSave={saveLesson} onMap={()=>setScreen('map')} onPractice={briefJob} />}
           {screen==='community' && <CommunityScreen save={save} onFame={()=>setScreen('fame')} />}
           {screen==='fame' && <FameScreen save={save} onPlay={playMode} onBusiness={()=>setScreen('business')} onRanked={()=>setScreen('empire')} />}
-          {screen==='token' && <TokenScreen />}
+           {screen==='token' && <TokenScreen onPlayWorld={() => setScreen('companion-world')} />}
            {screen==='hub' && <Hub save={save} onMap={()=>setScreen('home')} onBuyUpgrade={buy} onSelectCharacter={(id)=>{audio.select(); setSave(s=>({...s,activeCharacter:id}))}} onEquipCompanion={equipCompanion} onReset={reset} />}
           {screen==='board' && <RiderBoard records={save.routeRecords} business={businessTotals(save.business)} onBusiness={()=>setScreen('business')} back={()=>setScreen('fame')} play={playMode} />}
         </Shell>
