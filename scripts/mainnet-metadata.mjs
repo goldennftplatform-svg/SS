@@ -18,7 +18,7 @@ try {
     const image = `data:image/svg+xml;base64,${Buffer.from(svg).toString('base64')}`
     const metadata = {
       name: `#${tokenId} ${pet.name}`,
-      description: `${COLLECTION_NAME} — an Olympus companion from the SCŪPH SAFARI universe.`,
+       description: `${COLLECTION_NAME} — ${pet.lore.line} An Olympus companion from the SCŪPH SAFARI universe.`,
       image,
       attributes: pet.traits.map(({ label, value }) => ({ trait_type: label, value })),
     }

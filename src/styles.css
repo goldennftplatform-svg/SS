@@ -325,7 +325,7 @@ button { font-family: inherit; cursor: pointer; image-rendering: pixelated; }
 @keyframes miniPulse { to { transform: translate(-50%,-50%) scale(1.35); } }
 .ride-mini-bike { position: absolute; top: 50%; transform: translate(-50%,-50%); font-size: 16px; }
 .ride-mini-meta { display: flex; justify-content: space-between; gap: 8px; margin-top: 4px; color: #cfe6d6; font: 800 9px ui-monospace, monospace; }
-.ride-viewport { flex: 1; position: relative; overflow: hidden; }
+.ride-viewport { flex: 1; position: relative; overflow: hidden; touch-action: none; }
 .ride-sky { position: absolute; inset: 0; background: linear-gradient(#2458A6 0%, #603B91 35%, #FF8736 55%, #FFC53D 62%, #28633B 63%); background-size: 400px 100%; }
 .ride-game.urgent .ride-sky { background: linear-gradient(#101010 0%, #603B91 35%, #B51E32 55%, #FF8736 62%, #28633B 63%); }
 .ride-sun { position: absolute; top: 8%; right: 14%; width: 64px; height: 64px; border-radius: 0; background: #FFC53D; box-shadow: 4px 4px 0 #000; clip-path: polygon(20% 0,80% 0,100% 20%,100% 80%,80% 100%,20% 100%,0 80%,0 20%); }
@@ -436,7 +436,30 @@ button { font-family: inherit; cursor: pointer; image-rendering: pixelated; }
 .yard-hud-right { display: flex; gap: 8px; align-items: center; }
 .yard-score { background: var(--green); color: #FFF1D2; border-radius: 0; padding: 5px 10px; font-weight: 900; font-size: 13px; }
 
-.yard-arena { flex: 1; position: relative; overflow: hidden; }
+.yard-arena { flex: 1; position: relative; overflow: hidden; touch-action: none; }
+.wallet-link-panel { margin: 16px 0; }
+.wallet-link-panel > p { max-width: 780px; }
+.wallet-link-actions, .wallet-pfp-check { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+.wallet-link-actions .ghost-btn, .wallet-pfp-check .primary-btn { min-height: 40px; }
+.wallet-sync-card { display: flex; align-items: center; gap: 10px; min-width: 190px; padding: 10px 12px; text-align: left; background: var(--terrain,#20263b); color: var(--ivory,#fff1d2); border: 1px solid var(--border,#5a6681); border-radius: 9px; cursor: pointer; }
+.wallet-sync-card.synced { border-color: var(--lime,#84f000); background: #284b3c; }
+.wallet-sync-card:disabled { opacity: .65; cursor: wait; }
+.wallet-sync-icon { font-size: 21px; }
+.wallet-sync-card strong, .wallet-sync-card small { display: block; }
+.wallet-sync-card strong { font: 800 12px system-ui,sans-serif; }
+.wallet-sync-card small { margin-top: 3px; color: var(--mist,#cfe6d6); font: 600 10px system-ui,sans-serif; }
+.wallet-sync-card.synced small { color: var(--lime,#84f000); }
+.wallet-sync-summary { margin: 8px 0; color: var(--mist,#cfe6d6); font: 700 12px system-ui,sans-serif; }
+.wallet-sync-summary.ready { color: var(--lime,#84f000); }
+.wallet-link-panel input { min-height: 38px; width: 92px; padding: 6px 8px; background: var(--panel,#171d31); color: var(--ivory,#fff1d2); border: 1px solid var(--border,#5a6681); border-radius: 6px; }
+.wallet-link-status { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; margin: 12px 0; }
+.wallet-link-status div { min-width: 0; padding: 8px 10px; background: var(--terrain,#20263b); border: 1px solid var(--border,#5a6681); border-radius: 8px; }
+.wallet-link-status dt { color: var(--lime,#84f000); font: 700 10px ui-monospace,monospace; text-transform: uppercase; }
+.wallet-link-status dd { margin: 4px 0 0; overflow-wrap: anywhere; font: 600 12px ui-monospace,monospace; }
+.wallet-link-panel small { color: var(--mist,#cfe6d6); font: 600 11px/1.35 system-ui,sans-serif; }
+.wallet-technical { margin-top: 10px; color: var(--mist,#cfe6d6); }
+.wallet-technical summary { cursor: pointer; color: var(--gold,#ffc53d); font: 700 11px ui-monospace,monospace; }
+@media (max-width: 600px) { .wallet-link-status { grid-template-columns: 1fr; } .wallet-pfp-check label { flex-basis: 100%; } }
 
 .yard-obj {
   position: absolute; transform: translate(-50%, -50%); border: none; background: none;

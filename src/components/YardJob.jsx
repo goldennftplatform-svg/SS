@@ -63,6 +63,8 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
   const objectsRef = useRef(objects); objectsRef.current = objects
   const playerRef = useRef(player)
   const keysRef = useRef({})
+  const swipeRef = useRef(null)
+  const swipeTimerRef = useRef(null)
   const movingRef = useRef(false)
   const scoreRef = useRef(0)
   const comboRef = useRef(0)
@@ -72,7 +74,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
   const phaseRef = useRef(phaseIndex)
   const hauled = useRef(0)
   const phaseTimer = useRef(null)
-  useEffect(()=>()=>clearTimeout(phaseTimer.current),[])
+  useEffect(()=>()=>{ clearTimeout(phaseTimer.current); clearTimeout(swipeTimerRef.current) },[])
   const phaseLockRef = useRef(false)
   const finishedRef = useRef(false)
   const tierRef = useRef(0)
@@ -440,6 +442,23 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
   }
 
   const hold = (key, down) => { keysRef.current[key] = down }
+  const beginSwipe = event => {
+    if (event.target.closest('button') || !event.isPrimary) return
+    event.currentTarget.setPointerCapture(event.pointerId)
+    swipeRef.current = { x: event.clientX, y: event.clientY }
+  }
+  const moveSwipe = event => {
+    if (!swipeRef.current || !event.isPrimary) return
+    const dx = event.clientX - swipeRef.current.x
+    const dy = event.clientY - swipeRef.current.y
+    if (Math.max(Math.abs(dx), Math.abs(dy)) < 28) return
+    swipeRef.current = null
+    const direction = Math.abs(dx) > Math.abs(dy) ? (dx < 0 ? 'left' : 'right') : (dy < 0 ? 'up' : 'down')
+    keysRef.current[direction] = true
+    clearTimeout(swipeTimerRef.current)
+    swipeTimerRef.current = window.setTimeout(() => { keysRef.current[direction] = false }, 180)
+  }
+  const endSwipe = () => { swipeRef.current = null }
   const phase = YARD_PHASES[phaseIndex]
   const tier = combo >= TIERS[2] ? 3 : combo >= TIERS[1] ? 2 : combo >= TIERS[0] ? 1 : 0
   const comboTier = ['', 'HOT STREAK', 'SCUPH STORM', 'LEGENDARY SCŪPHR'][tier]
@@ -468,7 +487,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
         <div className="mistake-meter">⚠ {mistakes} mistakes</div>
       </div>
 
-      <div className="yard-arena">
+       <div className="yard-arena" onPointerDown={beginSwipe} onPointerMove={moveSwipe} onPointerUp={endSwipe} onPointerCancel={endSwipe}>
         <YardScenery realm={market} night={rush} />
         <div className="yard-target-field">
           <div className={`yard-truck ${full ? 'calling' : ''}`} style={{ left: `${TRUCK.x}%`, top: `${TRUCK.y}%` }}><BlockArt kind="bike"/><small>BIKE · UNLOAD</small></div>

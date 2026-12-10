@@ -1,0 +1,20 @@
+.companion-pfp{display:flex;gap:14px;align-items:center;padding:12px;background:linear-gradient(135deg,#263b38,#1f2c44);border:1px solid var(--mint,#84f000);border-radius:12px;color:var(--ivory,#fff1d2)}
+.companion-pfp-art{position:relative;flex:0 0 116px;width:116px;height:116px;background:#101010;border:3px solid var(--gold,#ffc53d);border-radius:10px;overflow:hidden;image-rendering:pixelated}
+.companion-pfp-art .pet-portrait{display:block;width:100%;height:100%}
+.companion-pfp-chip{position:absolute;right:4px;bottom:4px;padding:2px 5px;background:#101010dd;color:var(--lime,#84f000);font:700 10px ui-monospace,monospace}
+.companion-pfp-copy{min-width:0}
+.companion-pfp h3{margin:3px 0;font:700 16px/1.2 var(--font-display,"Press Start 2P",monospace)}
+.companion-pfp h3 span{font:700 10px ui-monospace,monospace;color:var(--gold,#ffc53d);margin-left:5px}
+.companion-pfp p{margin:5px 0;color:var(--mist,#cfe6d6);font:600 13px/1.3 system-ui,sans-serif}
+.companion-pfp small{display:block;color:var(--mist,#cfe6d6);font:600 10px/1.35 system-ui,sans-serif}
+.companion-pfp-form{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:8px 0}
+.companion-pfp-form label{font:700 11px ui-monospace,monospace;color:var(--lime,#84f000)}
+.companion-pfp-form input{width:78px;padding:6px 7px;background:#101010;color:var(--ivory,#fff1d2);border:1px solid var(--gold,#ffc53d);border-radius:6px}
+.companion-pfp-form .ghost-btn{padding:6px 8px;font-size:11px}
+.companion-pfp-compact{padding:6px;gap:7px;background:#101010;border-color:#ffc53d}
+.companion-pfp-compact .companion-pfp-art{flex-basis:48px;width:48px;height:48px;border-width:2px}
+.companion-pfp-compact .companion-pfp-chip{font-size:7px;padding:1px 2px}
+.companion-pfp-compact .companion-pfp-copy p{display:none}
+.companion-pfp-compact .companion-pfp-copy h3{font-size:11px}
+.companion-pfp-compact .companion-pfp-copy small{font-size:9px}
+@media (max-width:520px){.companion-pfp{align-items:flex-start}.companion-pfp-art{flex-basis:88px;width:88px;height:88px}.companion-pfp h3{font-size:13px}}

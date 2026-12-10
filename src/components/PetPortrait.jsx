@@ -66,6 +66,22 @@ function Backdrop({ kind, id }) {
       <circle cx="20" cy="18" r="13" fill="none" stroke="#f0c35c" strokeWidth="1" opacity=".35" />
     </>
   }
+  if (kind === 'pond') {
+    return <>
+      <defs>
+        <linearGradient id={bg} x1="0" y1="0" x2="0" y2="1">
+          <stop stopColor="#377f91" /><stop offset=".55" stopColor="#244c62" /><stop offset="1" stopColor="#17283e" />
+        </linearGradient>
+      </defs>
+      <rect width={GRID} height={GRID} fill={`url(#${bg})`} />
+      <circle cx="30" cy="8" r="4" fill="#ffe5a0" />
+      <circle cx="29" cy="7" r="4" fill="#377f91" />
+      <ellipse cx="20" cy="31" rx="15" ry="4" fill="none" stroke="#64cfc2" strokeWidth="1" opacity=".75" />
+      <ellipse cx="20" cy="35" rx="9" ry="2" fill="none" stroke="#8de5d0" strokeWidth="1" opacity=".55" />
+      {[[5, 8], [10, 5], [34, 14], [7, 25], [34, 29]].map(([x, y]) =>
+        <rect key={`${x}-${y}`} x={x} y={y} width="1" height="1" fill="#b9f2df" />)}
+    </>
+  }
   if (kind === 'aura') {
     return <>
       <defs>

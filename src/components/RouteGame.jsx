@@ -35,6 +35,8 @@ export default function RouteGame({ market, cityId=0, characterId, gear, gearMar
   const run = useRef({ distance:0, x:0, t:0, jump:-10, gaps:0, badges:0, mistakes:0, gapIndex:0, coneIndex:0, message:'',cells:2,assistUntil:0,bonus:0 }).current
   const assist=()=>{if(started && run.cells>0 && run.t>=run.assistUntil){run.cells--;run.assistUntil=run.t+2}}
   const keys = useRef({})
+  const swipe = useRef(null)
+  const swipeTimer = useRef(null)
   const [started, start] = useState(false)
   const [, frame] = useState(0)
   const canvas=useRef(null), painter=useRef(null)
@@ -55,6 +57,27 @@ export default function RouteGame({ market, cityId=0, characterId, gear, gearMar
     if(run.t-run.jump>=1.15)run.jump=run.t
     else if(run.t-run.jump>=1.01)run.hopQueued=true
   }
+  const steerSwipe = direction => {
+    if (!started) return
+    const key = direction === 'left' ? 'arrowleft' : 'arrowright'
+    keys.current[key] = true
+    clearTimeout(swipeTimer.current)
+    swipeTimer.current = window.setTimeout(() => { keys.current[key] = false }, 180)
+  }
+  const beginSwipe = event => {
+    if (event.target.closest('button') || !event.isPrimary) return
+    event.currentTarget.setPointerCapture(event.pointerId)
+    swipe.current = { x: event.clientX, y: event.clientY }
+  }
+  const moveSwipe = event => {
+    if (!swipe.current || !event.isPrimary) return
+    const dx = event.clientX - swipe.current.x
+    const dy = event.clientY - swipe.current.y
+    if (Math.max(Math.abs(dx), Math.abs(dy)) < 28) return
+    swipe.current = null
+    if (Math.abs(dx) > Math.abs(dy)) steerSwipe(dx < 0 ? 'left' : 'right')
+  }
+  const endSwipe = () => { swipe.current = null }
   useEffect(() => {
     if (!started) return
     const key = (e, down) => {
@@ -106,7 +129,7 @@ export default function RouteGame({ market, cityId=0, characterId, gear, gearMar
       }
     }
     id=requestAnimationFrame(tick)
-    return ()=>{cancelAnimationFrame(id);window.removeEventListener('keydown',down);window.removeEventListener('keyup',up);window.removeEventListener('blur',blur)}
+    return ()=>{cancelAnimationFrame(id);clearTimeout(swipeTimer.current);window.removeEventListener('keydown',down);window.removeEventListener('keyup',up);window.removeEventListener('blur',blur)}
   },[started,run,speed,opening,clearance,paws,fences,gaps,length,shortcut])
   const gap=gaps[run.gapIndex], eta=(gap-run.distance)/(speed*(run.t<run.assistUntil?1.38:1))
   const fence=fences[run.coneIndex], steerNext=fence && fence.at<(gap??Infinity)
@@ -125,8 +148,8 @@ export default function RouteGame({ market, cityId=0, characterId, gear, gearMar
     </div></div>
     <div className="stop-order"><small>{trial?'OLYMPUS TRIAL':shortcut?'RIDGE SHORTCUT':'SCUPH DISPATCH'} · LEG 1/2 · {['Gardens Path','Marble Steps','Olympus View'][district]}</small>
       <strong>{!started?(chooseRoute?'Choose your route to the customer.':'Read the barricades. Time your jumps.'):steerNext?`Fence ahead · stay ${fence.side>0?'RIGHT ▶':'◀ LEFT'}`:jumpNow?'Jump now!':gap?`Gap ahead · bonus paw ${side}`:'Customer’s gate ahead'}</strong>
-      <span>{!started?'Arrows steer · Space jumps · Shift boosts. Clear a gap on assist for +25.':`Next: ${Math.ceil(Math.max(0,(steerNext?fence.at:gap??length)-run.distance))} m · ${run.gaps*75+run.badges*50+run.bonus} pts · Service clock ${clockDelay>0?'−':'+'}${Math.abs(clockDelay)}s`}{record>0 && ` · Best ${record}`}</span></div>
-    <div className="ride-viewport"><canvas className="courier-scene" ref={canvas} aria-label="South Sound bike ride. Follow dispatch cues to steer and jump."/>
+       <span>{!started?'Arrows or horizontal swipes steer · Space jumps · Shift boosts. Clear a gap on assist for +25.':`Next: ${Math.ceil(Math.max(0,(steerNext?fence.at:gap??length)-run.distance))} m · ${run.gaps*75+run.badges*50+run.bonus} pts · Service clock ${clockDelay>0?'−':'+'}${Math.abs(clockDelay)}s`}{record>0 && ` · Best ${record}`}</span></div>
+     <div className="ride-viewport" onPointerDown={beginSwipe} onPointerMove={moveSwipe} onPointerUp={endSwipe} onPointerCancel={endSwipe}><canvas className="courier-scene" ref={canvas} aria-label="South Sound bike ride. Follow dispatch cues to steer and jump."/>
       {run.messageUntil>run.t&&<div className="ride-banner">{run.message}</div>}
       <div className="ride-controls">{!started?chooseRoute?<div className="dispatch-options">
         <button onClick={()=>start(true)}><strong>🚲 Main road →</strong><small>Wider openings · standard service clock</small></button>

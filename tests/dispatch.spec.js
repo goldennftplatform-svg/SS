@@ -167,3 +167,16 @@ test('the locked mint previews LITEcrib and TRIXmoji wallet entry without connec
   const fits = await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)
   expect(fits).toBe(true)
 })
+
+test('the deterministic companion portrait equips as a player PFP preview', async ({ page, isMobile }) => {
+  await startCampaign(page, isMobile)
+  await page.getByRole('button', { name: 'CHARACTERS', exact: true }).click()
+  const pfp = page.getByRole('region', { name: 'Companion PFP' })
+  await expect(pfp).toBeVisible()
+  await expect(pfp.locator('.pet-portrait')).toHaveAttribute('aria-label', /rarity/)
+  await pfp.getByLabel('Token ID').fill('2222')
+  await pfp.getByRole('button', { name: 'Equip preview' }).click()
+  await expect(pfp).toContainText('Argos Eternal')
+  await expect(pfp).toContainText('Bitcoin')
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
+})

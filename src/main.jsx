@@ -18,7 +18,11 @@ if(import.meta.env.PROD && /^https?:$/.test(location.protocol) && 'serviceWorker
       setInterval(() => reg.update().catch(() => {}), 60 * 60 * 1000)
     }).catch(console.warn)
     navigator.serviceWorker.addEventListener('message', (e) => {
-      if (e.data?.type === 'scuph-update' && new URLSearchParams(location.search).get('testmint') !== '1') location.reload()
+      // Keep the active session open when a new cache is activated. Reloading
+      // here sent players back to the splash screen several seconds later.
+      if (e.data?.type === 'scuph-update') {
+        console.info('[SCŪPH SAFARI] New version ready; keeping the current session open.')
+      }
     })
   })
 }

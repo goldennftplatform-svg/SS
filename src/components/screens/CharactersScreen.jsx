@@ -3,8 +3,9 @@ import { CHARACTERS } from '../../data/gameData.js'
 import CharacterSprite from '../CharacterSprite.jsx'
 import { getOlympusCharacter } from '../../data/olympusAssets.js'
 import GearLocker from '../GearLocker.jsx'
+import CompanionPFP from '../CompanionPFP.jsx'
 
-export default function CharactersScreen({save,onSelect,onEquip,onBuyPack,lockerFirst=false}){
+export default function CharactersScreen({save,onSelect,onEquip,onBuyPack,onEquipCompanion,lockerFirst=false}){
   const [sel,setSel]=useState(save.activeCharacter)
   const active=CHARACTERS.find(c=>c.id===sel)||CHARACTERS[0]
   const o=getOlympusCharacter(active.id)
@@ -34,6 +35,7 @@ export default function CharactersScreen({save,onSelect,onEquip,onBuyPack,locker
         <p className="small">Role: {o?.role || active.title}. Personality: {active.id==='sir-scoops'?'Confident, noble, funny, deadpan. A hero who treats cleanup like legend.':active.id==='hopscotch'?'Alert scout with a nose for trouble.':active.id==='duchess-litterly'?'Calm, clever, unbothered by chaos.':active.id==='sir-wags'?'Friendly champion who turns customers into fans.':active.id==='sir-hearthguard'?'Steady guardian of streaks and standards.':'Bold rally emperor who brings the crew home strong.'}</p>
         <p className="small">Specialty: {active.perkShort}. {unlocked?'Available for dispatch.':`Unlocks at level ${active.unlockLevel}.`}</p>
         <button className="primary-btn" disabled={!unlocked} onClick={()=>onSelect(active.id)}>{save.activeCharacter===active.id?'Currently Selected':unlocked?'Select Character':'Locked'}</button>
+        <CompanionPFP tokenId={save.companionPfp || 1} onEquip={onEquipCompanion} />
       </div>
     </div>
     {!lockerFirst&&locker}

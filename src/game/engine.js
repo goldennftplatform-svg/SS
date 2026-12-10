@@ -20,6 +20,7 @@ export const defaultSave = () => ({
   streak: 1,
   unlockedCharacters: ['sir-scoops'],
   activeCharacter: 'sir-scoops',
+  companionPfp: null,
   unlockedServices: ['waste-removal'],
   upgrades: { bike: 0, scoop: 0, bag: 0, crew: 1, service: 0 },
   perks: [],
@@ -84,6 +85,8 @@ export function migrateSave(raw){
   merged.reputation = Math.max(0, Math.min(5, Number(merged.reputation)||0))
   merged.streak = Math.max(1, Number(merged.streak)||1)
   if(!CHARACTERS.some(c=>c.id===merged.activeCharacter)) merged.activeCharacter = base.activeCharacter
+  const companionPfp = Number(merged.companionPfp)
+  merged.companionPfp = Number.isInteger(companionPfp) && companionPfp >= 1 && companionPfp <= 2222 ? companionPfp : null
   merged.unlockedCharacters = Array.isArray(merged.unlockedCharacters)?merged.unlockedCharacters.filter(id=>CHARACTERS.some(c=>c.id===id)):base.unlockedCharacters
   if(!merged.unlockedCharacters.includes('sir-scoops')) merged.unlockedCharacters.unshift('sir-scoops')
   merged.unlockedServices = Array.isArray(merged.unlockedServices)?merged.unlockedServices.filter(id=>SERVICES.some(sv=>sv.id===id)):base.unlockedServices

@@ -317,9 +317,13 @@ export function petPixels(pet) {
     rect(31, 8, 2, 2, '#f4d06f')
   } else if (accessory.id === 'goggles') {
     rect(11, eyeY - 1, 18, 2, '#3a3240')
-    for (const x of [14, 23]) {
+    // Keep the lenses on the same centers as the two eyes. The old right
+    // lens was three pixels too far inward, which made #2 look cross-eyed.
+    for (const [x, lensEye] of [[14, eye], [25, eye2]]) {
       ellipse(x, eyeY + 1, 4, 3, C.outline)
       ellipse(x, eyeY + 1, 3, 2, accessory.color)
+      set(x, eyeY + 1, lensEye)
+      set(x + 1, eyeY + 2, lensEye)
       set(x - 1, eyeY, '#ffffffcc')
     }
     rect(18, eyeY, 4, 1, '#3a3240')
@@ -342,6 +346,28 @@ export function petPixels(pet) {
       rect(x, 5, 3, 1, '#e7b75f')
     }
     for (const [x, y] of [[13, 4], [27, 4], [20, 2]]) set(x, y, '#fff6c8')
+  }
+
+  // Founder grails get a signature that remains readable at thumbnail size.
+  if (pet.id === 777) {
+    const water = '#76e0cf'
+    for (const [x, y] of [[5, 12], [34, 15], [7, 29], [32, 31], [10, 4], [29, 5]]) {
+      set(x, y, water); set(x + 1, y, '#b9f2df')
+    }
+    // Make the axolotl gills unmistakable instead of letting the generic
+    // head silhouette read as a small golden mammal.
+    for (const side of [-1, 1]) {
+      for (let i = 0; i < 3; i++) {
+        set(10 + (side < 0 ? -i : i), 12 + i, water)
+        set(9 + (side < 0 ? -i : i), 12 + i, '#b9f2df')
+      }
+    }
+  } else if (pet.id === 2222) {
+    const laurel = '#a7cf75'
+    for (const [x, y] of [[9, 9], [10, 7], [12, 6], [28, 6], [30, 7], [31, 9]]) set(x, y, laurel)
+    for (const [x, y] of [[5, 18], [4, 20], [35, 18], [36, 20], [7, 25], [33, 25]]) {
+      set(x, y, '#ffe9a0'); set(x, y + 1, '#f0c35c')
+    }
   }
 
   // Hand-set mythic flourishes

@@ -1,5 +1,7 @@
 // Olympus Companions: a deterministic, 2,222-piece generative pixel collection.
 // Nothing here mints, charges, or connects a wallet. It is a preview of the art and metadata.
+import { memeLoreFor } from './memeLore.js'
+
 export const SUPPLY = 2222
 export const COLLECTION_NAME = 'Olympus Companions'
 
@@ -112,6 +114,7 @@ const BACKGROUNDS = [
   { id:'sunset', name:'Cascade Sunset', weight:18, rarity:1 },
   { id:'night', name:'Starry Grove', weight:12, rarity:1 },
   { id:'gold', name:'Golden Acropolis', weight:6, rarity:4 },
+  { id:'pond', name:'Moonlit Pond', weight:2, rarity:5 },
   { id:'aura', name:'Mythic Aura', weight:4, rarity:6 },
 ]
 
@@ -128,7 +131,7 @@ const SPECIALS = {
   2: { name:'Pepper', species:'dog', breed:'husky', coat:'charcoal', eyes:'blue', collar:'teal', accessory:'goggles', background:'night', tier:'Legendary', note:'Trail scout' },
   3: { name:'Waffles', species:'cat', breed:'ginger', coat:'ginger', eyes:'green', collar:'gold', accessory:'scarf', background:'sunset', tier:'Legendary', note:'Sun chaser' },
   4: { name:'Fern', species:'cat', breed:'maine-coon', coat:'sage', eyes:'amber', collar:'leather', accessory:'leaf', background:'temple', tier:'Legendary', note:'Grove keeper' },
-  777: { name:'Lucky', species:'axolotl', breed:'golden', coat:'golden', eyes:'odd', collar:'gold', accessory:'star', background:'gold', tier:'Mythic', note:'Seven-seven-seven' },
+  777: { name:'Lucky', species:'axolotl', breed:'golden', coat:'golden', eyes:'odd', collar:'gold', accessory:'star', background:'pond', tier:'Mythic', note:'Seven-seven-seven · Pond Oracle' },
   2222: { name:'Argos Eternal', species:'mythic', breed:'golden-hound', coat:'golden', eyes:'odd', collar:'gold', accessory:'halo', background:'aura', tier:'Mythic', note:'Final companion' },
 }
 
@@ -184,6 +187,7 @@ export function petFor(id) {
   const name = NAMES[Math.floor(rng() * NAMES.length)]
   const points = species.rarity + coat.rarity + eyes.rarity + collar.rarity + accessory.rarity + background.rarity
   const special = SPECIALS[token]
+  const lore = memeLoreFor(token)
   const resolved = special ? {
     species: byId(SPECIES, special.species),
     breed: byId(BREEDS[special.species], special.breed),
@@ -201,6 +205,7 @@ export function petFor(id) {
     tier,
     points,
     note: special?.note ?? null,
+    lore,
     traits: [
       { label:'Species', value:resolved.species.name },
       { label:'Breed', value:resolved.breed.name },
@@ -209,6 +214,8 @@ export function petFor(id) {
       { label:'Collar', value:resolved.collar.name },
       { label:'Accessory', value:resolved.accessory.name },
       { label:'Background', value:resolved.background.name },
+      { label:'Meme Canon', value:lore.legend },
+      { label:'Motto', value:lore.mood },
     ],
   }
   return pet

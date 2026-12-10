@@ -2,10 +2,11 @@ import React, { useState } from 'react'
 import { BRAND_ART, CHARACTERS, SERVICES, UPGRADES, STORY_BEATS } from '../data/gameData.js'
 import CharacterSprite from './CharacterSprite.jsx'
 import { progressToNextLevel, upgradeCost } from '../game/engine.js'
+import CompanionPFP from './CompanionPFP.jsx'
 
 const TABS = ['CREW', 'SERVICES', 'UPGRADES', 'STORY']
 
-export default function Hub({ save, onMap, onBuyUpgrade, onSelectCharacter, onReset }) {
+export default function Hub({ save, onMap, onBuyUpgrade, onSelectCharacter, onEquipCompanion, onReset }) {
   const [tab, setTab] = useState('CREW')
   const progress = progressToNextLevel(save.xp, save.level)
 
@@ -37,7 +38,7 @@ export default function Hub({ save, onMap, onBuyUpgrade, onSelectCharacter, onRe
         </nav>
 
         <section className="panel">
-          {tab === 'CREW' && <CrewPanel save={save} onSelectCharacter={onSelectCharacter} />}
+          {tab === 'CREW' && <CrewPanel save={save} onSelectCharacter={onSelectCharacter} onEquipCompanion={onEquipCompanion} />}
           {tab === 'SERVICES' && <ServicesPanel save={save} />}
           {tab === 'UPGRADES' && <UpgradesPanel save={save} onBuyUpgrade={onBuyUpgrade} />}
           {tab === 'STORY' && <StoryPanel save={save} />}
@@ -93,15 +94,17 @@ function RoutePanel({ save, onStartRoute, onStartYard }) {
       <div className="active-crew-strip">
         <CharacterSprite key={active?.id} character={active} />
         <div><small>LEADING ROUTE</small><strong>{active?.name}</strong><p>{active?.perk}</p></div>
+        {save.companionPfp && <CompanionPFP tokenId={save.companionPfp} compact />}
       </div>
     </div>
   )
 }
 
-function CrewPanel({ save, onSelectCharacter }) {
+function CrewPanel({ save, onSelectCharacter, onEquipCompanion }) {
   return (
     <div>
       <div className="panel-head"><h2>Your Scuphr Crew</h2><p>Six heroes. One clean mission. Level up to unlock them all.</p></div>
+      <CompanionPFP tokenId={save.companionPfp || 1} onEquip={onEquipCompanion} />
       <div className="crew-grid">
         {CHARACTERS.map((c) => {
           const unlocked = save.unlockedCharacters.includes(c.id)

@@ -1,6 +1,7 @@
 import React from 'react'
 import RewardDisclosure, { GAME_REWARD_NOTICE } from '../RewardDisclosure.jsx'
 import PetCollection from '../PetCollection.jsx'
+import WalletLinkPanel from '../WalletLinkPanel.jsx'
 
 const COIN = {
   name: '$SCUPH',
@@ -21,7 +22,7 @@ export default function TokenScreen(){
       <RewardDisclosure/>
     </section>
 
-    <div className="grid-2">
+      <div className="grid-2">
       <div className="panel-card">
         <h3>$SCUPH Community Collectable</h3>
         <p>$SCUPH is a separate community meme token on Solana. This page is informational. The game does not sell it, process purchases, or connect to wallets.</p>
@@ -43,8 +44,9 @@ export default function TokenScreen(){
         <h3 style={{marginTop:16}}>Risk Disclosure</h3>
         <p className="small">$SCUPH can be volatile, hard to sell, or lose all value. There is no promise of returns, liquidity, or future utility. Holding it does not grant equity, ownership, revenue sharing, profit rights, or a claim on the SCUPH service business. Nothing on this page is investment advice.</p>
       </div>
-    </div>
+      </div>
 
-    <PetCollection />
+      <WalletLinkPanel />
+      <PetCollection />
   </div>
 }
