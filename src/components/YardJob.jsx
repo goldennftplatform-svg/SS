@@ -75,6 +75,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
   const hasPerk = useCallback((id) => perks.includes(id), [perks])
   const difficulty = 1 + Math.min(0.6, (level - 1) * 0.08)
   const speed = (34 + (upgrades.bike || 0) * 2.5 + (char.perkEffect.speed || 1) * 4) * (1 + Math.min(.20, (level - 1) * .015))
+  const comboWindow = companionMode ? 6000 : COMBO_WINDOW
   const capacity = (companionMode ? 4 : 3) + (hasPerk('magnet-bag') ? 2 : 0) + Math.min(2, upgrades.bag || 0)
   const trialTime = trial ? (scoopOnly ? 2 : 4) : 0
   const SHIFT = Math.round(((companionMode ? 42 : scoopOnly ? (rush ? 16 : 20) : 46) + (hasPerk('rally-timer') ? 7 : 0)) / (1 + Math.min(0.25, (level - 1) * 0.04))) - delay - trialTime
@@ -83,7 +84,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
     const o=makeObjects()
     // Keep each pickup in a different patch; no multi-pile spawn at the bike.
     if(scoopOnly) [[20,26],[77,27],[48,48],[22,72],[79,70]].forEach(([x,y],i)=>{
-      Object.assign(o.poops[i],{found:true,x:companionMode ? x : x+rand(-7,7),y:companionMode ? y : y+rand(-7,7)})
+      Object.assign(o.poops[i],{found:true,x:companionMode ? x : x+rand(-7,7),y:companionMode ? y : y+rand(-7,7),bonus:companionMode && i === 2})
     })
     return o
   })
@@ -159,7 +160,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
     setScore(scoreRef.current)
     if (comboGain) {
       const now = Date.now()
-      if (now - comboTimeRef.current > COMBO_WINDOW) {
+      if (now - comboTimeRef.current > comboWindow) {
         comboRef.current = 0
         tierRef.current = 0
       }
@@ -167,7 +168,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
       comboTimeRef.current = now
       setCombo(comboRef.current)
     }
-  }, [])
+  }, [comboWindow])
 
   const award = useCallback((base, comboGain = 0) => {
     const mult = 1 + Math.min(0.75, Math.floor(comboRef.current / 4) * 0.15)
@@ -289,9 +290,10 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
         commit({ ...cur, poops })
         carriedRef.current += hits.length
         setCarried(carriedRef.current)
-        points = (hasPerk('golden-scoop') ? 50 : 25) * hits.length
+        points = (hasPerk('golden-scoop') ? 50 : 25) * hits.length + hits.reduce((sum, hit) => sum + (hit.bonus ? 100 : 0), 0)
         gain = hits.length
-        if (carriedRef.current >= capacity) flashBanner('🎒 Bag full! Unload at the bike.')
+        if (hits.some((hit) => hit.bonus)) flashBanner('🦴 GOLDEN TREAT! +100 · keep the chain alive', 2200)
+        else if (carriedRef.current >= capacity) flashBanner('🎒 Bag full! Unload at the bike.')
       }
     } else if (phase === 2) {
       const hits = cur.strips.filter((o) => !o.mowed && near(p, o, radius))
@@ -367,8 +369,8 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
         if (chaos && (chaos.type === 'sprinkler' || chaos.type === 'mud') && near(playerRef.current, chaos.pos, 13)) slow = hasPerk('hearth-shield') ? 0.85 : 0.5
         const n = Math.hypot(dx, dy)
         const next = {
-          x: clamp(playerRef.current.x + (dx / n) * speed * slow * dt, 5, 95),
-          y: clamp(playerRef.current.y + (dy / n) * speed * slow * dt, 10, 93),
+           x: clamp(playerRef.current.x + (dx / n) * speed * (companionMode && comboRef.current >= 3 ? 1.25 : 1) * slow * dt, 5, 95),
+           y: clamp(playerRef.current.y + (dy / n) * speed * (companionMode && comboRef.current >= 3 ? 1.25 : 1) * slow * dt, 10, 93),
         }
         playerRef.current = next
         setPlayer(next)
@@ -377,7 +379,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
       if (carriedRef.current > 0 && near(playerRef.current, TRUCK, 8)) dumpRef.current()
 
       if (comboRef.current > 0) {
-        const left = 1 - (Date.now() - comboTimeRef.current) / COMBO_WINDOW
+        const left = 1 - (Date.now() - comboTimeRef.current) / comboWindow
         setComboClock(Math.max(0, left))
         if (left <= 0) breakCombo('🔥 COMBO COOLED! Chain lost')
       }
@@ -398,9 +400,14 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
 
       collectRef.current()
     }
-    const id = setInterval(tick, 16)
-    return () => clearInterval(id)
-  }, [addScore, breakCombo, chaos, ended, flashBanner, hasPerk, speed])
+    let frame
+    const loop = () => {
+      tick()
+      frame = requestAnimationFrame(loop)
+    }
+    frame = requestAnimationFrame(loop)
+    return () => cancelAnimationFrame(frame)
+  }, [addScore, breakCombo, chaos, comboWindow, ended, flashBanner, hasPerk, speed])
 
   // departure clock
   useEffect(() => {
@@ -537,7 +544,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
              <div key={b.id} className="yard-obj bush" style={{ left: `${b.x}%`, top: `${b.y}%` }}><BlockArt kind="pine"/><span className="question">?</span></div>
           ))}
           {phase.id === 'scoop' && objects.poops.filter((p) => p.found && !p.scooped).map((p) => (
-             <div key={p.id} className="yard-obj poop" style={{ left: `${p.x}%`, top: `${p.y}%` }}><BlockArt kind="pile"/></div>
+             <div key={p.id} className={`yard-obj poop ${p.bonus ? 'bonus-pile' : ''}`} style={{ left: `${p.x}%`, top: `${p.y}%` }}><BlockArt kind="pile"/>{p.bonus && <span className="bonus-mark">🦴</span>}</div>
           ))}
           {phase.id === 'mow' && objects.strips.filter((s) => !s.mowed).map((s) => (
              <div key={s.id} className="yard-obj strip" style={{ left: `${s.x}%`, top: `${s.y}%` }}><BlockArt kind="grass"/></div>
@@ -558,7 +565,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
             </div>
           )}
 
-          <div className={`yard-player ${moving ? 'moving' : ''} ${popping ? 'popping' : ''} ${companionPet ? `companion-player companion-${companionPet.species.kind}` : ''}`} style={{ left: `${player.x}%`, top: `${player.y}%` }}>
+          <div className={`yard-player ${moving ? 'moving' : ''} ${popping ? 'popping' : ''} ${companionMode && combo >= 3 ? 'zoomies' : ''} ${companionPet ? `companion-player companion-${companionPet.species.kind}` : ''}`} style={{ left: `${player.x}%`, top: `${player.y}%` }}>
             {companionPet
               ? <CompanionSprite pet={companionPet} />
               : <span className="pixel-hero-frame" data-hero={char.id} role="img" aria-label={char.name}><GearOverlay characterId={char.id} gear={gear} marks={gearMarks} tool={false}/></span>}
@@ -581,7 +588,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
 
       <div className="yard-bottom">
         <div className="combo-plate">🔥 <strong>x{combo}</strong> / {TIERS[2]}</div>
-        <div className="yard-hint">Leg 2 · Walk with WASD / arrows. Scoop on contact. Unload at 🚲 to count your haul.</div>
+        <div className="yard-hint">{companionMode ? 'Chain 3 hauls for ZOOMIES · grab the 🦴 golden treat · unload at 🚲' : 'Leg 2 · Walk with WASD / arrows. Scoop on contact. Unload at 🚲 to count your haul.'}</div>
         <div className="perk-strip">{perks.length === 0 ? <span className="no-perks">No perks yet — level up to earn one!</span> : perks.map((id) => <span key={id} className="perk-chip">{id.replace(/-/g, ' ')}</span>)}</div>
       </div>
 
