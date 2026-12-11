@@ -76,9 +76,9 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
   const difficulty = 1 + Math.min(0.6, (level - 1) * 0.08)
   const speed = (34 + (upgrades.bike || 0) * 2.5 + (char.perkEffect.speed || 1) * 4) * (1 + Math.min(.20, (level - 1) * .015))
   const comboWindow = companionMode ? 6000 : COMBO_WINDOW
-  const capacity = (companionMode ? 4 : 3) + (hasPerk('magnet-bag') ? 2 : 0) + Math.min(2, upgrades.bag || 0)
+  const capacity = (companionMode ? BUSHES : 3) + (hasPerk('magnet-bag') ? 2 : 0) + Math.min(2, upgrades.bag || 0)
   const trialTime = trial ? (scoopOnly ? 2 : 4) : 0
-  const SHIFT = Math.round(((companionMode ? 42 : scoopOnly ? (rush ? 16 : 20) : 46) + (hasPerk('rally-timer') ? 7 : 0)) / (1 + Math.min(0.25, (level - 1) * 0.04))) - delay - trialTime
+  const SHIFT = Math.round(((companionMode ? 75 : scoopOnly ? (rush ? 16 : 20) : 46) + (hasPerk('rally-timer') ? 7 : 0)) / (1 + Math.min(0.25, (level - 1) * 0.04))) - delay - trialTime
 
   const [objects, setObjects] = useState(()=>{
     const o=makeObjects()
@@ -543,8 +543,8 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
           {phase.id === 'find' && objects.bushes.filter((b) => !b.found).map((b) => (
              <div key={b.id} className="yard-obj bush" style={{ left: `${b.x}%`, top: `${b.y}%` }}><BlockArt kind="pine"/><span className="question">?</span></div>
           ))}
-          {phase.id === 'scoop' && objects.poops.filter((p) => p.found && !p.scooped).map((p) => (
-             <div key={p.id} className={`yard-obj poop ${p.bonus ? 'bonus-pile' : ''}`} style={{ left: `${p.x}%`, top: `${p.y}%` }}><BlockArt kind="pile"/>{p.bonus && <span className="bonus-mark">🦴</span>}</div>
+           {phase.id === 'scoop' && objects.poops.filter((p) => p.found && !p.scooped).map((p, index) => (
+             <div key={p.id} className={`yard-obj poop ${p.bonus ? 'bonus-pile' : ''}`} style={{ left: `${p.x}%`, top: `${p.y}%` }}><BlockArt kind="pile"/><span className="target-number">{index + 1}</span>{p.bonus && <span className="bonus-mark">🦴</span>}</div>
           ))}
           {phase.id === 'mow' && objects.strips.filter((s) => !s.mowed).map((s) => (
              <div key={s.id} className="yard-obj strip" style={{ left: `${s.x}%`, top: `${s.y}%` }}><BlockArt kind="grass"/></div>
@@ -588,7 +588,8 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
 
       <div className="yard-bottom">
         <div className="combo-plate">🔥 <strong>x{combo}</strong> / {TIERS[2]}</div>
-        <div className="yard-hint">{companionMode ? 'Chain 3 hauls for ZOOMIES · grab the 🦴 golden treat · unload at 🚲' : 'Leg 2 · Walk with WASD / arrows. Scoop on contact. Unload at 🚲 to count your haul.'}</div>
+        <div className="yard-hint">{companionMode ? 'Move to a numbered pile · press SCOOP · grab the 🦴 treat · unload all 5 at 🚲' : 'Leg 2 · Walk with WASD / arrows. Scoop on contact. Unload at 🚲 to count your haul.'}</div>
+        {companionMode && <button className="companion-scoop-button" onClick={() => collectRef.current()} disabled={ended}>SCOOP</button>}
         <div className="perk-strip">{perks.length === 0 ? <span className="no-perks">No perks yet — level up to earn one!</span> : perks.map((id) => <span key={id} className="perk-chip">{id.replace(/-/g, ' ')}</span>)}</div>
       </div>
 
