@@ -31,6 +31,25 @@ const root = document.getElementById('root')
 const startButton = document.getElementById('boot-start')
 const bootStart = performance.getEntriesByName('scuph-boot', 'mark')[0]?.startTime ?? 0
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+const bootFailure = (message) => {
+  const status = document.getElementById('boot-status')
+  const retry = document.getElementById('boot-retry')
+  if (status) status.textContent = message
+  if (retry) {
+    retry.hidden = false
+    retry.textContent = 'Reload game'
+  }
+}
+window.addEventListener('error', (event) => {
+  if (event.filename && !document.getElementById('root')?.classList.contains('game-ready')) {
+    bootFailure('The game could not finish loading. Tap Reload game.')
+  }
+})
+window.addEventListener('unhandledrejection', () => {
+  if (!document.getElementById('root')?.classList.contains('game-ready')) {
+    bootFailure('The game could not finish loading. Tap Reload game.')
+  }
+})
 
 startButton.addEventListener('click', async () => {
   audio.wake()

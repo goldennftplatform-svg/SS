@@ -36,6 +36,16 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{
 self.addEventListener('message',e=>{if(e.data?.type==='scuph-update-check')e.waitUntil(self.registration.update())})
 self.addEventListener('fetch',e=>{
  if(e.request.method!=='GET'||!e.request.url.startsWith(self.registration.scope))return
- e.respondWith((async()=>{const c=await caches.open(cache);return await c.match(e.request.mode==='navigate'?'./index.html':e.request)||fetch(e.request)})())
+ e.respondWith((async()=>{
+   const c=await caches.open(cache)
+   const key=e.request.mode==='navigate'?'./index.html':e.request
+   try{
+     const fresh=await fetch(e.request)
+     if(fresh.ok)await c.put(key,fresh.clone())
+     return fresh
+   }catch{
+     return await c.match(key)||new Response('Offline asset unavailable',{status:503,statusText:'Offline asset unavailable'})
+   }
+ })())
 })
 `)
