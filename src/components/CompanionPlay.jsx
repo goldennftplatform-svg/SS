@@ -5,6 +5,7 @@ import './companionPlay.css'
 
 const MAX_THROWS = 6
 const ANCHOR = { x: 25, y: 68 }
+const CHASE_START = { x: 16, y: 72 }
 const clamp = (value, min, max) => Math.max(min, Math.min(max, value))
 
 export default function CompanionPlay({ tokenId = 2, onQuit }) {
@@ -22,9 +23,9 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
   const [lastResult, setLastResult] = useState(null)
 
   const obstacles = useMemo(() => [
-    { left: 52, top: 48, icon: '🌿' },
-    { left: 70, top: 65, icon: '🪵' },
-    { left: 84, top: 40, icon: '🪨' },
+    { left: 52, top: 48, type: 'shrub', label: 'SHRUB' },
+    { left: 70, top: 65, type: 'log', label: 'LOG' },
+    { left: 84, top: 40, type: 'rock', label: 'ROCK' },
   ], [])
 
   useEffect(() => () => cancelAnimationFrame(animationRef.current), [])
@@ -140,8 +141,8 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
       : { left: `${ANCHOR.x}%`, top: `${ANCHOR.y}%`, transform: 'translate(-50%, -50%)' }
 
   const companionStyle = flight
-    ? { left: `${ANCHOR.x + (flight.endX - ANCHOR.x) * flight.progress}%`, top: `${ANCHOR.y + (flight.endY - ANCHOR.y) * flight.progress}%` }
-    : { left: `${ANCHOR.x}%`, top: `${ANCHOR.y}%` }
+    ? { left: `${CHASE_START.x + (flight.endX - CHASE_START.x) * flight.progress}%`, top: `${CHASE_START.y + (flight.endY - CHASE_START.y) * flight.progress}%` }
+    : { left: `${CHASE_START.x}%`, top: `${CHASE_START.y}%` }
 
   return <main className="companion-play">
     <header className="companion-play-header">
@@ -159,6 +160,7 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
         <span>Chain <b className={combo > 1 ? 'chain-hot' : ''}>{combo}×</b></span>
         <span>Pull meter <b>{aim ? Math.round(aim.power / 25 * 100) : 0}%</b></span>
       </div>
+      <div className="companion-level-strip"><b>GARDENS SPRINT</b><span>LAND THE CATCH IN THE GOLD RING</span><b>RUN 01</b></div>
 
       <div
         ref={arenaRef}
@@ -169,13 +171,18 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
         role="application"
         aria-label="Frisbee launcher. Pull the frisbee back and release to throw."
       >
+        <div className="arena-stars" aria-hidden="true"><i /><i /><i /><i /><i /></div>
         <div className="frisbee-sun" />
         <div className="frisbee-cloud cloud-one">▰</div>
         <div className="frisbee-cloud cloud-two">▰</div>
         <div className="frisbee-hill hill-back" />
         <div className="frisbee-hill hill-front" />
-        {obstacles.map((obstacle, index) => <div key={index} className="frisbee-obstacle" style={{ left: `${obstacle.left}%`, top: `${obstacle.top}%` }} aria-hidden="true">{obstacle.icon}</div>)}
-        <div className="catch-zone" style={flight ? { left: `${flight.endX}%`, top: `${flight.endY}%` } : undefined}><i />CATCH</div>
+        <div className="arena-path" aria-hidden="true" />
+        <div className="arena-tree tree-left" aria-hidden="true"><i /><b /><em /></div>
+        <div className="arena-tree tree-right" aria-hidden="true"><i /><b /><em /></div>
+        <div className="arena-flag" aria-hidden="true"><i /><b /></div>
+        {obstacles.map((obstacle, index) => <div key={index} className={`frisbee-obstacle ${obstacle.type}`} style={{ left: `${obstacle.left}%`, top: `${obstacle.top}%` }} aria-label={obstacle.label}><i /><b /></div>)}
+        <div className="catch-zone" style={flight ? { left: `${flight.endX}%`, top: `${flight.endY}%` } : undefined}><i /><b>LAND</b></div>
         <div className="trajectory" aria-hidden="true">
           {Array.from({ length: 7 }, (_, index) => <i key={index} style={aim ? {
             left: `${ANCHOR.x + (aim.power * 2.7) * (index + 1) / 8}%`,
@@ -186,6 +193,7 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
           <PetPortrait pet={pet} showBackground={false} className="frisbee-pet" />
           {!flight && !aim && <span className="throw-hint">PULL</span>}
         </div>
+        <div className="launcher-pad" aria-hidden="true"><i /><b /><em /></div>
         <button className={`frisbee-disc ${aim ? 'being-pulled' : ''}`} style={frisbee} onPointerDown={beginPull} aria-label="Pull frisbee to aim">
           ◉
         </button>
