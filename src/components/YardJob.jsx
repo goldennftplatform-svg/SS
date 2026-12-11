@@ -32,18 +32,24 @@ function makeObjects() {
 function CompanionSprite({ pet }) {
   const colors = pet.coat.colors
   const kind = pet.species.kind
-  return <svg className="yard-companion-sprite" viewBox="0 0 40 40" shapeRendering="crispEdges" role="img" aria-label={`${pet.name} Companion`}>
+  const seed = pet.id * 17 + pet.breed.id.length * 29
+  const motionStyle = {
+    '--pet-pace': `${0.72 + (seed % 8) / 10}s`,
+    '--pet-delay': `${(seed % 11) / -10}s`,
+    '--pet-accent': `${0.8 + (seed % 5) / 10}`,
+  }
+  return <svg className={`yard-companion-sprite pet-breed-${pet.breed.id}`} style={motionStyle} viewBox="0 0 40 40" shapeRendering="crispEdges" role="img" aria-label={`${pet.name} Companion`}>
     {pixelRuns(petPixels(pet)).map((run, index) =>
       <rect key={index} x={run.x} y={run.y} width={run.width} height="1" fill={run.color} />)}
     {kind === 'canine' && <g className="pet-anatomy pet-dog-anatomy">
       <g className="pet-ear pet-ear-left"><rect x="9" y="10" width="3" height="6" fill={colors.shadow}/><rect x="10" y="15" width="2" height="2" fill={colors.base}/></g>
       <g className="pet-ear pet-ear-right"><rect x="28" y="10" width="3" height="6" fill={colors.shadow}/><rect x="28" y="15" width="2" height="2" fill={colors.base}/></g>
-      <g className="pet-tail"><rect x="29" y="29" width="4" height="2" fill={colors.outline}/><rect x="32" y="27" width="3" height="3" fill={colors.base}/></g>
+      {pet.breed.tail !== 'stub' && <g className={`pet-tail pet-tail-${pet.breed.tail}`}><rect x="29" y="29" width="4" height="2" fill={colors.outline}/><rect x="32" y="27" width="3" height="3" fill={colors.base}/></g>}
     </g>}
     {kind === 'feline' && <g className="pet-anatomy pet-cat-anatomy">
       <g className="pet-ear pet-ear-left"><path d="M10 10h4v4h-2z" fill={colors.base}/></g>
       <g className="pet-ear pet-ear-right"><path d="M26 10h4v4h-2z" fill={colors.base}/></g>
-      <path className="pet-tail" d="M29 29h4v-3h2v6h-2v2h-4z" fill={colors.base}/>
+      {pet.breed.tail !== 'stub' && <path className={`pet-tail pet-tail-${pet.breed.tail}`} d="M29 29h4v-3h2v6h-2v2h-4z" fill={colors.base}/>}
     </g>}
     {kind === 'rabbit' && <g className="pet-anatomy pet-rabbit-anatomy">
       <g className="pet-ear pet-ear-left"><rect x="12" y="3" width="3" height="9" fill={colors.base}/><rect x="13" y="4" width="1" height="6" fill={colors.light}/></g>
