@@ -58,7 +58,7 @@ function CompanionSprite({ pet }) {
         : kind === 'amphibian'
           ? ['translate(0, 1px) scale(1, 0.96)', 'translate(0, 0) scale(1.05, 1.04)', 'translate(0, 1px) scale(1, 0.96)', 'translate(0, 0)']
           : kind === 'canine'
-            ? ['rotate(-5deg)', 'rotate(5deg)', 'rotate(-5deg)', 'rotate(5deg)']
+            ? ['rotate(-9deg) translate(-2px, 1px)', 'rotate(9deg) translate(2px, -1px)', 'rotate(-9deg) translate(-2px, 1px)', 'rotate(9deg) translate(2px, -1px)']
             : ['translate(0, 0)', 'translate(0, 0)', 'translate(0, 0)', 'translate(0, 0)']
   return <svg className={`yard-companion-sprite pet-breed-${pet.breed.id}`} data-frame={frame} style={motionStyle} viewBox="0 0 40 40" shapeRendering="crispEdges" role="img" aria-label={`${pet.name} Companion`}>
     <g className="pet-body-frame" style={pose(bodyPose)}>
@@ -66,12 +66,12 @@ function CompanionSprite({ pet }) {
         <rect key={index} x={run.x} y={run.y} width={run.width} height="1" fill={run.color} />)}
     </g>
     {kind === 'canine' && <g className="pet-anatomy pet-dog-anatomy">
-      <g className="pet-ear pet-ear-left" style={pose(['rotate(0deg)','rotate(-18deg)','rotate(0deg)','rotate(0deg)'])}><rect x="9" y="10" width="3" height="6" fill={colors.shadow}/><rect x="10" y="15" width="2" height="2" fill={colors.base}/></g>
-      <g className="pet-ear pet-ear-right" style={pose(['rotate(0deg)','rotate(0deg)','rotate(16deg)','rotate(0deg)'])}><rect x="28" y="10" width="3" height="6" fill={colors.shadow}/><rect x="28" y="15" width="2" height="2" fill={colors.base}/></g>
-      {pet.breed.tail !== 'stub' && <g className={`pet-tail pet-tail-${pet.breed.tail}`} style={pose(['rotate(-22deg)','rotate(22deg)','rotate(-22deg)','rotate(18deg)'])}><rect x="29" y="29" width="5" height="3" fill={colors.outline}/><rect x="32" y="27" width="4" height="4" fill={colors.base}/></g>}
+      <g className="pet-ear pet-ear-left" style={pose(['rotate(0deg)','rotate(-28deg)','rotate(0deg)','rotate(0deg)'])}><rect x="9" y="10" width="3" height="6" fill={colors.shadow}/><rect x="10" y="15" width="2" height="2" fill={colors.base}/></g>
+      <g className="pet-ear pet-ear-right" style={pose(['rotate(0deg)','rotate(0deg)','rotate(24deg)','rotate(0deg)'])}><rect x="28" y="10" width="3" height="6" fill={colors.shadow}/><rect x="28" y="15" width="2" height="2" fill={colors.base}/></g>
+      {pet.breed.tail !== 'stub' && <g className={`pet-tail pet-tail-${pet.breed.tail}`} style={pose(['rotate(-42deg)','rotate(42deg)','rotate(-42deg)','rotate(35deg)'])}><rect x="29" y="29" width="6" height="4" fill={colors.outline}/><rect x="32" y="27" width="5" height="5" fill={colors.base}/></g>}
       <rect className="pet-tongue" style={visible([4,5])} x="18" y="27" width="4" height="4" fill="#e88b9a"/>
-      <g className="pet-footwork" style={pose(['translate(0, -6px)','translate(0, 0)','translate(0, -6px)','translate(0, 0)'])}><rect x="12" y="34" width="4" height="5" fill={colors.outline}/><rect x="13" y="34" width="2" height="4" fill={colors.light}/></g>
-      <g className="pet-footwork" style={pose(['translate(0, 0)','translate(0, -6px)','translate(0, 0)','translate(0, -6px)'])}><rect x="24" y="34" width="4" height="5" fill={colors.outline}/><rect x="25" y="34" width="2" height="4" fill={colors.light}/></g>
+      <g className="pet-footwork" style={pose(['translate(-2px, -9px) rotate(-18deg)','translate(0, 0) rotate(8deg)','translate(-2px, -9px) rotate(-18deg)','translate(0, 0) rotate(8deg)'])}><rect x="12" y="34" width="5" height="5" fill={colors.outline}/><rect x="13" y="34" width="3" height="4" fill={colors.light}/></g>
+      <g className="pet-footwork" style={pose(['translate(0, 0) rotate(8deg)','translate(2px, -9px) rotate(-18deg)','translate(0, 0) rotate(8deg)','translate(2px, -9px) rotate(-18deg)'])}><rect x="24" y="34" width="5" height="5" fill={colors.outline}/><rect x="25" y="34" width="3" height="4" fill={colors.light}/></g>
     </g>}
     {kind === 'feline' && <g className="pet-anatomy pet-cat-anatomy">
       <g className="pet-ear pet-ear-left" style={pose(['rotate(0deg)','rotate(-18deg)','rotate(0deg)','rotate(0deg)'])}><path d="M10 10h4v4h-2z" fill={colors.base}/></g>
