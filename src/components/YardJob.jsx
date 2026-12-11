@@ -49,9 +49,20 @@ function CompanionSprite({ pet }) {
   }, [pet.id])
   const pose = (values) => ({ animation: 'none', transform: values[frame % values.length] })
   const visible = (onFrames) => ({ animation: 'none', opacity: onFrames.includes(frame % 8) ? 1 : 0 })
+  const bodyPose = kind === 'rabbit'
+    ? ['translate(0 0)', 'translate(0 -3px)', 'translate(0 0)', 'translate(0 2px)']
+    : kind === 'feline'
+      ? ['translate(0 1px) scale(1 0.96)', 'translate(1px 0) scale(1.04 1)', 'translate(0 1px) scale(1 0.96)', 'translate(-1px 0) scale(1.04 1)']
+      : kind === 'bird'
+        ? ['translate(0 1px)', 'translate(0 -2px)', 'translate(0 1px)', 'translate(0 -1px)']
+        : kind === 'amphibian'
+          ? ['translate(0 1px) scale(1 0.96)', 'translate(0 0) scale(1.05 1.04)', 'translate(0 1px) scale(1 0.96)', 'translate(0 0)']
+          : ['translate(0 0)', 'translate(2px -2px)', 'translate(0 0)', 'translate(-2px -1px)']
   return <svg className={`yard-companion-sprite pet-breed-${pet.breed.id}`} data-frame={frame} style={motionStyle} viewBox="0 0 40 40" shapeRendering="crispEdges" role="img" aria-label={`${pet.name} Companion`}>
-    {pixelRuns(petPixels(pet)).map((run, index) =>
-      <rect key={index} x={run.x} y={run.y} width={run.width} height="1" fill={run.color} />)}
+    <g className="pet-body-frame" style={pose(bodyPose)}>
+      {pixelRuns(petPixels(pet)).map((run, index) =>
+        <rect key={index} x={run.x} y={run.y} width={run.width} height="1" fill={run.color} />)}
+    </g>
     {kind === 'canine' && <g className="pet-anatomy pet-dog-anatomy">
       <g className="pet-ear pet-ear-left" style={pose(['rotate(0deg)','rotate(-18deg)','rotate(0deg)','rotate(0deg)'])}><rect x="9" y="10" width="3" height="6" fill={colors.shadow}/><rect x="10" y="15" width="2" height="2" fill={colors.base}/></g>
       <g className="pet-ear pet-ear-right" style={pose(['rotate(0deg)','rotate(0deg)','rotate(16deg)','rotate(0deg)'])}><rect x="28" y="10" width="3" height="6" fill={colors.shadow}/><rect x="28" y="15" width="2" height="2" fill={colors.base}/></g>
@@ -60,8 +71,8 @@ function CompanionSprite({ pet }) {
       <g className="pet-footwork" style={pose(['translate(0 0)','translate(4px -3px)','translate(0 0)','translate(-4px -2px)'])}><rect x="14" y="34" width="3" height="4" fill={colors.shadow}/><rect x="24" y="34" width="3" height="4" fill={colors.shadow}/></g>
     </g>}
     {kind === 'feline' && <g className="pet-anatomy pet-cat-anatomy">
-      <g className="pet-ear pet-ear-left"><path d="M10 10h4v4h-2z" fill={colors.base}/></g>
-      <g className="pet-ear pet-ear-right"><path d="M26 10h4v4h-2z" fill={colors.base}/></g>
+      <g className="pet-ear pet-ear-left" style={pose(['rotate(0deg)','rotate(-18deg)','rotate(0deg)','rotate(0deg)'])}><path d="M10 10h4v4h-2z" fill={colors.base}/></g>
+      <g className="pet-ear pet-ear-right" style={pose(['rotate(0deg)','rotate(0deg)','rotate(18deg)','rotate(0deg)'])}><path d="M26 10h4v4h-2z" fill={colors.base}/></g>
       {pet.breed.tail !== 'stub' && <path className={`pet-tail pet-tail-${pet.breed.tail}`} d="M29 29h4v-3h2v6h-2v2h-4z" fill={colors.base}><animateTransform attributeName="transform" type="rotate" values="-8 31 29;12 31 29;-8 31 29" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></path>}
       <path className="pet-scratch" style={{...pose(['translate(0 0)','translate(-5px 5px)','translate(0 0)']),...visible([2,3,4])}} d="M28 21h3v2h-3zM30 19h2v2h-2z" fill={colors.light}/>
       <g className="pet-footwork" style={pose(['translate(0 0)','translate(-3px -2px)','translate(0 0)','translate(3px -3px)'])}><rect x="14" y="34" width="3" height="4" fill={colors.shadow}/><rect x="24" y="34" width="3" height="4" fill={colors.shadow}/></g>
