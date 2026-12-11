@@ -102,6 +102,17 @@
         if (!status || document.getElementById('boot-loading').hidden) return
         status.textContent = 'Still loading. You can wait or reload the game.'
         document.getElementById('boot-retry').hidden = false
+        if (location.protocol === 'https:' && !sessionStorage.getItem('scuph-boot-recovered')) {
+          sessionStorage.setItem('scuph-boot-recovered', '1')
+          Promise.all([
+            'serviceWorker' in navigator
+              ? navigator.serviceWorker.getRegistrations().then(registrations => Promise.all(registrations.map(registration => registration.unregister())))
+              : Promise.resolve(),
+            'caches' in window
+              ? caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('scuph-safari:')).map(key => caches.delete(key))))
+              : Promise.resolve(),
+          ]).finally(() => location.reload())
+        }
       }, 12000)
     </script>
     <script type="module" src="/src/main.jsx"></script>
