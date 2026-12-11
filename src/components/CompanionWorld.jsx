@@ -16,6 +16,8 @@ export default function CompanionWorld({ tokenId = 2, onQuit }) {
     perks={[]}
     upgrades={{}}
     level={1}
+    scoopOnly
+    companionMode
     companionPet={pet}
     onQuit={onQuit}
     onCallout={() => {}}

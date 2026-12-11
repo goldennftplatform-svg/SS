@@ -70,7 +70,7 @@ function CompanionSprite({ pet }) {
   </svg>
 }
 
-export default function YardJob({ market, cityId=0, characterId, gear, gearMarks, perks = [], upgrades = {}, level = 1, scoopOnly=false, rush=false, trial=false, delay=0, ridePoints=0, companionPet=null, onFinish, onQuit, onCallout }) {
+export default function YardJob({ market, cityId=0, characterId, gear, gearMarks, perks = [], upgrades = {}, level = 1, scoopOnly=false, rush=false, trial=false, delay=0, ridePoints=0, companionPet=null, companionMode=false, onFinish, onQuit, onCallout }) {
   const char = characterById(characterId)
   const hasPerk = useCallback((id) => perks.includes(id), [perks])
   const difficulty = 1 + Math.min(0.6, (level - 1) * 0.08)
@@ -510,7 +510,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
   const equippedTool = !full && phase.id==='scoop' && gearForSlot(gear?.tool,'tool',level)
 
   return (
-    <div className={`yard-job action realm-bg ${getRealmForCity(cityId)?.bgClass || "realm-imperial-courtyard"} ${urgent ? 'urgent' : ''} ${tier ? `tier-${['', 'hot', 'storm', 'legend'][tier]}` : ''}`}><div className="realm-overlay" aria-hidden="true"/>
+    <div className={`yard-job action realm-bg ${getRealmForCity(cityId)?.bgClass || "realm-imperial-courtyard"} ${companionMode ? 'companion-mode' : ''} ${urgent ? 'urgent' : ''} ${tier ? `tier-${['', 'hot', 'storm', 'legend'][tier]}` : ''}`}><div className="realm-overlay" aria-hidden="true"/>
       <div className="yard-hud">
         <button className="hud-quit" onClick={onQuit}>← Map</button><strong>{market}</strong>
         <div className="phase-track">

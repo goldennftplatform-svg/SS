@@ -51,7 +51,7 @@ export default function TokenScreen({ onPlayWorld }){
         <div>
           <div className="eyebrow">PLAYABLE COMPANION WORLD · FREE SAMPLE</div>
           <h3>Take a Companion on patrol</h3>
-          <p>Play a real Olympus cleanup shift: find hidden mess, scoop it, manage your bag, dodge hazards, and unload at the bike. No NFT or wallet required.</p>
+          <p>Take a Companion Run: scoop five piles, manage your bag, dodge hazards, and unload at the bike before the clock expires. No NFT or wallet required.</p>
         </div>
         <button className="primary-btn" onClick={onPlayWorld}>PLAY SAMPLE WORLD →</button>
       </section>
