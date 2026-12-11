@@ -75,15 +75,15 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
   const hasPerk = useCallback((id) => perks.includes(id), [perks])
   const difficulty = 1 + Math.min(0.6, (level - 1) * 0.08)
   const speed = (34 + (upgrades.bike || 0) * 2.5 + (char.perkEffect.speed || 1) * 4) * (1 + Math.min(.20, (level - 1) * .015))
-  const capacity = 3 + (hasPerk('magnet-bag') ? 2 : 0) + Math.min(2, upgrades.bag || 0)
+  const capacity = (companionMode ? 4 : 3) + (hasPerk('magnet-bag') ? 2 : 0) + Math.min(2, upgrades.bag || 0)
   const trialTime = trial ? (scoopOnly ? 2 : 4) : 0
-  const SHIFT = Math.round(((scoopOnly ? (rush ? 16 : 20) : 46) + (hasPerk('rally-timer') ? 7 : 0)) / (1 + Math.min(0.25, (level - 1) * 0.04))) - delay - trialTime
+  const SHIFT = Math.round(((companionMode ? 42 : scoopOnly ? (rush ? 16 : 20) : 46) + (hasPerk('rally-timer') ? 7 : 0)) / (1 + Math.min(0.25, (level - 1) * 0.04))) - delay - trialTime
 
   const [objects, setObjects] = useState(()=>{
     const o=makeObjects()
     // Keep each pickup in a different patch; no multi-pile spawn at the bike.
     if(scoopOnly) [[20,26],[77,27],[48,48],[22,72],[79,70]].forEach(([x,y],i)=>{
-      Object.assign(o.poops[i],{found:true,x:x+rand(-7,7),y:y+rand(-7,7)})
+      Object.assign(o.poops[i],{found:true,x:companionMode ? x : x+rand(-7,7),y:companionMode ? y : y+rand(-7,7)})
     })
     return o
   })
@@ -179,11 +179,11 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
     const phase = phaseRef.current
     const clear =
       (phase === 0 && cur.bushes.every((b) => b.found)) ||
-      (phase === 1 && cur.poops.every((p) => p.scooped) && carriedRef.current === 0) ||
+      (phase === 1 && (companionMode ? hauled.current >= BUSHES : cur.poops.every((p) => p.scooped) && carriedRef.current === 0)) ||
       (phase === 2 && cur.strips.every((s) => s.mowed)) ||
       (phase === 3 && cur.leaves.every((l) => l.raked) && carriedRef.current === 0)
     return clear
-  }, [])
+  }, [companionMode])
 
   const finish = useCallback((late) => {
     if (finishedRef.current) return
@@ -246,7 +246,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
     if (phaseLockRef.current || finishedRef.current) return
     const p = playerRef.current
     const cur = objectsRef.current
-    const radius = PICKUP_RADIUS + (hasPerk('magnet-bag') ? 1.5 : 0)
+    const radius = PICKUP_RADIUS + (companionMode ? 2.5 : 0) + (hasPerk('magnet-bag') ? 1.5 : 0)
     const phase = phaseRef.current
     let changed = false
     let points = 0
@@ -346,7 +346,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
       popTimer.current = window.setTimeout(() => setPopping(false), 160)
       if (phaseDone()) advancePhase()
     }
-  }, [advancePhase, award, capacity, commit, flashBanner, hasPerk, onCallout, phaseDone])
+  }, [advancePhase, award, capacity, commit, companionMode, flashBanner, hasPerk, onCallout, phaseDone])
   collectRef.current = collect
 
   // movement, combo clock, carry dump, hazard contact
@@ -431,7 +431,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
 
   // chaos escalates each phase
   useEffect(() => {
-    if (phaseIndex === 0 || ended) return
+    if (phaseIndex === 0 || ended || companionMode) return
     const id = setInterval(() => {
       if (chaos || phaseLockRef.current || finishedRef.current) return
       if (Math.random() > (trial ? 0.8 : 0.7) * difficulty) return
@@ -471,7 +471,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
       }
     }, Math.max(2200, 3600 / difficulty))
     return () => clearInterval(id)
-  }, [breakCombo, chaos, clearChaos, commit, difficulty, ended, flashBanner, hasPerk, onCallout, phaseIndex, trial])
+  }, [breakCombo, chaos, clearChaos, commit, companionMode, difficulty, ended, flashBanner, hasPerk, onCallout, phaseIndex, trial])
 
   const onChaosDog = () => {
     if (chaos?.type !== 'dog') return
