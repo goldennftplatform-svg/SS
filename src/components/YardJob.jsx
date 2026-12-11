@@ -46,21 +46,24 @@ function CompanionSprite({ pet }) {
     {pixelRuns(petPixels(pet)).map((run, index) =>
       <rect key={index} x={run.x} y={run.y} width={run.width} height="1" fill={run.color} />)}
     {kind === 'canine' && <g className="pet-anatomy pet-dog-anatomy">
-      <g className="pet-ear pet-ear-left"><rect x="9" y="10" width="3" height="6" fill={colors.shadow}/><rect x="10" y="15" width="2" height="2" fill={colors.base}/><animateTransform attributeName="transform" type="rotate" values="0 10 13;-10 10 13;0 10 13" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></g>
-      <g className="pet-ear pet-ear-right"><rect x="28" y="10" width="3" height="6" fill={colors.shadow}/><rect x="28" y="15" width="2" height="2" fill={colors.base}/><animateTransform attributeName="transform" type="rotate" values="0 29 13;9 29 13;0 29 13" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></g>
-      {pet.breed.tail !== 'stub' && <g className={`pet-tail pet-tail-${pet.breed.tail}`}><rect x="29" y="29" width="4" height="2" fill={colors.outline}/><rect x="32" y="27" width="3" height="3" fill={colors.base}/><animateTransform attributeName="transform" type="rotate" values="-8 31 29;12 31 29;-8 31 29" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></g>}
-      <rect className="pet-tongue" x="19" y="27" width="2" height="3" fill="#e88b9a"><animate attributeName="opacity" values="0;0;1;1;0;0" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></rect>
+      <g className="pet-ear pet-ear-left"><rect x="9" y="10" width="3" height="6" fill={colors.shadow}/><rect x="10" y="15" width="2" height="2" fill={colors.base}/><animateTransform attributeName="transform" type="rotate" values="0 10 13;-15 10 13;0 10 13" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></g>
+      <g className="pet-ear pet-ear-right"><rect x="28" y="10" width="3" height="6" fill={colors.shadow}/><rect x="28" y="15" width="2" height="2" fill={colors.base}/><animateTransform attributeName="transform" type="rotate" values="0 29 13;13 29 13;0 29 13" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></g>
+      {pet.breed.tail !== 'stub' && <g className={`pet-tail pet-tail-${pet.breed.tail}`}><rect x="29" y="29" width="5" height="3" fill={colors.outline}/><rect x="32" y="27" width="4" height="4" fill={colors.base}/><animateTransform attributeName="transform" type="rotate" values="-18 31 29;20 31 29;-18 31 29" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></g>}
+      <rect className="pet-tongue" x="18" y="27" width="4" height="4" fill="#e88b9a"><animate attributeName="opacity" values="0;0;1;1;0;0" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></rect>
+      <g className="pet-footwork"><rect x="14" y="34" width="3" height="4" fill={colors.shadow}/><rect x="24" y="34" width="3" height="4" fill={colors.shadow}/><animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;-2 -1;0 0" dur=".48s" repeatCount="indefinite"/></g>
     </g>}
     {kind === 'feline' && <g className="pet-anatomy pet-cat-anatomy">
       <g className="pet-ear pet-ear-left"><path d="M10 10h4v4h-2z" fill={colors.base}/></g>
       <g className="pet-ear pet-ear-right"><path d="M26 10h4v4h-2z" fill={colors.base}/></g>
       {pet.breed.tail !== 'stub' && <path className={`pet-tail pet-tail-${pet.breed.tail}`} d="M29 29h4v-3h2v6h-2v2h-4z" fill={colors.base}><animateTransform attributeName="transform" type="rotate" values="-8 31 29;12 31 29;-8 31 29" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></path>}
-      <path className="pet-scratch" d="M28 21h3v2h-3zM30 19h2v2h-2z" fill={colors.light}><animateTransform attributeName="transform" type="translate" values="0 0;-3 3;0 0" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></path>
+      <path className="pet-scratch" d="M28 21h3v2h-3zM30 19h2v2h-2z" fill={colors.light} opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;-4 4;0 0" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></path>
+      <g className="pet-footwork"><rect x="14" y="34" width="3" height="4" fill={colors.shadow}/><rect x="24" y="34" width="3" height="4" fill={colors.shadow}/><animateTransform attributeName="transform" type="translate" values="0 0;-2 -1;0 0;2 -2;0 0" dur=".58s" repeatCount="indefinite"/></g>
     </g>}
     {kind === 'rabbit' && <g className="pet-anatomy pet-rabbit-anatomy">
       <g className="pet-ear pet-ear-left"><rect x="12" y="3" width="3" height="9" fill={colors.base}/><rect x="13" y="4" width="1" height="6" fill={colors.light}/><animateTransform attributeName="transform" type="rotate" values="0 13 8;-7 13 8;0 13 8" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></g>
       <g className="pet-ear pet-ear-right"><rect x="25" y="3" width="3" height="9" fill={colors.base}/><rect x="26" y="4" width="1" height="6" fill={colors.light}/><animateTransform attributeName="transform" type="rotate" values="0 26 8;7 26 8;0 26 8" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></g>
-      <rect className="pet-nose-twitch" x="19" y="25" width="2" height="1" fill="#e88b9a"><animateTransform attributeName="transform" type="scale" values="1 1;1.8 1;1 1" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></rect>
+      <rect className="pet-nose-twitch" x="18" y="25" width="4" height="2" fill="#e88b9a"><animateTransform attributeName="transform" type="scale" values="1 1;1.8 1;1 1" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></rect>
+      <g className="pet-footwork"><rect x="14" y="34" width="3" height="4" fill={colors.shadow}/><rect x="24" y="34" width="3" height="4" fill={colors.shadow}/><animateTransform attributeName="transform" type="translate" values="0 0;1 -3;0 0;-1 -2;0 0" dur=".42s" repeatCount="indefinite"/></g>
     </g>}
     {kind === 'amphibian' && <g className="pet-anatomy pet-amphibian-anatomy">
       <path className="pet-gills" d="M10 14h-3v2h3v2H7v2h4M30 14h3v2h-3v2h3v2h-4" fill="none" stroke={colors.light} strokeWidth="1"><animateTransform attributeName="transform" type="scale" values="1 1;1.15 1;1 1" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></path>
@@ -68,11 +71,13 @@ function CompanionSprite({ pet }) {
     </g>}
     {kind === 'rodent' && <g className="pet-anatomy pet-rodent-anatomy">
       <path className="pet-whiskers" d="M12 23H6m6 2H7m21-2h6m-6 2h5" fill="none" stroke={colors.light} strokeWidth="1"><animateTransform attributeName="transform" type="scale" values="1 1;1.2 1;1 1" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></path>
-      <rect className="pet-nibble" x="19" y="25" width="2" height="1" fill="#e88b9a"><animateTransform attributeName="transform" type="translate" values="0 0;0 1;0 0" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></rect>
+      <rect className="pet-nibble" x="18" y="25" width="4" height="2" fill="#e88b9a"><animateTransform attributeName="transform" type="translate" values="0 0;0 2;0 0" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></rect>
+      <g className="pet-footwork"><rect x="14" y="34" width="3" height="4" fill={colors.shadow}/><rect x="24" y="34" width="3" height="4" fill={colors.shadow}/><animateTransform attributeName="transform" type="translate" values="0 0;2 -1;0 0;-2 -1;0 0" dur=".36s" repeatCount="indefinite"/></g>
     </g>}
     {kind === 'mustelid' && <g className="pet-anatomy pet-mustelid-anatomy">
       <path className="pet-wiggle" d="M9 28h-3v3h4m21-3h3v3h-4" fill="none" stroke={colors.light} strokeWidth="1"><animateTransform attributeName="transform" type="rotate" values="0 20 29;-8 20 29;8 20 29;0 20 29" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></path>
-      <circle className="pet-sniff" cx="20" cy="24" r="1" fill={colors.light}><animate attributeName="r" values="1;1.5;1" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></circle>
+      <circle className="pet-sniff" cx="20" cy="24" r="1.5" fill={colors.light}><animate attributeName="r" values="1;2.2;1" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></circle>
+      <g className="pet-footwork"><rect x="14" y="34" width="3" height="4" fill={colors.shadow}/><rect x="24" y="34" width="3" height="4" fill={colors.shadow}/><animateTransform attributeName="transform" type="translate" values="0 0;-2 -1;0 0;2 -2;0 0" dur=".5s" repeatCount="indefinite"/></g>
     </g>}
     {kind === 'bird' && <g className="pet-anatomy pet-bird-anatomy">
       <path className="pet-wing pet-wing-left" d="M12 19h-4v5h3v3h3v-5z" fill={colors.light}><animateTransform attributeName="transform" type="rotate" values="0 11 23;-15 11 23;0 11 23" dur={actionDur} begin={actionBegin} repeatCount="indefinite"/></path>
