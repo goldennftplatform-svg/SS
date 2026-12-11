@@ -117,7 +117,7 @@ export default function PetPortrait({ pet, className = '' }) {
   const kind = pet.species.kind
   const colors = pet.coat.colors
   useEffect(() => {
-    const timer = window.setInterval(() => setFrame(value => (value + 1) % 8), 180 + ((Number(pet.id) || 1) % 4) * 35)
+    const timer = window.setInterval(() => setFrame(value => (value + 1) % 8), 720 + ((Number(pet.id) || 1) % 5) * 90)
     return () => window.clearInterval(timer)
   }, [pet.id])
   const pose = values => ({
@@ -135,40 +135,40 @@ export default function PetPortrait({ pet, className = '' }) {
       {runs.map((run, index) =>
         <rect key={index} x={run.x} y={run.y} width={run.width} height="1" fill={run.color} />)}
     </g>
-    {kind === 'canine' && <g className="portrait-action portrait-dog-action" opacity=".72">
-      <g style={pose(['rotate(-4deg)', 'rotate(0deg)', 'rotate(4deg)', 'rotate(0deg)'])}><rect x="8" y="10" width="4" height="7" fill={colors.outline}/><rect x="9" y="11" width="2" height="5" fill={colors.base}/></g>
-      <g style={pose(['rotate(4deg)', 'rotate(0deg)', 'rotate(-4deg)', 'rotate(0deg)'])}><rect x="28" y="10" width="4" height="7" fill={colors.outline}/><rect x="29" y="11" width="2" height="5" fill={colors.base}/></g>
+    {kind === 'canine' && <g className="portrait-action portrait-dog-action" opacity=".55">
+      <g style={pose(['rotate(-2deg)', 'rotate(0deg)', 'rotate(2deg)', 'rotate(0deg)'])}><rect x="8" y="10" width="4" height="7" fill={colors.outline}/><rect x="9" y="11" width="2" height="5" fill={colors.base}/></g>
+      <g style={pose(['rotate(2deg)', 'rotate(0deg)', 'rotate(-2deg)', 'rotate(0deg)'])}><rect x="28" y="10" width="4" height="7" fill={colors.outline}/><rect x="29" y="11" width="2" height="5" fill={colors.base}/></g>
       <g style={pose(['translate(0, -1px)', 'translate(0, 0)'])}><rect x="11" y="33" width="5" height="6" fill={colors.outline}/><rect x="12" y="33" width="3" height="4" fill={colors.light}/></g>
       <g style={pose(['translate(0, 0)', 'translate(0, -1px)'])}><rect x="24" y="33" width="5" height="6" fill={colors.outline}/><rect x="25" y="33" width="3" height="4" fill={colors.light}/></g>
       <rect style={visible([4, 5])} x="19" y="27" width="2" height="2" fill="#f2a6b1"/>
     </g>}
     {kind === 'feline' && <g className="portrait-action portrait-cat-action">
-      <path style={pose(['rotate(-5deg)', 'rotate(0deg)', 'rotate(5deg)', 'rotate(0deg)'])} d="M29 28h5v-5h2v8h-2v3h-5z" fill={colors.base}/>
+      <path style={pose(['rotate(-3deg)', 'rotate(0deg)', 'rotate(3deg)', 'rotate(0deg)'])} d="M29 28h5v-5h2v8h-2v3h-5z" fill={colors.base}/>
       <path style={{...pose(['translate(0, 0)', 'translate(-1px, 1px)']), ...visible([2, 3, 4, 5])}} d="M28 20h4v2h-2v3h-2z" fill={colors.light} opacity=".72"/>
     </g>}
-    {kind === 'rabbit' && <g className="portrait-action portrait-rabbit-action">
-      <g style={pose(['rotate(-3deg)', 'rotate(0deg)', 'rotate(3deg)', 'rotate(0deg)'])}><rect x="11" y="2" width="4" height="12" fill={colors.outline}/><rect x="12" y="3" width="2" height="9" fill={colors.base}/></g>
-      <g style={pose(['rotate(3deg)', 'rotate(0deg)', 'rotate(-3deg)', 'rotate(0deg)'])}><rect x="25" y="2" width="4" height="12" fill={colors.outline}/><rect x="26" y="3" width="2" height="9" fill={colors.base}/></g>
+    {kind === 'rabbit' && <g className="portrait-action portrait-rabbit-action" opacity=".6">
+      <g style={pose(['rotate(-2deg)', 'rotate(0deg)', 'rotate(2deg)', 'rotate(0deg)'])}><rect x="11" y="2" width="4" height="12" fill={colors.outline}/><rect x="12" y="3" width="2" height="9" fill={colors.base}/></g>
+      <g style={pose(['rotate(2deg)', 'rotate(0deg)', 'rotate(-2deg)', 'rotate(0deg)'])}><rect x="25" y="2" width="4" height="12" fill={colors.outline}/><rect x="26" y="3" width="2" height="9" fill={colors.base}/></g>
       <g style={pose(['translate(0, -1px)', 'translate(0, 0)'])}><rect x="12" y="34" width="6" height="5" fill={colors.outline}/><rect x="13" y="34" width="4" height="3" fill={colors.light}/></g>
       <g style={pose(['translate(0, 0)', 'translate(0, -1px)'])}><rect x="22" y="34" width="6" height="5" fill={colors.outline}/><rect x="23" y="34" width="4" height="3" fill={colors.light}/></g>
     </g>}
-    {kind === 'bird' && <g className="portrait-action portrait-bird-action">
-      <path style={pose(['rotate(0deg)', 'rotate(-8deg)', 'rotate(0deg)'])} d="M14 18H6v6h5v5h4v-4h3v-5z" fill={colors.outline} opacity=".72"/>
-      <path style={pose(['rotate(0deg)', 'rotate(8deg)', 'rotate(0deg)'])} d="M26 18h8v6h-5v5h-4v-4h-3v-5z" fill={colors.outline} opacity=".72"/>
-      <path style={pose(['rotate(0deg)', 'rotate(-8deg)', 'rotate(0deg)'])} d="M13 19H9v4h3v3h2v-4z" fill={colors.light}/>
-      <path style={pose(['rotate(0deg)', 'rotate(8deg)', 'rotate(0deg)'])} d="M27 19h4v4h-3v3h-2v-4z" fill={colors.light}/>
+    {kind === 'bird' && <g className="portrait-action portrait-bird-action" opacity=".6">
+      <path style={pose(['rotate(0deg)', 'rotate(-5deg)', 'rotate(0deg)'])} d="M14 18H6v6h5v5h4v-4h3v-5z" fill={colors.outline} opacity=".72"/>
+      <path style={pose(['rotate(0deg)', 'rotate(5deg)', 'rotate(0deg)'])} d="M26 18h8v6h-5v5h-4v-4h-3v-5z" fill={colors.outline} opacity=".72"/>
+      <path style={pose(['rotate(0deg)', 'rotate(-5deg)', 'rotate(0deg)'])} d="M13 19H9v4h3v3h2v-4z" fill={colors.light}/>
+      <path style={pose(['rotate(0deg)', 'rotate(5deg)', 'rotate(0deg)'])} d="M27 19h4v4h-3v3h-2v-4z" fill={colors.light}/>
     </g>}
     {kind === 'amphibian' && <g className="portrait-action portrait-amphibian-action">
-      <path style={pose(['scale(1, 1)', 'scale(1.08, 1)', 'scale(1, 1)'])} d="M7 15h5v2H7v2h5v2H7M33 15h-5v2h5v2h-5v2h5" fill="none" stroke={colors.light} strokeWidth="1"/>
+      <path style={pose(['scale(1, 1)', 'scale(1.04, 1)', 'scale(1, 1)'])} d="M7 15h5v2H7v2h5v2H7M33 15h-5v2h5v2h-5v2h5" fill="none" stroke={colors.light} strokeWidth="1"/>
       <circle style={pose(['translate(0, 0)', 'translate(1px, -2px)', 'translate(0, 0)'])} cx="33" cy="12" r="2" fill={colors.light} opacity=".72"/>
     </g>}
-    {kind === 'rodent' && <g className="portrait-action portrait-rodent-action">
-      <path style={pose(['scale(1, 1)', 'scale(1.1, 1)', 'scale(1, 1)'])} d="M12 23H4m8 3H6m22-3h8m-8 3h6" fill="none" stroke={colors.light} strokeWidth="1" opacity=".72"/>
+    {kind === 'rodent' && <g className="portrait-action portrait-rodent-action" opacity=".55">
+      <path style={pose(['scale(1, 1)', 'scale(1.05, 1)', 'scale(1, 1)'])} d="M12 23H4m8 3H6m22-3h8m-8 3h6" fill="none" stroke={colors.light} strokeWidth="1" opacity=".72"/>
       <rect style={pose(['translate(0, 0)', 'translate(0, 1px)', 'translate(0, 0)'])} x="18" y="25" width="4" height="2" fill="#f2a6b1" opacity=".72"/>
     </g>}
-    {kind === 'mustelid' && <g className="portrait-action portrait-mustelid-action">
-      <path style={pose(['rotate(-4deg)', 'rotate(4deg)', 'rotate(-4deg)', 'rotate(4deg)'])} d="M8 28H4v4h5m22-4h4v4h-5" fill="none" stroke={colors.light} strokeWidth="1" opacity=".72"/>
-      <circle style={pose(['scale(1)', 'scale(1.12)', 'scale(1)'])} cx="20" cy="24" r="2" fill={colors.light} opacity=".72"/>
+    {kind === 'mustelid' && <g className="portrait-action portrait-mustelid-action" opacity=".55">
+      <path style={pose(['rotate(-2deg)', 'rotate(2deg)', 'rotate(-2deg)', 'rotate(2deg)'])} d="M8 28H4v4h5m22-4h4v4h-5" fill="none" stroke={colors.light} strokeWidth="1" opacity=".72"/>
+      <circle style={pose(['scale(1)', 'scale(1.05)', 'scale(1)'])} cx="20" cy="24" r="2" fill={colors.light} opacity=".72"/>
     </g>}
   </svg>
 }
