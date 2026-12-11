@@ -6,6 +6,7 @@ import './companionPlay.css'
 const MAX_THROWS = 6
 const ANCHOR = { x: 25, y: 68 }
 const CHASE_START = { x: 16, y: 72 }
+const CATCH_TARGET = { x: 73, y: 48 }
 const clamp = (value, min, max) => Math.max(min, Math.min(max, value))
 
 export default function CompanionPlay({ tokenId = 2, onQuit }) {
@@ -54,9 +55,9 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
       setFlight({ ...throwData, progress })
       if (progress < 1) animationRef.current = requestAnimationFrame(tick)
       else finishThrow({
-        hit: throwData.accuracy <= 12,
-        perfect: throwData.accuracy <= 5,
-        points: throwData.accuracy <= 5 ? 300 : throwData.accuracy <= 12 ? 150 : 0,
+        hit: throwData.accuracy <= 24,
+        perfect: throwData.accuracy <= 8,
+        points: throwData.accuracy <= 8 ? 300 : throwData.accuracy <= 24 ? 150 : 0,
       })
     }
     animationRef.current = requestAnimationFrame(tick)
@@ -72,8 +73,7 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
     const power = clamp(Math.hypot(pullX, pullY), 4, 25)
     const endX = clamp(ANCHOR.x + power * 2.7, 38, 92)
     const endY = clamp(ANCHOR.y - (pullY / Math.max(power, 1)) * power * .85 - 5, 24, 72)
-    const idealX = 68 + ((throwsLeft % 3) - 1) * 8
-    const accuracy = Math.abs(endX - idealX) + Math.abs(endY - 48) * .35
+    const accuracy = Math.hypot(endX - CATCH_TARGET.x, (endY - CATCH_TARGET.y) * .7)
     dragRef.current = null
     setAim(null)
     animateThrow({ endX, endY, power, accuracy })
@@ -182,7 +182,7 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
         <div className="arena-tree tree-right" aria-hidden="true"><i /><b /><em /></div>
         <div className="arena-flag" aria-hidden="true"><i /><b /></div>
         {obstacles.map((obstacle, index) => <div key={index} className={`frisbee-obstacle ${obstacle.type}`} style={{ left: `${obstacle.left}%`, top: `${obstacle.top}%` }} aria-label={obstacle.label}><i /><b /></div>)}
-        <div className="catch-zone" style={flight ? { left: `${flight.endX}%`, top: `${flight.endY}%` } : undefined}><i /><b>LAND</b></div>
+        <div className="catch-zone" style={{ left: `${CATCH_TARGET.x}%`, top: `${CATCH_TARGET.y}%` }}><i /><b>LAND</b></div>
         <div className="trajectory" aria-hidden="true">
           {Array.from({ length: 7 }, (_, index) => <i key={index} style={aim ? {
             left: `${ANCHOR.x + (aim.power * 2.7) * (index + 1) / 8}%`,
