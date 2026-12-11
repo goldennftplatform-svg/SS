@@ -11,7 +11,7 @@ export function petMotion(pet) {
   return {
     '--pet-breathe': `${2.4 + (seed % 19) / 10}s`,
     '--pet-idle': `${1.35 + (seed % 17) / 10}s`,
-    '--pet-life': `${4.5 + (seed % 31) / 3}s`,
+    '--pet-life': `${2.4 + (seed % 17) / 4}s`,
     '--pet-accent': `${0.75 + (seed % 8) / 10}`,
     '--pet-phase': `${-((seed % 23) / 10)}s`,
     '--pet-lift': `${-(0.35 + (seed % 8) / 20)}px`,

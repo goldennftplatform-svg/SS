@@ -57,6 +57,14 @@ function CompanionSprite({ pet }) {
       <path className="pet-gills" d="M10 14h-3v2h3v2H7v2h4M30 14h3v2h-3v2h3v2h-4" fill="none" stroke={colors.light} strokeWidth="1"/>
       <circle className="pet-bubble" cx="33" cy="11" r="1" fill={colors.light}/>
     </g>}
+    {kind === 'rodent' && <g className="pet-anatomy pet-rodent-anatomy">
+      <path className="pet-whiskers" d="M12 23H6m6 2H7m21-2h6m-6 2h5" fill="none" stroke={colors.light} strokeWidth="1"/>
+      <rect className="pet-nibble" x="19" y="25" width="2" height="1" fill="#e88b9a"/>
+    </g>}
+    {kind === 'mustelid' && <g className="pet-anatomy pet-mustelid-anatomy">
+      <path className="pet-wiggle" d="M9 28h-3v3h4m21-3h3v3h-4" fill="none" stroke={colors.light} strokeWidth="1"/>
+      <circle className="pet-sniff" cx="20" cy="24" r="1" fill={colors.light}/>
+    </g>}
     {kind === 'bird' && <g className="pet-anatomy pet-bird-anatomy">
       <path className="pet-wing pet-wing-left" d="M12 19h-4v5h3v3h3v-5z" fill={colors.light}/>
       <path className="pet-wing pet-wing-right" d="M28 19h4v5h-3v3h-3v-5z" fill={colors.light}/>
