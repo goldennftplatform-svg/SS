@@ -116,7 +116,7 @@ export default function PetPortrait({ pet, className = '' }) {
   return <svg xmlns="http://www.w3.org/2000/svg" className={`pet-portrait ${className}`.trim()} viewBox={`0 0 ${GRID} ${GRID}`}
     shapeRendering="crispEdges" role="img"
     aria-label={`${pet.name}, ${pet.species.name}, ${pet.breed.name}, ${pet.tier.name} rarity`} style={petMotion(pet)}>
-    <style>{`.portrait-breathe{transform-box:fill-box;transform-origin:center bottom;animation:scuph-breathe var(--pet-breathe) ease-in-out infinite var(--pet-phase)}@keyframes scuph-breathe{0%,100%{transform:translateY(0) scaleY(1)}50%{transform:translateY(calc(var(--pet-accent) * -.6px)) scaleY(calc(1 + var(--pet-accent) * .012))}}`}</style>
+    <style>{`.portrait-breathe{transform-box:fill-box;transform-origin:center bottom;animation:scuph-breathe var(--pet-breathe) ease-in-out infinite var(--pet-phase)}@keyframes scuph-breathe{0%,100%{transform:translateY(0) scaleY(1)}50%{transform:translateY(var(--pet-lift)) scaleY(var(--pet-squash))}}`}</style>
     <Backdrop kind={pet.background.id} id={id} />
     <g className="portrait-breathe">
       {runs.map((run, index) =>

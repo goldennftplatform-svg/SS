@@ -14,6 +14,8 @@ export function petMotion(pet) {
     '--pet-life': `${4.5 + (seed % 31) / 3}s`,
     '--pet-accent': `${0.75 + (seed % 8) / 10}`,
     '--pet-phase': `${-((seed % 23) / 10)}s`,
+    '--pet-lift': `${-(0.35 + (seed % 8) / 20)}px`,
+    '--pet-squash': `${1 + (0.006 + (seed % 8) / 1000)}`,
   }
 }
 
