@@ -44,3 +44,4 @@
 @media (prefers-reduced-motion: reduce) {
   .olympus-burst { display: none; }
 }
+.upsell-card{margin:16px 0;padding:16px;text-align:left;border:3px solid var(--lime);background:#172936;box-shadow:4px 4px #090b12}.upsell-card h3{margin:8px 0;color:var(--ivory);font:400 18px/1.35 var(--font-display)}.upsell-card p{color:var(--mist)}.upsell-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.upsell-result{padding:10px;border:2px solid var(--lime);background:#172936;color:var(--lime);font-weight:700}

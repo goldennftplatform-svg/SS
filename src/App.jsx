@@ -38,7 +38,7 @@ import { FIELDWORK } from './data/fieldwork.js'
 import { cities, open, owned, count, expand, dividend, canvass, neighbors } from './game/region.js'
 import {
   loadSave, migrateSave, persistSave, applyRewards, buyUpgrade, scoreRoute, scoreYardJob, characterById,
-  grantPerk, rollPerkChoices, makeContract, updateContract, logEvent, markDialogue,
+  grantPerk, rollPerkChoices, makeContract, updateContract, logEvent, markDialogue, advanceXp,
 } from './game/engine.js'
 
 export default function App() {
@@ -164,6 +164,15 @@ export default function App() {
 
   const completeJob = (result, scorer) => {
     const rewards = scorer(result)
+    if (!result.late && rewards.stars >= 2) {
+      const offers = {
+        yard: { service: 'Waste Care add-on', prompt: 'The customer asks: “Could you add a weekly waste-care visit while you are already here?”', offer: 'Offer the recurring add-on', decline: 'Keep today’s job focused', coins: 35, xp: 45 },
+        walk: { service: 'Photo-update upgrade', prompt: 'The customer asks: “Could we add photo updates to every walk?”', offer: 'Offer the photo-update upgrade', decline: 'Do not upsell this visit', coins: 30, xp: 40 },
+        mower: { service: 'Seasonal yard plan', prompt: 'The customer asks: “Can you keep the lawn on a seasonal schedule?”', offer: 'Offer the seasonal plan', decline: 'Leave the next service for later', coins: 30, xp: 40 },
+        fetch: { service: 'Boarding/daycare inquiry', prompt: 'The customer asks: “Do you also help with daycare drop-ins?”', offer: 'Offer a daycare consultation', decline: 'Stay with the booked service', coins: 25, xp: 35 },
+      }
+      rewards.upsell = offers[jobConfig.type] || offers.yard
+    }
     if (save.level >= MAX_LEVEL) rewards.xp = 0
     const recordKey = `${jobConfig.city}:${jobConfig.type}`
     const recordType = jobConfig.trial ? 'trialRecords' : 'routeRecords'
@@ -355,6 +364,18 @@ export default function App() {
       )}
       {screen === 'results' && lastRewards && (
         <Results rewards={lastRewards} save={save} leveledUp={leveledUp} needsPerk={leveledUp&&perkChoices.length>0} celebrate={!dialogue}
+          onUpsell={(choice) => {
+            if (!choice.accepted) return
+            setLastRewards(current => ({ ...current, coins: current.coins + choice.coins, xp: current.xp + choice.xp }))
+            setSave(current => {
+              const next = advanceXp({ ...current, coins: current.coins + choice.coins }, choice.xp)
+              if (next.level > current.level) {
+                setLeveledUp(true)
+                setPerkChoices(rollPerkChoices(next))
+              }
+              return next
+            })
+          }}
           onContinue={afterResults} onLocker={()=>setScreen('locker')} onBusiness={()=>setScreen('business')} onHeadquarters={()=>setScreen('empire')}
           onReplay={leveledUp&&perkChoices.length>0?undefined:()=>briefJob(jobConfig.type,jobConfig.lessonId)} />
       )}

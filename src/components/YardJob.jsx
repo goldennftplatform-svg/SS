@@ -21,12 +21,19 @@ const rand = (min, max) => min + Math.random() * (max - min)
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v))
 const near = (a, b, r) => Math.hypot(a.x - b.x, a.y - b.y) < r
 
-function makeObjects() {
+function makeObjects(level = 1) {
   const bushes = Array.from({ length: BUSHES }, (_, i) => ({ id: `b${i}`, x: rand(12, 88), y: rand(16, 84), found: false }))
   const poops = bushes.map((b, i) => ({ id: `p${i}`, x: clamp(b.x + rand(-9, 9), 8, 92), y: clamp(b.y + rand(-9, 9), 12, 88), found: false, scooped: false }))
   const strips = Array.from({ length: STRIPS }, (_, i) => ({ id: `s${i}`, x: rand(8, 92), y: rand(14, 86), mowed: false }))
   const leaves = Array.from({ length: LEAVES }, (_, i) => ({ id: `l${i}`, x: rand(8, 92), y: rand(14, 86), raked: false }))
-  return { bushes, poops, strips, leaves }
+  const obstacleCount = Math.min(9, Math.max(0, Math.floor((level - 1) / 2)))
+  const obstacles = Array.from({ length: obstacleCount }, (_, i) => ({
+    id: `o${i}`,
+    x: rand(18, 82),
+    y: rand(20, 78),
+    kind: i % 3 === 0 ? 'rock' : i % 3 === 1 ? 'bench' : 'shrub',
+  }))
+  return { bushes, poops, strips, leaves, obstacles }
 }
 
 function CompanionSprite({ pet }) {
@@ -91,7 +98,8 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
   const SHIFT = Math.round(((companionMode ? 75 : scoopOnly ? (rush ? 16 : 20) : 46) + (hasPerk('rally-timer') ? 7 : 0)) / (1 + Math.min(0.25, (level - 1) * 0.04))) - delay - trialTime
 
   const [objects, setObjects] = useState(()=>{
-    const o=makeObjects()
+     const o=makeObjects(level)
+     if (companionMode) o.obstacles = []
     // Keep each pickup in a different patch; no multi-pile spawn at the bike.
     if(scoopOnly) [[20,26],[77,27],[48,48],[22,72],[79,70]].forEach(([x,y],i)=>{
       Object.assign(o.poops[i],{found:true,x:companionMode ? x : x+rand(-7,7),y:companionMode ? y : y+rand(-7,7),bonus:companionMode && i === 2})
@@ -141,6 +149,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
   const chaosRef = useRef(null)
   const hazardHitRef = useRef(false)
   const fullWarnRef = useRef(0)
+  const obstacleWarnRef = useRef(0)
   const bannerTimer = useRef(null)
   const specialTimer = useRef(null)
   useEffect(() => () => {
@@ -397,11 +406,19 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
         if (chaos && (chaos.type === 'sprinkler' || chaos.type === 'mud') && near(playerRef.current, chaos.pos, 13)) slow = hasPerk('hearth-shield') ? 0.85 : 0.5
         const n = Math.hypot(dx, dy)
         const next = {
-           x: clamp(playerRef.current.x + (dx / n) * speed * (specialActive ? 1.7 : companionMode && comboRef.current >= 3 ? 1.25 : 1) * slow * dt, 5, 95),
-           y: clamp(playerRef.current.y + (dy / n) * speed * (specialActive ? 1.7 : companionMode && comboRef.current >= 3 ? 1.25 : 1) * slow * dt, 10, 93),
+          x: clamp(playerRef.current.x + (dx / n) * speed * (specialActive ? 1.7 : companionMode && comboRef.current >= 3 ? 1.25 : 1) * slow * dt, 5, 95),
+          y: clamp(playerRef.current.y + (dy / n) * speed * (specialActive ? 1.7 : companionMode && comboRef.current >= 3 ? 1.25 : 1) * slow * dt, 10, 93),
         }
-        playerRef.current = next
-        setPlayer(next)
+        const blocked = !companionMode && objectsRef.current.obstacles?.some((obstacle) => near(next, obstacle, 7))
+        if (blocked) {
+          if (Date.now() - obstacleWarnRef.current > 1200) {
+            obstacleWarnRef.current = Date.now()
+            flashBanner('🪨 BLOCKED! Find a route around the obstacle.', 1200)
+          }
+        } else {
+          playerRef.current = next
+          setPlayer(next)
+        }
       }
 
       if (carriedRef.current > 0 && near(playerRef.current, TRUCK, 8)) dumpRef.current()
@@ -568,7 +585,10 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
         <YardScenery realm={market} night={rush} />
         <div className="yard-target-field">
           <div className={`yard-truck ${full ? 'calling' : ''}`} style={{ left: `${TRUCK.x}%`, top: `${TRUCK.y}%` }}><BlockArt kind="bike"/><small>BIKE · UNLOAD</small></div>
-          {phase.id === 'find' && objects.bushes.filter((b) => !b.found).map((b) => (
+           {!companionMode && objects.obstacles?.map((obstacle) => (
+             <div key={obstacle.id} className={`yard-obstacle ${obstacle.kind}`} style={{ left: `${obstacle.x}%`, top: `${obstacle.y}%` }} aria-label="Yard obstacle">{obstacle.kind === 'rock' ? '🪨' : obstacle.kind === 'bench' ? '🪑' : '🌿'}</div>
+           ))}
+           {phase.id === 'find' && objects.bushes.filter((b) => !b.found).map((b) => (
              <div key={b.id} className="yard-obj bush" style={{ left: `${b.x}%`, top: `${b.y}%` }}><BlockArt kind="pine"/><span className="question">?</span></div>
           ))}
            {phase.id === 'scoop' && objects.poops.filter((p) => p.found && !p.scooped).map((p, index) => (
@@ -616,7 +636,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
 
       <div className="yard-bottom">
         <div className="combo-plate">🔥 <strong>x{combo}</strong> / {TIERS[2]}</div>
-        <div className="yard-hint">{companionMode ? 'Move to a numbered pile · press SCOOP · grab the 🦴 treat · unload all 5 at 🚲' : 'Leg 2 · Walk with WASD / arrows. Scoop on contact. Unload at 🚲 to count your haul.'}</div>
+         <div className="yard-hint">{companionMode ? 'Move to a numbered pile · press SCOOP · grab the 🦴 treat · unload all 5 at 🚲' : `LEVEL ${level} · ${objects.obstacles?.length ? `${objects.obstacles.length} obstacles · ` : ''}Walk with WASD / arrows. Scoop on contact. Unload at 🚲.`}</div>
         {companionMode && <div className="companion-actions">
           <button className="companion-scoop-button" onClick={() => collectRef.current()} disabled={ended}>SCOOP</button>
           <button className={`companion-special-button ${specialActive ? 'active' : ''}`} onClick={activateSpecial} disabled={ended || specialCharges <= 0 || specialActive}>{specialActive ? `${specialName} · ACTIVE` : `${specialName} ×${specialCharges}`}</button>

@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useState } from 'react'
 import CharacterSprite from './CharacterSprite.jsx'
 import { characterById } from '../game/engine.js'
 import { GearArt } from './GearArt.jsx'
@@ -9,11 +9,12 @@ import { progressToNextLevel } from '../game/engine.js'
 import { businessMargin, businessMoney } from '../game/business.js'
 import './rewardEffects.css'
 
-export default function Results({ rewards, save, leveledUp, needsPerk, celebrate, onContinue, onReplay, onLocker, onBusiness, onHeadquarters }) {
+export default function Results({ rewards, save, leveledUp, needsPerk, celebrate, onContinue, onReplay, onLocker, onBusiness, onHeadquarters, onUpsell }) {
   const { stars, coins, bones, xp, repDelta } = rewards
   const progress = progressToNextLevel(save.xp,save.level)
   const receipt = rewards.businessReceipt
   const milestone = rewards.customerSigned || rewards.headquartersUpgrade
+  const [upsellChoice, setUpsellChoice] = useState(null)
   return (
     <div className="screen results-screen dispatch-results realm-bg realm-golden-acropolis">
       <div className="results-card">
@@ -37,7 +38,17 @@ export default function Results({ rewards, save, leveledUp, needsPerk, celebrate
             {rewards.headquartersUpgrade && <strong>HQ upgraded · {rewards.headquartersUpgrade}</strong>}
           </div>
         </section>}
-        {rewards.routeCard && <p className="route-receipt">{rewards.routeCard}</p>}
+         {rewards.routeCard && <p className="route-receipt">{rewards.routeCard}</p>}
+         {rewards.upsell && !upsellChoice && <section className="upsell-card" aria-label="Customer upsell opportunity">
+           <div className="eyebrow">CUSTOMER OPPORTUNITY · {rewards.upsell.service}</div>
+           <h3>{rewards.upsell.prompt}</h3>
+           <p>Strong work created trust. Grow the account—or protect the relationship by not pushing today.</p>
+           <div className="upsell-actions">
+             <button className="btn btn-primary" onClick={() => { const choice={accepted:true,coins:rewards.upsell.coins,xp:rewards.upsell.xp}; setUpsellChoice(choice); onUpsell?.(choice) }}>{rewards.upsell.offer}</button>
+             <button className="ghost-btn" onClick={() => setUpsellChoice({accepted:false})}>{rewards.upsell.decline}</button>
+           </div>
+         </section>}
+         {rewards.upsell && upsellChoice && <p className="upsell-result">{upsellChoice.accepted ? `✅ Opportunity opened · +${upsellChoice.coins} coins · +${upsellChoice.xp} XP` : '✅ Relationship protected · no hard sell today.'}</p>}
         {rewards.scuphBonus > 0 && <p className="scuph-bonus-prompt"><strong>SCUPH BONUS!</strong> <span>+{rewards.scuphBonus} game coins</span></p>}
         {rewards.trial && <p className="scuph-bonus-prompt"><strong>TRIAL BONUS</strong> <span>{rewards.trialBonus ? `+${rewards.trialBonus} game coins` : 'Finish on time with 2 stars or more to earn it.'}</span></p>}
         {receipt&&<section className="job-receipt" aria-label="Simulated job receipt">
