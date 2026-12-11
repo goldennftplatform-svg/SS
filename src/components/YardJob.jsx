@@ -6,6 +6,7 @@ import { GearArt, GearOverlay } from './GearArt.jsx'
 import { gearForSlot } from '../data/gear.js'
 import { audio } from '../audio/chiptune.js'
 import { getRealmForCity } from '../data/olympusAssets.js'
+import { petPixels, pixelRuns } from '../game/petArt.js'
 
 const BUSHES = 5, STRIPS = 6, LEAVES = 6
 const TARGETS = BUSHES + BUSHES + STRIPS + LEAVES
@@ -28,7 +29,14 @@ function makeObjects() {
   return { bushes, poops, strips, leaves }
 }
 
-export default function YardJob({ market, cityId=0, characterId, gear, gearMarks, perks = [], upgrades = {}, level = 1, scoopOnly=false, rush=false, trial=false, delay=0, ridePoints=0, onFinish, onQuit, onCallout }) {
+function CompanionSprite({ pet }) {
+  return <svg className="yard-companion-sprite" viewBox="0 0 40 40" shapeRendering="crispEdges" role="img" aria-label={`${pet.name} Companion`}>
+    {pixelRuns(petPixels(pet)).map((run, index) =>
+      <rect key={index} x={run.x} y={run.y} width={run.width} height="1" fill={run.color} />)}
+  </svg>
+}
+
+export default function YardJob({ market, cityId=0, characterId, gear, gearMarks, perks = [], upgrades = {}, level = 1, scoopOnly=false, rush=false, trial=false, delay=0, ridePoints=0, companionPet=null, onFinish, onQuit, onCallout }) {
   const char = characterById(characterId)
   const hasPerk = useCallback((id) => perks.includes(id), [perks])
   const difficulty = 1 + Math.min(0.6, (level - 1) * 0.08)
@@ -517,7 +525,9 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
           )}
 
           <div className={`yard-player ${moving ? 'moving' : ''} ${popping ? 'popping' : ''}`} style={{ left: `${player.x}%`, top: `${player.y}%` }}>
-            <span className="pixel-hero-frame" data-hero={char.id} role="img" aria-label={char.name}><GearOverlay characterId={char.id} gear={gear} marks={gearMarks} tool={false}/></span>
+            {companionPet
+              ? <CompanionSprite pet={companionPet} />
+              : <span className="pixel-hero-frame" data-hero={char.id} role="img" aria-label={char.name}><GearOverlay characterId={char.id} gear={gear} marks={gearMarks} tool={false}/></span>}
             <span className="yard-tool">{equippedTool?<GearArt id={equippedTool.id} marks={gearMarks?.[equippedTool.id]} label={equippedTool.name}/>:full?'🚲':tool}</span>
           </div>
         </div>
