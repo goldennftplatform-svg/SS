@@ -196,3 +196,47 @@ body { background:
 /* make game canvases/surfaces sit over realm bg */
 .mow-mode,.ride-game,.yard-job,.screen,.atlas{background-color:transparent !important;}
 .mow-board,.pack-trail,.ride-mini-track,.yard-yard { image-rendering:pixelated; }
+
+/* Gameplay UI: keep the pixel art, reduce the display-font bulk for phone play. */
+.ride-game,.yard-job,.mow-mode,.companion-world{
+  font-family:ui-monospace,SFMono-Regular,Consolas,monospace;
+  font-size:15px;
+}
+.ride-game button,.yard-job button,.mow-mode button,.companion-world button{
+  font-family:ui-monospace,SFMono-Regular,Consolas,monospace;
+  letter-spacing:.01em;
+}
+.app .ride-hud strong,.app .yard-hud strong{font-size:12px;letter-spacing:.02em}
+.ride-hud,.yard-hud{padding:6px 9px;gap:7px}
+.ride-controls .ride-scoop,.companion-scoop-button,.companion-special-button{
+  font-family:ui-monospace,SFMono-Regular,Consolas,monospace;
+  font-size:12px;
+}
+.yard-banner{font-size:clamp(11px,2vw,15px);line-height:1.25;padding:6px 10px;max-width:calc(100% - 24px);white-space:normal}
+.yard-hint{font-size:11px;line-height:1.25}
+.world-message{font-size:12px;line-height:1.3}
+.world-help{font-size:10px}
+.mow-mode main{padding:12px}
+.mow-mode h1{font-size:clamp(15px,4vw,20px);line-height:1.25;margin:6px 0 10px}
+.mow-mode header{padding:8px 10px;font-size:12px}
+.mow-mode button{font-size:13px}
+
+@media (max-width:600px){
+  .app .ride-hud strong,.app .yard-hud strong{font-size:11px}
+  .ride-hud-right{font-size:10px}
+  .ride-controls button{min-height:42px;padding:8px 7px;font-size:11px}
+  .ride-banner{max-width:calc(100% - 20px);white-space:normal;text-align:center;font-size:10px;line-height:1.25;padding:5px 8px}
+  .yard-hud{padding:5px 7px}
+  .yard-score{font-size:11px;padding:4px 7px}
+  .yard-bottom{left:6px;right:6px;gap:5px}
+  .yard-dpad button{width:38px;height:38px;font-size:14px}
+  .companion-scoop-button{right:8px;bottom:8px;min-width:82px;padding:8px 10px;font-size:11px}
+  .companion-actions{right:8px;bottom:8px;gap:5px}
+  .companion-special-button{min-width:92px;padding:8px 6px;font-size:10px}
+  .mow-mode main{padding:10px}
+  .mow-mode h1{font-size:16px}
+  .mow-mode small{font-size:10px}
+  .mow-stats{font-size:12px}
+  .dispatch-budget,.pack-order{font-size:12px;line-height:1.3}
+  .mow-mode .mow-pad button{min-height:40px;min-width:44px;font-size:12px}
+}
