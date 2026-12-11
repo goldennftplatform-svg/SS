@@ -1,5 +1,5 @@
 import React, { useId } from 'react'
-import { GRID, petPixels, pixelRuns } from '../game/petArt.js'
+import { GRID, petMotion, petPixels, pixelRuns } from '../game/petArt.js'
 
 function Backdrop({ kind, id }) {
   const bg = `${id}-bg`
@@ -115,8 +115,8 @@ export default function PetPortrait({ pet, className = '' }) {
   const runs = pixelRuns(petPixels(pet))
   return <svg xmlns="http://www.w3.org/2000/svg" className={`pet-portrait ${className}`.trim()} viewBox={`0 0 ${GRID} ${GRID}`}
     shapeRendering="crispEdges" role="img"
-    aria-label={`${pet.name}, ${pet.species.name}, ${pet.breed.name}, ${pet.tier.name} rarity`}>
-    <style>{`.portrait-breathe{transform-box:fill-box;transform-origin:center bottom;animation:scuph-breathe 3.8s ease-in-out infinite}@keyframes scuph-breathe{0%,100%{transform:translateY(0) scaleY(1)}50%{transform:translateY(-.45px) scaleY(1.012)}}`}</style>
+    aria-label={`${pet.name}, ${pet.species.name}, ${pet.breed.name}, ${pet.tier.name} rarity`} style={petMotion(pet)}>
+    <style>{`.portrait-breathe{transform-box:fill-box;transform-origin:center bottom;animation:scuph-breathe var(--pet-breathe) ease-in-out infinite var(--pet-phase)}@keyframes scuph-breathe{0%,100%{transform:translateY(0) scaleY(1)}50%{transform:translateY(calc(var(--pet-accent) * -.6px)) scaleY(calc(1 + var(--pet-accent) * .012))}}`}</style>
     <Backdrop kind={pet.background.id} id={id} />
     <g className="portrait-breathe">
       {runs.map((run, index) =>

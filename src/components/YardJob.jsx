@@ -6,7 +6,7 @@ import { GearArt, GearOverlay } from './GearArt.jsx'
 import { gearForSlot } from '../data/gear.js'
 import { audio } from '../audio/chiptune.js'
 import { getRealmForCity } from '../data/olympusAssets.js'
-import { petPixels, pixelRuns } from '../game/petArt.js'
+import { petMotion, petPixels, pixelRuns } from '../game/petArt.js'
 
 const BUSHES = 5, STRIPS = 6, LEAVES = 6
 const TARGETS = BUSHES + BUSHES + STRIPS + LEAVES
@@ -32,12 +32,7 @@ function makeObjects() {
 function CompanionSprite({ pet }) {
   const colors = pet.coat.colors
   const kind = pet.species.kind
-  const seed = pet.id * 17 + pet.breed.id.length * 29
-  const motionStyle = {
-    '--pet-pace': `${0.72 + (seed % 8) / 10}s`,
-    '--pet-delay': `${(seed % 11) / -10}s`,
-    '--pet-accent': `${0.8 + (seed % 5) / 10}`,
-  }
+  const motionStyle = petMotion(pet)
   return <svg className={`yard-companion-sprite pet-breed-${pet.breed.id}`} style={motionStyle} viewBox="0 0 40 40" shapeRendering="crispEdges" role="img" aria-label={`${pet.name} Companion`}>
     {pixelRuns(petPixels(pet)).map((run, index) =>
       <rect key={index} x={run.x} y={run.y} width={run.width} height="1" fill={run.color} />)}

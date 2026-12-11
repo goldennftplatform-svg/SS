@@ -2,6 +2,20 @@
 // Pure data in, pure data out, so the art can be tested and previewed without React.
 export const GRID = 40
 
+// Motion is deterministic per token so every Companion has its own living
+// rhythm without storing extra state in the collection metadata.
+export function petMotion(pet) {
+  const id = Math.max(1, Number(pet?.id) || 1)
+  const breed = String(pet?.breed?.id || '')
+  const seed = id * 7919 + breed.length * 131
+  return {
+    '--pet-breathe': `${2.4 + (seed % 19) / 10}s`,
+    '--pet-idle': `${1.35 + (seed % 17) / 10}s`,
+    '--pet-accent': `${0.75 + (seed % 8) / 10}`,
+    '--pet-phase': `${-((seed % 23) / 10)}s`,
+  }
+}
+
 const EYE_WHITE = '#fff8e8'
 const NOSE_PINK = '#dd8f92'
 const NOSE_DARK = '#2a1c26'
