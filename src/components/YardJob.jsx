@@ -102,6 +102,8 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
   const [popping, setPopping] = useState(false)
   const [bagFlash, setBagFlash] = useState(false)
   const [ended, setEnded] = useState(false)
+  const [specialCharges, setSpecialCharges] = useState(companionMode ? 2 : 0)
+  const [specialActive, setSpecialActive] = useState(false)
 
   const objectsRef = useRef(objects); objectsRef.current = objects
   const playerRef = useRef(player)
@@ -130,8 +132,9 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
   const hazardHitRef = useRef(false)
   const fullWarnRef = useRef(0)
   const bannerTimer = useRef(null)
+  const specialTimer = useRef(null)
   useEffect(() => () => {
-    for (const timer of [popTimer, bagTimer, chaosTimer, bannerTimer]) clearTimeout(timer.current)
+    for (const timer of [popTimer, bagTimer, chaosTimer, bannerTimer, specialTimer]) clearTimeout(timer.current)
   }, [])
 
   const commit = useCallback((next) => { objectsRef.current = next; setObjects(next) }, [])
@@ -143,6 +146,21 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
   }, [])
 
   const clearChaos = useCallback(() => { chaosRef.current = null; setChaos(null) }, [])
+
+  const specialName = companionPet?.species?.kind === 'rabbit' ? 'HOP BURST'
+    : companionPet?.species?.kind === 'bird' ? 'WING DASH'
+      : companionPet?.species?.kind === 'feline' ? 'POUNCE'
+        : companionPet?.species?.kind === 'amphibian' ? 'GILL BOOST'
+          : companionPet?.species?.kind === 'mythic' ? 'ASCEND' : 'ZOOMIES'
+
+  const activateSpecial = useCallback(() => {
+    if (!companionMode || ended || specialCharges <= 0 || specialActive) return
+    setSpecialCharges((charges) => charges - 1)
+    setSpecialActive(true)
+    flashBanner(`${specialName}! Speed and pickup range boosted`, 1800)
+    clearTimeout(specialTimer.current)
+    specialTimer.current = window.setTimeout(() => setSpecialActive(false), 5000)
+  }, [companionMode, ended, flashBanner, specialActive, specialCharges, specialName])
 
   const breakCombo = useCallback((reason) => {
     if (comboRef.current > 0) {
@@ -247,7 +265,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
     if (phaseLockRef.current || finishedRef.current) return
     const p = playerRef.current
     const cur = objectsRef.current
-    const radius = PICKUP_RADIUS + (companionMode ? 2.5 : 0) + (hasPerk('magnet-bag') ? 1.5 : 0)
+    const radius = PICKUP_RADIUS + (companionMode ? 2.5 : 0) + (specialActive ? 4 : 0) + (hasPerk('magnet-bag') ? 1.5 : 0)
     const phase = phaseRef.current
     let changed = false
     let points = 0
@@ -348,7 +366,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
       popTimer.current = window.setTimeout(() => setPopping(false), 160)
       if (phaseDone()) advancePhase()
     }
-  }, [advancePhase, award, capacity, commit, companionMode, flashBanner, hasPerk, onCallout, phaseDone])
+  }, [advancePhase, award, capacity, commit, companionMode, flashBanner, hasPerk, onCallout, phaseDone, specialActive])
   collectRef.current = collect
 
   // movement, combo clock, carry dump, hazard contact
@@ -369,8 +387,8 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
         if (chaos && (chaos.type === 'sprinkler' || chaos.type === 'mud') && near(playerRef.current, chaos.pos, 13)) slow = hasPerk('hearth-shield') ? 0.85 : 0.5
         const n = Math.hypot(dx, dy)
         const next = {
-           x: clamp(playerRef.current.x + (dx / n) * speed * (companionMode && comboRef.current >= 3 ? 1.25 : 1) * slow * dt, 5, 95),
-           y: clamp(playerRef.current.y + (dy / n) * speed * (companionMode && comboRef.current >= 3 ? 1.25 : 1) * slow * dt, 10, 93),
+           x: clamp(playerRef.current.x + (dx / n) * speed * (specialActive ? 1.7 : companionMode && comboRef.current >= 3 ? 1.25 : 1) * slow * dt, 5, 95),
+           y: clamp(playerRef.current.y + (dy / n) * speed * (specialActive ? 1.7 : companionMode && comboRef.current >= 3 ? 1.25 : 1) * slow * dt, 10, 93),
         }
         playerRef.current = next
         setPlayer(next)
@@ -407,7 +425,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
     }
     frame = requestAnimationFrame(loop)
     return () => cancelAnimationFrame(frame)
-  }, [addScore, breakCombo, chaos, comboWindow, ended, flashBanner, hasPerk, speed])
+  }, [addScore, breakCombo, chaos, comboWindow, ended, flashBanner, hasPerk, speed, specialActive])
 
   // departure clock
   useEffect(() => {
@@ -589,7 +607,10 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
       <div className="yard-bottom">
         <div className="combo-plate">🔥 <strong>x{combo}</strong> / {TIERS[2]}</div>
         <div className="yard-hint">{companionMode ? 'Move to a numbered pile · press SCOOP · grab the 🦴 treat · unload all 5 at 🚲' : 'Leg 2 · Walk with WASD / arrows. Scoop on contact. Unload at 🚲 to count your haul.'}</div>
-        {companionMode && <button className="companion-scoop-button" onClick={() => collectRef.current()} disabled={ended}>SCOOP</button>}
+        {companionMode && <div className="companion-actions">
+          <button className="companion-scoop-button" onClick={() => collectRef.current()} disabled={ended}>SCOOP</button>
+          <button className={`companion-special-button ${specialActive ? 'active' : ''}`} onClick={activateSpecial} disabled={ended || specialCharges <= 0 || specialActive}>{specialActive ? `${specialName} · ACTIVE` : `${specialName} ×${specialCharges}`}</button>
+        </div>}
         <div className="perk-strip">{perks.length === 0 ? <span className="no-perks">No perks yet — level up to earn one!</span> : perks.map((id) => <span key={id} className="perk-chip">{id.replace(/-/g, ' ')}</span>)}</div>
       </div>
 
