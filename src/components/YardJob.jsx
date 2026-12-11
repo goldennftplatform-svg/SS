@@ -533,9 +533,17 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
         </div>
 
         {chaos?.type === 'dog' && <button className="chaos-dog" onClick={onChaosDog}>🐕</button>}
-        {banner && <div className="yard-banner">{banner}</div>}
-        {comboTier && <div className="combo-tier"><span className="combo-x">x{combo}</span> {comboTier}</div>}
-      </div>
+          {banner && <div className="yard-banner">{banner}</div>}
+          {comboTier && <div className="combo-tier"><span className="combo-x">x{combo}</span> {comboTier}</div>}
+          {ended && companionPet && <div className="companion-finish" role="dialog" aria-label="Companion patrol complete">
+            <div className="companion-finish-card">
+              <div className="eyebrow">COMPANION PATROL COMPLETE</div>
+              <h2>{timeLeft <= 0 ? 'The yard needs another run.' : 'Olympus is spotless.'}</h2>
+              <p>{timeLeft <= 0 ? 'Beat the departure clock and keep your chain alive.' : `${companionPet.name} cleared the yard with ${scoreRef.current} points.`}</p>
+              <button className="btn btn-primary" onClick={onQuit}>{timeLeft <= 0 ? 'TRY AGAIN' : 'RETURN TO COMPANIONS'}</button>
+            </div>
+          </div>}
+        </div>
 
       <div className="yard-bottom">
         <div className="combo-plate">🔥 <strong>x{combo}</strong> / {TIERS[2]}</div>
