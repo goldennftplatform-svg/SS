@@ -112,7 +112,6 @@ function Backdrop({ kind, id }) {
 
 export default function PetPortrait({ pet, className = '' }) {
   const id = useId().replace(/:/g, '')
-  const runs = pixelRuns(petPixels(pet))
   const [frame, setFrame] = useState(0)
   const kind = pet.species.kind
   const colors = pet.coat.colors
@@ -126,6 +125,7 @@ export default function PetPortrait({ pet, className = '' }) {
     transformOrigin: 'center',
   })
   const visible = frames => ({ opacity: frames.includes(frame % 8) ? 1 : 0 })
+  const runs = pixelRuns(petPixels(pet, frame))
   return <svg xmlns="http://www.w3.org/2000/svg" className={`pet-portrait ${className}`.trim()} viewBox={`0 0 ${GRID} ${GRID}`}
     shapeRendering="crispEdges" role="img"
     aria-label={`${pet.name}, ${pet.species.name}, ${pet.breed.name}, ${pet.tier.name} rarity`} data-frame={frame} style={petMotion(pet)}>
@@ -136,8 +136,6 @@ export default function PetPortrait({ pet, className = '' }) {
         <rect key={index} x={run.x} y={run.y} width={run.width} height="1" fill={run.color} />)}
     </g>
     {kind === 'canine' && <g className="portrait-action portrait-dog-action" opacity=".55">
-      <g style={pose(['rotate(-2deg)', 'rotate(0deg)', 'rotate(2deg)', 'rotate(0deg)'])}><rect x="8" y="10" width="4" height="7" fill={colors.outline}/><rect x="9" y="11" width="2" height="5" fill={colors.base}/></g>
-      <g style={pose(['rotate(2deg)', 'rotate(0deg)', 'rotate(-2deg)', 'rotate(0deg)'])}><rect x="28" y="10" width="4" height="7" fill={colors.outline}/><rect x="29" y="11" width="2" height="5" fill={colors.base}/></g>
       <g style={pose(['translate(0, -1px)', 'translate(0, 0)'])}><rect x="11" y="33" width="5" height="6" fill={colors.outline}/><rect x="12" y="33" width="3" height="4" fill={colors.light}/></g>
       <g style={pose(['translate(0, 0)', 'translate(0, -1px)'])}><rect x="24" y="33" width="5" height="6" fill={colors.outline}/><rect x="25" y="33" width="3" height="4" fill={colors.light}/></g>
       <rect style={visible([4, 5])} x="19" y="27" width="2" height="2" fill="#f2a6b1"/>
@@ -147,8 +145,6 @@ export default function PetPortrait({ pet, className = '' }) {
       <path style={{...pose(['translate(0, 0)', 'translate(-1px, 1px)']), ...visible([2, 3, 4, 5])}} d="M28 20h4v2h-2v3h-2z" fill={colors.light} opacity=".72"/>
     </g>}
     {kind === 'rabbit' && <g className="portrait-action portrait-rabbit-action" opacity=".6">
-      <g style={pose(['rotate(-2deg)', 'rotate(0deg)', 'rotate(2deg)', 'rotate(0deg)'])}><rect x="11" y="2" width="4" height="12" fill={colors.outline}/><rect x="12" y="3" width="2" height="9" fill={colors.base}/></g>
-      <g style={pose(['rotate(2deg)', 'rotate(0deg)', 'rotate(-2deg)', 'rotate(0deg)'])}><rect x="25" y="2" width="4" height="12" fill={colors.outline}/><rect x="26" y="3" width="2" height="9" fill={colors.base}/></g>
       <g style={pose(['translate(0, -1px)', 'translate(0, 0)'])}><rect x="12" y="34" width="6" height="5" fill={colors.outline}/><rect x="13" y="34" width="4" height="3" fill={colors.light}/></g>
       <g style={pose(['translate(0, 0)', 'translate(0, -1px)'])}><rect x="22" y="34" width="6" height="5" fill={colors.outline}/><rect x="23" y="34" width="4" height="3" fill={colors.light}/></g>
     </g>}

@@ -27,7 +27,7 @@ function makeGrid() {
   return Array.from({ length: GRID }, () => Array(GRID).fill(null))
 }
 
-export function petPixels(pet) {
+export function petPixels(pet, frame = 0) {
   const cells = makeGrid()
   const C = pet.coat.colors
   const kind = pet.species.id === 'mythic'
@@ -69,6 +69,7 @@ export function petPixels(pet) {
   const bodyY = build === 'long' ? 33 : 32
   const bodyRx = build === 'long' ? 10 : build === 'round' ? 9 : 8
   const bodyRy = build === 'long' ? 5 : build === 'round' ? 7 : 6
+  const earTwitch = [0, -1, 0, 1][Math.trunc(Number(frame) || 0) % 4]
 
   // Shadow
   ellipse(20, 39, 11, 1, '#120d1a')
@@ -137,16 +138,17 @@ export function petPixels(pet) {
   const ear = (side, phase) => {
     const x = side < 0 ? 11 : 29
     const dir = side < 0 ? -1 : 1
+    const twitch = earTwitch * dir
     if (ears === 'floppy') {
       if (phase !== 'front') return
-      ellipse(x + dir * 2, headY + 3, 4, 6, C.outline)
-      ellipse(x + dir * 2, headY + 3, 3, 5, C.shadow)
-      ellipse(x + dir * 2, headY + 5, 2, 3, C.base)
+      ellipse(x + dir * 2 + twitch, headY + 3, 4, 6, C.outline)
+      ellipse(x + dir * 2 + twitch, headY + 3, 3, 5, C.shadow)
+      ellipse(x + dir * 2 + twitch, headY + 5, 2, 3, C.base)
     } else if (ears === 'pointy' || ears === 'huge') {
       if (phase !== 'back') return
       const big = ears === 'huge'
       // Share the temple edge with the cheek instead of ending on a flat ear base.
-      const point = (leftX, y) => [side < 0 ? leftX : 40 - leftX, y]
+      const point = (leftX, y) => [side < 0 ? leftX + twitch : 40 - leftX + twitch, y]
       const temple = point(big ? 7 : 9, 10)
       const brow = point(18, 9)
       const cheek = point(11, 18)
@@ -159,21 +161,21 @@ export function petPixels(pet) {
       triangle(point(big ? 7 : 11, 5), point(big ? 9 : 11, 10), point(16, 9), C.cream)
     } else if (ears === 'round') {
       if (phase !== 'back') return
-      ellipse(x, headY - 6, 4, 3, C.outline)
-      ellipse(x, headY - 6, 3, 2, C.shadow)
-      ellipse(x, headY - 6, 2, 1, C.base)
+      ellipse(x + twitch, headY - 6, 4, 3, C.outline)
+      ellipse(x + twitch, headY - 6, 3, 2, C.shadow)
+      ellipse(x + twitch, headY - 6, 2, 1, C.base)
     } else if (ears === 'long') {
       if (pet.breed.id === 'lop') {
         if (phase !== 'front') return
-        ellipse(x + dir, 14, 3, 8, C.outline)
-        ellipse(x + dir, 14, 2, 7, C.base)
-        ellipse(x + dir, 15, 1, 5, C.shadow)
+        ellipse(x + dir + twitch, 14, 3, 8, C.outline)
+        ellipse(x + dir + twitch, 14, 2, 7, C.base)
+        ellipse(x + dir + twitch, 15, 1, 5, C.shadow)
         return
       }
       if (phase !== 'back') return
-      ellipse(x, 9, 3, 8, C.outline)
-      ellipse(x, 9, 2, 7, C.base)
-      ellipse(x, 8, 1, 5, C.cream)
+      ellipse(x + twitch, 9, 3, 8, C.outline)
+      ellipse(x + twitch, 9, 2, 7, C.base)
+      ellipse(x + twitch, 8, 1, 5, C.cream)
     } else if (ears === 'gill') {
       if (phase !== 'front') return
       ellipse(x + dir * 2, headY, 3, 4, C.shadow)
