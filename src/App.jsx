@@ -17,7 +17,7 @@ import AcademyScreen from './components/screens/AcademyScreen.jsx'
 import CommunityScreen from './components/screens/CommunityScreen.jsx'
 import FameScreen from './components/screens/FameScreen.jsx'
 import TokenScreen from './components/screens/TokenScreen.jsx'
-import CompanionWorld from './components/CompanionWorld.jsx'
+import CompanionPlay from './components/CompanionPlay.jsx'
 import {BUSINESS_BOARD,challenge,recordScore,syncBoard,profile,onlineRanks} from './game/riders.js'
 import YardJob from './components/YardJob.jsx'
 import Results from './components/Results.jsx'
@@ -335,7 +335,7 @@ export default function App() {
       {screenIsGame ? (
         <>
       {screen==='daily'&&daily&&<MowerMaze city={daily.city} level={1} daily={daily} onFinish={finishDaily} onQuit={()=>setScreen('empire')}/>}
-      {screen === 'companion-world' && <CompanionWorld tokenId={save.companionPfp || 2} onQuit={() => setScreen('token')} />}
+      {screen === 'companion-world' && <CompanionPlay tokenId={save.companionPfp || 2} onQuit={() => setScreen('token')} />}
       {screen==='board-old' && <RiderBoard records={save.routeRecords} business={businessTotals(save.business)} onBusiness={()=>setScreen('business')} back={()=>setScreen('home')} play={playMode}/>}
       {screen === 'route' && jobConfig && (
         <RouteGame market={cities[jobConfig.city].name} cityId={jobConfig.city} characterId={save.activeCharacter} gear={save.gear} gearMarks={save.gearMarks} urgency={jobConfig.urgency} trial={jobConfig.trial} chooseRoute={jobConfig.type==='route'&&!jobConfig.trial}
