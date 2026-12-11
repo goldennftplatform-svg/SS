@@ -110,7 +110,7 @@ function Backdrop({ kind, id }) {
   </>
 }
 
-export default function PetPortrait({ pet, className = '' }) {
+export default function PetPortrait({ pet, className = '', showBackground = true }) {
   const id = useId().replace(/:/g, '')
   const [frame, setFrame] = useState(0)
   const kind = pet.species.kind
@@ -130,7 +130,7 @@ export default function PetPortrait({ pet, className = '' }) {
     shapeRendering="crispEdges" role="img"
     aria-label={`${pet.name}, ${pet.species.name}, ${pet.breed.name}, ${pet.tier.name} rarity`} data-frame={frame} style={petMotion(pet)}>
     <style>{`.portrait-breathe{transform-box:fill-box;transform-origin:center bottom;animation:scuph-breathe var(--pet-breathe) ease-in-out infinite var(--pet-phase)}@keyframes scuph-breathe{0%,100%{transform:translateY(0) scaleY(1)}50%{transform:translateY(var(--pet-lift)) scaleY(var(--pet-squash))}}`}</style>
-    <Backdrop kind={pet.background.id} id={id} />
+    {showBackground && <Backdrop kind={pet.background.id} id={id} />}
     <g className="portrait-breathe">
       {runs.map((run, index) =>
         <rect key={index} x={run.x} y={run.y} width={run.width} height="1" fill={run.color} />)}
