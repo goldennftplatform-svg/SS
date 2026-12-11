@@ -524,7 +524,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
             </div>
           )}
 
-          <div className={`yard-player ${moving ? 'moving' : ''} ${popping ? 'popping' : ''}`} style={{ left: `${player.x}%`, top: `${player.y}%` }}>
+          <div className={`yard-player ${moving ? 'moving' : ''} ${popping ? 'popping' : ''} ${companionPet ? `companion-player companion-${companionPet.species.kind}` : ''}`} style={{ left: `${player.x}%`, top: `${player.y}%` }}>
             {companionPet
               ? <CompanionSprite pet={companionPet} />
               : <span className="pixel-hero-frame" data-hero={char.id} role="img" aria-label={char.name}><GearOverlay characterId={char.id} gear={gear} marks={gearMarks} tool={false}/></span>}
