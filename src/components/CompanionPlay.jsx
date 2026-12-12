@@ -106,18 +106,10 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
   useEffect(() => {
     const onKey = (event) => {
       if (event.key === 'Escape') onQuit?.()
-      if (event.key === ' ' && !flight && !finished) {
-        event.preventDefault()
-        const rect = arenaRef.current?.getBoundingClientRect()
-        if (rect) {
-          const point = { x: rect.left + rect.width * .12, y: rect.top + rect.height * .47 }
-          releaseThrow(point.x, point.y)
-        }
-      }
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [finished, flight, onQuit, releaseThrow])
+  }, [onQuit])
 
   const reset = () => {
     setThrowsLeft(MAX_THROWS)
@@ -210,12 +202,9 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
       <div className="companion-play-actions">
         {finished
           ? <button className="throw-button" onClick={reset}>Run it back</button>
-          : <button className="throw-button" onClick={() => {
-              const rect = arenaRef.current?.getBoundingClientRect()
-              if (rect) releaseThrow(rect.left + rect.width * .12, rect.top + rect.height * .47)
-            }} disabled={!!flight}>Quick throw <span>SPACE</span></button>}
+          : <span className="drag-only-note">{flight ? 'COMPANION CHASING…' : 'DRAG THE FRISBEE TO THROW'}</span>}
       </div>
-      <small className="companion-play-help">Drag the big frisbee left, then release. The dog runs to the gold target.</small>
+      <small className="companion-play-help">No shortcut throws: drag the big frisbee left, then release. The dog runs to the gold target.</small>
     </section>
   </main>
 }

@@ -69,6 +69,7 @@
 .throw-button{min-width:170px;padding:11px 16px;border:3px solid #ffe29a;background:#28633b;color:#fff1d2;box-shadow:3px 3px #071018;font:800 12px ui-monospace,monospace;cursor:pointer}
 .throw-button span{margin-left:8px;color:#bbee66;font-size:9px}
 .throw-button:disabled{opacity:.5;cursor:not-allowed}
+.drag-only-note{display:inline-block;padding:10px 14px;border:2px solid #7de1c4;background:#172936;color:#bbee66;font:800 10px ui-monospace,monospace;letter-spacing:.05em}
 .companion-play-help{display:block;margin-top:10px;text-align:center;color:#9db7ae;font:500 11px/1.35 system-ui,sans-serif}
 @keyframes catch-pulse{50%{transform:translate(-50%,-50%) scale(1.04);opacity:.7}}
 @keyframes callout-bob{to{transform:translateY(-3px)}}
