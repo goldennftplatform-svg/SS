@@ -26,7 +26,9 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
   const [motionEnabled, setMotionEnabled] = useState(() => {
     if (typeof window === 'undefined') return true
     const saved = window.localStorage.getItem('scuph-motion')
-    return saved ? saved === 'on' : !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    // Ambient motion is part of the PLAY experience. Users who prefer less
+    // motion can turn it off with the visible control beside the launchers.
+    return saved ? saved === 'on' : true
   })
   const active = CHARACTERS.find(c=>c.id===save.activeCharacter)||CHARACTERS[0]
   const xp = progressToNextLevel(save.xp, save.level)
