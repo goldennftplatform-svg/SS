@@ -8,9 +8,27 @@ const ANCHOR = { x: 25, y: 68 }
 const CHASE_START = { x: 16, y: 72 }
 const CATCH_TARGET = { x: 73, y: 48 }
 const clamp = (value, min, max) => Math.max(min, Math.min(max, value))
+const LEVELS = {
+  classic: { name: 'Classic Fetch', kicker: 'CATCH · CHAIN · SCORE', obstacles: [
+    { left: 52, top: 48, type: 'shrub', label: 'SHRUB' },
+    { left: 70, top: 65, type: 'log', label: 'LOG' },
+    { left: 84, top: 40, type: 'rock', label: 'ROCK' },
+  ] },
+  obstacle: { name: 'Obstacle Course', kicker: 'JUMP · DODGE · FETCH', obstacles: [
+    { left: 46, top: 46, type: 'shrub', label: 'SHRUB' },
+    { left: 58, top: 60, type: 'log', label: 'LOG' },
+    { left: 69, top: 42, type: 'rock', label: 'ROCK' },
+    { left: 82, top: 62, type: 'log', label: 'LOG' },
+  ] },
+  power: { name: 'Power Up Mode', kicker: 'SPEED · MAGNET · SHIELD', obstacles: [
+    { left: 61, top: 66, type: 'shrub', label: 'SHRUB' },
+    { left: 87, top: 39, type: 'rock', label: 'ROCK' },
+  ] },
+}
 
-export default function CompanionPlay({ tokenId = 2, onQuit }) {
+export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScore = 0, masteryLevel = 1, onQuit, onFinish }) {
   const pet = petFor(tokenId)
+  const levelData = LEVELS[level] || LEVELS.classic
   const arenaRef = useRef(null)
   const animationRef = useRef(null)
   const dragRef = useRef(null)
@@ -23,12 +41,11 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
   const [finished, setFinished] = useState(false)
   const [lastResult, setLastResult] = useState(null)
   const [parkEvent, setParkEvent] = useState('')
+  const [catches, setCatches] = useState(0)
+  const [perfectCatches, setPerfectCatches] = useState(0)
+  const roundCompleteRef = useRef(false)
 
-  const obstacles = useMemo(() => [
-    { left: 52, top: 48, type: 'shrub', label: 'SHRUB' },
-    { left: 70, top: 65, type: 'log', label: 'LOG' },
-    { left: 84, top: 40, type: 'rock', label: 'ROCK' },
-  ], [])
+  const obstacles = useMemo(() => levelData.obstacles, [levelData])
   const parkDogs = useMemo(() => {
     const dogs = []
     let token = Math.floor(Math.random() * 2222) + 1
@@ -59,12 +76,25 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
       : 'Missed the catch zone. Pull back farther and aim higher.')
     setScore(value => value + result.points)
     setCombo(value => result.hit ? value + 1 : 0)
+    setCatches(value => value + (result.hit ? 1 : 0))
+    setPerfectCatches(value => value + (result.perfect ? 1 : 0))
     setThrowsLeft(value => {
       const next = value - 1
-      if (next <= 0) setFinished(true)
+      if (next <= 0) {
+        setFinished(true)
+        if (!roundCompleteRef.current) {
+          roundCompleteRef.current = true
+          onFinish?.({
+            score: score + result.points,
+            combo: Math.max(combo, result.hit ? combo + 1 : 0),
+            catches: catches + (result.hit ? 1 : 0),
+            perfectCatches: perfectCatches + (result.perfect ? 1 : 0),
+          })
+        }
+      }
       return next
     })
-  }, [])
+  }, [catches, combo, onFinish, perfectCatches, score])
 
   const animateThrow = useCallback((throwData) => {
     const started = performance.now()
@@ -76,7 +106,7 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
       else finishThrow({
         hit: throwData.accuracy <= 38,
         perfect: throwData.accuracy <= 12,
-        points: throwData.accuracy <= 12 ? 300 : throwData.accuracy <= 38 ? 150 : 0,
+        points: (throwData.accuracy <= 12 ? 300 : throwData.accuracy <= 38 ? 150 : 0) * (level === 'power' ? 2 : 1),
       })
     }
     animationRef.current = requestAnimationFrame(tick)
@@ -139,6 +169,9 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
     setFinished(false)
     setLastResult(null)
     setParkEvent('')
+    setCatches(0)
+    setPerfectCatches(0)
+    roundCompleteRef.current = false
     setMessage('GRAB THE FRISBEE · PULL LEFT · RELEASE')
   }
 
@@ -170,9 +203,9 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
       <div className="companion-play-hud">
         <span>Score <b>{score}</b></span>
         <span>Chain <b className={combo > 1 ? 'chain-hot' : ''}>{combo}×</b></span>
-        <span>Pull meter <b>{aim ? Math.round(aim.power / 25 * 100) : 0}%</b></span>
+        <span>Best <b>{Math.max(bestScore, score)}</b></span>
       </div>
-      <div className="companion-level-strip"><b>GARDENS DOG PARK</b><span>FRISBEE RUN · MAIN LEVEL</span><b>ROUND 01</b></div>
+      <div className="companion-level-strip"><b>GARDENS DOG PARK</b><span>{levelData.name.toUpperCase()} · {levelData.kicker}</span><b>ROUND 01</b></div>
 
       <div
         ref={arenaRef}
@@ -201,6 +234,7 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
           <span>{dog.pet.name}</span>
         </div>)}
         <div className="catch-zone" style={{ left: `${CATCH_TARGET.x}%`, top: `${CATCH_TARGET.y}%` }}><i /><b>DROP HERE</b></div>
+        {level === 'power' && <div className="park-powerups" aria-label="Power up mode bonuses"><i>⚡</i><i>2×</i><i>✚</i></div>}
         {!flight && <svg className="sling-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
           <line x1={ANCHOR.x} y1={ANCHOR.y} x2={aim?.x ?? ANCHOR.x} y2={aim?.y ?? ANCHOR.y} />
           <line x1={ANCHOR.x} y1={ANCHOR.y} x2={aim?.x ?? ANCHOR.x} y2={aim?.y ?? ANCHOR.y} />
@@ -223,15 +257,20 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
         {aim && <div className="aim-readout"><b>{Math.round(aim.power / 25 * 100)}%</b> POWER <span>{Math.round(aim.angle)}°</span></div>}
         {parkEvent && !flight && <div className="park-event">{parkEvent}</div>}
         {lastResult && !flight && <div className={`throw-result ${lastResult.hit ? 'hit' : 'miss'}`}>{lastResult.hit ? `+${lastResult.points}` : 'MISS'}</div>}
+        {finished && <div className="companion-round-result">
+          <div className="eyebrow">ROUND COMPLETE</div>
+          <h2>{score > bestScore ? 'NEW PARK RECORD' : 'GOOD RUN'}</h2>
+          <strong>{score} <small>POINTS</small></strong>
+          <span>{catches} catches · {perfectCatches} perfect</span>
+          <button onClick={reset}>RUN IT BACK</button>
+        </div>}
       </div>
 
       <p className="companion-play-message" role="status">{message}</p>
       <div className="companion-play-actions">
-        {finished
-          ? <button className="throw-button" onClick={reset}>Run it back</button>
-          : <span className="drag-only-note">{flight ? 'COMPANION CHASING…' : 'DRAG THE FRISBEE TO THROW'}</span>}
+        {!finished && <span className="drag-only-note">{flight ? 'COMPANION CHASING…' : 'DRAG THE FRISBEE TO THROW'}</span>}
       </div>
-      <small className="companion-play-help">No shortcut throws: drag the big frisbee left, then release. The dog runs to the gold target.</small>
+      <small className="companion-play-help">Mastery Lv {masteryLevel} · No shortcut throws · drag the big frisbee left, then release.</small>
     </section>
   </main>
 }

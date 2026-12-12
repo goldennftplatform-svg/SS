@@ -2,10 +2,11 @@
 import { SCUPH_ROUTE_TARGET, YARD_PHASES } from '../data/gameData.js'
 import { characterById } from '../game/engine.js'
 import YardScenery from './YardScenery.jsx'
-import { GearArt, GearOverlay } from './GearArt.jsx'
+import { GearArt } from './GearArt.jsx'
 import { gearForSlot } from '../data/gear.js'
 import { audio } from '../audio/chiptune.js'
 import { getRealmForCity } from '../data/olympusAssets.js'
+import CharacterSprite from './CharacterSprite.jsx'
 import { petMotion, petPixels, pixelRuns } from '../game/petArt.js'
 
 const BUSHES = 5, STRIPS = 6, LEAVES = 6
@@ -644,7 +645,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
           <div className={`yard-player ${moving ? 'moving' : ''} ${popping ? 'popping' : ''} ${companionMode && combo >= 3 ? 'zoomies' : ''} ${companionPet ? `companion-player companion-${companionPet.species.kind}` : ''}`} style={{ left: `${player.x}%`, top: `${player.y}%` }}>
             {companionPet
               ? <CompanionSprite pet={companionPet} />
-              : <span className="pixel-hero-frame" data-hero={char.id} role="img" aria-label={char.name}><GearOverlay characterId={char.id} gear={gear} marks={gearMarks} tool={false}/></span>}
+               : <span className="pixel-hero-frame" data-hero={char.id} role="img" aria-label={char.name}><CharacterSprite character={char} pose="work" gear={gear} gearMarks={gearMarks} gearTool={false}/></span>}
             <span className="yard-tool">{equippedTool?<GearArt id={equippedTool.id} marks={gearMarks?.[equippedTool.id]} label={equippedTool.name}/>:full?'🚲':tool}</span>
           </div>
         </div>

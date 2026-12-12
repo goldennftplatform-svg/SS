@@ -43,6 +43,7 @@ import {
 
 export default function App() {
   const [screen, setScreen] = useState(()=>challenge()?'fame':'home')
+  const [companionLevel, setCompanionLevel] = useState('classic')
   const [save, setSave] = useState(() => {
     const s = loadSave()
     return s.contract ? s : { ...s, contract: makeContract(s, cities) }
@@ -335,7 +336,40 @@ export default function App() {
       {screenIsGame ? (
         <>
       {screen==='daily'&&daily&&<MowerMaze city={daily.city} level={1} daily={daily} onFinish={finishDaily} onQuit={()=>setScreen('empire')}/>}
-      {screen === 'companion-world' && <CompanionPlay tokenId={save.companionPfp || 2} onQuit={() => setScreen('token')} />}
+      {screen === 'companion-world' && <CompanionPlay
+        tokenId={save.companionPfp || 2}
+        level={companionLevel}
+        bestScore={save.companionPlay?.bestScore || 0}
+        masteryLevel={save.companionMastery?.[String(save.companionPfp || 2)]?.level || 1}
+        onQuit={() => setScreen('token')}
+        onFinish={result => setSave(current => {
+          const token = String(current.companionPfp || 2)
+          const previous = current.companionPlay || {}
+          const oldMastery = current.companionMastery?.[token] || {}
+          const catches = (oldMastery.catches || 0) + result.catches
+          const level = Math.min(5, 1 + Math.floor(catches / 5))
+          return migrateSave({
+            ...current,
+            companionPlay: {
+              ...previous,
+              bestScore: Math.max(previous.bestScore || 0, result.score),
+              bestCombo: Math.max(previous.bestCombo || 0, result.combo),
+              rounds: (previous.rounds || 0) + 1,
+              catches: (previous.catches || 0) + result.catches,
+              perfectCatches: (previous.perfectCatches || 0) + result.perfectCatches,
+            },
+            companionMastery: {
+              ...(current.companionMastery || {}),
+              [token]: {
+                rounds: (oldMastery.rounds || 0) + 1,
+                catches,
+                bestScore: Math.max(oldMastery.bestScore || 0, result.score),
+                level,
+              },
+            },
+          })
+        })}
+      />}
       {screen==='board-old' && <RiderBoard records={save.routeRecords} business={businessTotals(save.business)} onBusiness={()=>setScreen('business')} back={()=>setScreen('home')} play={playMode}/>}
       {screen === 'route' && jobConfig && (
         <RouteGame market={cities[jobConfig.city].name} cityId={jobConfig.city} characterId={save.activeCharacter} gear={save.gear} gearMarks={save.gearMarks} urgency={jobConfig.urgency} trial={jobConfig.trial} chooseRoute={jobConfig.type==='route'&&!jobConfig.trial}
@@ -396,7 +430,7 @@ export default function App() {
           {screen==='academy' && <AcademyScreen save={save} onSave={saveLesson} onMap={()=>setScreen('map')} onPractice={briefJob} />}
           {screen==='community' && <CommunityScreen save={save} onFame={()=>setScreen('fame')} />}
           {screen==='fame' && <FameScreen save={save} onPlay={playMode} onBusiness={()=>setScreen('business')} onRanked={()=>setScreen('empire')} />}
-           {screen==='token' && <TokenScreen onPlayWorld={() => setScreen('companion-world')} />}
+            {screen==='token' && <TokenScreen save={save} onPlayWorld={level => { setCompanionLevel(level); setScreen('companion-world') }} />}
            {screen==='hub' && <Hub save={save} onMap={()=>setScreen('home')} onBuyUpgrade={buy} onSelectCharacter={(id)=>{audio.select(); setSave(s=>({...s,activeCharacter:id}))}} onEquipCompanion={equipCompanion} onReset={reset} />}
           {screen==='board' && <RiderBoard records={save.routeRecords} business={businessTotals(save.business)} onBusiness={()=>setScreen('business')} back={()=>setScreen('fame')} play={playMode} />}
         </Shell>

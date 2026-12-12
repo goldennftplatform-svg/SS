@@ -8,7 +8,7 @@ import { normalizeBusiness } from './business.js'
 import { normalizeRecurring } from './contracts.js'
 
 const SAVE_KEY = 'scuph-safari-save-v1'
-export const SAVE_VERSION = 2
+export const SAVE_VERSION = 3
 
 export const defaultSave = () => ({
   saveVersion: SAVE_VERSION,
@@ -21,6 +21,8 @@ export const defaultSave = () => ({
   unlockedCharacters: ['sir-scoops'],
   activeCharacter: 'sir-scoops',
   companionPfp: null,
+  companionPlay: { bestScore: 0, bestCombo: 0, rounds: 0, catches: 0, perfectCatches: 0 },
+  companionMastery: {},
   unlockedServices: ['waste-removal'],
   upgrades: { bike: 0, scoop: 0, bag: 0, crew: 1, service: 0 },
   perks: [],
@@ -62,6 +64,8 @@ export function migrateSave(raw){
     trialRecords: { ...base.trialRecords, ...(s.trialRecords || {}) },
     achievements: Array.isArray(s.achievements) ? s.achievements : base.achievements,
     achievementStats: { ...base.achievementStats, ...(s.achievementStats || {}) },
+    companionPlay: { ...base.companionPlay, ...(s.companionPlay || {}) },
+    companionMastery: { ...base.companionMastery, ...(s.companionMastery || {}) },
     academy: { ...base.academy, ...(s.academy || {}) },
     settings: { ...base.settings, ...(s.settings || {}) },
     business: normalizeBusiness(s.business),
@@ -87,6 +91,19 @@ export function migrateSave(raw){
   if(!CHARACTERS.some(c=>c.id===merged.activeCharacter)) merged.activeCharacter = base.activeCharacter
   const companionPfp = Number(merged.companionPfp)
   merged.companionPfp = Number.isInteger(companionPfp) && companionPfp >= 1 && companionPfp <= 2222 ? companionPfp : null
+  merged.companionPlay = {
+    bestScore: Math.max(0, Math.floor(Number(merged.companionPlay.bestScore) || 0)),
+    bestCombo: Math.max(0, Math.floor(Number(merged.companionPlay.bestCombo) || 0)),
+    rounds: Math.max(0, Math.floor(Number(merged.companionPlay.rounds) || 0)),
+    catches: Math.max(0, Math.floor(Number(merged.companionPlay.catches) || 0)),
+    perfectCatches: Math.max(0, Math.floor(Number(merged.companionPlay.perfectCatches) || 0)),
+  }
+  merged.companionMastery = Object.fromEntries(Object.entries(merged.companionMastery).map(([id, value]) => [id, {
+    rounds: Math.max(0, Math.floor(Number(value?.rounds) || 0)),
+    catches: Math.max(0, Math.floor(Number(value?.catches) || 0)),
+    bestScore: Math.max(0, Math.floor(Number(value?.bestScore) || 0)),
+    level: Math.max(1, Math.min(5, Math.floor(Number(value?.level) || 1))),
+  }]))
   merged.unlockedCharacters = Array.isArray(merged.unlockedCharacters)?merged.unlockedCharacters.filter(id=>CHARACTERS.some(c=>c.id===id)):base.unlockedCharacters
   if(!merged.unlockedCharacters.includes('sir-scoops')) merged.unlockedCharacters.unshift('sir-scoops')
   merged.unlockedServices = Array.isArray(merged.unlockedServices)?merged.unlockedServices.filter(id=>SERVICES.some(sv=>sv.id===id)):base.unlockedServices
