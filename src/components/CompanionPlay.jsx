@@ -19,7 +19,7 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
   const [combo, setCombo] = useState(0)
   const [aim, setAim] = useState(null)
   const [flight, setFlight] = useState(null)
-  const [message, setMessage] = useState('Pull the frisbee back. Release to let your companion chase it.')
+  const [message, setMessage] = useState('GRAB THE FRISBEE · PULL LEFT · RELEASE')
   const [finished, setFinished] = useState(false)
   const [lastResult, setLastResult] = useState(null)
 
@@ -55,9 +55,9 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
       setFlight({ ...throwData, progress })
       if (progress < 1) animationRef.current = requestAnimationFrame(tick)
       else finishThrow({
-        hit: throwData.accuracy <= 24,
-        perfect: throwData.accuracy <= 8,
-        points: throwData.accuracy <= 8 ? 300 : throwData.accuracy <= 24 ? 150 : 0,
+        hit: throwData.accuracy <= 38,
+        perfect: throwData.accuracy <= 12,
+        points: throwData.accuracy <= 12 ? 300 : throwData.accuracy <= 38 ? 150 : 0,
       })
     }
     animationRef.current = requestAnimationFrame(tick)
@@ -127,7 +127,7 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
     setFlight(null)
     setFinished(false)
     setLastResult(null)
-    setMessage('Pull the frisbee back. Release to let your companion chase it.')
+    setMessage('GRAB THE FRISBEE · PULL LEFT · RELEASE')
   }
 
   const frisbee = aim
@@ -182,7 +182,12 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
         <div className="arena-tree tree-right" aria-hidden="true"><i /><b /><em /></div>
         <div className="arena-flag" aria-hidden="true"><i /><b /></div>
         {obstacles.map((obstacle, index) => <div key={index} className={`frisbee-obstacle ${obstacle.type}`} style={{ left: `${obstacle.left}%`, top: `${obstacle.top}%` }} aria-label={obstacle.label}><i /><b /></div>)}
-        <div className="catch-zone" style={{ left: `${CATCH_TARGET.x}%`, top: `${CATCH_TARGET.y}%` }}><i /><b>LAND</b></div>
+        <div className="catch-zone" style={{ left: `${CATCH_TARGET.x}%`, top: `${CATCH_TARGET.y}%` }}><i /><b>DROP HERE</b></div>
+        {!flight && <svg className="sling-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <line x1={ANCHOR.x} y1={ANCHOR.y} x2={aim?.x ?? ANCHOR.x} y2={aim?.y ?? ANCHOR.y} />
+          <line x1={ANCHOR.x} y1={ANCHOR.y} x2={aim?.x ?? ANCHOR.x} y2={aim?.y ?? ANCHOR.y} />
+        </svg>}
+        {!flight && !aim && <div className="drag-callout"><b>1</b> GRAB DISC <span>← PULL LEFT</span><em>2 RELEASE</em></div>}
         <div className="trajectory" aria-hidden="true">
           {Array.from({ length: 7 }, (_, index) => <i key={index} style={aim ? {
             left: `${ANCHOR.x + (aim.power * 2.7) * (index + 1) / 8}%`,
@@ -191,7 +196,7 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
         </div>
         <div className={`frisbee-companion ${flight ? 'running' : ''}`} style={companionStyle}>
           <PetPortrait pet={pet} showBackground={false} className="frisbee-pet" />
-          {!flight && !aim && <span className="throw-hint">PULL</span>}
+          {!flight && !aim && <span className="throw-hint">READY</span>}
         </div>
         <div className="launcher-pad" aria-hidden="true"><i /><b /><em /></div>
         <button className={`frisbee-disc ${aim ? 'being-pulled' : ''}`} style={frisbee} onPointerDown={beginPull} aria-label="Pull frisbee to aim">
@@ -210,7 +215,7 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
               if (rect) releaseThrow(rect.left + rect.width * .12, rect.top + rect.height * .47)
             }} disabled={!!flight}>Quick throw <span>SPACE</span></button>}
       </div>
-      <small className="companion-play-help">Grab the frisbee · pull back to charge · release · your companion chases</small>
+      <small className="companion-play-help">Drag the big frisbee left, then release. The dog runs to the gold target.</small>
     </section>
   </main>
 }
