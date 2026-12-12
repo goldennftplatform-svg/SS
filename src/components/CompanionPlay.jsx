@@ -77,22 +77,22 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
 
   const obstacles = useMemo(() => levelData.obstacles, [levelData])
   const activeTarget = targetFor(level, MAX_THROWS - throwsLeft)
-  const parkDogs = useMemo(() => {
-    const dogs = []
+  const parkPets = useMemo(() => {
+    const pets = []
     let token = Math.floor(Math.random() * 2222) + 1
-    while (dogs.length < 3) {
+    while (pets.length < 4) {
       const candidate = petFor(token)
-      if (candidate.species.kind === 'canine' && candidate.id !== pet.id && !dogs.some(item => item.pet.id === candidate.id)) {
-        dogs.push({
+      if (candidate.id !== pet.id && !pets.some(item => item.pet.id === candidate.id)) {
+        pets.push({
           pet: candidate,
-          left: [42, 61, 87][dogs.length],
-          top: [39, 72, 57][dogs.length],
-          delay: `${dogs.length * -0.7}s`,
+          left: [42, 61, 77, 88][pets.length],
+          top: [39, 72, 54, 66][pets.length],
+          delay: `${pets.length * -0.7}s`,
         })
       }
       token = (token + 137) % 2222 + 1
     }
-    return dogs
+    return pets
   }, [pet.id])
 
   useEffect(() => () => cancelAnimationFrame(animationRef.current), [])
@@ -102,11 +102,11 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
     setAim(null)
     setLastResult(result)
     setDogState(result.hit ? 'CELEBRATING' : 'MISSING')
-    setParkEvent(result.obstacleHit ? 'CRASH!' : result.hit ? (result.catchType === 'lastSecond' ? 'LAST SECOND!' : result.catchType === 'diving' ? 'DIVING CATCH!' : result.catchType === 'jump' ? 'JUMP CATCH!' : 'PACK CHEER!') : 'FRISBEE DOWN')
+    setParkEvent(result.obstacleHit ? (result.parkPetHit ? 'PET CROSSING!' : 'CRASH!') : result.hit ? (result.catchType === 'lastSecond' ? 'LAST SECOND!' : result.catchType === 'diving' ? 'DIVING CATCH!' : result.catchType === 'jump' ? 'JUMP CATCH!' : 'PACK CHEER!') : 'FRISBEE DOWN')
     setMessage(result.hit
       ? `${result.label}! ${result.multiplier > 1 ? `${result.multiplier}× combo multiplier. ` : ''}Your companion nailed it.`
       : result.obstacleHit
-        ? 'OBSTACLE HIT! Use the clear lane and aim for the next gate.'
+        ? result.parkPetHit ? 'ANOTHER PET CROSSED THE LANE. Wait for a clear throw.' : 'OBSTACLE HIT! Use the clear lane and aim for the next gate.'
         : 'UNDERTHROW or OVERTHROW. Read the dog, then adjust power and loft.')
     if (result.obstacleHit || !result.hit) audio.hurt()
     else {
@@ -181,7 +181,7 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
     const duration = clamp(380 + distance * 10 + Math.abs(dy) * 5 + Math.abs(curve) * 3, 460, 1450)
     const spin = (dx >= 0 ? 1 : -1) * clamp(240 + distance * 20 + Math.abs(curve) * 24 + Math.max(0, dy) * 10, 280, 2100)
     const wobble = clamp((endY - 62) / 14, -1.5, 1.5) * (0.45 + Math.abs(curve) * 0.015)
-    const catchRadius = level === 'obstacle' ? 8 : 7.5
+    const catchRadius = level === 'obstacle' ? 5.5 : 6
     const dogLag = clamp(.12 + distance / 260 + Math.max(0, dy) / 500, .12, .42)
     const reachable = accuracy <= catchRadius
     const jump = reachable && arc >= 38
@@ -199,22 +199,26 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
   const releaseThrow = useCallback((clientX, clientY) => {
     if (flight || finished || !arenaRef.current) return
     const t = getThrow(clientX, clientY)
-    const obstacleHit = level === 'obstacle' && obstacles.some(obstacle => {
-      const radius = obstacle.type === 'log' ? 4.2 : obstacle.type === 'rock' ? 3.8 : 3.2
-      for (let step = 0; step <= 12; step += 1) {
-        const progress = step / 12
-        if (progress < .2 || progress > .92) continue
+    const pathHitsPoint = (left, top, radius) => {
+      for (let step = 0; step <= 16; step += 1) {
+        const progress = step / 16
+        if (progress < .16 || progress > .94) continue
         const x = ANCHOR.x + (t.endX - ANCHOR.x) * progress + Math.sin(progress * Math.PI) * t.curve
         const y = ANCHOR.y + (t.endY - ANCHOR.y) * progress - Math.sin(progress * Math.PI) * t.arc
-        if (Math.hypot(x - obstacle.left, (y - obstacle.top) * .85) <= radius) return true
+        if (Math.hypot(x - left, (y - top) * .85) <= radius) return true
       }
       return false
-    })
+    }
+    const obstacleHit = (level === 'obstacle' && obstacles.some(obstacle => {
+      const radius = obstacle.type === 'log' ? 4.2 : obstacle.type === 'rock' ? 3.8 : 3.2
+      return pathHitsPoint(obstacle.left, obstacle.top, radius)
+    }))
+    const parkPetHit = parkPets.some(({ left, top }) => pathHitsPoint(left, top, 5))
     dragRef.current = null
     setAim(null)
     audio.tap()
-    animateThrow({ ...t, obstacleHit })
-  }, [animateThrow, finished, flight, getThrow, level, obstacles])
+    animateThrow({ ...t, obstacleHit: obstacleHit || parkPetHit, parkPetHit })
+  }, [animateThrow, finished, flight, getThrow, level, obstacles, parkPets])
 
   const beginPull = (event) => {
     if (flight || finished) return
@@ -331,9 +335,9 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
         <div className="park-sign" aria-hidden="true"><i /><b>DOG<br />PARK</b></div>
         <div className="arena-flag" aria-hidden="true"><i /><b /></div>
         {obstacles.map((obstacle, index) => <div key={index} className={`frisbee-obstacle ${obstacle.type}`} style={{ left: `${obstacle.left}%`, top: `${obstacle.top}%` }} aria-label={obstacle.label}><i /><b /></div>)}
-        {parkDogs.map((dog, index) => <div key={dog.pet.id} className={`park-dog park-dog-${index}`} style={{ left: `${dog.left}%`, top: `${dog.top}%`, '--dog-delay': dog.delay }} aria-label={`${dog.pet.name}, park dog`}>
-          <PetPortrait pet={dog.pet} showBackground={false} className="park-dog-art" />
-          <span>{dog.pet.name}</span>
+        {parkPets.map((parkPet, index) => <div key={parkPet.pet.id} className={`park-dog park-pet-hazard park-dog-${index}`} style={{ left: `${parkPet.left}%`, top: `${parkPet.top}%`, '--dog-delay': parkPet.delay }} aria-label={`${parkPet.pet.name}, park pet hazard`}>
+          <PetPortrait pet={parkPet.pet} showBackground={false} className="park-dog-art" />
+          <span>{parkPet.pet.name}</span>
         </div>)}
         <div className={`catch-zone ${level === 'obstacle' ? 'gate-target' : ''}`} style={{ left: `${activeTarget.x}%`, top: `${activeTarget.y}%` }}><i /><b>{level === 'obstacle' ? `GATE ${MAX_THROWS - throwsLeft + 1}` : 'DROP HERE'}</b></div>
         {aim && landing && <div className="landing-preview" style={{ left: `${landing.x}%`, top: `${landing.y}%` }} aria-hidden="true">LAND</div>}

@@ -44,6 +44,7 @@
 .frisbee-obstacle.log i{inset:4px 0;background:#9a684b;border:3px solid #4b3a39;border-radius:12px}.frisbee-obstacle.log b{right:-2px;top:5px;width:11px;height:11px;border:2px solid #d49a62;border-radius:50%}
 .frisbee-obstacle.rock{width:32px;height:25px}.frisbee-obstacle.rock i{left:3px;bottom:0;width:28px;height:23px;background:#6b7380;border:3px solid #303b4b;clip-path:polygon(18% 100%,0 55%,31% 10%,72% 0,100% 62%,82% 100%)}
 .park-dog{position:absolute;z-index:7;width:46px;height:50px;transform:translate(-50%,-50%);filter:drop-shadow(2px 3px #101722)}
+.park-pet-hazard:before{content:"";position:absolute;z-index:-1;left:50%;top:55%;width:54px;height:34px;transform:translate(-50%,-50%);border:1px dashed #ffcf61;border-radius:50%;opacity:.55;animation:hazard-pulse 1.1s steps(2,end) infinite}
 .park-dog-art{width:100%;height:100%;background:transparent!important;border:0!important;box-shadow:none!important}
 .park-dog span{position:absolute;left:50%;bottom:-8px;transform:translateX(-50%);padding:2px 4px;background:#173c42dd;color:#d8e8d1;font:700 7px ui-monospace,monospace;white-space:nowrap}
 .park-dog-0{animation:park-dog-roam-a 7s steps(10,end) infinite var(--dog-delay)}.park-dog-1{animation:park-dog-roam-b 9s steps(12,end) infinite var(--dog-delay)}.park-dog-2{animation:park-dog-roam-c 8s steps(11,end) infinite var(--dog-delay)}
@@ -63,7 +64,7 @@
 .flight-trail{position:absolute;z-index:9;width:58px;height:12px;pointer-events:none;opacity:.8}.flight-trail i{position:absolute;width:8px;height:4px;border-radius:50%;background:#ffe29a;box-shadow:0 0 8px #ffe29a}.flight-trail i:nth-child(1){left:0;top:4px;opacity:.25}.flight-trail i:nth-child(2){left:14px;top:4px;opacity:.5}.flight-trail i:nth-child(3){left:29px;top:4px;opacity:.8}
 .companion-round-result{position:absolute;z-index:20;left:50%;top:50%;transform:translate(-50%,-50%);width:min(280px,82%);padding:18px 14px;background:#111b27f2;border:4px solid #ffe29a;box-shadow:5px 5px #101722;text-align:center;color:#d8e8d1}
 .companion-round-result .eyebrow{color:#7de1c4;font-size:8px}.companion-round-result h2{margin:8px 0;color:#ffe29a;font:400 16px var(--font-display);text-shadow:2px 2px #101722}.companion-round-result>strong{display:block;color:#bbee66;font:400 28px var(--font-display)}.companion-round-result>strong small{font:800 8px ui-monospace,monospace;color:#d8e8d1}.companion-round-result>span{display:block;margin:8px 0;font:600 11px ui-monospace,monospace}.companion-round-result button{padding:9px 12px;border:2px solid #7de1c4;background:#28633b;color:#fff1d2;font:800 11px ui-monospace,monospace;cursor:pointer}
-.catch-zone{position:absolute;z-index:7;left:73%;top:48%;width:124px;height:124px;transform:translate(-50%,-50%);display:grid;place-items:center;border:4px dashed #ffe29a;border-radius:50%;color:#ffe29a;font-size:10px;letter-spacing:.08em;opacity:.98;animation:catch-pulse 1s steps(2,end) infinite;background:radial-gradient(circle,#ffe29a22 0 35%,#ffe29a0a 36% 100%)}
+.catch-zone{position:absolute;z-index:7;left:73%;top:48%;width:104px;height:104px;transform:translate(-50%,-50%);display:grid;place-items:center;border:4px dashed #ffe29a;border-radius:50%;color:#ffe29a;font-size:10px;letter-spacing:.08em;opacity:.98;animation:catch-pulse 1s steps(2,end) infinite;background:radial-gradient(circle,#ffe29a22 0 35%,#ffe29a0a 36% 100%)}
 .catch-zone.gate-target{border-color:#bbee66;color:#bbee66;width:108px;height:108px;background:radial-gradient(circle,#bbee6622 0 35%,#bbee660a 36% 100%);box-shadow:0 0 18px #bbee6644}
 .catch-zone.gate-target:before{border-color:#bbee6688}
 .catch-zone.gate-target i{background:#bbee66;box-shadow:0 0 14px #bbee66}
@@ -104,7 +105,7 @@
 .throw-button:disabled{opacity:.5;cursor:not-allowed}
 .drag-only-note{display:inline-block;padding:10px 14px;border:2px solid #7de1c4;background:#172936;color:#bbee66;font:800 10px ui-monospace,monospace;letter-spacing:.05em}
 .companion-play-help{display:block;margin-top:10px;text-align:center;color:#9db7ae;font:500 11px/1.35 system-ui,sans-serif}
-@keyframes catch-pulse{50%{transform:translate(-50%,-50%) scale(1.04);opacity:.7}}
+@keyframes catch-pulse{50%{transform:translate(-50%,-50%) scale(1.04);opacity:.7}}@keyframes hazard-pulse{50%{opacity:.2;transform:translate(-50%,-50%) scale(1.12)}}
 @keyframes callout-bob{to{transform:translateY(-3px)}}
 @keyframes park-dog-roam-a{0%,18%{transform:translate(-50%,-50%)}35%,58%{transform:translate(calc(-50% + 34px),calc(-50% - 3px))}75%,100%{transform:translate(calc(-50% - 12px),calc(-50% + 1px))}}
 @keyframes park-dog-roam-b{0%,25%{transform:translate(-50%,-50%)}48%,66%{transform:translate(calc(-50% - 28px),calc(-50% + 4px))}82%,100%{transform:translate(calc(-50% + 18px),calc(-50% - 2px))}}
