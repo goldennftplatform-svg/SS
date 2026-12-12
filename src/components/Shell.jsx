@@ -6,7 +6,7 @@ import { achievementProgress, academyProgress } from '../game/progression.js'
 import { careerRank } from '../data/career.js'
 
 const NAV = [
-  ['home','PLAY'],['empire','EMPIRE HQ'],['map','CAMPAIGN MAP'],['characters','CHARACTERS'],['academy','ACADEMY'],['community','COMMUNITY'],['fame','HALL OF FAME'],['token','$SCUPH']
+  ['home','Play'],['empire','Empire HQ'],['map','Campaign Map'],['characters','Characters'],['academy','Academy'],['community','Community'],['fame','Hall of Fame'],['token','$SCUPH']
 ]
 
 export default function Shell({save,screen,setScreen,children,onToggleSound,muted}){
@@ -27,7 +27,7 @@ export default function Shell({save,screen,setScreen,children,onToggleSound,mute
         <div className="small" style={{marginTop:6}}>Academy {ap.done}/{ap.total}</div>
       </div>
       <nav className="nav-links">
-        {NAV.map(([id,label])=> <button key={id} className={(screen===id || (screen==='locker'&&id==='characters'))?'active':''} onClick={()=>setScreen(id)}>{label}</button>)}
+        {NAV.map(([id,label])=> <button key={id} aria-label={label.toUpperCase()} className={(screen===id || (screen==='locker'&&id==='characters'))?'active':''} onClick={()=>setScreen(id)}>{label}</button>)}
       </nav>
       <div style={{display:'grid',gap:8}}>
         <button className="ghost-btn" onClick={onToggleSound}>{muted?'🔇 Sound off':'🔊 Sound on'}</button>

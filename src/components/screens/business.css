@@ -1,13 +1,13 @@
-.business-screen { max-width: 980px; margin-inline: auto; }
-.business-screen .section-title h2 { font-size: clamp(16px,3vw,28px); }
-.business-screen h3 { font-size: clamp(12px,2vw,18px); margin: 8px 0; }
-.business-screen p,.business-totals,.business-milestones li,.business-table-wrap { font: 500 14px/1.45 system-ui,sans-serif; }
+.business-screen { max-width: 980px; margin-inline: auto; font-family: Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; }
+.business-screen .section-title h2 { font: 750 clamp(24px,4vw,34px)/1.15 Inter,ui-sans-serif,system-ui,sans-serif; letter-spacing:-.02em; text-transform:none; text-shadow:none; }
+.business-screen h3 { font: 750 clamp(17px,2vw,21px)/1.25 Inter,ui-sans-serif,system-ui,sans-serif; margin: 8px 0; letter-spacing:-.01em; }
+.business-screen p,.business-totals,.business-milestones li,.business-table-wrap { font: 450 14px/1.5 Inter,ui-sans-serif,system-ui,sans-serif; }
 .business-screen section+section { margin-top: 14px; }
-.business-summary .primary-btn { min-height: 44px; font-size: 18px; }
+.business-summary .primary-btn { min-height: 44px; font-size: 14px; }
 .business-totals { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 6px; }
-.business-totals div { min-width: 0; border: 1px solid #98764d; background: #261e31; padding: 8px; }
+.business-totals div { min-width: 0; border: 1px solid #ffffff18; border-radius:10px; background: #261e31; padding: 12px; }
 .business-totals dt { color: #ead2af; font-size: 12px; }
-.business-totals dd { margin: 3px 0 0; font-size: clamp(17px,3vw,24px); font-weight: 800; overflow-wrap: anywhere; }
+.business-totals dd { margin: 4px 0 0; font-size: clamp(18px,3vw,25px); font-weight: 750; overflow-wrap: anywhere; letter-spacing:-.02em; }
 .business-profit { color: #c2ec86; }
 .business-loss { color: #ffad99; }
 .business-milestones li { display:flex; justify-content:space-between; flex-wrap:wrap; gap: 3px 10px; }
