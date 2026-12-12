@@ -43,12 +43,14 @@
 .frisbee-obstacle.log{width:52px;height:22px;transform:translate(-50%,-50%) rotate(-8deg)}
 .frisbee-obstacle.log i{inset:4px 0;background:#9a684b;border:3px solid #4b3a39;border-radius:12px}.frisbee-obstacle.log b{right:-2px;top:5px;width:11px;height:11px;border:2px solid #d49a62;border-radius:50%}
 .frisbee-obstacle.rock{width:32px;height:25px}.frisbee-obstacle.rock i{left:3px;bottom:0;width:28px;height:23px;background:#6b7380;border:3px solid #303b4b;clip-path:polygon(18% 100%,0 55%,31% 10%,72% 0,100% 62%,82% 100%)}
-.park-dog{position:absolute;z-index:7;width:46px;height:50px;transform:translate(-50%,-50%);filter:drop-shadow(2px 3px #101722);animation:park-dog-idle 2.4s steps(2,end) infinite var(--dog-delay)}
+.park-dog{position:absolute;z-index:7;width:46px;height:50px;transform:translate(-50%,-50%);filter:drop-shadow(2px 3px #101722)}
 .park-dog-art{width:100%;height:100%;background:transparent!important;border:0!important;box-shadow:none!important}
 .park-dog span{position:absolute;left:50%;bottom:-8px;transform:translateX(-50%);padding:2px 4px;background:#173c42dd;color:#d8e8d1;font:700 7px ui-monospace,monospace;white-space:nowrap}
-.park-dog-1{animation-duration:3s}.park-dog-2{animation-duration:2.7s}
+.park-dog-0{animation:park-dog-roam-a 7s steps(10,end) infinite var(--dog-delay)}.park-dog-1{animation:park-dog-roam-b 9s steps(12,end) infinite var(--dog-delay)}.park-dog-2{animation:park-dog-roam-c 8s steps(11,end) infinite var(--dog-delay)}
+.park-dog-0 .park-dog-art,.park-dog-2 .park-dog-art{animation:dog-run-cycle .42s steps(2,end) infinite}.park-dog-1 .park-dog-art{animation:dog-run-cycle .58s steps(2,end) infinite reverse}
 .park-event{position:absolute;z-index:14;left:50%;top:18%;transform:translateX(-50%);padding:7px 10px;background:#28633b;border:3px solid #ffe29a;color:#ffe29a;box-shadow:3px 3px #101722;font:800 12px var(--font-display);animation:park-event-pop .8s ease-out forwards}
 .park-powerups{position:absolute;z-index:6;right:7%;top:20%;display:flex;gap:7px}.park-powerups i{display:grid;place-items:center;width:34px;height:34px;border:2px solid #7de1c4;background:#172936dd;color:#bbee66;font:800 13px ui-monospace,monospace;font-style:normal;box-shadow:2px 2px #101722}
+.flight-trail{position:absolute;z-index:9;width:58px;height:12px;pointer-events:none;opacity:.8}.flight-trail i{position:absolute;width:8px;height:4px;border-radius:50%;background:#ffe29a;box-shadow:0 0 8px #ffe29a}.flight-trail i:nth-child(1){left:0;top:4px;opacity:.25}.flight-trail i:nth-child(2){left:14px;top:4px;opacity:.5}.flight-trail i:nth-child(3){left:29px;top:4px;opacity:.8}
 .companion-round-result{position:absolute;z-index:20;left:50%;top:50%;transform:translate(-50%,-50%);width:min(280px,82%);padding:18px 14px;background:#111b27f2;border:4px solid #ffe29a;box-shadow:5px 5px #101722;text-align:center;color:#d8e8d1}
 .companion-round-result .eyebrow{color:#7de1c4;font-size:8px}.companion-round-result h2{margin:8px 0;color:#ffe29a;font:400 16px var(--font-display);text-shadow:2px 2px #101722}.companion-round-result>strong{display:block;color:#bbee66;font:400 28px var(--font-display)}.companion-round-result>strong small{font:800 8px ui-monospace,monospace;color:#d8e8d1}.companion-round-result>span{display:block;margin:8px 0;font:600 11px ui-monospace,monospace}.companion-round-result button{padding:9px 12px;border:2px solid #7de1c4;background:#28633b;color:#fff1d2;font:800 11px ui-monospace,monospace;cursor:pointer}
 .catch-zone{position:absolute;z-index:7;left:73%;top:48%;width:116px;height:116px;transform:translate(-50%,-50%);display:grid;place-items:center;border:4px dashed #ffe29a;border-radius:50%;color:#ffe29a;font-size:10px;letter-spacing:.08em;opacity:.95;animation:catch-pulse 1s steps(2,end) infinite;background:#ffe29a0c}
@@ -57,6 +59,8 @@
 .catch-zone b{position:absolute;top:124px;font:800 9px ui-monospace,monospace;color:#ffe29a;white-space:nowrap}
 .frisbee-companion{position:absolute;z-index:8;left:25%;top:68%;width:82px;height:82px;transform:translate(-50%,-50%);transition:left .05s linear,top .05s linear;filter:drop-shadow(3px 4px #071018)}
 .frisbee-companion.running{transition:left .05s linear,top .05s linear}
+.frisbee-companion.running .frisbee-pet{animation:companion-run-cycle .22s steps(2,end) infinite;transform-origin:50% 85%}
+.frisbee-companion.running:after{content:"";position:absolute;left:-18px;bottom:2px;width:10px;height:5px;border-radius:50%;background:#d8e8d188;box-shadow:-13px 4px #d8e8d155,-25px 1px #d8e8d133;animation:run-dust .32s steps(2,end) infinite}
 .frisbee-pet{width:100%;height:100%;background:transparent!important;border:0!important;box-shadow:none!important;image-rendering:pixelated}
 .throw-hint{position:absolute;left:50%;bottom:-13px;transform:translateX(-50%);padding:2px 4px;background:#172936;color:#7de1c4;font-size:8px}
 .sling-lines{position:absolute;inset:0;z-index:9;pointer-events:none;overflow:visible}
@@ -87,7 +91,12 @@
 .companion-play-help{display:block;margin-top:10px;text-align:center;color:#9db7ae;font:500 11px/1.35 system-ui,sans-serif}
 @keyframes catch-pulse{50%{transform:translate(-50%,-50%) scale(1.04);opacity:.7}}
 @keyframes callout-bob{to{transform:translateY(-3px)}}
-@keyframes park-dog-idle{0%,100%{transform:translate(-50%,-50%)}50%{transform:translate(-50%,-54%)}}
+@keyframes park-dog-roam-a{0%,18%{transform:translate(-50%,-50%)}35%,58%{transform:translate(calc(-50% + 34px),calc(-50% - 3px))}75%,100%{transform:translate(calc(-50% - 12px),calc(-50% + 1px))}}
+@keyframes park-dog-roam-b{0%,25%{transform:translate(-50%,-50%)}48%,66%{transform:translate(calc(-50% - 28px),calc(-50% + 4px))}82%,100%{transform:translate(calc(-50% + 18px),calc(-50% - 2px))}}
+@keyframes park-dog-roam-c{0%,15%{transform:translate(-50%,-50%)}40%,61%{transform:translate(calc(-50% + 20px),calc(-50% - 5px))}78%,100%{transform:translate(calc(-50% - 30px),calc(-50% + 2px))}}
+@keyframes dog-run-cycle{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-4px) rotate(2deg)}}
+@keyframes companion-run-cycle{0%,100%{transform:translateY(0) rotate(-3deg) scaleX(1)}50%{transform:translateY(-6px) rotate(3deg) scaleX(1.04)}}
+@keyframes run-dust{50%{opacity:.25;transform:translateX(-7px) scale(.7)}}
 @keyframes park-event-pop{0%{opacity:0;transform:translate(-50%,8px) scale(.8)}30%{opacity:1}100%{opacity:0;transform:translate(-50%,-18px) scale(1.05)}}
 @keyframes score-pop{0%{opacity:0;transform:translate(-50%,10px) scale(.7)}35%{opacity:1}100%{opacity:0;transform:translate(-50%,-20px) scale(1.1)}}
 @media(max-width:600px){.companion-play{padding:10px}.companion-play-header{gap:8px}.companion-play-back{font-size:11px;padding:8px}.companion-play-kicker{font-size:8px}.companion-play-header h1{font-size:19px}.companion-play-card{padding:9px;border-width:3px;box-shadow:4px 4px #071018}.frisbee-arena{min-height:310px;height:55vh}.companion-play-hud{font-size:10px}.frisbee-companion{width:72px;height:72px}.frisbee-disc{width:48px;height:19px}.catch-zone{width:100px;height:100px}.catch-zone b{top:108px}.drag-callout{left:23%;top:56%;font-size:8px}.aim-readout{top:80%;font-size:8px}}

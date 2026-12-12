@@ -98,7 +98,7 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
 
   const animateThrow = useCallback((throwData) => {
     const started = performance.now()
-    const duration = 900
+    const duration = throwData.duration
     const tick = (now) => {
       const progress = clamp((now - started) / duration, 0, 1)
       setFlight({ ...throwData, progress })
@@ -123,9 +123,17 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
     const endX = clamp(ANCHOR.x + power * 2.7, 38, 92)
     const endY = clamp(ANCHOR.y - (pullY / Math.max(power, 1)) * power * .85 - 5, 24, 72)
     const accuracy = Math.hypot(endX - CATCH_TARGET.x, (endY - CATCH_TARGET.y) * .7)
+    const motion = [
+      { arc: 13, duration: 760, spin: 420, wobble: 0.4 },
+      { arc: 25, duration: 1040, spin: 760, wobble: -0.8 },
+      { arc: 8, duration: 680, spin: -560, wobble: 0.2 },
+      { arc: 19, duration: 900, spin: 980, wobble: -0.4 },
+      { arc: 29, duration: 1120, spin: -820, wobble: 0.7 },
+      { arc: 15, duration: 820, spin: 620, wobble: -0.2 },
+    ][(MAX_THROWS - throwsLeft) % 6]
     dragRef.current = null
     setAim(null)
-    animateThrow({ endX, endY, power, accuracy })
+    animateThrow({ endX, endY, power, accuracy, ...motion })
   }, [animateThrow, finished, flight, throwsLeft])
 
   const beginPull = (event) => {
@@ -180,8 +188,8 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
     : flight
       ? {
           left: `${ANCHOR.x + (flight.endX - ANCHOR.x) * flight.progress}%`,
-          top: `${ANCHOR.y + (flight.endY - ANCHOR.y) * flight.progress - Math.sin(flight.progress * Math.PI) * 20}%`,
-          transform: `translate(-50%, -50%) rotate(${flight.progress * 540}deg)`,
+          top: `${ANCHOR.y + (flight.endY - ANCHOR.y) * flight.progress - Math.sin(flight.progress * Math.PI) * flight.arc + Math.sin(flight.progress * Math.PI * 2) * flight.wobble}%`,
+          transform: `translate(-50%, -50%) rotate(${flight.progress * flight.spin}deg)`,
         }
       : { left: `${ANCHOR.x}%`, top: `${ANCHOR.y}%`, transform: 'translate(-50%, -50%)' }
 
@@ -250,6 +258,11 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
           <PetPortrait pet={pet} showBackground={false} className="frisbee-pet" />
           {!flight && !aim && <span className="throw-hint">READY</span>}
         </div>
+        {flight && <div className="flight-trail" style={{
+          left: frisbee.left,
+          top: frisbee.top,
+          transform: `translate(-50%, -50%) rotate(${Math.atan2(flight.endY - ANCHOR.y, flight.endX - ANCHOR.x) * 180 / Math.PI}deg)`,
+        }} aria-hidden="true"><i /><i /><i /></div>}
         <div className="launcher-pad" aria-hidden="true"><i /><b /><em /></div>
         <button className={`frisbee-disc ${aim ? 'being-pulled' : ''}`} style={frisbee} onPointerDown={beginPull} aria-label="Pull frisbee to aim">
           ◉
