@@ -22,12 +22,30 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
   const [message, setMessage] = useState('GRAB THE FRISBEE · PULL LEFT · RELEASE')
   const [finished, setFinished] = useState(false)
   const [lastResult, setLastResult] = useState(null)
+  const [parkEvent, setParkEvent] = useState('')
 
   const obstacles = useMemo(() => [
     { left: 52, top: 48, type: 'shrub', label: 'SHRUB' },
     { left: 70, top: 65, type: 'log', label: 'LOG' },
     { left: 84, top: 40, type: 'rock', label: 'ROCK' },
   ], [])
+  const parkDogs = useMemo(() => {
+    const dogs = []
+    let token = Math.floor(Math.random() * 2222) + 1
+    while (dogs.length < 3) {
+      const candidate = petFor(token)
+      if (candidate.species.kind === 'canine' && candidate.id !== pet.id && !dogs.some(item => item.pet.id === candidate.id)) {
+        dogs.push({
+          pet: candidate,
+          left: [42, 61, 87][dogs.length],
+          top: [39, 72, 57][dogs.length],
+          delay: `${dogs.length * -0.7}s`,
+        })
+      }
+      token = (token + 137) % 2222 + 1
+    }
+    return dogs
+  }, [pet.id])
 
   useEffect(() => () => cancelAnimationFrame(animationRef.current), [])
 
@@ -35,6 +53,7 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
     setFlight(null)
     setAim(null)
     setLastResult(result)
+    setParkEvent(result.hit ? (result.perfect ? 'PACK CHEER!' : 'NICE CATCH!') : 'FRISBEE DOWN')
     setMessage(result.hit
       ? result.perfect ? 'PERFECT CATCH! Your companion nailed it.' : 'Catch! Pull a little farther for a perfect throw.'
       : 'Missed the catch zone. Pull back farther and aim higher.')
@@ -119,6 +138,7 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
     setFlight(null)
     setFinished(false)
     setLastResult(null)
+    setParkEvent('')
     setMessage('GRAB THE FRISBEE · PULL LEFT · RELEASE')
   }
 
@@ -152,7 +172,7 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
         <span>Chain <b className={combo > 1 ? 'chain-hot' : ''}>{combo}×</b></span>
         <span>Pull meter <b>{aim ? Math.round(aim.power / 25 * 100) : 0}%</b></span>
       </div>
-      <div className="companion-level-strip"><b>GARDENS SPRINT</b><span>LAND THE CATCH IN THE GOLD RING</span><b>RUN 01</b></div>
+      <div className="companion-level-strip"><b>GARDENS DOG PARK</b><span>FRISBEE RUN · MAIN LEVEL</span><b>ROUND 01</b></div>
 
       <div
         ref={arenaRef}
@@ -172,8 +192,14 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
         <div className="arena-path" aria-hidden="true" />
         <div className="arena-tree tree-left" aria-hidden="true"><i /><b /><em /></div>
         <div className="arena-tree tree-right" aria-hidden="true"><i /><b /><em /></div>
+        <div className="park-bench" aria-hidden="true"><i /><b /><em /></div>
+        <div className="park-sign" aria-hidden="true"><i /><b>DOG<br />PARK</b></div>
         <div className="arena-flag" aria-hidden="true"><i /><b /></div>
         {obstacles.map((obstacle, index) => <div key={index} className={`frisbee-obstacle ${obstacle.type}`} style={{ left: `${obstacle.left}%`, top: `${obstacle.top}%` }} aria-label={obstacle.label}><i /><b /></div>)}
+        {parkDogs.map((dog, index) => <div key={dog.pet.id} className={`park-dog park-dog-${index}`} style={{ left: `${dog.left}%`, top: `${dog.top}%`, '--dog-delay': dog.delay }} aria-label={`${dog.pet.name}, park dog`}>
+          <PetPortrait pet={dog.pet} showBackground={false} className="park-dog-art" />
+          <span>{dog.pet.name}</span>
+        </div>)}
         <div className="catch-zone" style={{ left: `${CATCH_TARGET.x}%`, top: `${CATCH_TARGET.y}%` }}><i /><b>DROP HERE</b></div>
         {!flight && <svg className="sling-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
           <line x1={ANCHOR.x} y1={ANCHOR.y} x2={aim?.x ?? ANCHOR.x} y2={aim?.y ?? ANCHOR.y} />
@@ -195,6 +221,7 @@ export default function CompanionPlay({ tokenId = 2, onQuit }) {
           ◉
         </button>
         {aim && <div className="aim-readout"><b>{Math.round(aim.power / 25 * 100)}%</b> POWER <span>{Math.round(aim.angle)}°</span></div>}
+        {parkEvent && !flight && <div className="park-event">{parkEvent}</div>}
         {lastResult && !flight && <div className={`throw-result ${lastResult.hit ? 'hit' : 'miss'}`}>{lastResult.hit ? `+${lastResult.points}` : 'MISS'}</div>}
       </div>
 
