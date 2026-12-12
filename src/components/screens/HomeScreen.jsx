@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react'
+import React, { useEffect, useState } from 'react'
 import { CHARACTERS } from '../../data/gameData.js'
 import { cities, owned, open, count } from '../../game/region.js'
 import { achievementProgress, academyProgress } from '../../game/progression.js'
@@ -23,6 +23,11 @@ const MODES = [
 ]
 
 export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialChange}){
+  const [motionEnabled, setMotionEnabled] = useState(() => {
+    if (typeof window === 'undefined') return true
+    const saved = window.localStorage.getItem('scuph-motion')
+    return saved ? saved === 'on' : !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  })
   const active = CHARACTERS.find(c=>c.id===save.activeCharacter)||CHARACTERS[0]
   const xp = progressToNextLevel(save.xp, save.level)
   const ach = achievementProgress(save)
@@ -46,7 +51,12 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
     return () => window.removeEventListener('keydown',keydown)
   }, [onPlay])
 
-  return <div className="dispatch-home">
+  const toggleMotion = () => setMotionEnabled(value => {
+    const next = !value
+    window.localStorage.setItem('scuph-motion', next ? 'on' : 'off')
+    return next
+  })
+  return <div className={`dispatch-home ${motionEnabled ? 'motion-enabled' : 'motion-paused'}`}>
     <section className="camp-banner" aria-labelledby="camp-title">
       <OlympusCamp heroId={active.id} gear={save.gear} gearMarks={save.gearMarks}/>
       <div className="camp-copy">
@@ -55,6 +65,9 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
         <p>Ride the route. Clear the yard. Build your crew.</p>
         <button className="primary-btn" onClick={()=>onNavigate('map')}>Open Campaign Map →</button>
         <button className="ghost-btn camp-daily-link" onClick={()=>onNavigate('empire')}>Daily Dispatch &amp; HQ</button>
+        <button className="camp-motion-toggle" onClick={toggleMotion} aria-pressed={motionEnabled}>
+          {motionEnabled ? 'Motion: On' : 'Motion: Off'}
+        </button>
       </div>
       <div className="camp-status">
         <div><span className="eyebrow">ACTIVE HERO</span><strong>{active.name}</strong><span>{active.title} · {active.perkShort}</span></div>

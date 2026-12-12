@@ -26,6 +26,8 @@
 .camp-copy p { margin: 0 0 14px; color: #ede2cc; font-size: 14px; }
 .dispatch-home button { min-height: 44px; }
 .camp-copy button, .camp-links button { font-size: 18px; }
+.camp-motion-toggle { display:block; margin-top:10px; padding:5px 8px; border:1px solid #8f7992; background:#211d28; color:#d7c59f; font:700 12px system-ui,sans-serif; cursor:pointer; }
+.camp-motion-toggle[aria-pressed="true"] { border-color:#84f000; color:#fff1d2; }
 .camp-daily-link { display:block; margin-top:8px; }
 .olympus-camp {
   grid-area: 1 / 2;
@@ -64,6 +66,19 @@
 @keyframes camp-dog-run-a { 0%,100% { transform:translateX(0); } 48% { transform:translateX(95%); } 50% { transform:translateX(95%) scaleX(-1); } 98% { transform:translateX(0) scaleX(-1); } }
 @keyframes camp-dog-run-b { 0%,100% { transform:translateX(0) scaleX(-1); } 48% { transform:translateX(-110%) scaleX(-1); } 50% { transform:translateX(-110%); } 98% { transform:translateX(0); } }
 @keyframes camp-leaf-drift { 0% { opacity:0; transform:translate(0,-10px) rotate(0); } 15%,75% { opacity:1; } 100% { opacity:0; transform:translate(28px,70px) rotate(210deg); } }
+.dispatch-home.motion-paused .camp-clouds,.dispatch-home.motion-paused .camp-birds,.dispatch-home.motion-paused .camp-rabbit,.dispatch-home.motion-paused .camp-animal,.dispatch-home.motion-paused .camp-animal .pixel-hero-frame,.dispatch-home.motion-paused .camp-wildlife,.dispatch-home.motion-paused .camp-wildlife .pixel-hero-frame,.dispatch-home.motion-paused .camp-leaf { animation:none!important; }
+.dispatch-home.motion-enabled .camp-clouds { animation:camp-clouds 16s steps(36) infinite alternate!important; }
+.dispatch-home.motion-enabled .camp-birds { animation:camp-birds 10s linear infinite!important; }
+.dispatch-home.motion-enabled .camp-birds-high { animation-duration:13s!important; animation-delay:-5s!important; }
+.dispatch-home.motion-enabled .camp-rabbit { animation:camp-rabbit 3s steps(1) infinite!important; }
+.dispatch-home.motion-enabled .camp-scout { animation:camp-patrol 5s steps(16) infinite alternate!important; }
+.dispatch-home.motion-enabled .camp-cleo { animation:camp-patrol 6s steps(16) infinite alternate-reverse!important; }
+.dispatch-home.motion-enabled .camp-scout .pixel-hero-frame { animation:yard-sprite .36s steps(1) infinite!important; }
+.dispatch-home.motion-enabled .camp-cleo .pixel-hero-frame { animation:yard-sprite .48s steps(1) infinite!important; }
+.dispatch-home.motion-enabled .camp-wildlife .pixel-hero-frame { animation:yard-sprite .38s steps(1) infinite!important; }
+.dispatch-home.motion-enabled .camp-dog-a { animation:camp-dog-run-a 7s steps(18) infinite!important; }
+.dispatch-home.motion-enabled .camp-dog-b { animation:camp-dog-run-b 9s steps(22) infinite!important; }
+.dispatch-home.motion-enabled .camp-leaf { animation:camp-leaf-drift 6s linear infinite!important; }
 .camp-status {
   grid-column: 1 / -1;
   display: grid;
