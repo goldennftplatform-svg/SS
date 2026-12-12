@@ -103,3 +103,18 @@
 @keyframes park-event-pop{0%{opacity:0;transform:translate(-50%,8px) scale(.8)}30%{opacity:1}100%{opacity:0;transform:translate(-50%,-18px) scale(1.05)}}
 @keyframes score-pop{0%{opacity:0;transform:translate(-50%,10px) scale(.7)}35%{opacity:1}100%{opacity:0;transform:translate(-50%,-20px) scale(1.1)}}
 @media(max-width:600px){.companion-play{padding:10px}.companion-play-header{gap:8px}.companion-play-back{font-size:11px;padding:8px}.companion-play-kicker{font-size:8px}.companion-play-header h1{font-size:19px}.companion-play-card{padding:9px;border-width:3px;box-shadow:4px 4px #071018}.frisbee-arena{min-height:310px;height:55vh}.companion-play-hud{font-size:10px}.frisbee-companion{width:72px;height:72px}.frisbee-disc{width:48px;height:19px}.catch-zone{width:100px;height:100px}.catch-zone b{top:108px}.drag-callout{left:23%;top:56%;font-size:8px}.aim-readout{top:80%;font-size:8px}}
+
+/* Clear, direct tutorial treatment: the player follows the disc, not a sling diagram. */
+.companion-objective{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:9px;margin:0 0 8px;padding:7px 9px;background:#28633b;border:2px solid #bbee66;color:#fff1d2;font-size:10px}
+.companion-objective span{color:#bbee66;font-size:8px;font-weight:900;letter-spacing:.1em}.companion-objective b{font-weight:800}.companion-objective em{color:#ffe29a;font-size:8px;font-style:normal;white-space:nowrap}
+.throw-tutorial{position:absolute;z-index:13;left:4%;top:8%;display:flex;align-items:center;gap:9px;padding:8px 10px;background:#102430f5;border:3px solid #ffe29a;box-shadow:3px 3px #101722;color:#fff1d2;animation:tutorial-pulse 1.2s steps(2,end) infinite alternate}
+.throw-tutorial b,.throw-tutorial strong,.throw-tutorial small{display:block}.throw-tutorial b{font-size:10px}.throw-tutorial strong{margin-top:3px;color:#bbee66;font-size:13px}.throw-tutorial small{margin-top:3px;color:#ffe29a;font-size:8px}
+.ghost-throw-disc{display:grid;place-items:center;width:28px;height:12px;border:2px solid #ffe29a;border-radius:50%;color:#ffe29a;font-size:9px;animation:ghost-drag 1.2s steps(4,end) infinite}
+.frisbee-disc{width:58px;height:25px;border-width:4px;box-shadow:3px 4px #101722,0 0 13px #ffe29a99}
+.launch-spot{position:absolute;z-index:6;left:25%;top:68%;width:102px;height:62px;transform:translate(-50%,-50%);border:3px dashed #7de1c4;border-radius:50%;background:#173c4233;box-shadow:0 0 20px #7de1c433;pointer-events:none}
+.launch-spot:before{content:"";position:absolute;left:100%;top:50%;width:70px;border-top:3px dotted #ffe29a;opacity:.75}
+.launch-spot i{position:absolute;left:50%;bottom:-18px;transform:translateX(-50%);padding:3px 5px;background:#172936;color:#7de1c4;font:900 8px ui-monospace,monospace;font-style:normal}
+.sling-lines,.drag-callout,.launcher-pad{display:none!important}
+.companion-round-result>em{display:block;margin:7px 0;color:#ffe29a;font:900 10px ui-monospace,monospace;font-style:normal}
+@keyframes tutorial-pulse{to{border-color:#bbee66;transform:translateY(-2px)}}@keyframes ghost-drag{0%,100%{transform:translateX(0)}50%{transform:translateX(-12px)}}
+@media(max-width:600px){.companion-objective{grid-template-columns:1fr;gap:3px}.companion-objective em{white-space:normal}.throw-tutorial{left:3%;top:5%;padding:6px 7px}.throw-tutorial b{font-size:8px}.throw-tutorial strong{font-size:11px}.launch-spot{width:84px;height:52px}.launch-spot:before{width:44px}.frisbee-disc{width:58px;height:24px}}

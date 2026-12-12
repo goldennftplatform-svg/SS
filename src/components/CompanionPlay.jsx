@@ -20,18 +20,18 @@ const targetFor = (level, throwNumber) => level === 'obstacle'
   ? OBSTACLE_TARGETS[throwNumber % OBSTACLE_TARGETS.length]
   : CATCH_TARGET
 const LEVELS = {
-  classic: { name: 'Classic Fetch', kicker: 'CATCH · CHAIN · SCORE', obstacles: [
+  classic: { name: 'Classic Fetch', kicker: 'CATCH · CHAIN · SCORE', objective: 'Catch 4 frisbees to earn the Park Pup badge.', reward: 'PARK PUP BADGE', obstacles: [
     { left: 52, top: 48, type: 'shrub', label: 'SHRUB' },
     { left: 70, top: 65, type: 'log', label: 'LOG' },
     { left: 84, top: 40, type: 'rock', label: 'ROCK' },
   ] },
-  obstacle: { name: 'Obstacle Course', kicker: 'JUMP · DODGE · FETCH', obstacles: [
+  obstacle: { name: 'Obstacle Course', kicker: 'JUMP · DODGE · FETCH', objective: 'Clear 4 of 6 gates without crashing.', reward: 'CLEAN RUN BADGE', obstacles: [
     { left: 52, top: 35, type: 'shrub', label: 'SHRUB' },
     { left: 61, top: 64, type: 'log', label: 'LOG' },
     { left: 72, top: 38, type: 'rock', label: 'ROCK' },
     { left: 81, top: 54, type: 'log', label: 'LOG' },
   ] },
-  power: { name: 'Power Up Mode', kicker: 'SPEED · MAGNET · SHIELD', obstacles: [
+  power: { name: 'Power Up Mode', kicker: 'SPEED · MAGNET · SHIELD', objective: 'Chain catches and double your park score.', reward: 'ZOOMIES BADGE', obstacles: [
     { left: 61, top: 66, type: 'shrub', label: 'SHRUB' },
     { left: 87, top: 39, type: 'rock', label: 'ROCK' },
   ] },
@@ -48,7 +48,7 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
   const [combo, setCombo] = useState(0)
   const [aim, setAim] = useState(null)
   const [flight, setFlight] = useState(null)
-  const [message, setMessage] = useState('GRAB THE FRISBEE · PULL LEFT · RELEASE')
+  const [message, setMessage] = useState('TOUCH THE DISC · DRAG LEFT · RELEASE')
   const [finished, setFinished] = useState(false)
   const [lastResult, setLastResult] = useState(null)
   const [parkEvent, setParkEvent] = useState('')
@@ -171,7 +171,7 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
     event.currentTarget.setPointerCapture?.(event.pointerId)
     dragRef.current = { pointerId: event.pointerId }
     setLastResult(null)
-    setMessage('Nice. Pull back and watch the meter.')
+    setMessage('Keep holding. Aim the disc at the gold ring, then let go.')
   }
 
   const movePull = (event) => {
@@ -210,7 +210,7 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
     setCatches(0)
     setPerfectCatches(0)
     roundCompleteRef.current = false
-    setMessage('GRAB THE FRISBEE · PULL LEFT · RELEASE')
+    setMessage('TOUCH THE DISC · DRAG LEFT · RELEASE')
   }
 
   const frisbee = aim
@@ -244,6 +244,7 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
         <span>{level === 'obstacle' ? 'Gates' : 'Best'} <b>{level === 'obstacle' ? `${catches}/${MAX_THROWS}` : Math.max(bestScore, score)}</b></span>
       </div>
       <div className="companion-level-strip"><b>GARDENS DOG PARK</b><span>{levelData.name.toUpperCase()} · {levelData.kicker}</span><b>ROUND 01</b></div>
+      <div className="companion-objective"><span>YOUR JOB</span><b>{levelData.objective}</b><em>Reward: {levelData.reward}</em></div>
 
       <div
         ref={arenaRef}
@@ -273,11 +274,10 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
         </div>)}
         <div className={`catch-zone ${level === 'obstacle' ? 'gate-target' : ''}`} style={{ left: `${activeTarget.x}%`, top: `${activeTarget.y}%` }}><i /><b>{level === 'obstacle' ? `GATE ${MAX_THROWS - throwsLeft + 1}` : 'DROP HERE'}</b></div>
         {level === 'power' && <div className="park-powerups" aria-label="Power up mode bonuses"><i>⚡</i><i>2×</i><i>✚</i></div>}
-        {!flight && <svg className="sling-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-          <line x1={ANCHOR.x} y1={ANCHOR.y} x2={aim?.x ?? ANCHOR.x} y2={aim?.y ?? ANCHOR.y} />
-          <line x1={ANCHOR.x} y1={ANCHOR.y} x2={aim?.x ?? ANCHOR.x} y2={aim?.y ?? ANCHOR.y} />
-        </svg>}
-        {!flight && !aim && <div className="drag-callout"><b>1</b> GRAB DISC <span>← PULL LEFT</span><em>2 RELEASE</em></div>}
+        {!flight && !aim && <div className="throw-tutorial" aria-label="How to throw">
+          <div className="ghost-throw-disc">●</div>
+          <div><b>TOUCH THE BIG DISC</b><strong>← DRAG LEFT</strong><small>LET GO TO THROW</small></div>
+        </div>}
         <div className="trajectory" aria-hidden="true">
           {Array.from({ length: 7 }, (_, index) => <i key={index} style={aim ? {
             left: `${ANCHOR.x + (activeTarget.x - ANCHOR.x) * (index + 1) / 8}%`,
@@ -293,7 +293,7 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
           top: frisbee.top,
           transform: `translate(-50%, -50%) rotate(${Math.atan2(flight.endY - ANCHOR.y, flight.endX - ANCHOR.x) * 180 / Math.PI}deg)`,
         }} aria-hidden="true"><i /><i /><i /></div>}
-        <div className="launcher-pad" aria-hidden="true"><i /><b /><em /></div>
+        <div className="launch-spot" aria-hidden="true"><i>START</i></div>
         <button className={`frisbee-disc ${aim ? 'being-pulled' : ''}`} style={frisbee} onPointerDown={beginPull} aria-label="Pull frisbee to aim">
           ◉
         </button>
@@ -305,15 +305,16 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
           <h2>{score > bestScore ? 'NEW PARK RECORD' : 'GOOD RUN'}</h2>
           <strong>{score} <small>POINTS</small></strong>
           <span>{catches} catches · {perfectCatches} perfect</span>
+          <em>{levelData.reward}</em>
           <button onClick={reset}>RUN IT BACK</button>
         </div>}
       </div>
 
       <p className="companion-play-message" role="status">{message}</p>
       <div className="companion-play-actions">
-        {!finished && <span className="drag-only-note">{flight ? 'COMPANION CHASING…' : 'DRAG THE FRISBEE TO THROW'}</span>}
+        {!finished && <span className="drag-only-note">{flight ? 'COMPANION CHASING…' : 'TOUCH DISC · DRAG LEFT · RELEASE'}</span>}
       </div>
-      <small className="companion-play-help">{level === 'obstacle' ? 'Each throw has a new gate. Clear the obstacles, then land inside the ring.' : `Mastery Lv ${masteryLevel} · No shortcut throws · drag the big frisbee left, then release.`}</small>
+      <small className="companion-play-help">{level === 'obstacle' ? 'Clear the green gate, dodge the park objects, and build a clean-run badge.' : `Mastery Lv ${masteryLevel} · Touch the disc, drag left, release, and watch your dog run.`}</small>
     </section>
   </main>
 }
