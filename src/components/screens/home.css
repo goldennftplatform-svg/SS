@@ -40,6 +40,7 @@
 .olympus-camp > svg { display: block; width: 100%; height: 100%; }
 .camp-clouds { animation: camp-clouds 16s steps(36) infinite alternate; }
 .camp-birds { animation: camp-birds 10s linear infinite; }
+.camp-birds-high { animation-duration: 13s; animation-delay: -5s; }
 .camp-rabbit { animation: camp-rabbit 3s steps(1) infinite; }
 .camp-animal { position: absolute; width: 13%; min-width: 30px; aspect-ratio: 1; }
 .camp-animal::before {
@@ -50,10 +51,19 @@
 .camp-cleo { left: 57%; bottom: 15%; animation: camp-patrol 6s steps(16) infinite alternate-reverse; }
 .camp-cleo .pixel-hero-frame { --frame-row: 25%; animation-duration: .48s; }
 .camp-lead { left: 42%; bottom: -3%; width: 23%; }
+.camp-wildlife { position:absolute; z-index:4; width:10%; min-width:30px; aspect-ratio:1; filter:drop-shadow(2px 3px #262b3a); }
+.camp-wildlife .pixel-hero-frame { width:100%; --frame-row:25%; animation-duration:.38s; }
+.camp-dog-a { left:7%; bottom:9%; animation:camp-dog-run-a 7s steps(18) infinite; }
+.camp-dog-b { right:5%; bottom:12%; transform:scale(.78); animation:camp-dog-run-b 9s steps(22) infinite; }
+.camp-leaf { position:absolute; z-index:8; width:5px; height:8px; background:#f8bb76; border:1px solid #8f6564; transform:rotate(35deg); animation:camp-leaf-drift 6s linear infinite; }
+.camp-leaf-a { left:19%; top:39%; animation-delay:-1s; }.camp-leaf-b { left:68%; top:28%; animation-delay:-3.5s; transform:scale(.7) rotate(-25deg); }.camp-leaf-c { left:84%; top:48%; animation-delay:-5s; transform:scale(.55) rotate(50deg); }
 @keyframes camp-clouds { to { transform: translateX(18px); } }
 @keyframes camp-birds { from { transform: translate(-36px, 22px); } to { transform: translate(320px, 16px); } }
 @keyframes camp-rabbit { 12%, 22% { transform: translate(-2px,-3px); } 18%, 28% { transform: translate(-4px,0); } }
 @keyframes camp-patrol { to { transform: translateX(115%); } }
+@keyframes camp-dog-run-a { 0%,100% { transform:translateX(0); } 48% { transform:translateX(95%); } 50% { transform:translateX(95%) scaleX(-1); } 98% { transform:translateX(0) scaleX(-1); } }
+@keyframes camp-dog-run-b { 0%,100% { transform:translateX(0) scaleX(-1); } 48% { transform:translateX(-110%) scaleX(-1); } 50% { transform:translateX(-110%); } 98% { transform:translateX(0); } }
+@keyframes camp-leaf-drift { 0% { opacity:0; transform:translate(0,-10px) rotate(0); } 15%,75% { opacity:1; } 100% { opacity:0; transform:translate(28px,70px) rotate(210deg); } }
 .camp-status {
   grid-column: 1 / -1;
   display: grid;
@@ -111,6 +121,6 @@
   .dispatch-title span,.dispatch-mode-art kbd { display: none; }
 }
 @media(prefers-reduced-motion:reduce) {
-  .camp-clouds,.camp-birds,.camp-rabbit,.camp-animal,.camp-animal .pixel-hero-frame { animation: none; }
+  .camp-clouds,.camp-birds,.camp-rabbit,.camp-animal,.camp-animal .pixel-hero-frame,.camp-wildlife,.camp-wildlife .pixel-hero-frame,.camp-leaf { animation: none; }
   .camp-birds { transform:translate(45px,18px); }
 }

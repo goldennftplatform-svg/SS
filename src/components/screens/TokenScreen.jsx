@@ -17,7 +17,7 @@ export default function TokenScreen({ save, onPlayWorld }){
     <div className="section-title"><h2>Game Rewards &amp; $SCUPH</h2></div>
 
     <section className="panel-card reward-policy" aria-labelledby="game-rewards-title">
-      <div className="eyebrow">PLAYER DISCLOSURE</div>
+      <div className="eyebrow">Player disclosure</div>
       <h3 id="game-rewards-title">Game coins are not $SCUPH</h3>
       <p className="notice token-disclaimer"><strong>{GAME_REWARD_NOTICE}</strong></p>
       <RewardDisclosure/>
@@ -50,15 +50,15 @@ export default function TokenScreen({ save, onPlayWorld }){
       <WalletLinkPanel />
       <section className="panel-card companion-world-launch">
         <div>
-          <div className="eyebrow">PLAYABLE COMPANION WORLD · FREE SAMPLE</div>
+          <div className="eyebrow">Playable companion world · free sample</div>
           <h3>Gardens Dog Park</h3>
           <p>Classic Fetch is the main Companion Play level: pull the frisbee, release, and watch your pet chase it through a living dog park. No NFT or wallet required.</p>
           <p className="small">Best score: <strong>{save?.companionPlay?.bestScore || 0}</strong> · Rounds: <strong>{save?.companionPlay?.rounds || 0}</strong> · Mastery: <strong>Lv {save?.companionMastery?.[String(save?.companionPfp || 2)]?.level || 1}</strong></p>
         </div>
         <div className="companion-level-buttons">
-          <button className="primary-btn" onClick={() => onPlayWorld('classic')}>PLAY CLASSIC FETCH →</button>
-          <button className="ghost-btn" onClick={() => onPlayWorld('obstacle')}>OBSTACLE COURSE</button>
-          <button className="ghost-btn" onClick={() => onPlayWorld('power')}>POWER UP MODE</button>
+          <button className="primary-btn" onClick={() => onPlayWorld('classic')}>Play classic fetch →</button>
+          <button className="ghost-btn" onClick={() => onPlayWorld('obstacle')}>Obstacle course</button>
+          <button className="ghost-btn" onClick={() => onPlayWorld('power')}>Power-up mode</button>
         </div>
       </section>
       <PetCollection />

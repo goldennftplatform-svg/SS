@@ -37,7 +37,15 @@ export default function OlympusCamp({ heroId, gear, gearMarks }) {
         <path fill="#d6b4aa" d="M4 0h8v-4h2v-7h2v9h3v-9h2v12h2v3H4z"/>
         <path fill="#503946" d="M18-1h2v2h-2z"/><path fill="#f8dec7" d="M1-1h4v4H1z"/>
       </g></g>
+      <g className="camp-birds camp-birds-high" fill="#302a48">
+        <path d="M76 18h5v2h3v-2h5v2h-4v2h-5v-2h-4zm74 12h4v2h3v-2h4v2h-3v2h-5v-2h-3z"/>
+      </g>
     </svg>
+    <span className="camp-wildlife camp-dog-a"><span className="pixel-hero-frame" data-hero="sir-wags"/></span>
+    <span className="camp-wildlife camp-dog-b"><span className="pixel-hero-frame" data-hero="captain-sunbeam"/></span>
+    <span className="camp-leaf camp-leaf-a" aria-hidden="true" />
+    <span className="camp-leaf camp-leaf-b" aria-hidden="true" />
+    <span className="camp-leaf camp-leaf-c" aria-hidden="true" />
     <span className="camp-animal camp-scout"><span className="pixel-hero-frame" data-hero="hopscotch"/></span>
     <span className="camp-animal camp-cleo"><span className="pixel-hero-frame" data-hero="duchess-litterly"/></span>
     <span className="camp-animal camp-lead"><span className="pixel-hero-frame" data-hero={heroId}><GearOverlay characterId={heroId} gear={gear} marks={gearMarks}/></span></span>
