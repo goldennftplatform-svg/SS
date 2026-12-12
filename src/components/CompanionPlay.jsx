@@ -326,18 +326,26 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
         <div className="frisbee-sun" />
         <div className="frisbee-cloud cloud-one">▰</div>
         <div className="frisbee-cloud cloud-two">▰</div>
+        <div className="park-sky-life" aria-hidden="true">
+          <div className="park-birds flock-one"><i /><i /></div>
+          <div className="park-birds flock-two"><i /><i /></div>
+          <div className="park-butterfly butterfly-one"><i /><b /></div>
+          <div className="park-butterfly butterfly-two"><i /><b /></div>
+        </div>
         <div className="frisbee-hill hill-back" />
         <div className="frisbee-hill hill-front" />
         <div className="arena-path" aria-hidden="true" />
         <div className="arena-tree tree-left" aria-hidden="true"><i /><b /><em /></div>
         <div className="arena-tree tree-right" aria-hidden="true"><i /><b /><em /></div>
+        <div className="park-bush bush-left" aria-hidden="true"><i /><b /><em /></div>
+        <div className="park-bush bush-right" aria-hidden="true"><i /><b /><em /></div>
         <div className="park-bench" aria-hidden="true"><i /><b /><em /></div>
         <div className="park-sign" aria-hidden="true"><i /><b>DOG<br />PARK</b></div>
         <div className="arena-flag" aria-hidden="true"><i /><b /></div>
         {obstacles.map((obstacle, index) => <div key={index} className={`frisbee-obstacle ${obstacle.type}`} style={{ left: `${obstacle.left}%`, top: `${obstacle.top}%` }} aria-label={obstacle.label}><i /><b /></div>)}
         {parkPets.map((parkPet, index) => <div key={parkPet.pet.id} className={`park-dog park-pet-hazard park-dog-${index}`} style={{ left: `${parkPet.left}%`, top: `${parkPet.top}%`, '--dog-delay': parkPet.delay }} aria-label={`${parkPet.pet.name}, park pet hazard`}>
           <PetPortrait pet={parkPet.pet} showBackground={false} className="park-dog-art" />
-          <span>{parkPet.pet.name}</span>
+          <span aria-hidden="true">●</span>
         </div>)}
         <div className={`catch-zone ${level === 'obstacle' ? 'gate-target' : ''}`} style={{ left: `${activeTarget.x}%`, top: `${activeTarget.y}%` }}><i /><b>{level === 'obstacle' ? `GATE ${MAX_THROWS - throwsLeft + 1}` : 'DROP HERE'}</b></div>
         {aim && landing && <div className="landing-preview" style={{ left: `${landing.x}%`, top: `${landing.y}%` }} aria-hidden="true">LAND</div>}
