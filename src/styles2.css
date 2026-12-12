@@ -391,6 +391,22 @@ body { background:
   border-radius:14px;
   box-shadow:0 8px 24px #0004;
 }
+.scuph-shell .shell-main,
+.scuph-shell .panel-card,
+.scuph-shell .stat-card,
+.scuph-shell .mode-card,
+.scuph-shell .character-card,
+.scuph-shell .grid-2,
+.scuph-shell .grid-3 {
+  min-width:0;
+}
+.scuph-shell .shell-main { overflow-x:hidden; }
+.scuph-shell img,
+.scuph-shell svg { max-width:100%; }
+.scuph-shell button,
+.scuph-shell a { overflow-wrap:anywhere; }
+.scuph-shell .career-actions,
+.scuph-shell .rider-actions { display:flex; flex-wrap:wrap; gap:8px; }
 .asset-slot { border:2px solid #FFC53D55; background:#101010; padding:10px; text-align:center; }
 .asset-slot img { width:64px; height:64px; image-rendering:pixelated; }
 
@@ -488,6 +504,12 @@ body { background:
   .scuph-shell .community-achievements { padding:12px; }
   .scuph-shell .community-feature .panel-card { padding:12px; }
   .scuph-shell .characters-screen .grid-2 { margin-top:0; }
+  .scuph-shell .career-actions,
+  .scuph-shell .rider-actions { display:grid; grid-template-columns:1fr; }
+  .scuph-shell .career-actions > *,
+  .scuph-shell .rider-actions > * { width:100%; margin:0; text-align:center; }
+  .scuph-shell .academy-screen .academy-steps { gap:5px; }
+  .scuph-shell .academy-screen .academy-fieldwork { margin-top:10px; }
 }
 
 /* Finish screen: keep the receipt centered and readable on every viewport. */
