@@ -49,17 +49,29 @@
 .park-dog-0{animation:park-dog-roam-a 7s steps(10,end) infinite var(--dog-delay)}.park-dog-1{animation:park-dog-roam-b 9s steps(12,end) infinite var(--dog-delay)}.park-dog-2{animation:park-dog-roam-c 8s steps(11,end) infinite var(--dog-delay)}
 .park-dog-0 .park-dog-art,.park-dog-2 .park-dog-art{animation:dog-run-cycle .42s steps(2,end) infinite}.park-dog-1 .park-dog-art{animation:dog-run-cycle .58s steps(2,end) infinite reverse}
 .park-event{position:absolute;z-index:14;left:50%;top:18%;transform:translateX(-50%);padding:7px 10px;background:#28633b;border:3px solid #ffe29a;color:#ffe29a;box-shadow:3px 3px #101722;font:800 12px var(--font-display);animation:park-event-pop .8s ease-out forwards}
+.frisbee-arena.is-slow-mo{filter:saturate(1.35) brightness(1.08)}
+.frisbee-companion.dog-state-jumping,.frisbee-companion.dog-state-diving{transform:translate(-50%,-50%) scale(1.12) rotate(-5deg)}
+.frisbee-companion.dog-state-diving{transform:translate(-50%,-50%) rotate(-15deg) scale(1.18)}
+.frisbee-companion.dog-state-catching{filter:drop-shadow(0 0 12px #bbee66) drop-shadow(3px 4px #071018)}
+.dog-status{margin:6px 0 2px;text-align:center;color:#7de1c4;font:800 9px ui-monospace,monospace;letter-spacing:.08em}
+.dog-status b{color:#bbee66}
+.catch-impact{position:absolute;z-index:16;left:50%;top:48%;width:90px;height:90px;pointer-events:none;transform:translate(-50%,-50%);animation:catch-impact-pop .7s ease-out forwards}
+.catch-impact i{position:absolute;left:50%;top:50%;width:3px;height:42px;background:#ffe29a;transform-origin:50% 0;box-shadow:0 0 8px #ffe29a}
+.catch-impact i:nth-child(1){transform:rotate(0deg) translateY(-25px)}.catch-impact i:nth-child(2){transform:rotate(120deg) translateY(-25px)}.catch-impact i:nth-child(3){transform:rotate(240deg) translateY(-25px)}
+.catch-impact b{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:#bbee66;font-size:22px;text-shadow:2px 2px #101722}
 .park-powerups{position:absolute;z-index:6;right:7%;top:20%;display:flex;gap:7px}.park-powerups i{display:grid;place-items:center;width:34px;height:34px;border:2px solid #7de1c4;background:#172936dd;color:#bbee66;font:800 13px ui-monospace,monospace;font-style:normal;box-shadow:2px 2px #101722}
 .flight-trail{position:absolute;z-index:9;width:58px;height:12px;pointer-events:none;opacity:.8}.flight-trail i{position:absolute;width:8px;height:4px;border-radius:50%;background:#ffe29a;box-shadow:0 0 8px #ffe29a}.flight-trail i:nth-child(1){left:0;top:4px;opacity:.25}.flight-trail i:nth-child(2){left:14px;top:4px;opacity:.5}.flight-trail i:nth-child(3){left:29px;top:4px;opacity:.8}
 .companion-round-result{position:absolute;z-index:20;left:50%;top:50%;transform:translate(-50%,-50%);width:min(280px,82%);padding:18px 14px;background:#111b27f2;border:4px solid #ffe29a;box-shadow:5px 5px #101722;text-align:center;color:#d8e8d1}
 .companion-round-result .eyebrow{color:#7de1c4;font-size:8px}.companion-round-result h2{margin:8px 0;color:#ffe29a;font:400 16px var(--font-display);text-shadow:2px 2px #101722}.companion-round-result>strong{display:block;color:#bbee66;font:400 28px var(--font-display)}.companion-round-result>strong small{font:800 8px ui-monospace,monospace;color:#d8e8d1}.companion-round-result>span{display:block;margin:8px 0;font:600 11px ui-monospace,monospace}.companion-round-result button{padding:9px 12px;border:2px solid #7de1c4;background:#28633b;color:#fff1d2;font:800 11px ui-monospace,monospace;cursor:pointer}
-.catch-zone{position:absolute;z-index:7;left:73%;top:48%;width:116px;height:116px;transform:translate(-50%,-50%);display:grid;place-items:center;border:4px dashed #ffe29a;border-radius:50%;color:#ffe29a;font-size:10px;letter-spacing:.08em;opacity:.95;animation:catch-pulse 1s steps(2,end) infinite;background:#ffe29a0c}
-.catch-zone.gate-target{border-color:#bbee66;color:#bbee66;width:92px;height:92px;background:#bbee6612;box-shadow:0 0 18px #bbee6644}
+.catch-zone{position:absolute;z-index:7;left:73%;top:48%;width:124px;height:124px;transform:translate(-50%,-50%);display:grid;place-items:center;border:4px dashed #ffe29a;border-radius:50%;color:#ffe29a;font-size:10px;letter-spacing:.08em;opacity:.98;animation:catch-pulse 1s steps(2,end) infinite;background:radial-gradient(circle,#ffe29a22 0 35%,#ffe29a0a 36% 100%)}
+.catch-zone.gate-target{border-color:#bbee66;color:#bbee66;width:108px;height:108px;background:radial-gradient(circle,#bbee6622 0 35%,#bbee660a 36% 100%);box-shadow:0 0 18px #bbee6644}
 .catch-zone.gate-target:before{border-color:#bbee6688}
 .catch-zone.gate-target i{background:#bbee66;box-shadow:0 0 14px #bbee66}
-.catch-zone:before{content:"";position:absolute;inset:9px;border:1px solid #ffe29a66;border-radius:50%}
-.catch-zone i{position:absolute;width:10px;height:10px;background:#ffe29a;border-radius:50%;box-shadow:0 0 14px #ffe29a}
-.catch-zone b{position:absolute;top:124px;font:800 9px ui-monospace,monospace;color:#ffe29a;white-space:nowrap}
+.catch-zone:before{content:"";position:absolute;inset:10px;border:2px solid #ffe29a66;border-radius:50%}
+.catch-zone i{position:absolute;width:12px;height:12px;background:#ffe29a;border-radius:50%;box-shadow:0 0 14px #ffe29a}
+.catch-zone b{position:absolute;top:132px;padding:2px 6px;background:#172936cc;font:800 9px ui-monospace,monospace;color:#ffe29a;white-space:nowrap}
+.landing-preview{position:absolute;z-index:12;transform:translate(-50%,-50%);padding:4px 6px;border:2px solid #bbee66;background:#102430ee;color:#bbee66;font:900 9px ui-monospace,monospace;box-shadow:2px 2px #101722;pointer-events:none}
+.landing-preview:before{content:"";position:absolute;left:50%;top:100%;width:2px;height:10px;background:#bbee66;transform:translateX(-50%)}
 .frisbee-companion{position:absolute;z-index:8;left:25%;top:68%;width:82px;height:82px;transform:translate(-50%,-50%);transition:left .05s linear,top .05s linear;filter:drop-shadow(3px 4px #071018)}
 .frisbee-companion.running{transition:left .05s linear,top .05s linear}
 .frisbee-companion.running .frisbee-pet{animation:companion-run-cycle .22s steps(2,end) infinite;transform-origin:50% 85%}
@@ -102,6 +114,7 @@
 @keyframes run-dust{50%{opacity:.25;transform:translateX(-7px) scale(.7)}}
 @keyframes park-event-pop{0%{opacity:0;transform:translate(-50%,8px) scale(.8)}30%{opacity:1}100%{opacity:0;transform:translate(-50%,-18px) scale(1.05)}}
 @keyframes score-pop{0%{opacity:0;transform:translate(-50%,10px) scale(.7)}35%{opacity:1}100%{opacity:0;transform:translate(-50%,-20px) scale(1.1)}}
+@keyframes catch-impact-pop{0%{opacity:0;transform:translate(-50%,-50%) scale(.35) rotate(-20deg)}25%{opacity:1}100%{opacity:0;transform:translate(-50%,-50%) scale(1.25) rotate(25deg)}}
 @media(max-width:600px){.companion-play{padding:10px}.companion-play-header{gap:8px}.companion-play-back{font-size:11px;padding:8px}.companion-play-kicker{font-size:8px}.companion-play-header h1{font-size:19px}.companion-play-card{padding:9px;border-width:3px;box-shadow:4px 4px #071018}.frisbee-arena{min-height:310px;height:55vh}.companion-play-hud{font-size:10px}.frisbee-companion{width:72px;height:72px}.frisbee-disc{width:48px;height:19px}.catch-zone{width:100px;height:100px}.catch-zone b{top:108px}.drag-callout{left:23%;top:56%;font-size:8px}.aim-readout{top:80%;font-size:8px}}
 
 /* Clear, direct tutorial treatment: the player follows the disc, not a sling diagram. */
@@ -118,3 +131,4 @@
 .companion-round-result>em{display:block;margin:7px 0;color:#ffe29a;font:900 10px ui-monospace,monospace;font-style:normal}
 @keyframes tutorial-pulse{to{border-color:#bbee66;transform:translateY(-2px)}}@keyframes ghost-drag{0%,100%{transform:translateX(0)}50%{transform:translateX(-12px)}}
 @media(max-width:600px){.companion-objective{grid-template-columns:1fr;gap:3px}.companion-objective em{white-space:normal}.throw-tutorial{left:3%;top:5%;padding:6px 7px}.throw-tutorial b{font-size:8px}.throw-tutorial strong{font-size:11px}.launch-spot{width:84px;height:52px}.launch-spot:before{width:44px}.frisbee-disc{width:58px;height:24px}}
+@media(prefers-reduced-motion:reduce){.frisbee-arena *,.frisbee-arena *:before,.frisbee-arena *:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.frisbee-arena.is-slow-mo{filter:none}}
