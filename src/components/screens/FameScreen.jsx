@@ -8,7 +8,7 @@ import { businessTotals } from '../../game/business.js'
 export default function FameScreen({save, onPlay, onBusiness, onRanked}){
   const ach = achievementProgress(save).filter(a=>a.unlocked)
   const trials = Object.entries(riderBests(save.trialRecords, {}))
-  return <div>
+  return <div className="fame-screen">
     <div className="section-title"><h2>Hall of Fame</h2></div>
     <button className="primary-btn" onClick={onRanked}>Verified Daily Dispatch rankings →</button>
     <RiderBoard records={save.routeRecords} business={businessTotals(save.business)} play={onPlay} onBusiness={onBusiness} embedded />

@@ -19,8 +19,13 @@
 .trophy-actions > *, .community-rival button { min-height: 44px; font-size: 18px; }
 .trophy-caption { width: 100%; padding: 8px; font: inherit; }
 .community-achievements { margin-top: 16px; }
-.community-achievements .character-grid { margin-top: 14px; gap: 10px; }
+.community-achievements .character-grid { margin-top: 14px; gap: 10px; grid-template-columns: repeat(auto-fit,minmax(150px,1fr)); }
 .community-achievements .character-card { padding: 12px; border-width: 1px; }
 .community-achievements h4 { margin: 6px 0; font: 700 15px system-ui,sans-serif; }
 .community-achievements .small { margin: 4px 0 10px; font: 500 13px/1.4 system-ui,sans-serif; }
-@media(max-width:720px) { .community-feature { grid-template-columns: minmax(0,1fr); } }
+@media(max-width:720px) {
+  .community-feature { grid-template-columns: minmax(0,1fr); gap:10px; }
+  .community-achievements { margin-top:10px; }
+  .community-achievements .character-grid { margin-top:10px; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+  .community-achievements .character-card { padding:10px; }
+}
