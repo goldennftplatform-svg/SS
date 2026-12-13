@@ -488,19 +488,47 @@ body { background:
 .scuph-shell .characters-screen,
 .scuph-shell .empire-screen { width:100%; }
 .scuph-shell .fame-screen { max-width:980px; margin-inline:auto; }
-.scuph-shell .fame-screen > .section-title { margin-top:8px; }
-.scuph-shell .fame-screen > .primary-btn { margin-bottom:10px; }
-.scuph-shell .fame-screen > .panel-card { margin-top:10px!important; padding:14px; }
+.fame-screen { display:grid; gap:12px; }
+.fame-hero { min-height:132px; padding:20px 24px; border:1px solid #ffffff18; border-radius:22px; background:linear-gradient(120deg,#352064,#20163d 58%,#193b2c); box-shadow:var(--shadow); display:flex; justify-content:space-between; align-items:center; overflow:hidden; position:relative; }
+.fame-hero:after { content:''; position:absolute; width:220px; height:220px; right:8%; top:-90px; border:18px solid #ffc53d18; border-radius:50%; box-shadow:0 0 0 18px #ffc53d0b; }
+.fame-hero > div:first-child { position:relative; z-index:1; }
+.fame-hero h2 { margin:7px 0 4px; color:var(--cream); font:clamp(22px,4vw,36px)/1.1 var(--font-display); text-shadow:3px 3px #000; }
+.fame-hero p { margin:0; color:var(--muted); font-weight:700; font-size:14px; }
+.fame-hero-mark { position:relative; z-index:1; color:var(--gold); font:54px/1 var(--font-display); text-shadow:4px 4px #000; transform:rotate(8deg); }
+.fame-snapshot { display:grid; grid-template-columns:minmax(220px,1.7fr) repeat(3,minmax(110px,1fr)); gap:8px; }
+.fame-you-card,.fame-stat { border:1px solid #ffffff18; background:#ffffff0a; border-radius:14px; padding:13px 15px; min-height:70px; }
+.fame-you-card { display:grid; gap:4px; background:linear-gradient(135deg,#28633b55,#ffffff09); }
+.fame-label,.fame-stat span { color:var(--gold2); font-size:10px; font-weight:900; letter-spacing:.12em; }
+.fame-you-card strong { color:var(--cream); font-size:17px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.fame-you-card small { color:var(--muted); font-weight:700; font-size:12px; }
+.fame-stat { display:grid; align-content:center; gap:5px; }
+.fame-stat b { color:var(--cream); font:18px var(--font-display); }
+.fame-board-card { border:1px solid #ffffff18; border-radius:16px; background:var(--panel); box-shadow:var(--shadow); padding:16px; }
+.fame-board-head { display:flex; align-items:end; justify-content:space-between; gap:12px; padding-bottom:10px; border-bottom:1px solid #ffffff14; }
+.fame-board-head h3 { margin:5px 0 0; color:var(--cream); font:20px var(--font-display); }
+.fame-board-status { color:var(--muted); font-size:10px; font-weight:900; white-space:nowrap; }
+.fame-board-status i { display:inline-block; width:7px; height:7px; margin-right:5px; border-radius:50%; background:var(--green2); box-shadow:0 0 8px var(--green2); }
+.fame-leaderboard { list-style:none; margin:10px 0 0; padding:0; display:grid; gap:4px; }
+.fame-leaderboard li { display:grid; grid-template-columns:30px 34px minmax(0,1fr) auto; align-items:center; gap:10px; min-height:44px; padding:5px 8px; border:1px solid transparent; border-radius:10px; }
+.fame-leaderboard li:nth-child(odd) { background:#ffffff05; }
+.fame-leaderboard li.is-you { border-color:#84f00088; background:linear-gradient(90deg,#84f00018,#ffc53d08); box-shadow:inset 3px 0 var(--green2); }
+.fame-rank { color:var(--muted); font:16px var(--font-display); text-align:center; }
+.fame-leaderboard li:nth-child(1) .fame-rank { color:#ffe08a; }.fame-leaderboard li:nth-child(2) .fame-rank { color:#d8e2e8; }.fame-leaderboard li:nth-child(3) .fame-rank { color:#e9ad7c; }
+.fame-avatar { width:29px; height:29px; display:grid; place-items:center; border-radius:8px; background:#603b91; border:1px solid #ffc53d66; color:#fff1d2; font:14px var(--font-display); }
+.fame-rider { min-width:0; display:grid; gap:2px; }.fame-rider b { color:var(--cream); font-size:14px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }.fame-rider small { color:var(--muted); font-size:10px; font-weight:800; letter-spacing:.04em; }.fame-rider em { color:var(--green2); font-style:normal; font-size:9px; }
+.fame-score { color:var(--gold2); font:14px var(--font-display); white-space:nowrap; }.fame-board-note { margin:10px 0 0; color:var(--muted); font-size:11px; font-weight:700; }
+.fame-actions { display:flex; flex-wrap:wrap; gap:8px; }.fame-actions button { text-align:center; }
 .scuph-shell .community-screen .section-title,
 .scuph-shell .characters-screen .section-title { margin-top:8px; }
 .scuph-shell .community-feature { gap:10px; }
 .scuph-shell .community-achievements { padding:14px; }
 .scuph-shell .characters-screen .grid-2 { margin-top:4px; }
 @media(max-width:640px){
-  .scuph-shell .fame-screen > .section-title,
   .scuph-shell .community-screen .section-title,
   .scuph-shell .characters-screen .section-title { margin:4px 0 8px; }
-  .scuph-shell .fame-screen > .primary-btn { width:100%; margin-bottom:8px; text-align:center; }
+  .fame-hero { min-height:116px; padding:16px; border-radius:16px; }.fame-hero-mark { font-size:38px; }.fame-hero p { font-size:12px; max-width:28ch; }
+  .fame-snapshot { grid-template-columns:repeat(3,1fr); }.fame-you-card { grid-column:1/-1; }.fame-stat { padding:10px; min-height:60px; }.fame-stat b { font-size:14px; }
+  .fame-board-card { padding:11px; }.fame-board-head { align-items:start; flex-direction:column; gap:6px; }.fame-board-head h3 { font-size:16px; }.fame-leaderboard li { grid-template-columns:24px 29px minmax(0,1fr) auto; gap:7px; padding-inline:4px; }.fame-rank { font-size:12px; }.fame-avatar { width:27px; height:27px; font-size:11px; }.fame-rider b { font-size:12px; }.fame-rider small { font-size:9px; }.fame-score { font-size:11px; }.fame-actions { display:grid; grid-template-columns:1fr; }.fame-actions button { width:100%; }
   .scuph-shell .community-achievements { padding:12px; }
   .scuph-shell .community-feature .panel-card { padding:12px; }
   .scuph-shell .characters-screen .grid-2 { margin-top:0; }

@@ -3,7 +3,7 @@
 const LEGENDS = [
   ['Pepe', 'the green signal keeper who taught Olympus to laugh at the dip'],
   ['Nakamoto', 'the quiet cartographer who hid the first map inside a block'],
-  ['Demplar', 'the proof-of-work templar who guards the sacred scoop'],
+  ['Scoopmarshal', 'the block-by-block keeper who keeps every scoop honest'],
   ['Pond', 'the liquidity frog who routes every lost wag back home'],
   ['Pork', 'the oinker of the mempool who sniffs out bad transactions'],
   ['Shib', 'the pack scout who turns one bark into a thousand headlights'],
