@@ -343,13 +343,19 @@ export default function App() {
         masteryLevel={save.companionMastery?.[String(save.companionPfp || 2)]?.level || 1}
         onQuit={() => setScreen('token')}
         onFinish={result => setSave(current => {
+          const perkReward = result.parkPerkReward || {}
+          const rewarded = advanceXp({
+            ...current,
+            coins: current.coins + (Number(perkReward.coins) || 0),
+            bones: current.bones + (Number(perkReward.bones) || 0),
+          }, Number(perkReward.xp) || 0)
           const token = String(current.companionPfp || 2)
-          const previous = current.companionPlay || {}
-          const oldMastery = current.companionMastery?.[token] || {}
+          const previous = rewarded.companionPlay || {}
+          const oldMastery = rewarded.companionMastery?.[token] || {}
           const catches = (oldMastery.catches || 0) + result.catches
           const level = Math.min(5, 1 + Math.floor(catches / 5))
           return migrateSave({
-            ...current,
+            ...rewarded,
             companionPlay: {
               ...previous,
               bestScore: Math.max(previous.bestScore || 0, result.score),
@@ -359,7 +365,7 @@ export default function App() {
               perfectCatches: (previous.perfectCatches || 0) + result.perfectCatches,
             },
             companionMastery: {
-              ...(current.companionMastery || {}),
+              ...(rewarded.companionMastery || {}),
               [token]: {
                 rounds: (oldMastery.rounds || 0) + 1,
                 catches,

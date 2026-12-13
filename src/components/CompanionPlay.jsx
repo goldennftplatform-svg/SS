@@ -33,6 +33,14 @@ const CATCH_SCORES = {
   diving: 650,
   lastSecond: 750,
 }
+const PARK_PERKS = [
+  { id: 'coin-cache', icon: '🪙', label: 'Coin cache', detail: '+25 game coins', reward: { coins: 25 } },
+  { id: 'xp-boost', icon: '✨', label: 'XP boost', detail: '+35 XP', reward: { xp: 35 } },
+  { id: 'bone-bonus', icon: '🦴', label: 'Bone bonus', detail: '+1 bone', reward: { bones: 1 } },
+  { id: 'second-chance', icon: '🛡️', label: 'Second chance', detail: 'Bank a free retry', reward: {} },
+  { id: 'pack-cheer', icon: '🐾', label: 'Pack cheer', detail: '+10 game coins', reward: { coins: 10 } },
+  { id: 'park-badge', icon: '🏅', label: 'Park badge', detail: 'A new run milestone', reward: {} },
+]
 const comboMultiplier = (streak) => streak >= 5 ? 2 : streak >= 3 ? 1.5 : streak >= 2 ? 1.25 : 1
 const targetFor = (level, throwNumber) => level === 'obstacle'
   ? OBSTACLE_TARGETS[throwNumber % OBSTACLE_TARGETS.length]
@@ -73,7 +81,12 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
   const [catches, setCatches] = useState(0)
   const [perfectCatches, setPerfectCatches] = useState(0)
   const [dogState, setDogState] = useState('READY')
+  const [perkSpinning, setPerkSpinning] = useState(false)
+  const [parkPerk, setParkPerk] = useState(null)
+  const [perkClaimed, setPerkClaimed] = useState(false)
   const roundCompleteRef = useRef(false)
+  const finalRoundRef = useRef(null)
+  const perkTimerRef = useRef(null)
 
   const obstacles = useMemo(() => levelData.obstacles, [levelData])
   const activeTarget = targetFor(level, MAX_THROWS - throwsLeft)
@@ -95,7 +108,34 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
     return pets
   }, [pet.id])
 
-  useEffect(() => () => cancelAnimationFrame(animationRef.current), [])
+  useEffect(() => () => {
+    cancelAnimationFrame(animationRef.current)
+    if (perkTimerRef.current) window.clearTimeout(perkTimerRef.current)
+  }, [])
+
+  const claimPerk = useCallback((perk) => {
+    if (roundCompleteRef.current || !finalRoundRef.current) return
+    roundCompleteRef.current = true
+    setParkPerk(perk)
+    setPerkClaimed(true)
+    onFinish?.({
+      ...finalRoundRef.current,
+      parkPerk: perk?.id || null,
+      parkPerkReward: perk?.reward || {},
+    })
+  }, [onFinish])
+
+  const spinParkPerk = () => {
+    if (perkSpinning || perkClaimed) return
+    setPerkSpinning(true)
+    audio.tap()
+    perkTimerRef.current = window.setTimeout(() => {
+      const winner = PARK_PERKS[Math.floor(Math.random() * PARK_PERKS.length)]
+      setPerkSpinning(false)
+      audio.coin()
+      claimPerk(winner)
+    }, 950)
+  }
 
   const finishThrow = useCallback((result) => {
     setFlight(null)
@@ -122,14 +162,11 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
       const next = value - 1
       if (next <= 0) {
         setFinished(true)
-        if (!roundCompleteRef.current) {
-          roundCompleteRef.current = true
-          onFinish?.({
-            score: score + result.points,
-            combo: Math.max(combo, result.hit ? combo + 1 : 0),
-            catches: catches + (result.hit ? 1 : 0),
-            perfectCatches: perfectCatches + (result.perfect ? 1 : 0),
-          })
+        finalRoundRef.current = {
+          score: score + result.points,
+          combo: Math.max(combo, result.hit ? combo + 1 : 0),
+          catches: catches + (result.hit ? 1 : 0),
+          perfectCatches: perfectCatches + (result.perfect ? 1 : 0),
         }
       }
       return next
@@ -265,7 +302,12 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
     setCatches(0)
     setPerfectCatches(0)
     setDogState('READY')
+    setPerkSpinning(false)
+    setParkPerk(null)
+    setPerkClaimed(false)
     roundCompleteRef.current = false
+    finalRoundRef.current = null
+    if (perkTimerRef.current) window.clearTimeout(perkTimerRef.current)
     setMessage('DRAG TO AIM - RELEASE TO THROW')
   }
 
@@ -387,7 +429,20 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
           <strong>{score} <small>POINTS</small></strong>
           <span>{catches} catches · {perfectCatches} perfect</span>
           <em>{levelData.reward}</em>
-          <button onClick={reset}>RUN IT BACK</button>
+          {!perkClaimed ? <>
+            <div className={`park-perk-wheel ${perkSpinning ? 'is-spinning' : ''}`} aria-label="Park Perks reward wheel">
+              <div className="park-perk-wheel-ring">{PARK_PERKS.map(perk => <span key={perk.id}>{perk.icon}</span>)}</div>
+              <b>{perkSpinning ? 'SPINNING…' : 'PARK PERKS'}</b>
+            </div>
+            <p className="park-perk-copy">You earned one free spin. No wallet or purchase required.</p>
+            <div className="park-perk-actions">
+              <button onClick={spinParkPerk} disabled={perkSpinning}>SPIN THE WHEEL</button>
+              <button className="park-perk-bank" onClick={() => claimPerk(null)} disabled={perkSpinning}>BANK BASE REWARDS</button>
+            </div>
+          </> : <>
+            <div className="park-perk-won"><span>{parkPerk?.icon || '✓'}</span><b>{parkPerk?.label || 'Base rewards banked'}</b><small>{parkPerk?.detail || 'No extra perk selected'}</small></div>
+            <button onClick={reset}>RUN IT BACK</button>
+          </>}
         </div>}
       </div>
 

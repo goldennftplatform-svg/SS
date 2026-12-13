@@ -79,6 +79,17 @@
 .flight-trail{position:absolute;z-index:9;width:58px;height:12px;pointer-events:none;opacity:.8}.flight-trail i{position:absolute;width:8px;height:4px;border-radius:50%;background:#ffe29a;box-shadow:0 0 8px #ffe29a}.flight-trail i:nth-child(1){left:0;top:4px;opacity:.25}.flight-trail i:nth-child(2){left:14px;top:4px;opacity:.5}.flight-trail i:nth-child(3){left:29px;top:4px;opacity:.8}
 .companion-round-result{position:absolute;z-index:20;left:50%;top:50%;transform:translate(-50%,-50%);width:min(280px,82%);padding:18px 14px;background:#111b27f2;border:4px solid #ffe29a;box-shadow:5px 5px #101722;text-align:center;color:#d8e8d1}
 .companion-round-result .eyebrow{color:#7de1c4;font-size:8px}.companion-round-result h2{margin:8px 0;color:#ffe29a;font:400 16px var(--font-display);text-shadow:2px 2px #101722}.companion-round-result>strong{display:block;color:#bbee66;font:400 28px var(--font-display)}.companion-round-result>strong small{font:800 8px ui-monospace,monospace;color:#d8e8d1}.companion-round-result>span{display:block;margin:8px 0;font:600 11px ui-monospace,monospace}.companion-round-result button{padding:9px 12px;border:2px solid #7de1c4;background:#28633b;color:#fff1d2;font:800 11px ui-monospace,monospace;cursor:pointer}
+.park-perk-wheel{position:relative;width:104px;height:104px;margin:12px auto 7px;border:4px solid #ffe29a;border-radius:50%;background:conic-gradient(#28633b 0 16.6%,#6b4d73 16.6% 33.2%,#28633b 33.2% 49.8%,#6b4d73 49.8% 66.4%,#28633b 66.4% 83%,#6b4d73 83%);box-shadow:0 0 0 5px #101722,0 0 18px #ffe29a66;display:grid;place-items:center}
+.park-perk-wheel:before{content:"";position:absolute;top:-13px;left:50%;transform:translateX(-50%);border-left:7px solid transparent;border-right:7px solid transparent;border-top:12px solid #bbee66;filter:drop-shadow(1px 2px #101722)}
+.park-perk-wheel-ring{position:absolute;inset:0;animation:perk-wheel-idle 7s linear infinite}
+.park-perk-wheel-ring span{position:absolute;left:43px;top:4px;font-size:15px;line-height:1}
+.park-perk-wheel-ring span:nth-child(2){transform:rotate(60deg) translateY(-1px);transform-origin:9px 48px}.park-perk-wheel-ring span:nth-child(3){transform:rotate(120deg) translateY(-1px);transform-origin:9px 48px}.park-perk-wheel-ring span:nth-child(4){transform:rotate(180deg) translateY(-1px);transform-origin:9px 48px}.park-perk-wheel-ring span:nth-child(5){transform:rotate(240deg) translateY(-1px);transform-origin:9px 48px}.park-perk-wheel-ring span:nth-child(6){transform:rotate(300deg) translateY(-1px);transform-origin:9px 48px}
+.park-perk-wheel.is-spinning .park-perk-wheel-ring{animation:perk-wheel-spin .95s cubic-bezier(.2,.8,.2,1) 1}
+.park-perk-wheel>b{position:relative;z-index:1;padding:4px 5px;background:#17202ded;color:#ffe29a;font:800 8px ui-monospace,monospace}
+.park-perk-copy{margin:5px auto 9px!important;color:#d8e8d1;font:500 10px/1.3 system-ui,sans-serif!important}
+.park-perk-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:6px}.park-perk-actions button{font-size:10px!important;padding:8px 9px!important}.park-perk-actions .park-perk-bank{border-color:#ffe29a;background:#172936}
+.park-perk-actions button:disabled{opacity:.6;cursor:wait}
+.park-perk-won{display:grid;gap:2px;margin:10px auto;padding:8px 10px;border:2px solid #bbee66;background:#172936;color:#fff1d2}.park-perk-won span{font-size:22px}.park-perk-won b{color:#bbee66;font:800 11px ui-monospace,monospace}.park-perk-won small{font:500 11px system-ui,sans-serif;color:#d8e8d1}
 .catch-zone{position:absolute;z-index:7;left:73%;top:48%;width:104px;height:104px;transform:translate(-50%,-50%);display:grid;place-items:center;border:4px dashed #ffe29a;border-radius:50%;color:#ffe29a;font-size:10px;letter-spacing:.08em;opacity:.98;animation:catch-pulse 1s steps(2,end) infinite;background:radial-gradient(circle,#ffe29a22 0 35%,#ffe29a0a 36% 100%)}
 .catch-zone.gate-target{border-color:#bbee66;color:#bbee66;width:108px;height:108px;background:radial-gradient(circle,#bbee6622 0 35%,#bbee660a 36% 100%);box-shadow:0 0 18px #bbee6644}
 .catch-zone.gate-target:before{border-color:#bbee6688}
@@ -121,6 +132,7 @@
 .drag-only-note{display:inline-block;padding:10px 14px;border:2px solid #7de1c4;background:#172936;color:#bbee66;font:800 10px ui-monospace,monospace;letter-spacing:.05em}
 .companion-play-help{display:block;margin-top:10px;text-align:center;color:#9db7ae;font:500 11px/1.35 system-ui,sans-serif}
 @keyframes catch-pulse{50%{transform:translate(-50%,-50%) scale(1.04);opacity:.7}}@keyframes hazard-pulse{50%{opacity:.2;transform:translate(-50%,-50%) scale(1.12)}}
+@keyframes perk-wheel-idle{to{transform:rotate(360deg)}}@keyframes perk-wheel-spin{to{transform:rotate(1080deg)}}
 @keyframes callout-bob{to{transform:translateY(-3px)}}
 @keyframes park-dog-roam-a{0%,18%{transform:translate(-50%,-50%)}35%,58%{transform:translate(calc(-50% + 34px),calc(-50% - 3px))}75%,100%{transform:translate(calc(-50% - 12px),calc(-50% + 1px))}}
 @keyframes park-dog-roam-b{0%,25%{transform:translate(-50%,-50%)}48%,66%{transform:translate(calc(-50% - 28px),calc(-50% + 4px))}82%,100%{transform:translate(calc(-50% + 18px),calc(-50% - 2px))}}
