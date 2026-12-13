@@ -8,7 +8,7 @@ import { normalizeBusiness } from './business.js'
 import { normalizeRecurring } from './contracts.js'
 
 const SAVE_KEY = 'scuph-safari-save-v1'
-export const SAVE_VERSION = 3
+export const SAVE_VERSION = 4
 
 export const defaultSave = () => ({
   saveVersion: SAVE_VERSION,
@@ -22,6 +22,7 @@ export const defaultSave = () => ({
   activeCharacter: 'sir-scoops',
   companionPfp: null,
   companionPlay: { bestScore: 0, bestCombo: 0, rounds: 0, catches: 0, perfectCatches: 0 },
+  parkPerks: { spins: 0, pity: 0, claimed: [] },
   companionMastery: {},
   unlockedServices: ['waste-removal'],
   upgrades: { bike: 0, scoop: 0, bag: 0, crew: 1, service: 0 },
@@ -65,6 +66,7 @@ export function migrateSave(raw){
     achievements: Array.isArray(s.achievements) ? s.achievements : base.achievements,
     achievementStats: { ...base.achievementStats, ...(s.achievementStats || {}) },
     companionPlay: { ...base.companionPlay, ...(s.companionPlay || {}) },
+    parkPerks: { ...base.parkPerks, ...(s.parkPerks || {}) },
     companionMastery: { ...base.companionMastery, ...(s.companionMastery || {}) },
     academy: { ...base.academy, ...(s.academy || {}) },
     settings: { ...base.settings, ...(s.settings || {}) },
@@ -97,6 +99,11 @@ export function migrateSave(raw){
     rounds: Math.max(0, Math.floor(Number(merged.companionPlay.rounds) || 0)),
     catches: Math.max(0, Math.floor(Number(merged.companionPlay.catches) || 0)),
     perfectCatches: Math.max(0, Math.floor(Number(merged.companionPlay.perfectCatches) || 0)),
+  }
+  merged.parkPerks = {
+    spins: Math.max(0, Math.floor(Number(merged.parkPerks.spins) || 0)),
+    pity: Math.max(0, Math.min(3, Math.floor(Number(merged.parkPerks.pity) || 0))),
+    claimed: [...new Set(Array.isArray(merged.parkPerks.claimed) ? merged.parkPerks.claimed.filter(value => typeof value === 'string') : [])],
   }
   merged.companionMastery = Object.fromEntries(Object.entries(merged.companionMastery).map(([id, value]) => [id, {
     rounds: Math.max(0, Math.floor(Number(value?.rounds) || 0)),

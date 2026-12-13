@@ -341,13 +341,24 @@ export default function App() {
         level={companionLevel}
         bestScore={save.companionPlay?.bestScore || 0}
         masteryLevel={save.companionMastery?.[String(save.companionPfp || 2)]?.level || 1}
+        parkPerks={save.parkPerks}
         onQuit={() => setScreen('token')}
         onFinish={result => setSave(current => {
           const perkReward = result.parkPerkReward || {}
+          const previousPerks = current.parkPerks || { spins: 0, pity: 0, claimed: [] }
+          const wonPerk = result.parkPerk
+          const claimed = wonPerk && !previousPerks.claimed.includes(wonPerk)
+            ? [...previousPerks.claimed, wonPerk]
+            : previousPerks.claimed
           const rewarded = advanceXp({
             ...current,
             coins: current.coins + (Number(perkReward.coins) || 0),
             bones: current.bones + (Number(perkReward.bones) || 0),
+            parkPerks: {
+              spins: Math.max(0, previousPerks.spins + 1 - (result.parkPerkAction === 'spin' ? 1 : 0)),
+              pity: wonPerk ? 0 : Math.min(3, previousPerks.pity + 1),
+              claimed,
+            },
           }, Number(perkReward.xp) || 0)
           const token = String(current.companionPfp || 2)
           const previous = rewarded.companionPlay || {}

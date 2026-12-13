@@ -33,7 +33,7 @@ const CATCH_SCORES = {
   diving: 650,
   lastSecond: 750,
 }
-const PARK_PERKS = [
+export const PARK_PERKS = [
   { id: 'coin-cache', icon: '🪙', label: 'Coin cache', detail: '+25 game coins', reward: { coins: 25 } },
   { id: 'xp-boost', icon: '✨', label: 'XP boost', detail: '+35 XP', reward: { xp: 35 } },
   { id: 'bone-bonus', icon: '🦴', label: 'Bone bonus', detail: '+1 bone', reward: { bones: 1 } },
@@ -63,7 +63,7 @@ const LEVELS = {
   ] },
 }
 
-export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScore = 0, masteryLevel = 1, onQuit, onFinish }) {
+export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScore = 0, masteryLevel = 1, parkPerks = {}, onQuit, onFinish }) {
   const pet = petFor(tokenId)
   const levelData = LEVELS[level] || LEVELS.classic
   const arenaRef = useRef(null)
@@ -113,7 +113,10 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
     if (perkTimerRef.current) window.clearTimeout(perkTimerRef.current)
   }, [])
 
-  const claimPerk = useCallback((perk) => {
+  const claimedPerks = Array.isArray(parkPerks.claimed) ? parkPerks.claimed : []
+  const unclaimedPerks = PARK_PERKS.filter(perk => !claimedPerks.includes(perk.id))
+  const perkPool = unclaimedPerks.length ? unclaimedPerks : PARK_PERKS
+  const claimPerk = useCallback((perk, action = 'spin') => {
     if (roundCompleteRef.current || !finalRoundRef.current) return
     roundCompleteRef.current = true
     setParkPerk(perk)
@@ -122,6 +125,7 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
       ...finalRoundRef.current,
       parkPerk: perk?.id || null,
       parkPerkReward: perk?.reward || {},
+      parkPerkAction: action,
     })
   }, [onFinish])
 
@@ -130,7 +134,10 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
     setPerkSpinning(true)
     audio.tap()
     perkTimerRef.current = window.setTimeout(() => {
-      const winner = PARK_PERKS[Math.floor(Math.random() * PARK_PERKS.length)]
+      const guaranteed = (Number(parkPerks.pity) || 0) >= 3
+      const guaranteedPool = perkPool.filter(perk => ['park-badge', 'second-chance'].includes(perk.id))
+      const pool = guaranteed && guaranteedPool.length ? guaranteedPool : perkPool
+      const winner = pool[Math.floor(Math.random() * pool.length)]
       setPerkSpinning(false)
       audio.coin()
       claimPerk(winner)
@@ -434,10 +441,10 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
               <div className="park-perk-wheel-ring">{PARK_PERKS.map(perk => <span key={perk.id}>{perk.icon}</span>)}</div>
               <b>{perkSpinning ? 'SPINNING…' : 'PARK PERKS'}</b>
             </div>
-            <p className="park-perk-copy">You earned one free spin. No wallet or purchase required.</p>
+            <p className="park-perk-copy">Earned from six throws · equal odds · {unclaimedPerks.length ? 'no duplicate perks' : 'collection refreshed'} · {Number(parkPerks.spins) || 0} banked.</p>
             <div className="park-perk-actions">
               <button onClick={spinParkPerk} disabled={perkSpinning}>SPIN THE WHEEL</button>
-              <button className="park-perk-bank" onClick={() => claimPerk(null)} disabled={perkSpinning}>BANK BASE REWARDS</button>
+              <button className="park-perk-bank" onClick={() => claimPerk(null, 'bank')} disabled={perkSpinning}>BANK THE SPIN</button>
             </div>
           </> : <>
             <div className="park-perk-won"><span>{parkPerk?.icon || '✓'}</span><b>{parkPerk?.label || 'Base rewards banked'}</b><small>{parkPerk?.detail || 'No extra perk selected'}</small></div>
