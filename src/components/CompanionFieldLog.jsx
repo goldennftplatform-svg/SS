@@ -1,14 +1,19 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import PetPortrait from './PetPortrait.jsx'
 import { oracleReply, oracleSuggestions } from '../game/fieldLogOracle.js'
+import { buildLiveMessages, isMoneyQuestion } from '../game/fieldLogPrompt.js'
+import { checkPublicUplink, streamPublicReply } from '../game/fieldLogUplink.js'
 import './companionFieldLog.css'
 
 const BASE = import.meta.env.BASE_URL
 const LIVE_BASE = String(import.meta.env.VITE_LORE_API_URL || `${BASE}api/lore`).replace(/\/+$/, '')
-// Only probe for a live uplink when one is configured (or during dev, where the
-// Vite proxy points at scripts/lore-server.mjs). A static deploy answers from
-// canon immediately instead of requesting a route that cannot exist.
-const LIVE_ENABLED = Boolean(import.meta.env.VITE_LORE_API_URL) || import.meta.env.DEV
+// Netlify builds set VITE_LORE_API_URL to the same-origin function. A purely
+// static host (GitHub Pages) falls back to a public hosted model, so the live
+// chat still works online without Ollama or a machine of ours staying awake.
+const CONFIGURED_LIVE = Boolean(import.meta.env.VITE_LORE_API_URL)
+const PUBLIC_LIVE = !CONFIGURED_LIVE && import.meta.env.PROD
+const FUNCTION_LIVE = CONFIGURED_LIVE || import.meta.env.DEV
+const LIVE_ENABLED = FUNCTION_LIVE || PUBLIC_LIVE
 const tokenUrl = id => `${BASE}data/companion-lore/shards/${String(Math.floor((id - 1) / 100) + 1).padStart(2, '0')}.json`
 const manifestUrl = `${BASE}data/companion-lore/manifest.json`
 
@@ -80,20 +85,25 @@ export default function CompanionFieldLog({ pet, onClose }) {
       return undefined
     }
     setUplink('checking')
-    const timer = window.setTimeout(() => { if (active) setUplink('oracle') }, 2500)
-    fetch(`${LIVE_BASE}/health`, { cache: 'no-store' })
-      .then(response => (response.ok ? response.json() : null))
-      .then(data => {
+    const controller = new AbortController()
+    const timer = window.setTimeout(() => { if (active) setUplink('oracle') }, 3500)
+    const probe = PUBLIC_LIVE
+      ? checkPublicUplink(controller.signal).then(ok => ({ ok }))
+      : fetch(`${LIVE_BASE}/health`, { cache: 'no-store', signal: controller.signal })
+        .then(response => (response.ok ? response.json() : null))
+        .then(data => ({ ok: Boolean(data?.ok && data?.ollama !== false) }))
+    probe
+      .then(result => {
         if (!active) return
         window.clearTimeout(timer)
-        setUplink(data?.ok && data?.ollama !== false ? 'live' : 'oracle')
+        setUplink(result.ok ? 'live' : 'oracle')
       })
       .catch(() => {
         if (!active) return
         window.clearTimeout(timer)
         setUplink('oracle')
       })
-    return () => { active = false; window.clearTimeout(timer) }
+    return () => { active = false; window.clearTimeout(timer); controller.abort() }
   }, [pet.id])
 
   useEffect(() => {
@@ -162,7 +172,9 @@ export default function CompanionFieldLog({ pet, onClose }) {
     setNotice(null)
     const turn = Math.floor(history.length / 2)
 
-    if (uplink !== 'live') {
+    // Money questions are answered by the deterministic oracle on every path,
+    // so no hosted model can invent a price or ownership claim.
+    if (uplink !== 'live' || isMoneyQuestion(question)) {
       appendOracle(oracleReply(activeCanon, question, turn))
       return
     }
@@ -175,6 +187,11 @@ export default function CompanionFieldLog({ pet, onClose }) {
     streamRef.current = controller
     let answer = ''
     let failed = false
+    let timedOut = false
+    const deadline = window.setTimeout(() => {
+      timedOut = true
+      controller.abort()
+    }, 28000)
 
     const applyDelta = delta => {
       answer += delta
@@ -186,35 +203,40 @@ export default function CompanionFieldLog({ pet, onClose }) {
     }
 
     try {
-      const response = await fetch(`${LIVE_BASE}/${pet.id}/chat`, {
-        method: 'POST',
-        headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ messages: history }),
-        signal: controller.signal,
-      })
-      if (!response.ok || !response.body) throw new Error(`uplink ${response.status}`)
-      const reader = response.body.getReader()
-      const decoder = new TextDecoder()
-      let buffer = ''
-      for (;;) {
-        const { done, value } = await reader.read()
-        if (done) break
-        buffer += decoder.decode(value, { stream: true })
-        let newline
-        while ((newline = buffer.indexOf('\n')) >= 0) {
-          const line = buffer.slice(0, newline).trim()
-          buffer = buffer.slice(newline + 1)
-          if (!line) continue
-          let packet
-          try { packet = JSON.parse(line) } catch { continue }
-          if (packet.delta) applyDelta(packet.delta)
-          if (packet.error) throw new Error(packet.error)
+      if (PUBLIC_LIVE) {
+        answer = await streamPublicReply(buildLiveMessages(activeCanon, history), applyDelta, controller.signal)
+      } else {
+        const response = await fetch(`${LIVE_BASE}/${pet.id}/chat`, {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ messages: history }),
+          signal: controller.signal,
+        })
+        if (!response.ok || !response.body) throw new Error(`uplink ${response.status}`)
+        const reader = response.body.getReader()
+        const decoder = new TextDecoder()
+        let buffer = ''
+        for (;;) {
+          const { done, value } = await reader.read()
+          if (done) break
+          buffer += decoder.decode(value, { stream: true })
+          let newline
+          while ((newline = buffer.indexOf('\n')) >= 0) {
+            const line = buffer.slice(0, newline).trim()
+            buffer = buffer.slice(newline + 1)
+            if (!line) continue
+            let packet
+            try { packet = JSON.parse(line) } catch { continue }
+            if (packet.delta) applyDelta(packet.delta)
+            if (packet.error) throw new Error(packet.error)
+          }
         }
       }
       if (!answer.trim()) failed = true
     } catch (caught) {
-      if (caught.name !== 'AbortError') failed = true
+      if (caught.name !== 'AbortError' || timedOut) failed = true
     } finally {
+      window.clearTimeout(deadline)
       streamRef.current = null
     }
 
@@ -329,7 +351,9 @@ export default function CompanionFieldLog({ pet, onClose }) {
             </div>
           </form>
           <p className="fieldlog-note fieldlog-disclaimer">
-            Composed from verified traits and the sealed canon. It cannot change rarity, traits, prices, or ownership.
+            {uplink === 'live'
+              ? 'Live replies use a hosted model and the sealed canon. Do not share personal information.'
+              : 'Composed from verified traits and the sealed canon. It cannot change rarity, traits, prices, or ownership.'}
           </p>
         </div>
       </div>

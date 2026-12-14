@@ -6,20 +6,22 @@ questions about that token.
 
 ## Where each layer runs
 
-The site is deployed on Netlify. A Netlify Function calls the **Netlify AI
-Gateway**, so live chat works on the public URL with no Ollama, no local
-machine, and no API key in the browser:
+The same client ships to two hosts. Netlify builds call the **Netlify AI
+Gateway** through a same-origin function. GitHub Pages builds have no server, so
+they talk to an anonymous hosted model in the browser. Neither path uses Ollama
+or a local machine at runtime, and neither exposes an API key:
 
 | Layer | Runs where | Purpose |
 | --- | --- | --- |
 | Ollama (`qwen2.5:7b-instruct`) | build time only | Writes canon once |
-| Sealed canon (JSON shards) | Netlify static host | Source of truth shown in the log |
+| Sealed canon (JSON shards) | the static host | Source of truth shown in the log |
 | `netlify/functions/lore-chat.mjs` | Netlify Function | Streams grounded model replies |
 | Netlify AI Gateway | Netlify | Provides model credentials and billing |
-| Canon oracle (`src/game/fieldLogOracle.js`) | the visitor's browser | Fallback if the function is unavailable |
+| `src/game/fieldLogUplink.js` | the visitor's browser (GitHub Pages) | Keyless hosted fallback on OVHcloud AI Endpoints |
+| Canon oracle (`src/game/fieldLogOracle.js`) | the visitor's browser | Final fallback if every uplink is unavailable |
 
 The static canon and the oracle still work with **no model running anywhere**.
-The live function is an enhancement, never a dependency.
+The live paths are enhancements, never dependencies.
 
 ## Canon pipeline
 
@@ -87,9 +89,26 @@ so — there is never a dead chat bubble.
 `npm run test:lore` exercises the real handlers against a fake SSE server,
 including the money firewall and rate limit.
 
+## Static-host fallback
+
+GitHub Pages builds do not set `VITE_LORE_API_URL`, so the client uses
+`src/game/fieldLogUplink.js`. It calls the anonymous, CORS-enabled OVHcloud AI
+Endpoints API directly from the visitor's browser:
+
+- `GET  /v1/models` probes for a known open model,
+- `POST /v1/chat/completions` streams the answer,
+- it rotates across several open models (DeepSeek, Llama 3.3 70B, Mistral
+  Small, GPT-OSS) because the free allowance is per IP **and per model**,
+- if every model is busy it falls back to the canon oracle and says so.
+
+No account, key, Ollama, or machine of ours is involved. The anonymous lane is
+rate-limited by OVHcloud (roughly two requests per minute per model per IP), so
+the rotation and the oracle fallback matter. It is a public, best-effort lane —
+the Netlify function is the durable path when that site is connected.
+
 For local development only, `npm run lore:server` still offers an Ollama-backed
 reference endpoint on `127.0.0.1:5175`; the Vite dev proxy points at it. It is
-not used by the deployed site.
+not used by either deployed site.
 
 ## Tests
 
