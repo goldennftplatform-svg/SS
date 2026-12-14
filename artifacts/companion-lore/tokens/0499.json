@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Liquidity Looter",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Basil roamed the ancient marble temples of Olympus, where he learned the secrets of the pond’s mystical currents, becoming a guardian of lost wags.",
+  "fieldLog": "Basil’s playful paws guide wayward wags to safety, ensuring every lost wag finds its way back home in the moonlit pond’s embrace.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "Dog",
+    "Terrier",
+    "Liquidity"
+  ],
+  "tokenId": 499,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 499,
+    "name": "Basil",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "aac87f6a0a06c87f454cc4e721115ac59c7cdbbe4fd22ef8b345bdcb60eaafa1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:56.113Z"
+}

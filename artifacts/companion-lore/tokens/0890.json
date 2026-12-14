@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Nutmeg, a rare calico cat with odd eyes, was found sleeping atop the ancient marble steps of the Golden Acropolis. Revered for his serene presence, he became the governor, approving quests with a calm demeanor.",
+  "fieldLog": "Nutmeg, the serene governor, often patrols the Golden Acropolis, ensuring harmony and order. His approval is sought for all quests, as he sees the wisdom in every task. Found: Marble Steps.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "calico",
+    "odd eyes",
+    "governor"
+  ],
+  "tokenId": 890,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 890,
+    "name": "Nutmeg",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Maple",
+    "eyes": "Odd Eyes",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "feb0e073c9e44e6b27b894663aa9cc28254d5546b56001dedc116b4633054a8d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:10.743Z"
+}

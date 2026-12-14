@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Pack Scout Shib",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Biscuit was born in the vibrant meadows of Olympus, where he quickly learned to turn a simple bark into a beacon of light for the gods and mortals alike. His blue eyes and snow-white coat made him a standout among the pack.",
+  "fieldLog": "Biscuit's bandana marks him as the pack scout who transforms a single bark into a thousand headlights, guiding travelers through the meadows with his unique charisma and mischief.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "bark",
+    "meadow",
+    "light"
+  ],
+  "tokenId": 1282,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1282,
+    "name": "Biscuit",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "335c8b9838d045537d8b28b1837d752ec8831a00ce7e1d9b92bf77e795de1bb1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:43.232Z"
+}

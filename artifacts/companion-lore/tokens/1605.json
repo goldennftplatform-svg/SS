@@ -1,0 +1,38 @@
+{
+  "title": "Dune the Golden",
+  "epithet": "The Approval Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Dune, an axolotl of golden breed, emerged from the depths of the Marble Temple. His cream coat and green eyes gave him a regal appearance, befitting a governor of the Golden Acropolis.",
+  "fieldLog": "Dune, the axolotl governor, is often seen in the golden halls of the Acropolis, approving quests with a steady gaze and a approving nod.",
+  "motto": "Doge knows: approval.",
+  "tags": [
+    "axolotl",
+    "epic",
+    "approval"
+  ],
+  "tokenId": 1605,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1605,
+    "name": "Dune",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Axolotl",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1e4ec0588c74f9d2fb94b7c83bb11686ba0a1318c77d371114c1425364c5f6d2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:44.574Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Block-by-Block Guardian",
+  "domain": "Mythic Aura",
+  "temperament": "steadfast",
+  "origin": "Pine patrols the streets of Olympus, ensuring that every scoop of mythic wisdom is accurate and honest. His dedication is unwavering, and his presence is a reminder that even the smallest detail matters.",
+  "fieldLog": "Witnessed the alignment of celestial bodies, confirming the cyclical nature of myths. Pine’s keen eye ensures no detail is overlooked in the tapestry of Olympus' stories.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "myth",
+    "guardian",
+    "detail"
+  ],
+  "tokenId": 927,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 927,
+    "name": "Pine",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "45138bdd9490288691bde3add6d8b045271743093312b6599a5190011038aa85",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:04.579Z"
+}

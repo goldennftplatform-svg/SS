@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Mapmaker's Purr",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Honey was found wandering the meadows of Olympus, her green eyes curious and her coat as white as snow. She quickly became known as the quiet cartographer, hiding maps within her bandana.",
+  "fieldLog": "Discovered in the gardens, Honey left a trail of maps hidden within her teal collar, each leading to a new discovery in the vast landscapes of Olympus.",
+  "motto": "Paws make the map.",
+  "tags": [
+    "map",
+    "meadow",
+    "cat"
+  ],
+  "tokenId": 310,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 310,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "ebfaf08050e36af0052337df81da7d75bea113408e83a8af6952cb7bbbf0c854",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:19.440Z"
+}

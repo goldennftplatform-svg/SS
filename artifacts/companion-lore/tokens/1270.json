@@ -1,0 +1,38 @@
+{
+  "title": "Hazel the Hound",
+  "epithet": "Sniffer of the Swine",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Hazel roamed the Golden Acropolis, her keen nose always on the hunt for new smells and treasures. Her amber eyes, sharp as a cat's, helped her navigate the ancient city with a mischievous curiosity.",
+  "fieldLog": "Hazel's bandana is a mark of her status as the oinker of the mempool. She uses her sense of smell to detect and alert of any foul transactions in the realm.",
+  "motto": "Sniff out the truth",
+  "tags": [
+    "Curious",
+    "Mischief",
+    "Nose"
+  ],
+  "tokenId": 1270,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1270,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "fdbf7d9c2af86ca950aab8f056ff96761f042fceacb2ed0e9948355da1d499cd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:25.477Z"
+}

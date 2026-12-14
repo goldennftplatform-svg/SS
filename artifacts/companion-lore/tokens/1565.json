@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Ginger patrols the Golden Acropolis, ensuring that every scoop of ice cream adheres to the strictest standards. His role as the block-by-block keeper is both a duty and a calling, maintaining the purity and quality of every serving.",
+  "fieldLog": "Ginger's presence at the Marble Temple is crucial for verifying the authenticity of ice cream offerings. His keen sense of smell and unwavering commitment to quality make him an essential figure in the Golden Acropolis.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "ice cream",
+    "quality",
+    "purity"
+  ],
+  "tokenId": 1565,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1565,
+    "name": "Ginger",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "64c4973fa2a5e805d85906274280f9cca4fb955f5dc335e30e6dd5f69901047b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:47.603Z"
+}

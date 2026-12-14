@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "The Oinker",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Willow roamed the lush fields of the Garden of Olympus, where her sharp senses and mischievous nature allowed her to uncover the smallest inconsistencies in the fabric of the realm.",
+  "fieldLog": "Willow’s keen nose has sniffed out countless anomalies in the Garden, earning her a reputation as the guardian of the mempool’s integrity.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "curious",
+    "mischievous",
+    "meme"
+  ],
+  "tokenId": 247,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 247,
+    "name": "Willow",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "c4920928e445418a74de162a5c872617b09cfec41649798846d223bcecc45fed",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:50.380Z"
+}

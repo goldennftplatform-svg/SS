@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "The Quiet Cartographer",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Echo was born under the marble steps of the Temple of Athena, where he learned the secrets of navigation and map-making. His eyes, a piercing blue, guide him with precision.",
+  "fieldLog": "Discovered in the shadowed marble steps, Echo's onyx coat and bandana make him an elusive tracker, perfect for uncovering hidden paths and lost artifacts.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "navigation",
+    "stealth",
+    "mapmaker"
+  ],
+  "tokenId": 1399,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1399,
+    "name": "Echo",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "a8bffaaab38750ee48a09371ef70e43a23e266e46d700c5c7d316cc6cb3e73f9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:38.613Z"
+}

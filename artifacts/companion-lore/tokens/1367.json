@@ -1,0 +1,38 @@
+{
+  "title": "Scoopmarshal",
+  "epithet": "Block-by-Block Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Scoopmarshal was born in the bustling streets of the Golden Acropolis, where every scoop of ice cream must be perfect. His steady gaze ensures that no block is left unwatched, maintaining the highest standards for every customer.",
+  "fieldLog": "In the heart of the Golden Acropolis, Scoopmarshal patrols the ice cream stands, ensuring each scoop is meticulously placed and the streets remain clean. His vigilant presence is a testament to the importance of order and precision.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "ice",
+    "order",
+    "acropolis"
+  ],
+  "tokenId": 1367,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1367,
+    "name": "Acorn",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "f36bc874fa5796442105bea5eb1ba6249d82929aa251b51fe0c56e13c3886961",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:51.240Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Fig was born in the bustling Olympus Meadow, where he quickly learned the importance of timely deliveries. His golden collar, a gift from the gods, ensured he always arrived on time.",
+  "fieldLog": "Witnessed by mortals and immortals alike, Fig dashes through the Golden Acropolis with unwavering speed, ensuring the timely delivery of sacred messages.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "messenger",
+    "swift",
+    "golden"
+  ],
+  "tokenId": 458,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 458,
+    "name": "Fig",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "6f79ede0a9ce4f4f1d5e63d6d35300b4909e7a51c53e70da452eca343f81b6ad",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:57.992Z"
+}

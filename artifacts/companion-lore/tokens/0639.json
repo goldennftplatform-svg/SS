@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Starlit Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Dune was born under the golden light of the Acropolis, where foxes are said to carry the whispers of the gods. Her playful spirit keeps the eternal flame of Olympus' joyous spirit alive.",
+  "fieldLog": "Dune was spotted running across the sun-drenched fields of the Golden Acropolis, her lilac coat a blur as she delivered a star charm to the Oracle of Delphi, ensuring the prophecy's accuracy.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "fox",
+    "amber eyes",
+    "red fox"
+  ],
+  "tokenId": 639,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 639,
+    "name": "Dune",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "05303462d5e3e9d829280f6ad17efddca2d9566db4b8da3bab96a3de706e9131",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:15.817Z"
+}

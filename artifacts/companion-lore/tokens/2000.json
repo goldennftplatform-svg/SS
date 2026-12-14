@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Masked Protector",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Born beneath the marble temple, Acorn was raised to protect the sacred paths, ensuring only the pure of heart may traverse the grass.",
+  "fieldLog": "Found patrolling the Golden Acropolis, Acorn’s presence is marked by a golden collar and a bandana, his blue eyes watching for intruders.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "protect",
+    "marble",
+    "temple"
+  ],
+  "tokenId": 2000,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2000,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "a1a46f518da79c1f6da70523b183a827b4dae86b5cf6e6ad2b90b64b64fceb56",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:05.643Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia, Scoopmarshal",
+  "epithet": "Clean Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Zinnia, a serene tabby with lilac coat and copper eyes, was found lounging near the marble temple's grand steps. She was appointed Scoopmarshal by the goddess Athena to ensure every scoop of wisdom is measured accurately.",
+  "fieldLog": "Zinnia, with her curious nature, patrols the Golden Acropolis, ensuring that every piece of knowledge is precisely measured and shared. Her presence is marked by the quiet confidence of her copper gaze.",
+  "motto": "Clean hands, loud paws",
+  "tags": [
+    "serene",
+    "tabby",
+    "goddess"
+  ],
+  "tokenId": 1015,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1015,
+    "name": "Zinnia",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "7fe1366ea89fe1f78748d7020b8056e5e1b9669e6219b24028ddfba154134e64",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:11.120Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Sage Tracker",
+  "domain": "Mythic Aura",
+  "temperament": "serene",
+  "origin": "Rain was found wandering the halls of Olympus, his eyes filled with a serene wisdom that spoke of ancient travels. He was adopted by the gods, who saw in him a guardian of secrets and keeper of paths.",
+  "fieldLog": "Rain, the Golden Sage Tracker, was spotted near the Golden Acropolis, his green eyes scanning the grounds with an unyielding calm. His presence is a reminder of the quiet strength that guides us through the myths.",
+  "motto": "Silent paths lead to secrets.",
+  "tags": [
+    "wisdom",
+    "guardian",
+    "paths"
+  ],
+  "tokenId": 2081,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2081,
+    "name": "Rain",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "5d8303f9152df7daafdd765ae46d7423009cab35fa39c4cc839501082bfb4022",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:58.480Z"
+}

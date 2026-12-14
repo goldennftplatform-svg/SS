@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Dune, a Dalmatian with cream coat and copper eyes, was born in the lush gardens of Olympus Meadow. Known for maintaining order, he ensures every scoop is honest, earning the title Scoopmarshal.",
+  "fieldLog": "Dune, the block-by-block keeper, was spotted patrolling the gardens with his trusty leather collar and goggles, ensuring every scoop adheres to the highest standards of honesty and order.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "order",
+    "honesty",
+    "keeper"
+  ],
+  "tokenId": 872,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 872,
+    "name": "Dune",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "e9386e387595ff1fb3009a6ba54251f9fa7950da708c97511e429214177e44ce",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:44.467Z"
+}

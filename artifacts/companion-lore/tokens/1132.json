@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Sage Husky",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Juniper roamed the Golden Acropolis, her sage coat a beacon under the sun, always curious about the mysteries of Olympus. Her green eyes sparkled with wonder, and her teal collar was a symbol of her approval for every quest, no matter how ridiculous.",
+  "fieldLog": "Witness Juniper’s curious gaze at the acropolis’s secrets, her sage coat blending with the golden light. Her approval is the key to unlocking hidden treasures.",
+  "motto": "Doge knows: all quests, big or small.",
+  "tags": [
+    "Olympus",
+    "Husky",
+    "Curiosity"
+  ],
+  "tokenId": 1132,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1132,
+    "name": "Juniper",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "4d9cc64bf5205559acf04c22e571f958e1ec8932eb929ae99bbdca6d4261bb50",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:01.871Z"
+}

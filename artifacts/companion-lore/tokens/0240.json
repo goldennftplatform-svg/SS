@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow the Warden",
+  "epithet": "Masked Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Yarrow was born under the watchful eyes of the Golden Acropolis, where he learned to balance grace and vigilance. His golden coat and blue eyes reflect the elegance and mystery of the ancient city.",
+  "fieldLog": "Often seen patrolling the marble temple grounds, Yarrow ensures the sanctity of the private path through the grass remains untroubled. His presence is a silent sentinel in the heart of Olympus.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "guardian",
+    "vigilance",
+    "marble temple"
+  ],
+  "tokenId": 240,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 240,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Golden",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "89639108dda9555828a1d78d9efeede72a75af9e36cc4da7f6f854e0b3438c93",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:40.888Z"
+}

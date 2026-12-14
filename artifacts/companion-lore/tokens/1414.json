@@ -1,0 +1,38 @@
+{
+  "title": "Uma the Pack Scout",
+  "epithet": "Flash Hound of Olympus",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Uma was born in the vibrant fields of Olympus Meadow, destined to become the pack scout. With her sage coat and amber eyes, she quickly earned the nickname Shib among the gods and mortals alike.",
+  "fieldLog": "Witnessed the gathering of the Olympian pack, Uma's barks echoed through the Golden Acropolis, illuminating the path with a thousand headlights. Her playful nature ensured no detail was overlooked.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "pack",
+    "scout",
+    "flash"
+  ],
+  "tokenId": 1414,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1414,
+    "name": "Uma",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "864616bf5176d67dcbf7d58b5ef836fad8737e91c42e1d40d3270db8346b8867",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:00.843Z"
+}

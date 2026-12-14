@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Silver Messenger",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Born in the lush Olympus Meadow, Indigo honed his skills as a swift and reliable messenger, ensuring no dispatch was ever delayed.",
+  "fieldLog": "Witnessed the dawn in the Gardens, delivering the morning dispatch with unwavering precision. A rare sight, indeed, in the ever-blooming meadow.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "dispatch",
+    "meadow",
+    "swift"
+  ],
+  "tokenId": 1250,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1250,
+    "name": "Indigo",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "43d6f04f96262620548608b3181f892a770485092741b828088d744b09a3e550",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:55.892Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Whiskered Cartographer",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Born in the hallowed halls of Olympus, Thyme was found by the gods as a humble black cat with a lilac coat and copper eyes. Her journey began when she discovered the first map, hidden by Nakamoto, the quiet cartographer of ancient lore.",
+  "fieldLog": "Thyme was spotted in the ancient library, her paws tracing the map that Nakamoto hid, a silent guardian of knowledge and mystery.",
+  "motto": "Whiskers on the trail, map in the paws.",
+  "tags": [
+    "map",
+    "whiskers",
+    "myth"
+  ],
+  "tokenId": 794,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 794,
+    "name": "Thyme",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "0848158dd4305cae3d31157ddf58a079d590376ea30cb30da23c33789693867a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:55.335Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Green Signal Guardian",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Vesper was adopted from the alleys of Olympus by the mischievous gods, who found her playful nature and golden coat a welcome change from their usual solemnity.",
+  "fieldLog": "Spot Vesper lounging atop the marble temple, her golden fur shimmering under the sun, often seen playing with shadows or leaping gracefully from one column to another.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "playful",
+    "mischievous",
+    "golden"
+  ],
+  "tokenId": 1992,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1992,
+    "name": "Vesper",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "94f092f7cabb43bc05c44455e9801c9b9028f18e6b7634bfd32f65b6dd2e29f6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:55.175Z"
+}

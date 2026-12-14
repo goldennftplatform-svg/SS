@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Honest Watcher",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Ginger is a rare Corgi with a unique ginger coat and odd eyes, often seen lounging at the foot of a marble temple in the Golden Acropolis. Her steadfast presence is a testament to her role as a guardian of the truth.",
+  "fieldLog": "Ginger, the watchful Corgi, is a rare sight in the Golden Acropolis. Her presence is marked by a leather collar and a scarf, always alert and ready to ensure the integrity of the realm.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "corgi",
+    "guardian"
+  ],
+  "tokenId": 1152,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1152,
+    "name": "Ginger",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Ginger",
+    "eyes": "Odd Eyes",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "b673be77c7918251dec4c127c2df1a44d1365419d814e9761b74e2ebe509a659",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:31.356Z"
+}

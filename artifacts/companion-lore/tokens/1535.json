@@ -1,0 +1,38 @@
+{
+  "title": "Hazel the Haloscout",
+  "epithet": "Haloed Haremscout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Hazel, a Siamese cat with a ginger coat and odd eyes, hails from the Cascade Sunsets of Olympus. Her unique breed and striking appearance make her a beacon among the gods, often seen scouting the Golden Acropolis with her ethereal halo.",
+  "fieldLog": "Hazel's presence is undeniably magical, often turning the gods' laughter into a cascade of golden light. Her odd eyes and halo make her a mysterious yet beloved figure among the Olympians.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "cat",
+    "halo",
+    "scout"
+  ],
+  "tokenId": 1535,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1535,
+    "name": "Hazel",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Ginger",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "Halo",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "cf30c210d9f183d1a89b266258ae806f6ab184a2257e277ff14aa5f82bd94643",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:03.847Z"
+}

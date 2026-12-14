@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Laughing Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Bloom was found by Zeus and Hera in Olympus Meadow, where he had been teaching the gods to lighten up. With his dachshund charm and mischievous spirit, he quickly became a favorite among the pantheon.",
+  "fieldLog": "Bloom is often spotted in the Golden Acropolis, where he enjoys playing fetch and sharing his playful energy with all who visit. His amber eyes sparkle with mischief and joy, making him a beloved figure among the gods and mortals alike.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "playfulness",
+    "mischievous",
+    "joyful"
+  ],
+  "tokenId": 1398,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1398,
+    "name": "Bloom",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "90b07c6fdd576debce1422d1909177a4e70d428ff7b00dd0f5a0d81457943327",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:37.231Z"
+}

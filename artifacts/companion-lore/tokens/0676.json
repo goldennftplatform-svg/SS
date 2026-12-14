@@ -1,0 +1,38 @@
+{
+  "title": "Hazel the Sniffer",
+  "epithet": "Scout of the Marble Steps",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Hazel was born beneath the grand marble temple of Olympus, where she honed her sharp olfactory senses. Her keen nose led her to the hidden corners of the city, uncovering secrets and guiding those in need.",
+  "fieldLog": "Hazel's keen sense of smell has led her to the heart of the Marble Steps, where she discovered a mysterious artifact buried beneath the temple's ancient stones.",
+  "motto": "Nose knows, heart leads.",
+  "tags": [
+    "Olympus",
+    "Marble Steps",
+    "Curiosity"
+  ],
+  "tokenId": 676,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 676,
+    "name": "Hazel",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "10c67fa040a2cfc976550e525e1db7e821db1ace9b710bcdd7790f991f9e5f9f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:08.929Z"
+}

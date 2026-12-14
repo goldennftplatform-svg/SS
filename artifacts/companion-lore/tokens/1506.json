@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Scoop of Heart",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Yuzu, a steadfast golden dog with a lilac coat and amber eyes, was born under the cascade of a sunset in a tranquil garden. His presence is marked by a gentle yet unyielding nature, much like the golden stones of Olympus.",
+  "fieldLog": "Yuzu, the good-boy governor, has a knack for approving quests that seem too ridiculous to be real. His unwavering approval ensures that even the most absurd missions are given a chance. He's a testament to the idea that sometimes, the most unlikely heroes can make the greatest journeys.",
+  "motto": "Doge knows: proof of scoop, proof of heart.",
+  "tags": [
+    "dog",
+    "golden",
+    "lilac"
+  ],
+  "tokenId": 1506,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1506,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "eeae436c7f02480122aefe1bec49fe4d74bfa2f1a21b17e27a19420d65ecec0f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:22.389Z"
+}

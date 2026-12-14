@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "the Sage-Eyed Cartographer",
+  "domain": "Marble Steps",
+  "temperament": "serene",
+  "origin": "Saffron was found as a kitten at the base of the Marble Steps, with eyes that seemed to hold the wisdom of ages. She was adopted by the quiet cartographer, Nakamoto, who recognized her unique gaze and her potential to aid in their quests.",
+  "fieldLog": "Saffron's odd eyes have been known to reveal hidden paths and ancient secrets, guiding explorers through the most treacherous terrains. Her presence is a testament to the power of wisdom and patience in the quest for knowledge.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "wisdom",
+    "history",
+    "navigation"
+  ],
+  "tokenId": 1531,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1531,
+    "name": "Saffron",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Sage",
+    "eyes": "Odd Eyes",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6b5211d7cc8e553870d9ae971e1bee7a740d4a8f1644fd38ebd0fb3c010d6c95",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:58.477Z"
+}

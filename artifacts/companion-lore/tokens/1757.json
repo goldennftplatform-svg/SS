@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Honest Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Lark was found as a stray under the marble steps of the Golden Acropolis, her calico coat and green eyes hinting at a noble lineage. The people of Olympus took her in, seeing in her a sense of order and honesty.",
+  "fieldLog": "Found patrolling the marble steps of the Golden Acropolis, Lark's presence is a beacon of calm amidst the bustling domain. Her green eyes and cream coat make her a striking sight among the marble sculptures.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "honesty",
+    "calm",
+    "order"
+  ],
+  "tokenId": 1757,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1757,
+    "name": "Lark",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "9abd622fbd2bf174bd34b22dc5c04aafbb69c371905d8caf7ec35193dbec84aa",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:20.910Z"
+}

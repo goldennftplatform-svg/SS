@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Pepe the Jester",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Zinnia, born under the watchful eyes of the gods, found joy in the simple pleasures of Olympus. Her playful spirit and golden collar quickly earned her a place as the green signal keeper, teaching the inhabitants to find humor in their daily lives.",
+  "fieldLog": "Zinnia patrols the Marble Steps with a scarf wrapped around her neck, her green eyes gleaming with mischief. She is often seen running ahead, her paws fast and joyful, spreading laughter wherever she goes.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "terrier",
+    "green",
+    "scarf"
+  ],
+  "tokenId": 1354,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1354,
+    "name": "Zinnia",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "97f3cd307040cd72eab38223755d295a0a40c5968cf82a10f4cd3e2831a83ac6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:31.358Z"
+}

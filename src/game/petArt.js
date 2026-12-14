@@ -326,9 +326,16 @@ export function petPixels(pet, frame = 0) {
     set(18, 30, '#ffffff55')
   } else if (accessory.id === 'scarf') {
     rect(13, 26, 14, 3, C.outline)
-    rect(13, 26, 14, 2, accessory.color)
+    // Break up the enlarged pixel band so the scarf reads as fabric,
+    // rather than a UI rule crossing the companion's body.
+    rect(14, 26, 12, 1, accessory.color)
+    rect(13, 27, 14, 1, accessory.color)
+    set(15, 26, '#fff2b8')
+    set(16, 26, accessory.color)
     rect(23, 28, 4, 7, C.outline)
-    rect(24, 28, 2, 6, accessory.color)
+    rect(24, 28, 2, 5, accessory.color)
+    set(24, 29, '#fff2b8')
+    set(25, 29, accessory.color)
     rect(23, 34, 4, 2, C.outline)
     rect(24, 34, 2, 1, accessory.color)
   } else if (accessory.id === 'flower') {

@@ -1,0 +1,38 @@
+{
+  "title": "Kite",
+  "epithet": "Liquidity Pup",
+  "domain": "Mythic Aura",
+  "temperament": "serene",
+  "origin": "Kite, a Shiba with a blue gaze, roams the Mythic Aura, ensuring that every lost wag finds its way home. His calm presence and keen instincts make him a guardian of the pack.",
+  "fieldLog": "Kite, the Mythic Aura’s serene guardian, has been spotted multiple times routing lost Shiba inu back to their owners. His presence is a comfort to all.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "mythic",
+    "shiba"
+  ],
+  "tokenId": 48,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 48,
+    "name": "Kite",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "e5babacb2896fe51dbe4afde647131e2ab5b18c81012a28ae4c7971aa1273da7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:58.797Z"
+}

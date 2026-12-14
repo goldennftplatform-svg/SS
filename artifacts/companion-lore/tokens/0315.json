@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Silver Courier",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Saffron roams the lush meadows of Olympus, delivering messages and treasures with unparalleled precision. Her green eyes and onyx coat make her both graceful and enigmatic.",
+  "fieldLog": "Saffron marks her territory with playful pounces, ensuring the paths of the Garden remain clear and vibrant. Her bandana is a symbol of her role as the morning courier.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "courier",
+    "meadow",
+    "calico"
+  ],
+  "tokenId": 315,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 315,
+    "name": "Saffron",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "49d9920b67127e315f2efd9cd05848f2c0759461a0a69566e0029f30a0bcc1c7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:26.522Z"
+}

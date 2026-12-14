@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Onyx Glitter",
+  "domain": "Golden Acropolis",
+  "temperament": "bold",
+  "origin": "Born under the golden light of Olympus, Vesper roams the Acropolis, her onyx fur a symbol of mystery and elegance. Her amber eyes, like molten amber, pierce through the shadows of the ancient city.",
+  "fieldLog": "In the Golden Acropolis, Vesper’s bold spirit is exemplified by her swift and stealthy movements, often seen darting through the columns of the Parthenon. Her presence commands respect, and her onyx coat gleams in the golden light of the Acropolis.",
+  "motto": "Mysteries in the golden light.",
+  "tags": [
+    "cats",
+    "mythical",
+    "golden"
+  ],
+  "tokenId": 2032,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2032,
+    "name": "Vesper",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "e25b5bce40cf1f6ef769f2c717e0433da68b497ebfe837945c480561a9d82f5e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:50.453Z"
+}

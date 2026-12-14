@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Scooter of the Meads",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Born amidst the rolling fields of Olympus Meadow, Pepper's calm demeanor and keen sense of direction make her a trusted guide among the gods and mortals alike.",
+  "fieldLog": "Pepper's serene presence often soothes the anxious and lost, guiding them to safety with her unerring sense of direction in the vast, verdant meadows.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "guide",
+    "calm",
+    "field"
+  ],
+  "tokenId": 871,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 871,
+    "name": "Pepper",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "c2b2e96557d4d4e525e45afb647613207ed000ddb3332759a07842cfe076c904",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:43.084Z"
+}

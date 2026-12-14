@@ -1,0 +1,38 @@
+{
+  "title": "Dune Runner",
+  "epithet": "Maple Fur Swift",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Dune, born in the shadow of the Golden Acropolis, is a Shiba with a keen sense of adventure. His green eyes sparkle with curiosity as he explores the marble paths, always in search of the next thrilling tale.",
+  "fieldLog": "Dune, the Shiba with maple fur, has been spotted racing through the Golden Acropolis, his lime collar gleaming in the sunlight. A curious spirit, he delivers the scoop before the bell rings, making him a favorite among the inhabitants.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "adventure",
+    "speed",
+    "curiosity"
+  ],
+  "tokenId": 660,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 660,
+    "name": "Dune",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "fc558eea2411ffea07bd8241b661ff70f49c1b0b29249880e4037f34184df366",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:46.391Z"
+}

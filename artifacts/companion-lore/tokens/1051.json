@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Proof of Scoop",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Fern was found wandering the Golden Acropolis, a stray with a unique collar that bore the emblem of the pack scouts. Her curious nature and striking calico coat quickly made her a symbol of the scouts' vigilance.",
+  "fieldLog": "Fern's keen eyes and agile movements make her an excellent scout. Her blue eyes and sage coat blend perfectly with the marble temple surroundings, allowing her to gather intelligence undetected.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "scout",
+    "marble",
+    "vigilance"
+  ],
+  "tokenId": 1051,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1051,
+    "name": "Fern",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "e1f1248239f830ecec48e380989ece7e5ed859062f7875cdc281e70389dff678",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:01.922Z"
+}

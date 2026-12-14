@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Jester of the Peaks",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Cedar was found wandering the Golden Acropolis, his coat as creamy as the dawn. With a twinkle in his blue eyes, he quickly became the jester of the gods, teaching Olympus to find humor in their own follies.",
+  "fieldLog": "Cedar, the playful jester, often frolics through the Golden Acropolis, his lime collar a beacon of mirth. His presence lightens even the sternest of faces, reminding everyone that laughter is a divine gift.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "jester",
+    "mirth",
+    "laughter"
+  ],
+  "tokenId": 980,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 980,
+    "name": "Cedar",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "cd2e37b41f9ace4c69e12088c6eb03043d9c523778aafbae1c3be4e34da109d9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:21.742Z"
+}

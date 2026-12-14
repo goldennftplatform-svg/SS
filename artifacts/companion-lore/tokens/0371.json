@@ -1,0 +1,38 @@
+{
+  "title": "Comet",
+  "epithet": "Orb of Green Eyes",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born under the gleaming marble temple, Comet was found sleeping on a pile of ancient scrolls, their green gaze curious and full of mischief.",
+  "fieldLog": "Wandering the Golden Acropolis, Comet often plays near the sacred fountains, leaving a trail of shimmering comet dust in its wake.",
+  "motto": "Shine bright, for a moment in time.",
+  "tags": [
+    "playful",
+    "mystical",
+    "curious"
+  ],
+  "tokenId": 371,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 371,
+    "name": "Comet",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "ceeca72bd0ad63850d68422000802094fddba76c98ae7ebd633ad514388c079b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:50.235Z"
+}

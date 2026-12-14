@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Silver Courier",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Cedar, a poodle with a lilac coat, was born in the shadow of the Marble Temple. He was chosen for his unwavering loyalty and keen sense of direction, tasked with delivering messages across Olympus.",
+  "fieldLog": "Cedar, the silver courier, has run countless errands from the Golden Acropolis, always ensuring that messages are delivered with precision and speed.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "loyalty",
+    "dispatch",
+    "poodle"
+  ],
+  "tokenId": 1195,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1195,
+    "name": "Cedar",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "531d86e1696211992777cab0ce08a19324375e4394aede3a32a870408ce46fe7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:36.288Z"
+}

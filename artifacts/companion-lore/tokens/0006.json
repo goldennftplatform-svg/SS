@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Scoop of the Stars",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Truffle, a Dutch rabbit with a snow-white coat and amber eyes, was born under the watchful gaze of the stars. Her keen curiosity and mischievous nature led her to become the pack scout of the Starry Grove.",
+  "fieldLog": "Truffle’s presence illuminates the darkest corners of the Starry Grove, her bark echoing like distant headlights. Her keen observations and playful spirit guide her companions to hidden treasures.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "curious",
+    "mischievous",
+    "stellar"
+  ],
+  "tokenId": 6,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 6,
+    "name": "Truffle",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Rabbit",
+    "breed": "Dutch",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "ebbd16c6b18a9191f77cb38306a41677839f2d74f04e1c55a0114214059fdf54",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:46:58.113Z"
+}

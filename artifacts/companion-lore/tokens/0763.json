@@ -1,0 +1,38 @@
+{
+  "title": "Olive the Golden",
+  "epithet": "Wagging Guardian",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Olive was born under a cascade of golden light, her fur a reflection of the setting sun. She patrols the Moonlit Pond, ensuring no lost wag is left to wander.",
+  "fieldLog": "Sighted near the Moonlit Pond, Olive was found calmly observing the water, her golden coat shimmering in the twilight. A serene guardian of lost wags.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "serene",
+    "guardian"
+  ],
+  "tokenId": 763,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 763,
+    "name": "Olive",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "6361e3211c16c47ba8613ea3c392db3c60cb5ce87b7c53a397cf8a94df9a92ab",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:12.094Z"
+}

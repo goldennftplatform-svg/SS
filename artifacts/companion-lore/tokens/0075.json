@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Masked Monk",
+  "domain": "Starry Grove",
+  "temperament": "steadfast",
+  "origin": "Miso was found as a kitten under the stars, with a mysterious gold collar and a scarf wrapped around his neck. He has since taken up the mantle of the masked monk, protecting the private path through the grass.",
+  "fieldLog": "Miso’s charcoal coat and green eyes stand out against the night sky. His steadfast presence ensures the safety of the path, making travelers feel secure as they journey under the stars.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "starry",
+    "protective",
+    "night"
+  ],
+  "tokenId": 75,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 75,
+    "name": "Miso",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1e49ec93a9286d853988c4b7e5de8338f0ba888b750da3100e11a95472a72816",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:40.156Z"
+}

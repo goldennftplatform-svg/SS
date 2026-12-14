@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "The Masked Guardian",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Poppy was born under the watchful gaze of the marble temples, destined to protect the sacred paths from the chaos of the world.",
+  "fieldLog": "Found near the Marble Steps, Poppy is a steadfast guardian, always on alert for intruders or threats to the holy grounds.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "guardian",
+    "watchful",
+    "marble"
+  ],
+  "tokenId": 1252,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1252,
+    "name": "Poppy",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "2358e2a451c436e2526840ef79de8bc6447d29349111943212d602f70ef8b377",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:58.736Z"
+}

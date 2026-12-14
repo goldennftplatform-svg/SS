@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Mochi roamed the Golden Acropolis, keeping an eye on the block-by-block keepers to ensure they were honest and fair. Legend has it, his green eyes could spot the slightest mischief.",
+  "fieldLog": "Mochi's keen gaze and charcoal coat make him a vigilant guardian of the Golden Acropolis, always ready to pounce on any dishonest scoopmaster.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "watchful",
+    "scoops",
+    "cat"
+  ],
+  "tokenId": 168,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 168,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "c52ae84c23f9c733e225bbd9d98a7194e48e5bde5d5ba7512eaaee68bfbedcba",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:56.576Z"
+}

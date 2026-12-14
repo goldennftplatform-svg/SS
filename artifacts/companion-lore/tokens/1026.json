@@ -1,0 +1,38 @@
+{
+  "title": "Miso the Scoopmarshal",
+  "epithet": "Block-by-Block Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Miso roamed the Golden Acropolis, ensuring every scoop of ice cream was served with integrity and heart. His steadfast nature made him the perfect keeper of the block-by-block truth.",
+  "fieldLog": "Miso, the steadfast guardian, has been witnessed in the Golden Acropolis, where he ensures every scoop is served honestly. His presence is a reminder of the importance of integrity.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "ice cream",
+    "integrity",
+    "guardian"
+  ],
+  "tokenId": 1026,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1026,
+    "name": "Miso",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "54da726fd0b77145993eedf2181a558616f36f34fcb78a4c365af885aa27f542",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:26.202Z"
+}

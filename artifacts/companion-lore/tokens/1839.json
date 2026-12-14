@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Silent Cartographer",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Yarrow, the calico cat with onyx fur and piercing blue eyes, was found wandering the Golden Acropolis, drawn by the mysteries of ancient maps and the echoes of forgotten stories.",
+  "fieldLog": "Yarrow, with his silent paws, has discovered a map fragment hidden beneath the marble steps, suggesting a long-lost path to the heart of the Acropolis.",
+  "motto": "Silent paws, final settlement.",
+  "tags": [
+    "cat",
+    "map",
+    "mysteries"
+  ],
+  "tokenId": 1839,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1839,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "ebb1aa1c3a3eabdd5ca3d3b1069f1ac7cff718b3654f6629051f36fd43c08914",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:20.145Z"
+}

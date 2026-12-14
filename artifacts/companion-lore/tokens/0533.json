@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "The Noble Oinker",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born amidst the golden treasures of the Acropolis, Acorn was found snooping through the ancient ruins. His keen nose led him to the heart of the city, where he discovered the secrets hidden beneath the marble steps.",
+  "fieldLog": "Acorn's sharp senses have uncovered numerous treasures in the Golden Acropolis. His adventures often lead him to unexpected riches, making him a valuable companion in quests of discovery.",
+  "motto": "Nose knows, oink no lies.",
+  "tags": [
+    "treasure",
+    "adventure",
+    "curiosity"
+  ],
+  "tokenId": 533,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 533,
+    "name": "Acorn",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "388a80fe34ac847eae83d7d01b704aac35103cc9b68d09a41e2882838d95367b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:45.099Z"
+}

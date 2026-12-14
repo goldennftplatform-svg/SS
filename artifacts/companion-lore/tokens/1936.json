@@ -1,0 +1,38 @@
+{
+  "title": "Cedar the Pug",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Cedar, a curious pug with a maple coat, was born in the lush fields of Olympus Meadow. Known for his sharp nose and quick wit, he roams the meadows, always on the lookout for the next big scoop.",
+  "fieldLog": "Cedar, with his golden collar and goggles, often dashes through the meadows, chasing the breeze and the tales that flow with it. His keen eyes and playful demeanor make him a reliable companion for any adventure.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curious",
+    "playful",
+    "scooper"
+  ],
+  "tokenId": 1936,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1936,
+    "name": "Cedar",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "155073f23cfad0b18b2a37ecbe88a2c5bc424c27bae2df38d265d8b88eefbdf4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:37.051Z"
+}

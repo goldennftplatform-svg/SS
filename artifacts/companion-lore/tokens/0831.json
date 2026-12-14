@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Proof of Scoop",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Ginger roamed the lush meadows of Olympus, learning the language of the wind and the whispers of the flowers. Her amber eyes, like warm amber, pierced the veil of the mundane to uncover the mysteries hidden in plain sight.",
+  "fieldLog": "In the heart of Olympus Meadow, Ginger’s sage coat blends with the meadows, making her a master of camouflage. Her bark echoes through the trees, turning a simple sound into a chorus of unseen admirers.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "curiosity",
+    "camouflage",
+    "whispers"
+  ],
+  "tokenId": 831,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 831,
+    "name": "Ginger",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "7e236ac82e957a51fc68bcff6347db5e349d2bec32dc78bf381063e9b242efc2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:47.129Z"
+}

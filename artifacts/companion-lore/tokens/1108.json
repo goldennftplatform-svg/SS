@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Sphinx of the Sun",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born amidst the grandeur of a marble temple, Pebble's Sphynx breed and creamy coat make it a beacon of curiosity among the gods and mortals alike.",
+  "fieldLog": "Pebble, the enigmatic Sphynx with a flower accessory, roams the Golden Acropolis, its green eyes always searching for the next mystery to unravel.",
+  "motto": "No rug pulls, no mystery unsolved.",
+  "tags": [
+    "curious",
+    "sphinx",
+    "marble"
+  ],
+  "tokenId": 1108,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1108,
+    "name": "Pebble",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "ea90b62bfd2a8e0dd4bd4ac9cae8704d8af5bce967bb4b8a7aeb01c4b7cf8adb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:25.340Z"
+}

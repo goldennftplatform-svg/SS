@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Liquidity Pup",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Acorn was found wandering the Golden Acropolis, his sage coat and curious eyes hinting at a mystical origin. The gods, amused by his playful spirit, adopted him and tasked him with ensuring the well-being of the meadow's denizens.",
+  "fieldLog": "Acorn's playful antics often lead him to the heart of the meadow, where he uses his mischievous nature to guide lost souls back to safety, earning him the title of the liquidity pup.",
+  "motto": "Wag and guide, mess be gone.",
+  "tags": [
+    "dog",
+    "shiba",
+    "acropolis"
+  ],
+  "tokenId": 1962,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1962,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "da7c7944113a67aaa51c1ea81d66c1aa99ff403cd0f580c76ec7a793543ace5f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:13.554Z"
+}

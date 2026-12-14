@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Pack Scout Shib",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Thyme, a poodle with a cream coat and blue eyes, was born under the golden light of Olympus. Known for her playful nature, she turned a single bark into a chorus of headlights, earning her the title of pack scout.",
+  "fieldLog": "Thyme, the pack scout, navigates the Golden Acropolis with ease, turning a single bark into a thousand headlights, guiding the companions through the myths and legends of Olympus.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "poodle",
+    "pack scout"
+  ],
+  "tokenId": 1062,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1062,
+    "name": "Thyme",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "ac428dfcf4b324ff4b820d26d89ec3fefbba38da4002d1dca95462a56cde275d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:17.302Z"
+}

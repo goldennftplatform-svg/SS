@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Pebble was born in the lush Olympus Meadow, where he quickly earned the title 'good-boy' for his diligent and reliable nature. His residents praised his steadfast leadership and unwavering support.",
+  "fieldLog": "Pebble, a rare lop rabbit with a maple coat, is often found in the Gardens, where he ensures the smooth operation of quests with his steady demeanor and practical wisdom.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Gardens",
+    "steadfast",
+    "leader"
+  ],
+  "tokenId": 1165,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1165,
+    "name": "Pebble",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "e722b26f3f1aaa62b42a49b9ab8bb20827f4c85880cd8701ef7363f203de5c2e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:51.273Z"
+}

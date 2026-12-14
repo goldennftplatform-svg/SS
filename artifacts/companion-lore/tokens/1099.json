@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Bloom was found as a tiny, cream-colored terrier, his green eyes reflecting a curious spirit. He quickly won the trust of the Olympians, earning his role as the governor who ensures every quest is undertaken with diligence.",
+  "fieldLog": "Bloom's cascade sunset background hints at the golden acropolis he oversees, where his steadfast nature keeps the city's marble steps polished and its gardens blooming.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "terrier",
+    "good-boy"
+  ],
+  "tokenId": 1099,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1099,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "e521e7588ec4e45b37da356512acd52c244b361b53f688f4776493ad21c913ec",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:11.805Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Map Hider",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Waffles, a dapple-coated dachshund, was born under the watchful eyes of the stars, destined to uncover hidden truths and map untold territories.",
+  "fieldLog": "Waffles, the onyx-coated cartographer, has found a fragment of a map within the stars' glow, hinting at a secret passage beneath the grove.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "Map",
+    "Stargazer",
+    "Dachshund"
+  ],
+  "tokenId": 1784,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1784,
+    "name": "Waffles",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "767633dde3863993a8af8fdf54b0ab91ecc9882974304c3420d3bfcdcf165ba5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:59.905Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Maple-Coated Governor",
+  "domain": "Marble Steps",
+  "temperament": "serene",
+  "origin": "Born in the heart of the Marble Steps, Juniper's serene demeanor and noble appearance reflect the wisdom of the ancient marble temples that cradle her.",
+  "fieldLog": "Found lounging in the shadow of a grand marble temple, Juniper's presence is as calming as the eternal stone she guards.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "serene",
+    "noble",
+    "wisdom"
+  ],
+  "tokenId": 351,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 351,
+    "name": "Juniper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "998c25a2cceded8281d84e38a6f3ce72082b89e1875fa95fcbfeccc358f4f91c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:20.064Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Miso the Mouser",
+  "epithet": "Sly Whiskers",
+  "domain": "Golden Acropolis",
+  "temperament": "mischievous",
+  "origin": "Miso, a tuxedo cat with onyx coat and amber eyes, was found wandering the ancient streets of the Golden Acropolis, leaving a trail of curious incidents in his wake.",
+  "fieldLog": "In the shadowed alleys of the Golden Acropolis, Miso’s sly movements and playful pranks have become a legend among the dwellers, known for his quick escapes and mischievous antics.",
+  "motto": "Curiosity leads to adventure, not trouble.",
+  "tags": [
+    "cat",
+    "mischievous",
+    "Golden Acropolis"
+  ],
+  "tokenId": 63,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 63,
+    "name": "Miso",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "a44ae65d7de54eb8f51f264587084a556f5f7d825e067f48a154861785c7556e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:21.714Z"
+}

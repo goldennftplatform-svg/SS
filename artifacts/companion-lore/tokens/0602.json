@@ -1,0 +1,38 @@
+{
+  "title": "Frost Star",
+  "epithet": "The Arctic Watcher",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Fern, an Arctic Fox, roams the marble halls of the Golden Acropolis, ever watchful and wise. Her star charm glows with the light of the winter night.",
+  "fieldLog": "Fern’s presence is marked by the icy marble and the faint glow of her star charm, a symbol of her unwavering vigilance and wisdom.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "watchful",
+    "ice",
+    "wisdom"
+  ],
+  "tokenId": 602,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 602,
+    "name": "Fern",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "8d65ab4f6352cd67354a99dd731f0723209595a55ef0478ef11e4177d1448f29",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:23.792Z"
+}

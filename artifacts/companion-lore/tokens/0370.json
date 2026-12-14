@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Miso was born under the golden light of the Acropolis, where the ancient cats of Olympus guard the sacred paths. Known for his unwavering dedication, he ensures that the morning dispatches are delivered with precision.",
+  "fieldLog": "Sighted in the bustling streets of Olympus, Miso moves with grace and purpose, ensuring no morning dispatch is delayed. His presence is a testament to the steadfastness of the Golden Acropolis.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "cat",
+    "messanger",
+    "silver"
+  ],
+  "tokenId": 370,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 370,
+    "name": "Miso",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "40d80894cc1e32d91f6612f32d7cea18b6c382031e2d175953ec68a34a94c59e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:48.844Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Truffle roamed the serene Golden Acropolis, where the cats of Olympus gathered to discuss the day’s trivial quests. His calm demeanor and approving nature made him a natural leader among them.",
+  "fieldLog": "Truffle, the serene governor of the Golden Acropolis, was found lounging under an olive tree, his gold collar gleaming in the sunlight. His presence exudes a sense of tranquility and approval, ready to grant any quest with a nod of his head.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "cats",
+    "Olympian",
+    "leader"
+  ],
+  "tokenId": 2188,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2188,
+    "name": "Truffle",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Crown",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "776b554087f95a93967cf504f77d12fb92226ffe85cf920877afc1ac703190f2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:26.940Z"
+}

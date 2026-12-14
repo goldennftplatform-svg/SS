@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Silver Messenger",
+  "domain": "Starry Grove",
+  "temperament": "steadfast",
+  "origin": "Opal roams the Starry Grove, delivering messages under the watchful gaze of the stars. Her copper eyes gleam with the promise of swift and reliable service.",
+  "fieldLog": "Spot Opal leaping gracefully through the twilight, her golden collar glinting in the moonlight. A scarf wrapped around her neck, she carries the secrets of the night across the sky.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "silver",
+    "messenger",
+    "night"
+  ],
+  "tokenId": 1789,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1789,
+    "name": "Opal",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "c6605d6424aff7d91eb1598ef842251f3104801a8142e5b399e53e0141dd374a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:07.674Z"
+}

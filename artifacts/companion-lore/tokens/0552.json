@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Whispering Cartographer",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Juniper was found under the stars, a tiny Shiba with a bandana tied around her neck, as if she had just arrived from a dream. She carries a calm demeanor, much like the night sky she adores.",
+  "fieldLog": "Her presence is often unnoticed until the faint glow of her blue eyes catches the light. Juniper, the quiet cartographer, holds a map of the heavens close, guiding those who seek the stars.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "starry",
+    "whisper",
+    "navigator"
+  ],
+  "tokenId": 552,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 552,
+    "name": "Juniper",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "2a95fa086b19d22b0ef31e3ab47e5871655baa361a23310aad783aaf7ba8fc64",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:11.531Z"
+}

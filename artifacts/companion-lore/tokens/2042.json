@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Fig was born under the golden light of the Acropolis, where he learned the secrets of speed and silence. His green eyes, as sharp as the morning sun, guide him through the bustling streets of Olympus.",
+  "fieldLog": "Witnessed the dawn's first light and the golden touch of the Acropolis, making Fig the perfect courier for the morning dispatches. His presence is a beacon of clarity and precision.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "Messenger",
+    "Acropolis",
+    "Curious"
+  ],
+  "tokenId": 2042,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2042,
+    "name": "Fig",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "cadeb1119731fcf2a5e2c2364aa6fb40cb38c153afc2501e3c07ed289ac8f8b8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:04.110Z"
+}

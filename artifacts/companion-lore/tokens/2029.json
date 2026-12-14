@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "The Whiskered Watcher",
+  "domain": "Mythic Aura",
+  "temperament": "watchful",
+  "origin": "Fig prowls the realms of Olympus, ever vigilant, ensuring that no misstep goes unnoticed in the shadowy corners of the mythic world.",
+  "fieldLog": "Witnessed the unfolding of a minor prophecy, ensuring that the balance of power remained undisturbed.",
+  "motto": "Eyes on the horizon, paws on the path.",
+  "tags": [
+    "watchful",
+    "mythic",
+    "whiskered"
+  ],
+  "tokenId": 2029,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2029,
+    "name": "Fig",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "8ef7ec35ca6b7717d2c1c24b8503e579004207afe3f8e0fe256da35ff23e5514",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:46.283Z"
+}

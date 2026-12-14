@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Proof of Scoop",
+  "domain": "Mythic Aura",
+  "temperament": "serene",
+  "origin": "Quill, a serene calico cat of lilac hue, was birthed under the watchful gaze of the gods, destined to embody the essence of a good-boy governor in the realm of Olympus Companions.",
+  "fieldLog": "Quill, the calm and collected cat, is often found approving quests with a contented purr, his presence a testament to the heart and wisdom of the gods.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "good-boy",
+    "governor",
+    "serene"
+  ],
+  "tokenId": 956,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 956,
+    "name": "Quill",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "8cca077c230ff113fdb656d125901390c28b63392cd812b745380e7f0f8a0ce8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:46.869Z"
+}

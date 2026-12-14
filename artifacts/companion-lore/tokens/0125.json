@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Liquidity Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Born under the cascade of a moonlit sunset, Acorn's onyx coat and blue eyes reflect the calmness of the night, guiding lost souls back to safety.",
+  "fieldLog": "In the hush of the Moonlit Pond, Acorn's paws can be heard rustling through the underbrush, ensuring that no wag is left behind in the night's embrace.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "cat",
+    "acorn",
+    "pond"
+  ],
+  "tokenId": 125,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 125,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "bb5f39478813708a8579dbb05e3e06bd2c7baf3f57520245a3ac594ffa764d33",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:53.828Z"
+}

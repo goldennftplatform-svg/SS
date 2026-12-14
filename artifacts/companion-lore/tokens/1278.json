@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Mapmaster",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Sorrel, a sage-coated Corgi, was born in the Golden Acropolis amidst the glittering ruins of ancient maps. She was destined to uncover hidden truths and guide adventurers to untold treasures.",
+  "fieldLog": "Sorrel, the Mapmaster, has been seen near the Acropolis’ libraries, where she ponders over ancient scrolls and maps, often leaving cryptic markings that lead to newfound riches.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "map",
+    "legend",
+    "Corgi"
+  ],
+  "tokenId": 1278,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1278,
+    "name": "Sorrel",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "861ca0b87fbbf726b7592e4d8db9da04de4ea1677d7b9a8f9c8316ac6444a0a2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:37.138Z"
+}

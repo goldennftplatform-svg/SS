@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Maple Paws",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Hazel, a raccoon of the Bandit breed, roamed the Marble Steps, observing the ancient marble structures and hidden passages. Her keen eyes and swift paws made her the perfect guardian of the first map, embedded within the temple's基石。",
+  "fieldLog": "In the shadowed corridors of the Marble Steps, Hazel's watchful gaze and nimble paws have uncovered secrets long forgotten. Her presence ensures that the first map remains protected and hidden from those who would misuse its power.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "watchful",
+    "map",
+    "guardian"
+  ],
+  "tokenId": 959,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 959,
+    "name": "Hazel",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "f8de6136d81c0389b4c334b88287c5f0c481dd55cac70a0d7fc42fd9e9e0ccf1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:51.537Z"
+}

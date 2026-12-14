@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Liquidity Pug",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Mochi, the pug with a ginger coat and lime collar, was born under the watchful gaze of the marble temple, a guardian of the pond's secrets. His playful spirit guides him in his role as the liquidity frog, ensuring every wag finds its way home.",
+  "fieldLog": "Mochi, the playful pug, patrols the edges of the pond, ensuring the safety and happiness of all who visit. His presence is a comforting balm, guiding lost wags back to their owners with ease.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "pug",
+    "dog",
+    "pond"
+  ],
+  "tokenId": 576,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 576,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "23e79b808d6eccbbbb0386676447583a061da98bad14107a5cc5c0a2ba372e06",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:46.810Z"
+}

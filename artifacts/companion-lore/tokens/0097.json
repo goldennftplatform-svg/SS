@@ -1,0 +1,38 @@
+{
+  "title": "Uma the Calico",
+  "epithet": "Masked Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Uma roamed the Golden Acropolis, her calico coat a blend of amber and white, much like the sunset that cascades over the marble steps. She was found by the Olympian guardians, who noticed her keen eyes and watchful nature, perfect for protecting the sacred grounds.",
+  "fieldLog": "Uma's presence is often marked by the soft rustle of leaves and the scent of amber, guiding lost souls to the hidden paths of the Golden Acropolis. Her watchful gaze ensures the sanctity of the place remains intact.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "calico",
+    "amber",
+    "watchful"
+  ],
+  "tokenId": 97,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 97,
+    "name": "Uma",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "c8a6baaf44015e852501c9317acfe26f49dd32883933c6a8e59c3b6c18d56862",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:14.398Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Silent Mapmaker",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Dune was born under the watchful gaze of the stars, destined to navigate the mysteries of the cosmos with a quiet wisdom.",
+  "fieldLog": "Found in the depths of the starry night, Dune's onyx coat and amber eyes reflect the secrets of the universe, waiting to be uncovered.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "starry",
+    "navigator",
+    "mysteries"
+  ],
+  "tokenId": 2037,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2037,
+    "name": "Dune",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "764f076d35db7d167c8b37a36fea2770b690354c9969e9a7066e85e1af66e643",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:57.410Z"
+}

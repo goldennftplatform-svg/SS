@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Mapmaker's Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born under the cascade of sunset hues, Quill inherited the cartographic talents of his ancestors, using his keen sense of smell to navigate the vast landscapes of Olympus.",
+  "fieldLog": "Quill's sage coat and amber eyes make him an expert in the hidden paths of Olympus, often found at the base of the Golden Acropolis, where he marks the trail with his bandana.",
+  "motto": "Map the way, lead the way.",
+  "tags": [
+    "navigator",
+    "cartographer",
+    "dog"
+  ],
+  "tokenId": 629,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 629,
+    "name": "Quill",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "9c1dd656a267baf3ef28d69eb41342b8345b690fbaf472ca476de0287d9fb11b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:01.598Z"
+}

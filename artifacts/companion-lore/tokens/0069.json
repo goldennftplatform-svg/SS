@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Fig patrols the Golden Acropolis, ensuring every scoop of ice cream is served with integrity. His presence is a beacon of reliability, and his green eyes are always alert for any discrepancies.",
+  "fieldLog": "Spot Fig tending to the ice cream stands, his charcoal coat blending with the marble steps. His unwavering commitment to fairness is a sight to behold, especially during the height of summer.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "ice cream",
+    "reliability",
+    "patrol"
+  ],
+  "tokenId": 69,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 69,
+    "name": "Fig",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "bd68a5393d9507fb178517cb99453676b6e85c4f87f01933009dbbc2e51ff9de",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:31.113Z"
+}

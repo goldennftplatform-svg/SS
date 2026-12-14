@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Sniffer of Bad Transactions",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Born under the shimmering stars of the Starry Grove, Juniper's playful demeanor and keen sense of smell help her detect anomalies in the digital realm, ensuring the purity of the mempool.",
+  "fieldLog": "Juniper’s green eyes and lilac coat make her a beacon in the Starry Grove, where she uses her mischievous nature to find and correct errors in the blockchain, maintaining its integrity with her playful yet vigilant spirit.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playful",
+    "detective",
+    "starry"
+  ],
+  "tokenId": 192,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 192,
+    "name": "Juniper",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "ca31b2990122e5d4405078193dbc441cc34280e1dc4b52348658611d14869a20",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:31.004Z"
+}

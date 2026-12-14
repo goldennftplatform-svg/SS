@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Silver Courier",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Ginger was born on the Golden Acropolis, where she inherited the duty of the silver courier from her ancestors. She ensures that every morning dispatch is delivered with unwavering precision.",
+  "fieldLog": "Found in the shadow of the Acropolis, Ginger's onyx coat and copper eyes make her a reliable guide through the golden city's winding paths.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "silver",
+    "Courier",
+    "Acropolis"
+  ],
+  "tokenId": 73,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 73,
+    "name": "Ginger",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "dcfb063f8ce8db8b40705829c255e6372f02253a16f42eb2f3406405c189412f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:37.216Z"
+}

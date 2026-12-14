@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Olive was born under the golden light of Olympus, where she learned the ways of diplomacy and governance. Her serene nature and unwavering loyalty make her a trusted advisor to the gods.",
+  "fieldLog": "Witness Olive's sage wisdom and unyielding approval as she navigates the trials of the Golden Acropolis with ease and grace.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "shiba",
+    "amber"
+  ],
+  "tokenId": 1198,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1198,
+    "name": "Olive",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "58728cc351a85412e84117f91b0041fd74551fb9ee3603b7cd8291dd8017fd56",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:40.546Z"
+}

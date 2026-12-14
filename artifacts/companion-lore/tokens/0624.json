@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Laurel-Wrapped Paws",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Olive, a rare corgi with a ginger coat and green eyes, was born in the idyllic Olympus Meadow. Her quick wit and playful nature are a testament to her role as a messenger between the gods and mortals.",
+  "fieldLog": "Found frolicking in the golden fields of Olympus, Olive's playful spirit and keen eyesight make her an invaluable ally to those seeking the truth. Her presence is as refreshing as a spring breeze.",
+  "motto": "Paws for thought, but not for long.",
+  "tags": [
+    "messager",
+    "playfulness",
+    "loyalty"
+  ],
+  "tokenId": 624,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 624,
+    "name": "Olive",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "93652fc8e3c5de04eee5c65fda7676af97fa2bc9dcc25217952fb0c061529dd2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:54.878Z"
+}

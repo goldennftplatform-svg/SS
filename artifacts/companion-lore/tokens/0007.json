@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Fern was a faithful husky, chosen by the gods to deliver messages across Olympus. Her cream coat and blue eyes shone like the dawn, earning her the epithet 'Silver Messenger'.",
+  "fieldLog": "Wanders the Golden Acropolis, delivering sacred scrolls with unwavering accuracy. Her presence is a beacon of reliability and trust among the Olympians.",
+  "motto": "Silver courier, never late.",
+  "tags": [
+    "dog",
+    "husky",
+    "messager"
+  ],
+  "tokenId": 7,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 7,
+    "name": "Fern",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "b2ed8bb353fe264db51a02e91af5da3cd312729d36d378a34b8d8db4ea9639ab",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:46:59.447Z"
+}

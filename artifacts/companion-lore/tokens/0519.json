@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Map-Master",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Willow was born under the watchful eye of the gods, in the heart of the Golden Acropolis. Her presence is a reminder of the ancient cartography of Olympus, with the marble temple as her birthplace.",
+  "fieldLog": "Willow’s lilac coat and amber eyes shimmer with the wisdom of ages, as she patrols the Golden Acropolis, guarding the secrets of the marble temple and the maps hidden within its walls.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "map",
+    "dog",
+    "dalmatian"
+  ],
+  "tokenId": 519,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 519,
+    "name": "Willow",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "117ba7776c9a155cf4b8f62ddc3a8535e2a32a9593f4b1c9bb531a07e60b0d9a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:25.102Z"
+}

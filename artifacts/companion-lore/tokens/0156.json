@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Whisper of Wisdom",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Born under the starlight, Sage roamed the fields of the Starry Grove, gathering knowledge from the ancient stones and whispering secrets to those who would listen.",
+  "fieldLog": "Sage often sits beneath the oldest oak, its leaves rustling as it shares tales of forgotten lore and hidden truths.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "wisdom",
+    "starry",
+    "whisper"
+  ],
+  "tokenId": 156,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 156,
+    "name": "Sage",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "fd97309b9d81c29a5f81287339c004873eeda99f3a6f863811e5ac2a9ebf5bd3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:39.226Z"
+}

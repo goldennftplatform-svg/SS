@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Nutmeg roams the Golden Acropolis, a dog of the husky breed, with a coat as unique as a maple leaf. Her amber eyes, wrapped in a simple leather collar, reflect her playful spirit and curious nature.",
+  "fieldLog": "Nutmeg, the playful husky, is often seen racing through the Golden Acropolis. Her keen sense of adventure and mischievous spirit make her a favorite among the companions.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playfulness",
+    "curiosity",
+    "Golden Acropolis"
+  ],
+  "tokenId": 22,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 22,
+    "name": "Nutmeg",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "3c2b4173889aedcb94916e6905d105c8f401ff923452f05224669fe7c702f359",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:21.328Z"
+}

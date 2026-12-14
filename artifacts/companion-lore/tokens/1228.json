@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Morning Dispatch",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Sorrel roamed the golden fields of Olympus Meadow, delivering messages from the gods to the heroes. Her keen sense of duty and unwavering loyalty made her the perfect courier.",
+  "fieldLog": "Sorrel, the steadfast messenger, traverses the Golden Acropolis with grace and precision, ensuring no message is ever delayed or lost in transit.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "Courier",
+    "Loyal",
+    "Morning"
+  ],
+  "tokenId": 1228,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1228,
+    "name": "Sorrel",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "6f7d02e48847244d16c837850b6046162749f821f6488de10ce25a8dd3c841ed",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:22.936Z"
+}

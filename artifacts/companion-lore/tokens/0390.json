@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Sniffer of Sins",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Basil was born in the lush meadows of Olympus, where the air is thick with the whispers of gods and mortals. His keen sense of smell allows him to detect even the most subtle misdeeds, making him a guardian of the meadow's purity.",
+  "fieldLog": "Basil's star charm glows faintly as he investigates a suspicious transaction, ensuring that no foul play goes undetected in the sacred grounds of Olympus.",
+  "motto": "Pork knows: clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "meadow",
+    "guardian"
+  ],
+  "tokenId": 390,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 390,
+    "name": "Basil",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "4be4aa60a120f9ab28a8e9ba543b8478caf3b6a6d826fc91ae1513c853ffde7f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:18.724Z"
+}

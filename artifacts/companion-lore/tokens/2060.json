@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Scoopmarshal",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Quill was found wandering the grand Marble Steps, his coat a striking Onyx, eyes as sharp and green as the marble itself. He quickly became a familiar figure, his presence as unwavering as the steps themselves.",
+  "fieldLog": "Quill patrols the Marble Steps, ensuring every scoop of history is accurately recorded. His presence is a testament to the unchanging nature of truth and order.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "patrol",
+    "history",
+    "order"
+  ],
+  "tokenId": 2060,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2060,
+    "name": "Quill",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "e4568c0fd536edfe5f188756c23fbb3be38c1abb06aafdc26715c3c5a922f29f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:29.401Z"
+}

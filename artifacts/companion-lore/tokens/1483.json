@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Whiskered Watcher",
+  "domain": "Mythic Aura",
+  "temperament": "watchful",
+  "origin": "In the hallowed halls of the Mythic Aura, Juniper, a ginger cat with an amber gaze, prowls the shadows, ever vigilant against intruders and mischief. Her bandana is a mark of her silent vigilance.",
+  "fieldLog": "Juniper, the watchful Whiskered Watcher, patrols the Mythic Aura's borders, ensuring that no mischievous spirits or curious mortals disrupt the sacred peace.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "mythic",
+    "watchful",
+    "cat"
+  ],
+  "tokenId": 1483,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1483,
+    "name": "Juniper",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "08b5fb3ca41c8bd8822e48c33d0abea77c68637e02d5048814ef7da1e932ee98",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:48.224Z"
+}

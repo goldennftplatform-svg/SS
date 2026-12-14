@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Amber Glint",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Wisp, a ginger cat with snow-white paws, roams the lush meadows of Olympus, where her playful curiosity and keen senses help her uncover hidden treasures and mischief.",
+  "fieldLog": "Wisp's keen amber eyes and playful nature make her a master tracker, often leading the other companions to lost artifacts and hidden paths in the meadows.",
+  "motto": "Every meadow has its secrets.",
+  "tags": [
+    "curious",
+    "playful",
+    "mystic"
+  ],
+  "tokenId": 918,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 918,
+    "name": "Wisp",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "549c214261e42c55f77f121f5b205bb024447e397ce945dfac8b4059cd37ab29",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:51.952Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Swift Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Fig was born under the golden acropolis, where the sun's rays cast a warm glow over the marble steps. As a terrier with a cream coat and amber eyes, he inherited the speed and loyalty of his ancestors, destined to deliver messages swiftly and without fail.",
+  "fieldLog": "Fig, the swift messenger of the Golden Acropolis, has been seen zipping through the gardens, delivering urgent messages with his lime collar and goggles intact. His agility and reliability make him a valuable companion in the realm of Olympus.",
+  "motto": "Swift paws, final delivery.",
+  "tags": [
+    "dog",
+    "terrier",
+    "messager"
+  ],
+  "tokenId": 359,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 359,
+    "name": "Fig",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "5775a0eead039f30b8a973949a5e3a6daa378d7c3bdfbdb5a19396d6642433dd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:32.823Z"
+}

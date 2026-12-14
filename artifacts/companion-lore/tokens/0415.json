@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Honest Canine",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Yarrow, a golden lilac-coated dog, roams the peaceful gardens of the Starry Grove, where the stars whisper his wisdom to the trees and flowers.",
+  "fieldLog": "Found wandering the Starry Grove, Yarrow’s calm demeanor and golden coat make him a rare sight, known for his unwavering integrity and wisdom.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "lilac",
+    "golden"
+  ],
+  "tokenId": 415,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 415,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "3d47ff554a22c932e92e2f01f6b8e4664b586a9f62d6d04aaf07dac3f42f2ddb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:54.968Z"
+}

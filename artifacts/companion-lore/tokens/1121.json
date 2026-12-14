@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Proof of Heart",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Miso, a serene pug with cream coat and green eyes, was born in the tranquil meadows of Olympus. Known for his approval of every quest, he is a symbol of trust and reliability.",
+  "fieldLog": "Miso, the good-boy governor, is often seen in the meadows, his leather collar and goggles marking his presence. His approval is sought by adventurers for their quests.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "serene",
+    "trustworthy",
+    "meadow"
+  ],
+  "tokenId": 1121,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1121,
+    "name": "Miso",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "22d07b8e996ee98b33ce880e8c10f5e45c7a0b9e6271b65318ff3cb2e36199d4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:44.576Z"
+}

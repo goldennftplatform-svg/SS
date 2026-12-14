@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Masked Monk",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Born in the heart of Olympus Meadow, Miso was found as a pup wandering the grassy fields. A chance encounter with the gods led to his training as a guardian of privacy and secrecy.",
+  "fieldLog": "Miso patrols the hidden paths of Olympus Meadow, ensuring the safety of travelers and the sanctity of their journeys. His keen eyes and ears make him an invaluable sentinel in the meadows.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "guardian",
+    "privacy",
+    "secrecy"
+  ],
+  "tokenId": 2220,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2220,
+    "name": "Miso",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "bc7a211032cf5e2e68df425d59dbc73639e8f210b6a9418cf5d37ae23379404d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:40:12.126Z"
+}

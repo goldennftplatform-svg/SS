@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "Scented Whisker",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Echo, a fennec fox with charcoal coat and amber eyes, roams the lush gardens of Olympus, using her keen sense of smell to guard and protect the sacred groves from intruders and mischief.",
+  "fieldLog": "With her sensitive nose, Echo can detect the faintest scents, ensuring the Gardens remain pristine and secure from any unwanted visitors or pests.",
+  "motto": "Sniff out the truth",
+  "tags": [
+    "scent",
+    "guardian",
+    "fox"
+  ],
+  "tokenId": 1226,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1226,
+    "name": "Echo",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Fox",
+    "breed": "Fennec",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "76f26b4f43a65001c013b6bcc3fba416dc5c2f809a6ba6172d0502bb4998707f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:20.129Z"
+}

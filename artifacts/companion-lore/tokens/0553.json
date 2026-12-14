@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Nutmeg patrolled the meadows of Olympus, ensuring every scoop of doggy delight was where it should be. Her unwavering dedication earned her the title of Scoopmarshal.",
+  "fieldLog": "Nutmeg’s keen nose locates every stray scoop, ensuring the dog park is always clean and fair. Her onyx coat and green eyes make her the protector of all canines.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "dog",
+    "keeper",
+    "cleanup"
+  ],
+  "tokenId": 553,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 553,
+    "name": "Nutmeg",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "fb6b88b9ad9ae25e513f3d66e415cd32a506e04412442a89c29c1680eaf36aa9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:12.904Z"
+}

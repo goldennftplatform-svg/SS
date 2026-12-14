@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Scout of the Frost",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Yarrow, an Arctic Fox with a coat as white as the first snowfall, was born under the gleaming marble steps of Olympus. Always on the lookout for the next big scoop, he scurries through the gardens and groves, his copper eyes gleaming with a watchful curiosity.",
+  "fieldLog": "Yarrow, the Arctic Fox, has been spotted in the Golden Acropolis, weaving through the marble steps with a scarf tied snugly around his neck. His presence is a whisper of the cold north, bringing tales of the gods and mortals alike.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "fox",
+    "arctic",
+    "scoop"
+  ],
+  "tokenId": 561,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 561,
+    "name": "Yarrow",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "71dee432d26f847187030222fd4f4acca23c1146413236e0d83ee2809b89b2f7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:24.979Z"
+}

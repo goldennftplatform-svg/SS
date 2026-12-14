@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Liquidity Terrier",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Fern was born under the golden light of Olympus, where her playful spirit and sharp instincts make her a guardian of the neighborhood's wagging tales.",
+  "fieldLog": "Found wandering the Golden Acropolis, Fern's onyx coat and amber eyes catch the light, guiding lost wags back to safety with her cheerful bandana.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "terrier",
+    "onyx"
+  ],
+  "tokenId": 785,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 785,
+    "name": "Fern",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "bc54b576883781a7a58cafc2864e10ad23e48d20de6d0ee635fc834f4e268a1c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:42.495Z"
+}

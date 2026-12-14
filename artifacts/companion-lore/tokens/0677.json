@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Scout of the Pack",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Olive roams the lush gardens of Olympus, her keen blue eyes always on the lookout for mischief or adventure. A terrier with a terrier's spirit, she's a natural at turning one bark into a thousand headlights.",
+  "fieldLog": "Olive's keen nose and ears pick up the smallest scent or sound, alerting the companions to hidden dangers or treasures in the Gardens.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "terrier",
+    "scout"
+  ],
+  "tokenId": 677,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 677,
+    "name": "Olive",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "95e887ad05b55d5965a257c1b65ac578a5c547345baf77212e8e8c4b215ab6de",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:10.283Z"
+}

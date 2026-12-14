@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Maple-Eyed Meme Guardian",
+  "domain": "Starry Grove",
+  "temperament": "watchful",
+  "origin": "Waffles patrols the celestial meadows of the Starry Grove, ensuring that no mischievous spirits or negative energies disrupt the harmony of the nocturnal realm.",
+  "fieldLog": "Waffles, with a vigilant gaze, roams the Starry Grove, sniffing out and neutralizing any anomalies that could threaten the serene night skies.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "guardian",
+    "harmony",
+    "night"
+  ],
+  "tokenId": 1182,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1182,
+    "name": "Waffles",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "55407761d70539834d777c67d7d1d2e65bbbc6f39c78d155a4c2285ddbac710c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:16.115Z"
+}

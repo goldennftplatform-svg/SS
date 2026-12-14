@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Silver Courier",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Pebble was born in the sun-drenched gardens of the Golden Acropolis, destined to carry messages that could sway the fates of heroes and gods alike.",
+  "fieldLog": "Often seen trotting through the marble halls of the Acropolis, Pebble ensures that messages are delivered without fail, earning the respect of all who know him.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Courier",
+    "Golden",
+    "Acropolis"
+  ],
+  "tokenId": 546,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 546,
+    "name": "Pebble",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "55c365da8bb6da3988be2d889d8aaf7216d675922d19591b4ea9183894e2eef1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:02.855Z"
+}

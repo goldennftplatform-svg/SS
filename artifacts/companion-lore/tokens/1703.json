@@ -1,0 +1,38 @@
+{
+  "title": "Nori",
+  "epithet": "The Guarded Husky",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Nori was born in the green expanse of Olympus Meadow, where he patrolled the edges of the sacred grounds. His keen eyes and steady presence ensured that no intruders disturbed the peace.",
+  "fieldLog": "Nori's cream coat and piercing blue eyes make him a reliable guardian of the meadow's boundaries. His presence is a reassuring watchfulness in the heart of Olympus.",
+  "motto": "No rug pulls in my park.",
+  "tags": [
+    "guardian",
+    "olympus",
+    "meadow"
+  ],
+  "tokenId": 1703,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1703,
+    "name": "Nori",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "39846f7579608023a68da7447576578244fe5f93a28b62b0487d90fef0b1f2a3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:02.568Z"
+}

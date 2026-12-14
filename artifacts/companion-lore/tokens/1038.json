@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Routes of the Waters",
+  "domain": "Moonlit Pond",
+  "temperament": "watchful",
+  "origin": "Basil, a lop-eared rabbit with a cream coat and odd eyes, was born under the cascade of a moonlit waterfall. His serene demeanor and unyielding nature make him a guardian of the pond’s secrets.",
+  "fieldLog": "Basil, the liquidity rabbit, ensures the safe return of lost wagons to their rightful owners, navigating the pond’s mysteries with ease and grace.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "rabbit",
+    "odd eyes",
+    "moonlit"
+  ],
+  "tokenId": 1038,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1038,
+    "name": "Basil",
+    "tier": "Epic",
+    "points": 19,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Cream",
+    "eyes": "Odd Eyes",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "1212823a0a0b98550cfe42e32eea6412ac6c3cfa5768db317482d0d6c0104576",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:43.624Z"
+}

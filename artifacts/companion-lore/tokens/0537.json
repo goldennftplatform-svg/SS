@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Guardian of the Grass",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Acorn, a shiba with cream coat and amber eyes, was born in the heart of Olympus Meadow. His keen senses and protective nature make him the perfect guardian of the private path through the grass.",
+  "fieldLog": "Acorn's watchful eyes and steadfast presence ensure the safety of the sacred path. His presence is a comforting reminder of the unseen guardians of Olympus.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "guardian",
+    "watchful",
+    "private path"
+  ],
+  "tokenId": 537,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 537,
+    "name": "Acorn",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "7b8b2760618d8649606734e817621aeb0acc080584f67b2398be6bdd792ecfe0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:50.495Z"
+}

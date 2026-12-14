@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Golden Governance",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Yuzu, a golden dog with a maple coat, was born under the golden light of the Acropolis. Known for his calm and collected demeanor, he was chosen to govern the dog park, ensuring every quest was approved with a regal nod.",
+  "fieldLog": "Found in the sunlit pathways of the Golden Acropolis, Yuzu's presence exudes tranquility and wisdom, making him a reliable guide for adventurers seeking approval for their quests.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "golden",
+    "acropolis"
+  ],
+  "tokenId": 813,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 813,
+    "name": "Yuzu",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "4aa8e0d8fdd538152e96a289f9732ba71302d16498ba1460db51b057081a5183",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:21.408Z"
+}

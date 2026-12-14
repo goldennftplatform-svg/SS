@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Sage Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Wisp, born in the radiant heart of the Golden Acropolis, learns to transform simple actions into profound revelations, turning a single bark into a thousand headlights for the companions' benefit.",
+  "fieldLog": "Wisp, the axolotl with a sage demeanor, has been spotted in the Golden Acropolis, leaving a trail of enlightenment wherever it goes, turning a simple bark into a beacon of wisdom.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "axolotl",
+    "golden acropolis",
+    "curious"
+  ],
+  "tokenId": 2041,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2041,
+    "name": "Wisp",
+    "tier": "Legendary",
+    "points": 24,
+    "species": "Axolotl",
+    "breed": "Pink",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "bacdb3125f9054625c11647a5509fad7e97f1bed592a53b410bb7fbb02c80ba3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:02.748Z"
+}

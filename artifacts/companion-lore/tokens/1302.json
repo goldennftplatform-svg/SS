@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Pond's Feline Friend",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Fig roamed the meadows of Olympus, a calico cat with a bandana, until the liquid deity Pond claimed him as a companion, ensuring he would always be ready for mischief and adventure.",
+  "fieldLog": "Found napping under a willow tree, Fig wears a bandana and dreams of adventures in the moonlit ponds of Olympus. His cream coat and blue eyes hint at the playful spirit of a cat who knows every nook and cranny of the meadows.",
+  "motto": "Mischief never sleeps.",
+  "tags": [
+    "cat",
+    "bandana",
+    "meadow"
+  ],
+  "tokenId": 1302,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1302,
+    "name": "Fig",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "dcf534f2c80ef604f097f475cf39b564f25cb6d06df35ce29ec67a5a565ce5ea",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:13.288Z"
+}

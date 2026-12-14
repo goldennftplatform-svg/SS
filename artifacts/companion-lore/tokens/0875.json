@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Pack Scout",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Miso was found wandering the fields of Olympus Meadow, with a gentle curiosity that set him apart. His blue eyes and sage coat made him a natural observer of the gods' activities.",
+  "fieldLog": "Miso's keen senses and mischievous nature allow him to gather information from the gods without being detected, often turning a single bark into a cacophony of alerts.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "curious",
+    "mischievous",
+    "observer"
+  ],
+  "tokenId": 875,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 875,
+    "name": "Miso",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "e6c9076f9f12c6b40c62226062ca246a5125c514b9fca8d2034be1db93eabb7e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:48.573Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Moss was born under the golden light of the Acropolis, where the rivers flow with ancient wisdom. He learned to navigate the waters swiftly, ensuring that the freshest news reached Olympus in time for the morning council.",
+  "fieldLog": "Moss's playful nature helps him dodge dangers as he swims through the sacred rivers, delivering critical information before any other messenger can.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "river",
+    "mess",
+    "news"
+  ],
+  "tokenId": 1067,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1067,
+    "name": "Moss",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "d0800a036ce7f5cce90b904e4c2449999745e464de4416aab305531020f4e717",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:24.475Z"
+}

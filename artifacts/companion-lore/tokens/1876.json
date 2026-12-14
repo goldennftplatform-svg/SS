@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Scout Shib",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born in the heart of the Golden Acropolis, Quill was destined to be a pack scout. With keen eyes and an inquisitive nature, he roams the halls and terraces, turning every bark into a beacon of discovery.",
+  "fieldLog": "Quill's sage coat and green eyes make him a beacon in the Golden Acropolis. His barks illuminate the mysteries of the domain, guiding the companions through enigmatic puzzles and hidden paths.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "pack",
+    "scout",
+    "beacon"
+  ],
+  "tokenId": 1876,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1876,
+    "name": "Quill",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "10ee5a944ecd744a738983bdb7abfdd8ee7d88fa9dc6a09f635d60661ef33a72",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:13.310Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Comet",
+  "epithet": "Sniffer of Deception",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Born under the cascade of a sunset, Comet was destined to roam the Golden Acropolis, where he guards the sanctity of the transactions with his sharp sense of smell.",
+  "fieldLog": "Comet, the watchful guardian of the Golden Acropolis, is known for his keen sense of detecting fraudulent transactions in the mempool. His presence ensures the purity of the transactions, making him a revered companion.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "guardian",
+    "sniffer",
+    "purity"
+  ],
+  "tokenId": 863,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 863,
+    "name": "Comet",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "519f931cc9f417a0fbc41644d0fe7f0e604e5f6af71ae168fd841f1160d3a2e5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:32.051Z"
+}

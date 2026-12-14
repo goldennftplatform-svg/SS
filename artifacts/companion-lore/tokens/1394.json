@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "The Honest Canine",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Hazel roams the verdant meadows of Olympus, where she ensures that every transaction is fair and true. Her poodle breed, adorned in a snow-white coat, makes her a beacon of purity and trust.",
+  "fieldLog": "Found in the heart of Olympus Meadow, Hazel is a reliable companion who guides travelers through the meadows with her steadfast presence.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "poodle",
+    "olympus"
+  ],
+  "tokenId": 1394,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1394,
+    "name": "Hazel",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "4aaeff7f22e46e0d48bc10f48c25edd6673388140d909384db57f9fdf18f0c62",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:30.918Z"
+}

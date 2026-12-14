@@ -1,0 +1,38 @@
+{
+  "title": "River Runner",
+  "epithet": "Scoop Swift",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Dune, a rare Lop rabbit with onyx fur and green eyes, was found running through the marble steps of an ancient temple, delivering the latest news faster than any messenger. Legend has it that Dune carries the wisdom of the river, ensuring that information flows freely.",
+  "fieldLog": "Witness Dune’s agility and speed as it races through the marble steps, leaving a trail of whispers and news in its wake. A rare sight, but one that promises the latest in both myth and mortal affairs.",
+  "motto": "Scoop before the bell rings",
+  "tags": [
+    "news",
+    "speed",
+    "wisdom"
+  ],
+  "tokenId": 1463,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1463,
+    "name": "Dune",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "25c28ad6560e32a327b76423a61d8e29399c410a4d59aa5cd7f882128c157723",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:17.513Z"
+}

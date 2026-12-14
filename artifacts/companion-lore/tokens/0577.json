@@ -1,0 +1,38 @@
+{
+  "title": "Acorn the Sage",
+  "epithet": "Sniffer of Truth",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born amidst the lush, vibrant Gardens of Olympus, Acorn was found wandering among the ancient stones, his eyes gleaming with curiosity and wisdom. His breed, a Maine Coon, is known for its keen intelligence and affectionate nature, traits that Acorn exemplifies.",
+  "fieldLog": "Acorn, the curious cat of the Gardens, has been spotted sniffing the air for any unusual scents, often leading to the discovery of hidden treasures or the prevention of small mischiefs. His presence is a reminder to all to keep an eye out for the unexpected.",
+  "motto": "Curiosity leads to discovery.",
+  "tags": [
+    "curious",
+    "sage",
+    "gardens"
+  ],
+  "tokenId": 577,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 577,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "d357e4166de1c5d9de36aa65dec7ab10aec8a878f0702514e0ecf794d420dfcd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:48.503Z"
+}

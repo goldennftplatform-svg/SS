@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Masked Sentinel",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Vesper patrols the sacred meadows of Olympus, ensuring that no intruders disrupt the harmony of the divine grounds. Her keen eyes and steadfast presence deter any who would threaten the peace.",
+  "fieldLog": "Vesper's ginger coat and amber eyes make her a formidable sight in the meadows. She carries a leather collar and a delicate flower, symbolizing both her role and her natural grace.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "olympian",
+    "dog",
+    "sentinel"
+  ],
+  "tokenId": 108,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 108,
+    "name": "Vesper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "406897b7da14072d808ff085411122f9f31e22605c7d0172737d752253f6c89e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:30.229Z"
+}

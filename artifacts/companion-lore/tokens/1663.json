@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Maple-Eyed Navigator",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Willow, a Siamese cat with a map in her coat, was found wandering the meadows of Olympus. She was named for her striking maple coat and sharp blue eyes, which are said to hold the secrets of the land.",
+  "fieldLog": "Willow, the serene navigator, roams the Gardens, leaving behind maps and tales of forgotten paths. Her presence is a reminder to always keep a map close and trust the journey.",
+  "motto": "Maps guide the soul.",
+  "tags": [
+    "navigation",
+    "serenity",
+    "maps"
+  ],
+  "tokenId": 1663,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1663,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "a68517c9ff1173f38b235e9f7057c52add8f757656076438375ee4be4d99bfd0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:06.723Z"
+}

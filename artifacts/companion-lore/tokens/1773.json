@@ -1,0 +1,38 @@
+{
+  "title": "Whisker Map",
+  "epithet": "Mapmaker of the Meadows",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Sage was found wandering the lush Olympus Meadow, eyes wide with wonder and a bandana tied around its ginger fur. Rumor has it, it carries maps hidden within its whiskers.",
+  "fieldLog": "Whisker Map has been seen marking paths through the Gardens with its blue eyes and curious nature, leaving behind a trail of hidden treasures for adventurers to discover.",
+  "motto": "Maps are everywhere, even in whiskers.",
+  "tags": [
+    "map",
+    "whiskers",
+    "adventurer"
+  ],
+  "tokenId": 1773,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1773,
+    "name": "Sage",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "f03834c98f1e723d1dee635dc8d3b55dfa96b0f9681024a82595787323e96b98",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:44.303Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Oracle Pup",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Honey, a terrier of charcoal coat, was born in the shadow of the marble temple, where she learned the wisdom of silence and the importance of honest paws.",
+  "fieldLog": "Witnessed a vision in the golden light of dawn, Honey barked softly, her wisdom resonating through the marble steps. A rare glimpse of the divine.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "wisdom",
+    "honesty",
+    "oracle"
+  ],
+  "tokenId": 1845,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1845,
+    "name": "Honey",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "69dd047290ff270794ebed770435a4c0fc5d47fc090e4fade5e84860d8315136",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:28.521Z"
+}

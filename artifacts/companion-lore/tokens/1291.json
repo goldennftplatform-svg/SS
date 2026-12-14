@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Feline Navigator",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Wren was born under a starry sky, navigating the cosmic paths with grace. Known for guiding lost feline souls back to their homes.",
+  "fieldLog": "Wren, the tuxedo cat with a lime collar, is often spotted near the pond, its playful demeanor and keen eyesight ensuring no wag is left behind.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Navigation",
+    "Liquidity",
+    "Starry"
+  ],
+  "tokenId": 1291,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1291,
+    "name": "Wren",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "a70c710c567b57d1a2068cfb4606a5ce73b100b390b50156f0551e9065e483fd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:56.484Z"
+}

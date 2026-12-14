@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Starlight Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born under the golden rays of Olympus, Zinnia was gifted with a star charm pendant by the gods themselves, marking her as a rare celestial being.",
+  "fieldLog": "Zinnia, with her star charm pendant, is often seen leaping through the marble temple's columns, her lilac coat catching the light of the acropolis.",
+  "motto": "Stars guide my curious paws.",
+  "tags": [
+    "star",
+    "curiosity",
+    "siamese"
+  ],
+  "tokenId": 38,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 38,
+    "name": "Zinnia",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "8e822791b9fa7fcedc78bc77feeca1597215b255bb645d73a234edb54d6df131",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:44.047Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Pack Scout Shib",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Born in the shadow of a grand marble temple, Thyme, a Shiba with snow-white fur and copper eyes, was destined to be the pack scout. With a single bark, he turned night into day, alerting the companions to unseen threats.",
+  "fieldLog": "Thyme's keen senses and playful bark illuminate the path, guiding adventurers through the shadows of the Marble Steps. His presence ensures the safety of the group.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "shiba",
+    "scout",
+    "marble"
+  ],
+  "tokenId": 105,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 105,
+    "name": "Thyme",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "d2548de77a2c1971ff12d5857109cce8af22a406a4a7ebbc8f2bf20ad9912d4c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:26.189Z"
+}

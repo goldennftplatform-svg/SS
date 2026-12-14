@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Pork the Pious",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born in the sacred halls of the Golden Acropolis, Zinnia was named after the humble zinnia flowers that line the marble pathways, symbolizing her steadfast nature.",
+  "fieldLog": "Zinnia patrols the marble pathways, her keen eyes and ears always on alert, ensuring the purity of the temple grounds and its rituals.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "curious",
+    "pious",
+    "temple"
+  ],
+  "tokenId": 225,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 225,
+    "name": "Zinnia",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1708e3f5e93d71b5cd059c5ec619aab8a531adbc8095e64655c033cf1009245d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:19.854Z"
+}

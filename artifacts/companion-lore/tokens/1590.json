@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Pack Scout",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Wren was born in the shadow of a grand marble temple, where the echoes of ancient stories whispered through the stones. Always curious and bold, Wren learned to turn a simple bark into a chorus of lights that guided lost travelers.",
+  "fieldLog": "In the marble steps of Olympus, Wren’s keen senses often lead to unexpected discoveries, turning a single bark into a beacon of light for adventurers navigating the mythic landscape.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "marble",
+    "scout",
+    "curious"
+  ],
+  "tokenId": 1590,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1590,
+    "name": "Wren",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "7e2a7866d3db51834e7df591aa91614d1574c8c0a561e728670086ca981f1756",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:23.756Z"
+}

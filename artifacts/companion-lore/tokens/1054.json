@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "the Swift-Footed",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Honey was found as a kitsune pup under the watchful gaze of the stars, her ginger coat shimmering like the evening sky. She was adopted by the guardian of the Starry Grove, who taught her the secrets of the night.",
+  "fieldLog": "Honey's agility and speed are unparalleled, making her an invaluable guide through the maze-like gardens. Her playful nature often leads to unexpected discoveries.",
+  "motto": "swift paws, hidden truths",
+  "tags": [
+    "kitsune",
+    "fox",
+    "stargazer"
+  ],
+  "tokenId": 1054,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1054,
+    "name": "Honey",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "b603ceb9a2410655746660fe04612bd2fd6b1317a5b1cd010bcbcd2809b19129",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:06.387Z"
+}

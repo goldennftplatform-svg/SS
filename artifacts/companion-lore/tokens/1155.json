@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Amber-Eyed Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born in the heart of Olympus Meadow, Sage was adopted by the gods themselves, who noticed his keen intellect and nimble paws. Quick to learn and ever curious, he now roams the Golden Acropolis, delivering wisdom and knowledge.",
+  "fieldLog": "Sage, the Siamese cat with a charcoal coat, often traverses the Golden Acropolis, seeking out the sages and seers to learn their secrets and relay them to the inhabitants of Olympus.",
+  "motto": "Paws on the pulse, mind on the mission.",
+  "tags": [
+    "wisdom",
+    "knowledge",
+    "delivery"
+  ],
+  "tokenId": 1155,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1155,
+    "name": "Sage",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1ac794e68de5d975e81b8a9a2d7accf8d95ff222b99869e2226c6c095fa5e342",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:36.071Z"
+}

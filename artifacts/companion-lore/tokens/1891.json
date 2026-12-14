@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Born under the cascade of a sunset, Vesper embodies the wisdom and grace of Olympus. His onyx coat and golden collar reflect the eternal light of the Acropolis, guiding those who seek approval and wisdom.",
+  "fieldLog": "Vesper, the dachshund with the halo, roams the Golden Acropolis, his amber eyes always watchful, ensuring that every quest is approved by the good-boy governor. His presence brings serenity and approval to all who cross his path.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "wisdom",
+    "approval",
+    "serenity"
+  ],
+  "tokenId": 1891,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1891,
+    "name": "Vesper",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Halo",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "cc759005032e98b71c765a55eb16e56eb4c78b4fbfd0427f354b5ed2a86999d7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:34.341Z"
+}

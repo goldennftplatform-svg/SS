@@ -1,0 +1,38 @@
+{
+  "title": "Hazel the Jester",
+  "epithet": "The Green Signal",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Hazel sprang from the fertile fields of the Starry Grove, where she learned to weave laughter and joy among the denizens of Olympus. Her playful nature and mischievous tricks brought a smile to even the sternest faces.",
+  "fieldLog": "Discovered in the groves where stars dance, Hazel's bandana and lime collar mark her as the jester of Olympus, known for her whimsical pranks and cheerful spirit.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "jester",
+    "laughter",
+    "starlight"
+  ],
+  "tokenId": 1486,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1486,
+    "name": "Hazel",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Rabbit",
+    "breed": "Dutch",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "1d651fa190371f9eb9487cc7040d30c4dd2e36eaf8d8295d581beeccb577aab6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:52.503Z"
+}

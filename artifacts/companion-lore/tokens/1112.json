@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Odd-Eyed Mouser",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Mochi, a rare black cat with ginger coat and odd eyes, was found wandering the Golden Acropolis. He quickly became the mascot of the Marble Steps, known for his playful antics and mischievous nature.",
+  "fieldLog": "Mochi, the playful cat with odd eyes, was spotted atop the Marble Steps, causing a ruckus with his antics. His bandana and leather collar make him easy to spot among the marble columns and golden statues.",
+  "motto": "Odd eyes, odd fun, always fun.",
+  "tags": [
+    "playful",
+    "odd eyes",
+    "cat"
+  ],
+  "tokenId": 1112,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1112,
+    "name": "Mochi",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Ginger",
+    "eyes": "Odd Eyes",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "bf4a90f5ec832f1a273cee3de5877bd7b3cf463e57d569f817dac9009073c274",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:31.314Z"
+}

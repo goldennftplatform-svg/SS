@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Scoopmarshal",
+  "domain": "Moonlit Pond",
+  "temperament": "steadfast",
+  "origin": "Truffle, a rare Golden dog with a cream coat and amber eyes, was born under the watchful gaze of the Moonlit Pond. Raised to uphold the traditions of the neighborhood, he became the block-by-block keeper, ensuring every scoop of ice cream was honest and just.",
+  "fieldLog": "Found in the cobblestone streets of the Moonlit Pond, Truffle is a steadfast guardian of the neighborhood's sweet treats. His star charm glimmers under the moonlight, a constant reminder of his role.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "ice cream",
+    "guardian",
+    "dog"
+  ],
+  "tokenId": 102,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 102,
+    "name": "Truffle",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Star Charm",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "dd124468adcf06136069481b89d8ee34793ea34405d271dfb5273d44ced0db16",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:22.151Z"
+}

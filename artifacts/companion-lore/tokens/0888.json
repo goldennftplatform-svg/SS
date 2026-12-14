@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "The Honest Fox",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Sorrel was born under the soft glow of the moon, where the Arctic Foxes gather to share tales of the past. Her ginger coat and amber eyes shine like the first rays of dawn, instilling a sense of trust among her kind.",
+  "fieldLog": "Sorrel's presence is serene and calming, often found pacing the edges of the Moonlit Pond, where she watches over the denizens with unyielding vigilance.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "fox",
+    "arctic",
+    "trust"
+  ],
+  "tokenId": 888,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 888,
+    "name": "Sorrel",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "d181f6d8c387e75ec550e4635b099f4fa6a2c827f31a63cd75a287c2acf74c97",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:07.843Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Mender of Myths",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Poppy roamed the fields of Olympus Meadow, her lilac coat a beacon of curiosity. Her green eyes sparkled with mischief, always on the lookout for the next adventure.",
+  "fieldLog": "In the Gardens, Poppy's playful nature and sharp sense of smell often led her to uncover hidden treasures and mend broken myths.",
+  "motto": "Mender of myths, not a mess.",
+  "tags": [
+    "myth",
+    "mischief",
+    "mystery"
+  ],
+  "tokenId": 797,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 797,
+    "name": "Poppy",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "4f546fa85815994d859103ac1f0ba82e30827c1df02f9ab80e5467cfdf82299b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:59.185Z"
+}

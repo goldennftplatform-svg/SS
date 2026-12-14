@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "The Honest Hound",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Mochi roamed the serene gardens of Olympus, where he kept the peace and ensured that all creatures, from gods to mortals, honored the balance of the realm.",
+  "fieldLog": "Mochi, with his serene demeanor, patrolled the Garden of Olympus, ensuring that the harmony of the garden remained undisturbed, his odd eyes always alert for any disruption.",
+  "motto": "Harmony first, chaos last.",
+  "tags": [
+    "Gardens",
+    "Harmony",
+    "Serene"
+  ],
+  "tokenId": 1317,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1317,
+    "name": "Mochi",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Ginger",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "e5cd149c63256928757f09834e9ed55628d4a6c0bdc28d65d6c470bb22b50e3c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:35.269Z"
+}

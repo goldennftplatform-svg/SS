@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Honest Canine",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Saffron, a Corgi of charcoal coat and amber eyes, was born beneath the marble temple where ancient dogs were said to meet the gods. She was given the role of ensuring the kennel remained honest and true.",
+  "fieldLog": "Saffron patrols the Golden Acropolis with unwavering dedication, her presence a reminder of the integrity that binds the companions of Olympus.",
+  "motto": "Honesty in paws and pride",
+  "tags": [
+    "integrity",
+    "watchful",
+    "steadfast"
+  ],
+  "tokenId": 1955,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1955,
+    "name": "Saffron",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "d8f0110d43f1c5805180337ed42b0aeced932e7835251253fa672fe31d9102db",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:03.281Z"
+}

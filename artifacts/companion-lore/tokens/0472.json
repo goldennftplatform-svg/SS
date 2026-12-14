@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Mochi, a Sage-coated Shiba, was born under a cascade sunset, destined to lead. His role as the good-boy governor ensures every quest is approved, no matter the chaos.",
+  "fieldLog": "Mochi, with his amber eyes and leather collar, oversees the Golden Acropolis with a steadfast demeanor. His presence is a beacon of approval for all adventurers.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "dog",
+    "shiba",
+    "acropolis"
+  ],
+  "tokenId": 472,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 472,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "92cded63b1f4651e69a84303ca3587242d9762a9cb259284e4bfc7fc7af4233a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:18.580Z"
+}

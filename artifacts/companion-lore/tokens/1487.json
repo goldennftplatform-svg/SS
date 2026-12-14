@@ -1,0 +1,38 @@
+{
+  "title": "Nori the Corgi",
+  "epithet": "Whispering Cartographer",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Nori, a rare Charcoal Corgi, roamed the tranquil waters of the Moonlit Pond, mapping the hidden paths and whispers of the ancient gods. Legend has it, he hid the first map inside a block, leading to untold secrets.",
+  "fieldLog": "Nori, the serene cartographer, navigates the mysterious Moonlit Pond, marking the locations of lost treasures and forgotten myths. His charcoal coat blends into the shadows, making him a master of stealth and secrecy.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "map",
+    "whisper",
+    "treasure"
+  ],
+  "tokenId": 1487,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1487,
+    "name": "Nori",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "abf352e9c3038768e71ed242d66c33f6d5c154b79a643ef21b48f660d47bf253",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:54.108Z"
+}

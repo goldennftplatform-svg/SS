@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "The Honest Hound",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Juniper, a Shiba with onyx coat and emerald eyes, was born on the sunlit terraces of the Golden Acropolis, where the echoes of ancient wisdom and the barking of the gods mingle.",
+  "fieldLog": "Witness Juniper's serene presence as she wanders the golden paths of the Acropolis, offering wisdom and a steady gaze to all who seek her counsel.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "wisdom",
+    "serenity",
+    "dog"
+  ],
+  "tokenId": 1603,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1603,
+    "name": "Juniper",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "e21bf33ca0090d0c8ab5e637f3d42b3f2bd4de1da4a9ff836ab24d8333f315b9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:41.893Z"
+}

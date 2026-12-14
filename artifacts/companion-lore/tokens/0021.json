@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Good-Boy Governor",
+  "domain": "Mythic Aura",
+  "temperament": "steadfast",
+  "origin": "Saffron was born under the watchful eyes of the gods, destined to guide the Olympus Companions with a steadfast spirit.",
+  "fieldLog": "Saffron, the Shiba with snow-white fur and amber eyes, is often seen approving quests with a knowing nod, embodying the essence of a good governor.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "good-boy",
+    "governor",
+    "steadfast"
+  ],
+  "tokenId": 21,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 21,
+    "name": "Saffron",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "1469e170529d0208d0ca70dced398442ef17e6e95cbceb74e96bfbf6911c8044",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:19.758Z"
+}

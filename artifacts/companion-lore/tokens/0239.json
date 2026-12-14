@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Bitcoin's Watchdog",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Sorrel patrols the Golden Acropolis, his onyx coat and amber eyes making him a vigilant guardian of the realm. His collar, a golden band, symbolizes his role as a trusted companion of Bitcoin, the orange sun that ensures honesty and integrity.",
+  "fieldLog": "Sorrel has been spotted on the Golden Acropolis, his star charm reflecting the celestial light, ensuring the realm’s order and truth.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "corgi",
+    "guardian"
+  ],
+  "tokenId": 239,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 239,
+    "name": "Sorrel",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "3a0acd034ed0c5c31fedd4f8e124539c33212438f1db75109faafa68afe7641b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:39.445Z"
+}

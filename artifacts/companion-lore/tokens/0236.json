@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "the Starlight Sniffer",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Poppy roamed the celestial meadows of the Starry Grove, her snow-white fur glistening under the moonlight. Her amber eyes, sharp and keen, were always on the lookout for mischief and misdeeds.",
+  "fieldLog": "Poppy's keen nose can sniff out the faintest hints of deceit, making her an invaluable guardian of the Starry Grove. Her presence alone deters evil intentions.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "stargazer",
+    "mischief",
+    "guardian"
+  ],
+  "tokenId": 236,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 236,
+    "name": "Poppy",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "74b9625d92c199bfd16bbdf9af8e83ad600ecdcdd1940ccce00d0777bd3e32bc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:35.256Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Masked Monk",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Acorn, a pug with sage coat and green eyes, was found wandering the meadows of Olympus. With a leather collar, he was quickly adopted by the local community as a guardian of the hidden paths.",
+  "fieldLog": "Acorn, the watchful guardian of the meadows, ensures the safety of travelers along the private paths. His presence is a comforting beacon in the wilds of Olympus.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "guardian",
+    "meadow",
+    "pug"
+  ],
+  "tokenId": 2132,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2132,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "27580c3e4ed59ed6e31011de9f051d292afc9e059e635292bf1aa816f4508395",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:08.857Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Liquidity Fox",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Lark, a Red Fox with Onyx coat and Odd Eyes, roams the Moonlit Pond, always curious about the mystical waters that guide lost souls back to safety.",
+  "fieldLog": "Witness the path of Lark, the Red Fox with Onyx coat, navigating the Moonlit Pond's waters, ensuring no wag is left behind in the labyrinth of the mythic landscape.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "fox",
+    "moonlit",
+    "pond"
+  ],
+  "tokenId": 1984,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1984,
+    "name": "Lark",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Onyx",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "342625d0c30331236691ea3fe174cb9bbf4c69b638baece066eeeb990d965d39",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:44.104Z"
+}

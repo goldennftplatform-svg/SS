@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Waggle Whisker",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Jasper roamed the banks of the Moonlit Pond, using his terrier wit to reunite lost companions with their tails wagging. His lilac coat and amber eyes sparkled under the moonlight, guiding souls back to safety.",
+  "fieldLog": "Jasper's playful demeanor and quick wit have made him a beacon of hope in the Moonlit Pond. His scarf adds a splash of color to his lilac coat, making him easily recognizable among the meadow's inhabitants.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playful",
+    "guiding",
+    "lilac"
+  ],
+  "tokenId": 1907,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1907,
+    "name": "Jasper",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "d7d2b3d73c3a8fbd1a388621dff3f7a9aefe391ba6794158ed374683a4e010d2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:56.662Z"
+}

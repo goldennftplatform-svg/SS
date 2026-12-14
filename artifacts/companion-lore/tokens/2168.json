@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Pepe the Feline",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Basil, a calico cat with sage coat and amber eyes, hails from the Starry Grove. He was once a mere meme, Pepe the green signal keeper, but found a new home among the gods and goddesses of Olympus, teaching them the joy of laughter.",
+  "fieldLog": "Basil, the playful calico from the Starry Grove, often seen frolicking under the moonlight, has become a beloved companion, known for his mischievous antics and ability to bring joy to even the most solemn of Olympians.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "calico",
+    "cat",
+    "playful"
+  ],
+  "tokenId": 2168,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2168,
+    "name": "Basil",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "dd936e3fcc153bf9d3c60f6f6c16a2ae54945c283eda540a831ec5d6ee9ba512",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:59.231Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Yuzu, a steadfast Dachshund, was born under the watchful eyes of Olympus, tasked with ensuring the purity of the dog park's scoops.",
+  "fieldLog": "Found in the heart of Olympus Meadow, Yuzu is the block-by-block keeper, ensuring every scoop is honest and fair in the dog park.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "keeper",
+    "honesty"
+  ],
+  "tokenId": 1048,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1048,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "5fa93ea5557597804a7a8f0114579876b9de87a8fc616c033b2f79467ac24066",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:57.612Z"
+}

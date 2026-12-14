@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Clean Hands, Loud Paws",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Wren, a ginger terrier with a serene demeanor, was found wandering the serene meadows of Olympus. He quickly became known as the good-boy governor, ensuring every quest was deemed worthy and approved.",
+  "fieldLog": "Spotter of peaceful meadows, Wren often patrols the gardens, ensuring all is in order. His presence brings a sense of calm and approval to the most chaotic of quests.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "gardens",
+    "approval",
+    "serenity"
+  ],
+  "tokenId": 450,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 450,
+    "name": "Wren",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "d32703dfd77758842942bf988b1c14e7bcd6a09cd7b71aaa5ccb75b08c060e63",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:46.207Z"
+}

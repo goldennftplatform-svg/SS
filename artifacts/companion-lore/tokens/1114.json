@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Lark roams the meadows of Olympus, ensuring every scoop of ice cream is measured fairly. Her green eyes and black fur make her the perfect watchdog.",
+  "fieldLog": "Found Lark patrolling the meadows with her leather collar and bandana, ensuring fairness in every scoop.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "ice cream",
+    "watchdog",
+    "meadow"
+  ],
+  "tokenId": 1114,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1114,
+    "name": "Lark",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "42b2e1170314827a54a68ce78f4f57034b3db1d885dcf0e329aae891727bf0ec",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:33.810Z"
+}

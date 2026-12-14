@@ -1,0 +1,38 @@
+{
+  "title": "Pine the Calico",
+  "epithet": "Crown of the Kennel",
+  "domain": "Mythic Aura",
+  "temperament": "serene",
+  "origin": "Born under the watchful gaze of the gods, Pine the Calico roams the halls of Olympus Companions with a calm demeanor, guiding the curious souls who seek wisdom and harmony.",
+  "fieldLog": "Pine the Calico, with a sage coat and copper eyes, is often spotted in the halls of Mythic Aura, where she offers silent counsel and serene presence to those in need of guidance.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "calico",
+    "mythic",
+    "companionship"
+  ],
+  "tokenId": 360,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 360,
+    "name": "Pine",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Sage",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "5c991b2c87fdec4c188e506a3dfe885843579c4db8421cdb06f3dcee686acc23",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:34.352Z"
+}

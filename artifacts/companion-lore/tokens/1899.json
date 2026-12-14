@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Swift Messenger",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Indigo roamed the lush gardens of Olympus, delivering messages with the precision of a sphynx cat. Her green eyes, sharp and calculating, ensured that no dispatch was ever missed.",
+  "fieldLog": "Indigo, the sphynx cat with snow-white fur, zips through the Gardens with unparalleled speed, ensuring that every message reaches its destination on time.",
+  "motto": "Swift paws, final settlement.",
+  "tags": [
+    "cat",
+    "sphynx",
+    "messager"
+  ],
+  "tokenId": 1899,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1899,
+    "name": "Indigo",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "4fd709bb0ca5a0b4b6e90da2b39f0e4c249c7f66d2797e4ba1fb7c722e6c3db8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:45.225Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Minter's Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Quill roamed the Golden Acropolis, always nosing around for peculiarities and signs of mischief. His keen senses and inquisitive nature made him a valuable companion to the Olympians, especially in matters of finance and trade.",
+  "fieldLog": "Quill's bandana marks him as a guardian of the Golden Acropolis, his ginger fur and blue eyes a beacon for those seeking knowledge and insight into the workings of the realm.",
+  "motto": "Mint with caution, trade with honor.",
+  "tags": [
+    "cat",
+    "ginger",
+    "bandana"
+  ],
+  "tokenId": 2172,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2172,
+    "name": "Quill",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "97e2584766e3e78c8642d9293ce23fcec3674d23eb688a4d8e7c159279298dc1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:04.545Z"
+}

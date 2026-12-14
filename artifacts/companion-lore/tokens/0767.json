@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Golden Pup",
+  "domain": "Mythic Aura",
+  "temperament": "playful",
+  "origin": "Honey, a shiba with ginger coat and amber eyes, was born in the hallowed halls of Olympus, where the gods and mortals coexist in a playful harmony. Her playful nature and curious spirit make her a favorite among the denizens of the Mythic Aura.",
+  "fieldLog": "Discovered frolicking in the golden fields of the Mythic Aura, Honey is a joy to behold with her playful antics and mischievous grin. A true companion for adventurers and a reminder to find fun in the most mundane tasks.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playfulness",
+    "curiosity",
+    "companionship"
+  ],
+  "tokenId": 767,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 767,
+    "name": "Honey",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Scarf",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "3d0ac3edc6b4d1036334451820000320b5a1df18935007600c29f2307444db66",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:17.559Z"
+}

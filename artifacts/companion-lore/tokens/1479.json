@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Oinker of the Mempool",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Willow, a Siamese cat with a cream coat and amber eyes, was found wandering the shimmering streets of Olympus. Her curious nature and keen sense of smell soon earned her the title of oinker, as she could detect the tiniest flaws in the transactions of the gods and mortals alike.",
+  "fieldLog": "Willow’s keen sense of smell and curiosity often lead her to the Golden Acropolis where she inspects the marble steps for any inconsistencies in the financial dealings of the gods. Her presence is a reminder of the importance of integrity and honesty in all transactions.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "curious",
+    "Siamese",
+    "Olympian"
+  ],
+  "tokenId": 1479,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1479,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "b48054c4c61a4a50cc7a54457a6654eac2f254328304264649630f9646ba8ea2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:42.080Z"
+}

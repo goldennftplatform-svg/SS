@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Scoopmarshal",
+  "domain": "Starry Grove",
+  "temperament": "steadfast",
+  "origin": "Born under the watchful gaze of the stars, Clover patrols the gardens, ensuring that no scoop of earth is left unchecked.",
+  "fieldLog": "In the quiet of the night, Clover emerges from the starlit gardens, her presence felt in the gentle rustle of leaves and the whisper of the wind.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "garden",
+    "starry",
+    "keeper"
+  ],
+  "tokenId": 2038,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2038,
+    "name": "Clover",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Axolotl",
+    "breed": "Pink",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "ce6a3253346c485c0bfbbff829f7cd7458ab5477366d7f905260bb3034b4be3a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:58.609Z"
+}

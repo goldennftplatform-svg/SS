@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Whiskered Oracle",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born amidst the lush grasses of Olympus Meadow, Cinder was found by the gods themselves, their curiosity piqued by her enigmatic nature and the strange, luminous coat that shone like moonlight.",
+  "fieldLog": "Cinder, the Black Cat with a Snow coat, was spotted pacing the edges of the meadow, her green eyes gleaming with a mysterious intelligence. Her presence is said to bring clarity and foresight to those who dare to seek her council.",
+  "motto": "Luminous whispers guide the path",
+  "tags": [
+    "mystical",
+    "enigmatic",
+    "clairvoyant"
+  ],
+  "tokenId": 1999,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1999,
+    "name": "Cinder",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "3519b0cc358a35a50d059dafe01cfaea7385659cc9cd48c17c830dadd9015875",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:04.428Z"
+}

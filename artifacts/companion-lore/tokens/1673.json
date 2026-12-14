@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Pepe the Green Signal Keeper",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Jasper, a dachshund of lilac coat, roamed the Golden Acropolis, where he taught Olympus to find joy in the simple things, like a green signal in the park. His laughter echoed through the marble steps, bringing a smile to even the stoniest of faces.",
+  "fieldLog": "In the gardens of Olympus, Jasper's playful spirit and green signal teachings are still remembered, inspiring those who seek a moment of levity amidst the grandeur.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "dog",
+    "playful",
+    "legend"
+  ],
+  "tokenId": 1673,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1673,
+    "name": "Jasper",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "2dcc9e413118727cd0cc7eef92aa2c66d8430ebf9b250047f118cd19d0b5aa9b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:20.832Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "The Sniffer",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Olive was born in the lush meadows of Olympus, where she would spend her days exploring the verdant landscape, her onyx coat blending seamlessly with the shadows. Her sharp senses, honed by the need to find the freshest herbs and berries, soon attracted the attention of the gods, who found her curious nature and keen nose a valuable asset.",
+  "fieldLog": "Olive's keen blue eyes and onyx coat help her navigate the meadows, where she often plays the role of a vigilant guardian, sniffing out intruders and protecting the sacred grounds of Olympus.",
+  "motto": "Sniffing out truth, one leaf at a time.",
+  "tags": [
+    "curious",
+    "protective",
+    "sniffer"
+  ],
+  "tokenId": 720,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 720,
+    "name": "Olive",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "c6f387d85000799c4f8587fdbed181f09e7ab15a0177fe1fcb3884e049336031",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:11.964Z"
+}

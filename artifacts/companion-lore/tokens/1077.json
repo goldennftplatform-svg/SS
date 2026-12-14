@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Onyx-Eyed Doge",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Fig, a Shiba with onyx eyes, was born under the cascade of a sunset in the Golden Acropolis. He was found by the goddess Artemis, who saw in him a calm and collected spirit fit for governance.",
+  "fieldLog": "Observed Fig strolling through the Golden Acropolis, his onyx eyes gleaming under the golden light, a serene presence that commands respect and admiration.",
+  "motto": "Doge knows: the good-boy governor who approves every ridiculous quest.",
+  "tags": [
+    "dog",
+    "shiba",
+    "artemis"
+  ],
+  "tokenId": 1077,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1077,
+    "name": "Fig",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "ce638e102bfe48872c06df7d25d541f5f19539ed881ed8440ad940db7eda2ff9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:38.986Z"
+}

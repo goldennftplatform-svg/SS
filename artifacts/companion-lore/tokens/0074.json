@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Honest Hound",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Truffle roams the idyllic gardens of Olympus Meadow, where the fields are lush and the flowers bloom with vibrant colors. His green eyes are always on the lookout for new adventures and hidden treasures.",
+  "fieldLog": "Truffle’s bandana is adorned with the patterns of the maples that grow in the gardens. He is often found digging up secret paths and uncovering ancient artifacts.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "garden",
+    "dog",
+    "pug"
+  ],
+  "tokenId": 74,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 74,
+    "name": "Truffle",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "91195f684ba32a2f06ac5cbec61c8a125070f442c260b0e62f727604e6067d32",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:38.671Z"
+}

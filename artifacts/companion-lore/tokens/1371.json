@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Silver Courier",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Nutmeg patrols the verdant fields of Olympus Meadow, ensuring that messages and treasures are delivered with unwavering precision. Her amber eyes and cream coat reflect her loyal and diligent nature.",
+  "fieldLog": "Nutmeg's steadfast presence ensures the timely delivery of messages across Olympus Meadow. Her reliability is unmatched, making her a trusted companion and messenger.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "messenger",
+    "loyal",
+    "precise"
+  ],
+  "tokenId": 1371,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1371,
+    "name": "Nutmeg",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "cb71dc528941da579ce93de35eee0a5e9ce90dd5588defb3cbc1dbaf106d72e0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:57.149Z"
+}

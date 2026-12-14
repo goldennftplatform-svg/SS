@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Guardian of the Path",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Born in the heart of the Golden Acropolis, Rain was found by the masked monk who protects the private path through the grass. He has since become a steadfast companion, ensuring the safety of those who tread the sacred grounds.",
+  "fieldLog": "Often seen lounging in the shadows of the Acropolis, Rain's serene demeanor and golden coat make him a symbol of trust and wisdom among the Olympus Companions.",
+  "motto": "Silent sentinel, steadfast guide.",
+  "tags": [
+    "guardian",
+    "serene",
+    "Acropolis"
+  ],
+  "tokenId": 361,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 361,
+    "name": "Rain",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6352266ebb03c5051678ade60a8f1e5d6789e1425eeb966bd662d7902eb69a16",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:35.865Z"
+}

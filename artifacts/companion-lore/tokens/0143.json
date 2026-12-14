@@ -1,0 +1,38 @@
+{
+  "title": "River Runner",
+  "epithet": "Scoop Seeker",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Hazel, a golden dog with a maple coat, roamed the marble temples of Olympus, always curious about the secrets hidden within. Her keen sense of smell led her to the heart of the Golden Acropolis, where she became known as the River Runner, delivering important news before anyone else.",
+  "fieldLog": "Found at the marble temple, Hazel’s keen nose led her to uncover ancient scripts that detailed the river’s role in Olympian lore. Her discovery earned her the title of River Runner among the companions.",
+  "motto": "Scoop before the bell rings",
+  "tags": [
+    "dog",
+    "scooter",
+    "news"
+  ],
+  "tokenId": 143,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 143,
+    "name": "Hazel",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "ae24e5ebe6bc207592639ec4ae0a129d109c52615db5dc65739e62c82b4232a4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:20.557Z"
+}

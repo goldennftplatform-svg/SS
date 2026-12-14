@@ -1,8 +1,9 @@
-import React, { useState } from 'react'
+import React, { useRef, useState } from 'react'
 import { COMPANION_PRICE_LABEL } from '../data/mintPrice.js'
 import { SEASON_STAGES, SEASON_GATE_NOTICE } from '../data/seasonStages.js'
 import { COLLECTION_NAME, SUPPLY, collectionSummary, petFor, rarityBands } from '../data/petCollection.js'
 import PetPortrait from './PetPortrait.jsx'
+import CompanionFieldLog from './CompanionFieldLog.jsx'
 import MintFlowPreview from './MintFlowPreview.jsx'
 import './petCollection.css'
 
@@ -15,6 +16,12 @@ const SPECIES_COLORS = {
 export default function PetCollection() {
   const [selected, setSelected] = useState(1)
   const [preview, setPreview] = useState(false)
+  const [logOpen, setLogOpen] = useState(false)
+  const logTriggerRef = useRef(null)
+  const closeLog = () => {
+    setLogOpen(false)
+    window.requestAnimationFrame(() => logTriggerRef.current?.focus())
+  }
   const [currency, setCurrency] = useState('SCUPH')
   const [jump, setJump] = useState('')
   const pet = petFor(selected)
@@ -80,6 +87,9 @@ export default function PetCollection() {
         </form>
         <button className="primary-btn" onClick={() => setPreview(value => !value)} aria-expanded={preview}>
           {preview ? 'Hide mint preview' : 'Preview the mint →'}
+        </button>
+        <button className="ghost-btn fieldlog-open" ref={logTriggerRef} onClick={() => setLogOpen(true)} aria-haspopup="dialog">
+          📖 Open Field Log
         </button>
         <p className="pet-small">Preview only. No wallet connects, nothing is charged, and no NFT is created.</p>
       </div>
@@ -150,5 +160,7 @@ export default function PetCollection() {
     </details>
 
     <p className="pet-disclosure">Olympus Companions are planned digital collectibles. They have no promised value, no cash redemption, and no gameplay effect. This preview is not an offer, a sale, or investment advice.</p>
+
+    {logOpen && <CompanionFieldLog pet={pet} onClose={closeLog} />}
   </section>
 }

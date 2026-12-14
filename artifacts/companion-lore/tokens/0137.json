@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Sniffer of Scoundrels",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Vesper was born in the opulent Golden Acropolis, where her keen sense of smell helped her discover the truth hidden beneath the marble. Her curiosity often led her to investigate the whispers of the gods and the secrets of the mortals.",
+  "fieldLog": "Found in the heart of the Golden Acropolis, Vesper's bandana marks her as a guardian of truth, sniffing out deceit and corruption with her ginger fur and amber eyes.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "rabbit",
+    "sniffer",
+    "truth"
+  ],
+  "tokenId": 137,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 137,
+    "name": "Vesper",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "74a9547b3f68e5a0e78be69b1d3a48919328221e9abe03a7d16051c7efffbf88",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:11.332Z"
+}

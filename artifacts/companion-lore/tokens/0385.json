@@ -1,0 +1,38 @@
+{
+  "title": "Nori the Terrier",
+  "epithet": "River Runner",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Nori, a ginger terrier, roams the Starry Grove, delivering news before the stars even wink. His playful nature ensures he never misses a beat.",
+  "fieldLog": "Caught Nori racing through the Starry Grove, his gold collar gleaming under the moonlight as he delivers the latest scoop. A true River Runner.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "river",
+    "news",
+    "terrier"
+  ],
+  "tokenId": 385,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 385,
+    "name": "Nori",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "cc27ed6bb4ed4dfde26ca8a61fffe7ee5a062177eeb891cf4ea529744aa9dba7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:11.499Z"
+}

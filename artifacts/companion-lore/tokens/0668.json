@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Sun-Dog",
+  "domain": "Golden Acropolis",
+  "temperament": "regal",
+  "origin": "Fig was born under the golden rays of the sun, destined to lead by the light of his wisdom and loyalty. In the kennels of Olympus, he stands as a symbol of unwavering integrity and truth.",
+  "fieldLog": "Fig, the Sun-Dog, roams the Golden Acropolis, his presence bringing clarity and order to the myths of Olympus. His eyes, like emeralds, pierce through deceit.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "sun",
+    "loyalty",
+    "wisdom"
+  ],
+  "tokenId": 668,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 668,
+    "name": "Fig",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "3fbc4ee0aed4bfb45b4d61cc9ffbc7154cfc1b3d28275c01d02aac2d887948e5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:57.653Z"
+}

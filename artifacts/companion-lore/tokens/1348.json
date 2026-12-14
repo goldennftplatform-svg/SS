@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Pack Scout",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Saffron roamed the Starry Grove, where the stars whispered secrets to the forest. Her copper eyes sparkled with mischief, guiding the companions through the night with a playful bark that echoed like a thousand headlights.",
+  "fieldLog": "Saffron's playful bark illuminates the path, turning shadows into light and guiding adventurers through the enigmatic groves of the Starry Grove.",
+  "motto": "No rug pulls in the pack.",
+  "tags": [
+    "playful",
+    "mischief",
+    "night"
+  ],
+  "tokenId": 1348,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1348,
+    "name": "Saffron",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "8dce3fcb74d0fdf3161e81114f0a7a048230e453804c3dc9c139edeaf9ad6c69",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:22.483Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Flower Crowned",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Saffron, a calico cat with charcoal coat and amber eyes, was found wandering the Golden Acropolis, her fur shimmering like the dawn. The gods, recognizing her noble bearing, bestowed upon her a flower as a symbol of her high status.",
+  "fieldLog": "Spotted on the Golden Acropolis, Saffron’s presence is a serene reminder of the gods' grace, often seen napping under the golden light of the Acropolis. Her flower accessory makes her a sight to behold, embodying the elegance of the realm.",
+  "motto": "In serenity, greatness.",
+  "tags": [
+    "calico",
+    "serene",
+    "flower"
+  ],
+  "tokenId": 1792,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1792,
+    "name": "Saffron",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "63d25ade0716e7c7176ccbc64cbc43413ae68a195632d64ac83a8d38c7bb30c9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:12.898Z"
+}

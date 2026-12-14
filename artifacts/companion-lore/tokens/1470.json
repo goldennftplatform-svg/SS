@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Silver Courier",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Poppy, a steadfast Golden breed with an onyx coat, was born in the lush Gardens of Olympus. Known for her unwavering loyalty and punctuality, she is the preferred courier of the gods, delivering messages with precision and grace.",
+  "fieldLog": "Poppy, the silver courier, navigates the Gardens with unerring accuracy, ensuring that no message is lost or delayed. Her green eyes and leather collar make her a sight to behold as she races through the meadows with the dawn.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "courier",
+    "loyalty",
+    "Gardens"
+  ],
+  "tokenId": 1470,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1470,
+    "name": "Poppy",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "6fe2e2f437ba96c59acc53a5dd686087ba13207b1cbc24c56556bfcbb1ffcde2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:27.973Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Nori, the Onyx Governor",
+  "epithet": "The Fast Paws",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Nori, the black cat with onyx fur and copper eyes, was found lounging in the lush gardens of Olympus Meadow. With a steady gaze and a calm demeanor, he quickly became the governor of the meadows, ensuring every quest was approved with a swift and sure paw.",
+  "fieldLog": "Nori, the Onyx Governor, can often be seen patrolling the garden paths, his bandana fluttering in the breeze as he ensures the peace and prosperity of the meadow. He is always ready to approve any quest with his trademark fast paws and final settlement.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "governor",
+    "cat",
+    "onix"
+  ],
+  "tokenId": 384,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 384,
+    "name": "Nori",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "4de90077a78e0f2743d095d49b78f827dd1f59d87c8fa7301449742a5d0c68d7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:10.172Z"
+}

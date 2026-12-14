@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Jasper was born under the golden rays of the Acropolis, where the cats of Olympus are said to hold council. His playful nature and sharp wit earned him the nickname 'the river runner' among the gods, known for delivering news with a splash.",
+  "fieldLog": "Jasper’s quick wit and playful demeanor make him a favorite among the gods, often seen scurrying through the Acropolis to deliver the scoop before the bell rings.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playful",
+    "news",
+    "cats"
+  ],
+  "tokenId": 627,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 627,
+    "name": "Jasper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "ee29973da7a77420a3f726ea03045f530f8ef45ef84b4b45b6ebde33b7e9595e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:58.993Z"
+}

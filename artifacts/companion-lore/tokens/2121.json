@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Protector of the Path",
+  "domain": "Starry Grove",
+  "temperament": "watchful",
+  "origin": "Yarrow roams the Starry Grove, keeping a vigilant eye on the private path through the grass. His green eyes, like emeralds under the moonlight, ensure no intruders disrupt the serenity.",
+  "fieldLog": "Yarrow, the watchful protector, has been spotted near the Starry Grove's private path. His presence is a calming presence, warding off any potential threats.",
+  "motto": "Guarding the path, heart and soul.",
+  "tags": [
+    "watchful",
+    "serene",
+    "protective"
+  ],
+  "tokenId": 2121,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2121,
+    "name": "Yarrow",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "7662015cec8e71a6b346515345bcea1df0326224065d589a077a130d17bea0da",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:53.691Z"
+}

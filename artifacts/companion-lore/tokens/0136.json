@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Liquidity Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Cinder, a red fox with maple coat and blue eyes, was born under the golden rays of the Acropolis. With a mischievous spirit and a keen sense of direction, he was destined to ensure that every lost wag found its way home.",
+  "fieldLog": "Cinder, the playful liquidity messenger, ensures the safe return of wandering wags in the Golden Acropolis. His goggles help him navigate the complex marble paths.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "fox",
+    "goggles",
+    "route"
+  ],
+  "tokenId": 136,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 136,
+    "name": "Cinder",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9e032bf9a1fb0d271056ee9251dd583086f90ecd32d31debb1f58fd62f70a5d3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:09.828Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Liquidity Parrot",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Nutmeg hails from the vibrant Olympus Meadow, where her mischievous nature and sharp wit help her navigate the whims of the gods and mortals alike. Her sage coat and green eyes are a testament to her wisdom and keen observation.",
+  "fieldLog": "Nutmeg, the legendary parrot, is known for her playful demeanor and her uncanny ability to find her way home, even in the most chaotic of situations. Her presence is a welcome distraction in the serene yet often troubled waters of the Moonlit Pond.",
+  "motto": "Routes every lost wag, home with a flap.",
+  "tags": [
+    "liquidity",
+    "wisdom",
+    "navigation"
+  ],
+  "tokenId": 2204,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2204,
+    "name": "Nutmeg",
+    "tier": "Legendary",
+    "points": 21,
+    "species": "Parrot",
+    "breed": "Macaw",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "a0425f7167c68997ffb41b55a2f774335a7dc16642b03415015ff47c88c220c1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:49.721Z"
+}

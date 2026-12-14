@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Gleaming Goggles",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Born under the watchful gaze of the Marble Steps, Yuzu's curiosity and playful nature make her the pack scout extraordinaire, often turning simple barks into luminous puzzles that light up the night.",
+  "fieldLog": "Yuzu's keen eyes and gleaming goggles illuminate hidden paths in the Marble Steps, guiding companions through the shadows with a playful, mischievous light.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "curious",
+    "playful",
+    "watchful"
+  ],
+  "tokenId": 2107,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2107,
+    "name": "Yuzu",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "0501d4de64b1ad413d3f7bd59d83f69c79dfc5c22c911bc80cb62f22680a069e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:34.090Z"
+}

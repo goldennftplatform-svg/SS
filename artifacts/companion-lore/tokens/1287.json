@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "River Runner",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Born under the shimmering stars, Opal, with her cream coat and playful spirit, was destined to be the messenger of the celestial realm, delivering news faster than the twinkling of stars.",
+  "fieldLog": "Spotted running through the Starry Grove, delivering urgent messages with her quick wit and nimble paws. Her playful demeanor ensures she never misses a beat.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "starry",
+    "messy",
+    "swift"
+  ],
+  "tokenId": 1287,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1287,
+    "name": "Opal",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "53799fce633c36f2819ec36033e06d744098b84ea7be0ceb10f79f0ce47b98f1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:50.672Z"
+}

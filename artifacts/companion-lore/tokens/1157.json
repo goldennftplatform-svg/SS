@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Mapmaker of the Golden Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Moss was found wandering the golden streets of Olympus, his golden coat shimmering under the Acropolis sun. He carries the legacy of a mapmaker, his eyes copper like the sunset over the city.",
+  "fieldLog": "Moss is often seen pacing near ancient ruins, his bandana fluttering in the breeze. He knows the hidden paths of the Golden Acropolis like the map he guards.",
+  "motto": "Where others see chaos, I find order.",
+  "tags": [
+    "map",
+    "dog",
+    "legend"
+  ],
+  "tokenId": 1157,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1157,
+    "name": "Moss",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Golden",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "a37bc14706d8110902c274d581d7af2c3ae44a7ad1ca052c4b65c7de5a18a66d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:39.115Z"
+}

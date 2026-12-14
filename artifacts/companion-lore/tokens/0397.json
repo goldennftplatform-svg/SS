@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Pepe, the Jester",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Poppy roamed the Golden Acropolis, playing pranks and spreading laughter among the gods. Her antics brought joy to even the most serious of deities.",
+  "fieldLog": "Captured Poppy, the playful black cat with lilac coat, in her favorite hiding spot behind the marble temple. Her presence brings a smile to everyone's face.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "black",
+    "lilac"
+  ],
+  "tokenId": 397,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 397,
+    "name": "Poppy",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "c63c7f030e632bfd3f31b949ebd4b31b7258a438a1291b3ada95bafed9187142",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:29.333Z"
+}

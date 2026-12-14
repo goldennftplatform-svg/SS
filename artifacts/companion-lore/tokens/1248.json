@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Sniffer of Bad Transactions",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Maple, a pug with a golden collar, roams the lush meadows of Olympus, always on the lookout for mischief. His keen sense of smell helps him uncover troubling transactions, ensuring the peace and prosperity of the meadow.",
+  "fieldLog": "Maple's keen nose can detect the faintest scent of deceit, leading him to the heart of any suspicious activity in the meadows. His presence is a comforting reassurance of safety.",
+  "motto": "No rug pulls in the meadow.",
+  "tags": [
+    "dog",
+    "pug",
+    "sniffer"
+  ],
+  "tokenId": 1248,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1248,
+    "name": "Maple",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "66cc44e4c4a36ef8affcc47ee884f22c3274d80664aff5f073c490dcf8f7a5d8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:53.054Z"
+}

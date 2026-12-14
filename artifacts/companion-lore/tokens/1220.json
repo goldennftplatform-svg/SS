@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Onyx-Eyed Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "regal",
+  "origin": "Born under the cascade of a sunset, Sorrel assumed the role of the good-boy governor, overseeing the Golden Acropolis with a regal demeanor and a keen eye for justice.",
+  "fieldLog": "Witness Sorrel's regal presence as he guides the Golden Acropolis with wisdom and grace, ensuring the city's prosperity and harmony.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "cat",
+    "sphynx",
+    "regal"
+  ],
+  "tokenId": 1220,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1220,
+    "name": "Sorrel",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "b5e1928df8ef38518a5e7e9535e305e995ecbbb4c1d123b6d7460a8ee70658c6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:11.790Z"
+}

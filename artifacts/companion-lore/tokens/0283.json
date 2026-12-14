@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "The Honest Prowler",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Dune was found in the lush gardens of Olympus Meadow, his ginger coat a stark contrast to the emerald grass. He roams with a cautious yet inquisitive gaze, always on the lookout for the next adventure.",
+  "fieldLog": "Dune, the black cat with ginger spots, was spotted prowling the gardens with a pair of leather goggles. His presence adds a touch of mystery and curiosity to the serene environment.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "curious",
+    "garden",
+    "black cat"
+  ],
+  "tokenId": 283,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 283,
+    "name": "Dune",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "1dacc792a28af663fa014ef99bc36374572114f61a6cbc6eebc1414d04e0c43c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:41.136Z"
+}

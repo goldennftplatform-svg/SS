@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Maple-Eyed Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "regal",
+  "origin": "Nutmeg, a regal tabby cat with a maple coat and amber eyes, was born in the heart of the Golden Acropolis. Her presence exudes a serene aura, making her a natural leader among the companions.",
+  "fieldLog": "Nutmeg, the Maple-Eyed Governor, is often seen overseeing the affairs of Olympus Companions with a steady gaze. Her approval is sought for all quests, ensuring they are both heartwarming and worthwhile.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "leader",
+    "serene",
+    "approval"
+  ],
+  "tokenId": 571,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 571,
+    "name": "Nutmeg",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "ff3402b8b7d6fa18de39b6cbc1b65917f2fe4a22ea71faf3c9ffee23f9b9b75d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:39.632Z"
+}

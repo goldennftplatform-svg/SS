@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born in the sun-drenched Golden Acropolis, Thyme was found snoozing on a cascade of lilac and teal, destined to protect the community's cleanliness.",
+  "fieldLog": "Thyme patrols the streets of Olympus, ensuring every scoop of dog waste is properly disposed of. Her presence is a beacon for a clean and orderly city.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "cat",
+    "calico",
+    "lilac"
+  ],
+  "tokenId": 663,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 663,
+    "name": "Thyme",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "d4d70e2e24337fc23d8070a0697def809c5f7fb32f9b5dbade68ecb627c4b68c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:50.438Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Pack Scout",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Cedar was born in the heart of Olympus Meadow, where the grass whispers secrets to the wind. His green eyes, sharp as the morning dew, and his tabby coat, marked like a map, make him the perfect messenger of the meadow.",
+  "fieldLog": "Cedar, the pack scout, has been spotted near the Whispering Willows, where he left a trail of curious paw prints leading to the edge of the meadow. His presence is felt even in the quietest moments.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "scout",
+    "whisper",
+    "meadow"
+  ],
+  "tokenId": 1700,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1700,
+    "name": "Cedar",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "850fd6ed2a7ef793f68dfc8d3bffc261ca4c0d3f221ca7a9fc49dff0fb7e4c99",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:58.333Z"
+}

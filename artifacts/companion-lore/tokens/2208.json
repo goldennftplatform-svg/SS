@@ -1,0 +1,38 @@
+{
+  "title": "Rune",
+  "epithet": "Bitcoin's Whisper",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Rune, a Sphynx cat with snow coat, was born under the cascade sunset, embodying the wisdom and vigilance of the golden acropolis. His blue eyes reflect a keen curiosity, much like the blockchain's unyielding logic.",
+  "fieldLog": "Rune, with his sleek snow coat and piercing blue eyes, roams the Golden Acropolis, always on the lookout for the next mystery to unravel, much like the unforgeable nature of Bitcoin.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "bitcoin",
+    "curiousity",
+    "sphynx"
+  ],
+  "tokenId": 2208,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2208,
+    "name": "Rune",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "96ffba4795431c046f093d756e6fd904499a7773b2be1e57dea12224915e0b7a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:55.312Z"
+}

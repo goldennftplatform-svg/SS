@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Opal patrols the sacred grounds of Olympus Meadow, ensuring that every scoop of ice cream is of the highest quality and that no block is left unattended. Her vigilant presence keeps the meadow's residents and visitors satisfied and content.",
+  "fieldLog": "Opal's keen eye and unwavering dedication to her duty make her the perfect guardian of Olympus Meadow, ensuring that the ice cream scoops are always perfect and that no mischief goes unchecked.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "guardian",
+    "ice cream",
+    "vigilant"
+  ],
+  "tokenId": 1147,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1147,
+    "name": "Opal",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Halo",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "3106973222aa4de7ae751ed8e9757b715920a366e80febc493cca825ff410bc0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:23.587Z"
+}

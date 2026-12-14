@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Pond's Paws",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Thyme was born under the watchful gaze of the stars, where the winds whisper ancient secrets. Her playful nature ensures that every lost wag finds its way back home.",
+  "fieldLog": "Spot Thyme darting through the Starry Grove at dusk, her green eyes gleaming with mischief. Her presence brings a smile to the faces of travelers, guiding them back to safety.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "fox",
+    "starry",
+    "guiding"
+  ],
+  "tokenId": 950,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 950,
+    "name": "Thyme",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "65771aad3a2c9691b4a738f4a0ec837f0f94740f79513c9e37834444ffcd68f7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:37.884Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Masked Monk",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Basil was found as a young raccoon, injured and hiding in the shadows. He was nursed back to health by the gods themselves, who saw in him a spirit of loyalty and duty.",
+  "fieldLog": "Basil patrols the Golden Acropolis, ensuring the sanctity of the private path through the grass. His presence is a reassuring balm to those seeking a safe passage.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "masked",
+    "loyalty",
+    "path"
+  ],
+  "tokenId": 834,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 834,
+    "name": "Basil",
+    "tier": "Epic",
+    "points": 18,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "c972780f548e329b43fd4e7234589b99397862ae88024227a3497411f9147d4f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:51.032Z"
+}

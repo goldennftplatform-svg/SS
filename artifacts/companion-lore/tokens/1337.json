@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born under the cascade of a sunset, Indigo learned early to use his sharp wit and playful nature to lead the pack. His green eyes and charcoal tuxedo coat made him a striking figure among the gods and mortals alike.",
+  "fieldLog": "Indigo, the pack scout, uses his star charm to navigate the Golden Acropolis with ease, turning one bark into a thousand headlights, guiding the companions through the mysteries of Olympus.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "playful",
+    "witty",
+    "navigator"
+  ],
+  "tokenId": 1337,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1337,
+    "name": "Indigo",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "fe1f94db6db8da0a7c1c7c5cedbed22ecb1b4a5e41080ae035abef42e200e97a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:05.534Z"
+}

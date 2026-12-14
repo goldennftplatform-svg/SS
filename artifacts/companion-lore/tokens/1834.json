@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "The Honest Pug",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Jasper was born on the Golden Acropolis, where the sun's golden rays bathed the marble steps in a warm glow, instilling in him a sense of stability and honor.",
+  "fieldLog": "In the shadow of the Acropolis, Jasper patrols the ancient stones, his charcoal coat blending with the night as he ensures the integrity of the sacred site.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "honesty",
+    "stability",
+    "pug"
+  ],
+  "tokenId": 1834,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1834,
+    "name": "Jasper",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Charcoal",
+    "eyes": "Odd Eyes",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "cc13d5c6c935a3088de283d7532c82d5c7e773094b3a4c90ddcf9507ca65f305",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:12.459Z"
+}

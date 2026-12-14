@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Pond",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Opal roamed the serene shores of the Moonlit Pond, where every lost wag found its way back to safety. Known for her calm demeanor and unwavering loyalty, she ensures no dog is left astray.",
+  "fieldLog": "Spot Opal by the tranquil waters of the Moonlit Pond. Her presence is a beacon for lost dogs, guiding them back to their homes with gentle guidance. Always serene, she never loses her composure.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "serene",
+    "loyal",
+    "guiding"
+  ],
+  "tokenId": 983,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 983,
+    "name": "Opal",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "4cd966776969c618b16714a3e35ab9683a46d5aaf8153c2414a056f8fd3a9af9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:26.013Z"
+}

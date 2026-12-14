@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Scooter of the Streams",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Ziggy was born under the golden rays of Mount Olympus, where he learned to navigate the rivers with grace and speed. His agility and curiosity make him a master of the waterways.",
+  "fieldLog": "Ziggy’s star charm glows brighter than the golden acropolis as he zips through the rivers, delivering vital messages faster than a speeding arrow.",
+  "motto": "Scooter of the streams, no rug pulls here.",
+  "tags": [
+    "cat",
+    "tuxedo",
+    "lilac"
+  ],
+  "tokenId": 748,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 748,
+    "name": "Ziggy",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Star Charm",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "68d353d927ebe2b4ca99e22e45034711aed474a5cfcd658317c3eed69c3d3bc1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:50.842Z"
+}

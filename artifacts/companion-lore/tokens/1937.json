@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Jester Paws",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Truffle roamed the meadows of Olympus, where he taught the gods to laugh. His fur, as black as night, and his copper eyes, sparkled with mischief.",
+  "fieldLog": "Found frolicking in the meadows, his playful nature ensures the gods never grow too serious. A true jester of the divine.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "jester",
+    "cat",
+    "mischief"
+  ],
+  "tokenId": 1937,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1937,
+    "name": "Truffle",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "fd1997f9030958f7ddc87b1635fc3301834fb069781df23ee73639f0b91416dd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:38.316Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Wagtail",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Yarrow, a ginger Corgi with a leather collar and a bandana, roams the Moonlit Pond. His presence brings joy and laughter to the waterside, guiding lost wags back to their owners.",
+  "fieldLog": "Yarrow, the playful Wagtail, is often spotted near the cascade sunset, ensuring that no wag is left to wander. His blue eyes and lively spirit make him a favorite among the Pond’s inhabitants.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "dog",
+    "corgi",
+    "moonlit"
+  ],
+  "tokenId": 70,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 70,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "71ee3993d0c864c3456010c829e1f6fd3d1f909c13cb548e05ddbbd7c5fde5ff",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:32.668Z"
+}

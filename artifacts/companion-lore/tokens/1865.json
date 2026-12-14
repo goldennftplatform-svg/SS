@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Pack Scout Shib",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Ginger was found wandering the golden streets of Olympus, his onyx coat shimmering under the sun. He quickly became the pack scout, turning a single bark into a chorus of echoes.",
+  "fieldLog": "Spotted in the Golden Acropolis, Ginger’s presence is as stealthy as a shadow, yet his playful nature ensures he’s always noticed. His amber eyes pierce the light, guiding adventurers through the labyrinthine marble steps.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "cat",
+    "tabby",
+    "onix"
+  ],
+  "tokenId": 1865,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1865,
+    "name": "Ginger",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "eefa49e2deb3e0761c6036e064e13f050a2c694ea076ac1d4d6d5fd7f1bbf04a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:57.200Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "River's Prowler",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Cinder roams the ancient streets of Olympus, her ginger fur a beacon of curiosity. With a playful spirit, she dives into the mysteries of the city, always seeking the next thrilling scoop.",
+  "fieldLog": "Found Cinder napping on a rooftop, her charcoal coat blending with the cascade sunset. She's a master of stealth, always ready to pounce on the next big story.",
+  "motto": "Pounce on the truth.",
+  "tags": [
+    "curious",
+    "playful",
+    "scooper"
+  ],
+  "tokenId": 1881,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1881,
+    "name": "Cinder",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Star Charm",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "d2866b115d334bc8014e1250d3af7e7b85bd7f60a530d89bd5abf8a2048049c2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:20.466Z"
+}

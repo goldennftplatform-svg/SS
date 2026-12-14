@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Silent Cartographer",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Poppy was found in the lush fields of Olympus Meadow, her charcoal coat blending seamlessly with the dark earth. She carries the quiet wisdom of the meadow, her eyes copper like the sun's rays.",
+  "fieldLog": "A black cat with a scarf, Poppy roams the meadows with a serene grace, her presence a mystery in the open fields. She marks her territory with soft paws, leaving behind whispers of the past.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "meadow",
+    "cat",
+    "serene"
+  ],
+  "tokenId": 761,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 761,
+    "name": "Poppy",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6a37dc7d9f92a2e392908e48458a9cc72d82efcac83dfa07621f959716404b01",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:09.504Z"
+}

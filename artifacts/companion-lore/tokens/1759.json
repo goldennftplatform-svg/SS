@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Golden Governance",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Sorrel, a Golden dog with a maple coat, roamed the lush fields of Olympus Meadow. His green eyes watched over the meadows, ensuring they remained a safe haven for all who sought refuge.",
+  "fieldLog": "Sorrel, the steadfast guardian of the meadows, often leads adventurers to hidden treasures and lost artifacts, ensuring the fields remain a place of wonder and safety.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "golden",
+    "meadow"
+  ],
+  "tokenId": 1759,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1759,
+    "name": "Sorrel",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "445e7e9ccf0f594ed3b703ea9e076df4399900167191995f465a738197e3c47c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:23.633Z"
+}

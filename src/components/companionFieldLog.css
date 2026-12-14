@@ -1,0 +1,86 @@
+.fieldlog-backdrop {
+  position: fixed; inset: 0; z-index: 90; display: grid; place-items: center;
+  padding: 16px; background: #07050bc4; backdrop-filter: blur(4px);
+  overflow: auto;
+}
+.fieldlog {
+  width: min(980px, 100%); max-height: min(92vh, 900px); display: flex; flex-direction: column;
+  background: linear-gradient(180deg, #1f1929, #171220);
+  border: 2px solid #8f7992; box-shadow: 8px 8px 0 #0a0710, inset 0 0 0 1px #ffffff12;
+}
+.fieldlog-head {
+  display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;
+  padding: 14px 16px; border-bottom: 1px solid #3d3244; background: #241d2e;
+}
+.fieldlog-eyebrow { color: #ffe08a; font: 900 10px/1.2 ui-monospace, monospace; letter-spacing: .18em; }
+.fieldlog-head h3 { margin: 4px 0 0; color: #ffe6b6; font: 400 clamp(19px, 3vw, 27px)/1.15 var(--font-display); }
+.fieldlog-epithet { margin: 2px 0 0; color: #c9b6d6; font: 600 12px/1.35 system-ui, sans-serif; letter-spacing: .04em; }
+.fieldlog-head-actions { display: flex; align-items: center; gap: 8px; flex: 0 0 auto; }
+.fieldlog-head-actions button { min-height: 36px; padding: 6px 12px; }
+
+.fieldlog-uplink { display: inline-flex; align-items: center; gap: 6px; padding: 5px 9px; border: 1px solid #4d4055; background: #191524; color: #bfb0bd; font: 800 10px/1 ui-monospace, monospace; letter-spacing: .06em; text-transform: uppercase; }
+.fieldlog-uplink i { width: 7px; height: 7px; border-radius: 50%; background: #6b6272; }
+.fieldlog-uplink.live { border-color: #3f7d63; color: #9ff0c6; }
+.fieldlog-uplink.live i { background: #4be08f; box-shadow: 0 0 8px #4be08f; }
+.fieldlog-uplink.oracle { border-color: #6d5a70; color: #ffe08a; }
+.fieldlog-uplink.oracle i { background: #d9b06b; }
+.fieldlog-uplink.checking i { background: #d9b06b; animation: fieldlog-blink 1s steps(2, end) infinite; }
+@keyframes fieldlog-blink { 50% { opacity: .25; } }
+
+.fieldlog-body { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); min-height: 0; flex: 1; }
+.fieldlog-canon { padding: 16px; border-right: 1px solid #3d3244; overflow: auto; display: flex; flex-direction: column; gap: 10px; }
+.fieldlog-art { width: min(220px, 62%); margin: 0 auto; border: 1px solid #6d5a70; background: #191524; }
+.fieldlog-facts { margin: 0; display: grid; gap: 4px; }
+.fieldlog-facts div { display: flex; justify-content: space-between; gap: 10px; padding: 4px 0; border-bottom: 1px solid #3d3244; font: 600 11px/1.35 system-ui, sans-serif; }
+.fieldlog-facts dt { color: #b9a9b8; }
+.fieldlog-facts dd { margin: 0; color: #f2ddba; text-align: right; }
+.fieldlog-quote { margin: 2px 0 0; padding: 8px 10px; border-left: 3px solid #d9b06b; background: #241d2e; color: #ffe6b6; font: italic 500 13px/1.5 system-ui, sans-serif; }
+.fieldlog-entry { margin: 0; color: #e7dccd; font: 500 13px/1.55 system-ui, sans-serif; }
+.fieldlog-motto { margin: 0; color: #ffe08a; font: 700 12px/1.45 system-ui, sans-serif; }
+.fieldlog-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 5px; margin: 0; padding: 0; }
+.fieldlog-tags li { padding: 3px 7px; border: 1px solid #4d4055; background: #191524; color: #c9b6d6; font: 800 9px/1.3 ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; }
+.fieldlog-provenance { display: flex; justify-content: space-between; gap: 8px; padding-top: 8px; border-top: 1px solid #3d3244; font: 700 10px/1.3 ui-monospace, monospace; color: #9d8fa6; }
+.fieldlog-provenance code { color: #9ff0c6; }
+.fieldlog-copy { min-height: 38px; padding: 6px 10px; }
+.fieldlog-note { margin: 0; color: #bfb0bd; font: 600 11px/1.45 system-ui, sans-serif; }
+
+.fieldlog-chat { display: flex; flex-direction: column; min-height: 0; }
+.fieldlog-chat-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 14px; border-bottom: 1px solid #3d3244; }
+.fieldlog-chat-head small { color: #bfb0bd; font: 600 10px/1.3 system-ui, sans-serif; }
+.fieldlog-log { flex: 1; min-height: 170px; overflow: auto; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; }
+.fieldlog-empty { display: grid; gap: 8px; }
+.fieldlog-empty > p { margin: 0; color: #e7dccd; font: 500 13px/1.5 system-ui, sans-serif; }
+.fieldlog-prompts { display: grid; gap: 6px; }
+.fieldlog-prompt {
+  text-align: left; padding: 8px 10px; min-height: 38px; cursor: pointer;
+  background: #241d2e; border: 1px solid #4d4055; color: #e8cf9f; font: 600 12px/1.35 system-ui, sans-serif;
+}
+.fieldlog-prompt:hover:not(:disabled), .fieldlog-prompt:focus-visible { border-color: #d9b06b; background: #2b2436; }
+.fieldlog-prompt:disabled { opacity: .6; cursor: progress; }
+.fieldlog-msg { display: grid; gap: 3px; max-width: 92%; }
+.fieldlog-msg span { color: #ffe08a; font: 900 9px/1.2 ui-monospace, monospace; letter-spacing: .12em; text-transform: uppercase; }
+.fieldlog-msg p { margin: 0; padding: 8px 10px; border: 1px solid #4d4055; background: #241d2e; color: #f0e6d6; font: 500 13px/1.5 system-ui, sans-serif; white-space: pre-wrap; overflow-wrap: anywhere; }
+.fieldlog-msg.user { align-self: flex-end; }
+.fieldlog-msg.user span { text-align: right; }
+.fieldlog-msg.user p { background: #2f2740; border-color: #6d5a70; }
+.fieldlog-notice { margin: 0 14px 8px; padding: 8px 10px; border: 1px solid #6d5a70; background: #241d2e; color: #e8cf9f; font: 600 11px/1.45 system-ui, sans-serif; }
+.fieldlog-canon code { padding: 1px 4px; background: #191524; border: 1px solid #4d4055; color: #9ff0c6; font: 700 10px/1.4 ui-monospace, monospace; }
+
+.fieldlog-compose { display: grid; gap: 5px; padding: 10px 14px 6px; border-top: 1px solid #3d3244; }
+.fieldlog-compose label { color: #b9a9b8; font: 800 10px/1.2 ui-monospace, monospace; letter-spacing: .1em; text-transform: uppercase; }
+.fieldlog-compose > div { display: flex; gap: 8px; }
+.fieldlog-compose input { flex: 1; min-width: 0; min-height: 44px; padding: 8px 10px; background: #191524; border: 1px solid #6d5a70; color: #fff2dc; font: 600 13px/1.3 system-ui, sans-serif; }
+.fieldlog-compose input:focus-visible { border-color: #d9b06b; outline: 2px solid #d9b06b55; }
+.fieldlog-compose button { min-height: 44px; padding: 8px 16px; }
+.fieldlog-disclaimer { padding: 0 14px 12px; }
+
+@media (max-width: 760px) {
+  .fieldlog-backdrop { padding: 0; align-items: stretch; }
+  .fieldlog { max-height: 100dvh; border-width: 0 0 2px; }
+  .fieldlog-body { grid-template-columns: 1fr; overflow: auto; }
+  .fieldlog-canon { border-right: 0; border-bottom: 1px solid #3d3244; }
+  .fieldlog-art { width: min(170px, 48%); }
+  .fieldlog-log { max-height: 42vh; }
+  .fieldlog-head { flex-wrap: wrap; }
+  .fieldlog-chat-head small { display: none; }
+}

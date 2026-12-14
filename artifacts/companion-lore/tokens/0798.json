@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "the Pack Scout",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Moss was found as a pup beneath the old oak in the heart of the Starry Grove. His green eyes sparkled with the same curiosity that led him to uncover the secrets of the grove’s oldest trees.",
+  "fieldLog": "Moss has a knack for finding the hidden paths through the forest, turning simple shadows into tales of adventure. His goggles allow him to see beyond the ordinary, revealing the magic that lies just out of sight.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "curious",
+    "forest",
+    "adventure"
+  ],
+  "tokenId": 798,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 798,
+    "name": "Moss",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "952ec99f8ce16cb38242b5b37678e3c487bfee29f54fda2555f50a6f17ee991c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:00.621Z"
+}

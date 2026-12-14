@@ -1,0 +1,38 @@
+{
+  "title": "Moss the Governor",
+  "epithet": "The Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Moss, a Dalmatian with a mapled coat, was born in the sunny fields of Olympus Meadow. His calm demeanor and unwavering loyalty quickly earned him the trust of the gods, who appointed him governor of the Golden Acropolis.",
+  "fieldLog": "Moss, the good-boy governor, patrols the Golden Acropolis with a steady gait, ensuring all is well and that every citizen is content. His presence is a reassuring sight for all who walk the marble steps.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "governor",
+    "steadfast"
+  ],
+  "tokenId": 285,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 285,
+    "name": "Moss",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "f159a6cba4c7700bc2aee9e259c567c84b5f7daac5a72b954722ad5a4fef49c8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:44.093Z"
+}

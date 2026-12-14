@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Maple Whisker",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Born within the echoing halls of a marble temple, Quill's curiosity led him to explore the ancient maps hidden there.",
+  "fieldLog": "Quill prowls the marble steps, leaving paw prints in the dust as he searches for new treasures in the old maps.",
+  "motto": "Maple whispers, Quill paws.",
+  "tags": [
+    "curious",
+    "tabby",
+    "marble"
+  ],
+  "tokenId": 1520,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1520,
+    "name": "Quill",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "12c3f288a505c6da7a6e9218b007ae2e9498be126ee0b370c8a63d239e37fad3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:42.559Z"
+}

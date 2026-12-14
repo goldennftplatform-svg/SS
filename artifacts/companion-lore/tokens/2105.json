@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Liquidity Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Saffron was born beneath the glow of the moon, within the ancient marble temple of the Moonlit Pond. Her Siamese breed and snow-white coat make her a rare sight, though her blue eyes are as sharp as the marble steps themselves.",
+  "fieldLog": "Saffron's playful nature ensures that no wag is left lost in the depths of the pond. Her teal collar and goggles mark her as a trusted guide through the waters of the temple.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "cat",
+    "marble",
+    "temple"
+  ],
+  "tokenId": 2105,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2105,
+    "name": "Saffron",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Teal",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "954b69b07e53593e3a33aafcafacb2d2c7ca2cee2f21a5ef5e3b079556d73b82",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:31.298Z"
+}

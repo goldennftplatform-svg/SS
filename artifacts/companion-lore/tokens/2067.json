@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Onyx-Eyed Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Waffles, a rare Red Fox with onyx coat and amber eyes, was found in the ruins of a marble temple. Known for his calm demeanor and unwavering approval of quests, he became the governor of the Golden Acropolis.",
+  "fieldLog": "Waffles, with his steadfast nature, often approves quests without hesitation, ensuring that even the most chaotic missions proceed smoothly.",
+  "motto": "Doge knows: approval without question.",
+  "tags": [
+    "governor",
+    "onix",
+    "approval"
+  ],
+  "tokenId": 2067,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2067,
+    "name": "Waffles",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "fc1789e26337fc5b6d9de6bcf1770fc5b8dd45b7ca50832f812ec9f84fef27b8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:39.034Z"
+}

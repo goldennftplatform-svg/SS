@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu the Scoopmarshal",
+  "epithet": "Clean Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Yuzu, a rare Shiba with a charcoal coat, was born under the cascade of a sunset. Known for her green eyes and lime collar, she patrolled the Golden Acropolis, ensuring every scoop was honest.",
+  "fieldLog": "Yuzu, the steadfast Scoopmarshal, roams the Golden Acropolis, ensuring the purity of every scoop. Her star charm glows brightly, guiding her path.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "shiba",
+    "scoopmarshal"
+  ],
+  "tokenId": 905,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 905,
+    "name": "Yuzu",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Star Charm",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "95edd2119fc43eb870d831716a3969bafc68b95b5ddd674d01786a7a3f31003e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:32.800Z"
+}

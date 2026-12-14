@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Feline Guardian",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Sorrel was born under the watchful eyes of the gods in the lush gardens of Olympus, where she learned to navigate the meadows with stealth and curiosity.",
+  "fieldLog": "Sorrel patrols the meadows, ensuring the sacred paths remain hidden and protected from prying eyes. Her green eyes and ginger coat make her a striking figure in the wilds.",
+  "motto": "Stealth and curiosity, hidden in plain sight.",
+  "tags": [
+    "curious",
+    "guardian",
+    "feline"
+  ],
+  "tokenId": 1241,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1241,
+    "name": "Sorrel",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "a51fb8f55730c072e72beffff962b2eb38a0895c63cdfdb0b7e1747cd14662ce",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:42.195Z"
+}

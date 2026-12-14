@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Pack Scout Shib",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Sage, a curious tabby cat with a cream coat and green eyes, roamed the lush gardens of Olympus Meadow. Known for his knack of turning a simple meow into a cacophony of echoes, Sage quickly became the pack scout, alerting the gods to the smallest disturbances.",
+  "fieldLog": "In the serene Gardens, Sage's green eyes spot a faint rustling. A simple meow turns into a chorus of alerts, ensuring the safety of the sacred grounds. #PackScout #AlertSystem",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "garden",
+    "scout",
+    "alert"
+  ],
+  "tokenId": 435,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 435,
+    "name": "Sage",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "c2a3bf52c70b94a2dfec341aec6f99f5c7b19cde3a8d76ace10e340b460622d0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:24.826Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born under the golden light of the Acropolis, Yarrow's tuxedo coat shimmers like marble. His green eyes, sharp and observant, guide him through the sprawling gardens and marble steps with unerring curiosity.",
+  "fieldLog": "Yarrow, the pack scout, once turned a single bark into a thousand headlights, illuminating the path for lost companions. His spirit remains as playful and watchful as ever.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "curious",
+    "playful",
+    "watchful"
+  ],
+  "tokenId": 688,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 688,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "ee47447c7bf81e9b3d7116633937b5f7bd71f46a836db160fe31a20151fb5e17",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:25.298Z"
+}

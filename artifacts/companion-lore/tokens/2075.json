@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born under the golden light of Olympus, Sorrel was trained from puppyhood to be a swift and reliable messenger, tasked with delivering the morning dispatches to the gods.",
+  "fieldLog": "Sorrel, the onyx-coated husky with green eyes, has delivered countless messages across the Golden Acropolis without ever missing a beat.",
+  "motto": "Silver courier, steadfast in duty.",
+  "tags": [
+    "messenger",
+    "swift",
+    "reliable"
+  ],
+  "tokenId": 2075,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2075,
+    "name": "Sorrel",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "28831b3ad0d398dacc6560aaa48941a7cd1994a976d14e5088beabbd2efb3a1c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:49.920Z"
+}

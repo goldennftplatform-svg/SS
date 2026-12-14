@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born under the watchful eyes of the gods in a marble temple, Pepper learned the importance of duty and approval from the very start.",
+  "fieldLog": "Pepper's charcoal coat and amber eyes blend into the Golden Acropolis, making him a natural guide through its ancient ruins and halls.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "dog",
+    "husky",
+    "marble"
+  ],
+  "tokenId": 120,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 120,
+    "name": "Pepper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "9f3bfeaa91e261a5119832061179e5bdebb02112b2435c905fde30f29f1fec68",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:46.652Z"
+}

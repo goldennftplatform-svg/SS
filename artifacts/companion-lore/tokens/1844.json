@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Silver Swift",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Born under the shimmering stars of the Starry Grove, Maple was destined to carry messages swiftly across the realms. Her green eyes and lilac coat reflect her keen curiosity and the magical essence of her birthplace.",
+  "fieldLog": "Maple, the red fox with a bandana, dashes through the starlight, ensuring no message is ever delayed. Her speed and reliability are unmatched in the Starry Grove.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "Starry",
+    "Swift",
+    "Messenger"
+  ],
+  "tokenId": 1844,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1844,
+    "name": "Maple",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "051a2061b8f6c70be8bed2d135f4cb6096d86436039511d31c6a079804078a4b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:27.211Z"
+}

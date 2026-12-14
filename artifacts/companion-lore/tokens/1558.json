@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Courier of the Dawn",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Zinnia roamed the Golden Acropolis, delivering messages with unwavering dedication, ensuring no morning dispatch was ever missed.",
+  "fieldLog": "In the early morns, Zinnia can be found at the golden gates, her blue eyes gleaming as she ensures the timely delivery of messages from the gods.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "morning",
+    "dispatch",
+    "dedication"
+  ],
+  "tokenId": 1558,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1558,
+    "name": "Zinnia",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "750560f4a72e69ec54618fef584b3a0b4ea92a816834c5fc697b9731fcc3b3d0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:36.742Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Nori, the Swift Messenger",
+  "epithet": "Pug of the Golden Acropolis",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Nori, born in the bustling markets of the Golden Acropolis, is known for her swift and agile nature. Her keen sense of smell and quick paws make her an invaluable messenger, often delivering critical information faster than any other.",
+  "fieldLog": "Nori’s keen nose and nimble feet allow her to navigate the city’s winding streets and alleys with ease, ensuring that vital news and messages reach their destinations swiftly.",
+  "motto": "swift paws, final settlement",
+  "tags": [
+    "messenger",
+    "swift",
+    "pug"
+  ],
+  "tokenId": 1364,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1364,
+    "name": "Nori",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "43d3621ad7f6222124e20d6147b1aefc3d487a51dbaf49712e662a60353bd9e7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:46.177Z"
+}

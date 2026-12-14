@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Honest Husky",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Poppy was found wandering near the ancient ruins of the Golden Acropolis, her eyes reflecting a calm wisdom. She was adopted by the temple priests, who found her presence and demeanor fitting for a guardian of the sacred site.",
+  "fieldLog": "Observed Poppy near the Marble Temple, where she stands watch, her serene presence adding a touch of dignity to the sacred grounds. Her green eyes seem to hold the wisdom of ages.",
+  "motto": "Honesty is the best barking policy.",
+  "tags": [
+    "guardian",
+    "wisdom",
+    "serenity"
+  ],
+  "tokenId": 547,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 547,
+    "name": "Poppy",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "ef5ce50ac1e2e6b124ada190d31d77ec3298108d24c4a5d58748b713a7547b23",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:04.327Z"
+}

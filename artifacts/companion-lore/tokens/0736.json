@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Maple, a sage-coated Corgi, was found in the lush fields of Olympus Meadow. His calm demeanor and wise eyes soon earned him the title of the good-boy governor, overseeing the meadow with a watchful eye.",
+  "fieldLog": "Spotter noted Maple's serene presence and watchful gaze in the meadow. His calm demeanor and wisdom make him a reliable guide for travelers seeking peace and guidance.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "dog",
+    "corgi",
+    "watchful"
+  ],
+  "tokenId": 736,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 736,
+    "name": "Maple",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "1f9aec3f1df519b7a260c0299fa5321a101dc88a0e4b23ac6a57e4af4862b16f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:34.401Z"
+}

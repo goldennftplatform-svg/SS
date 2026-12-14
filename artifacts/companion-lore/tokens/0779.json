@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow, the Snow Shiba",
+  "epithet": "Masked Guardian of the Night Path",
+  "domain": "Starry Grove",
+  "temperament": "watchful",
+  "origin": "Yarrow roamed the Starry Grove, ever vigilant, guarding a secret path under the watchful gaze of the stars. His amber eyes and snow-white coat made him a silent sentinel through the night.",
+  "fieldLog": "Yarrow, the Snow Shiba, is a vigilant guardian of the Starry Grove's hidden paths. His presence is a beacon of watchful protection in the midst of the night's mysteries.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "watchful",
+    "starry",
+    "guardian"
+  ],
+  "tokenId": 779,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 779,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "b8ddf25574a64cb1d0fcd7111c8c488d0da0b4fe23311a0b8c0e5910f91a044f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:34.172Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Masked Monk",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Pebble roamed the meadows of Olympus, ever vigilant and protective of the sacred pathways. His eyes, like the sky on a clear day, kept watch over the grass and the secrets it held.",
+  "fieldLog": "Pebble, with his lime collar and flower accessory, patrols the meadows, ensuring the paths remain hidden and safe from prying eyes.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "protective",
+    "vigilant",
+    "mystical"
+  ],
+  "tokenId": 1472,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1472,
+    "name": "Pebble",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "87f764af7fe3a465fe080e99ab5ae618bd706e6532202f21bf14d85f17775048",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:31.048Z"
+}

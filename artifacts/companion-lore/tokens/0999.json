@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Masked Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Bloom roamed the Golden Acropolis, protecting the sacred grounds from intruders with keen, watchful eyes. His fur, a creamy coat, and copper eyes made him a sentinel of the gods, ready to spring into action at a moment’s notice.",
+  "fieldLog": "Bloom's presence is felt as he patrols the Golden Acropolis, ensuring the safety of the sacred grounds. His star charm glints in the sunlight, a beacon of his protective nature.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "guardian",
+    "Dalmatian",
+    "acropolis"
+  ],
+  "tokenId": 999,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 999,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "3cb648046c3cc3fc06d9b979f8268d4e04fd9887e788f979ad9a5262373d8a3b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:48.420Z"
+}

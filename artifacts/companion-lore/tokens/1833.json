@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Morning Dispatch",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Saffron roams the idyllic Olympus Meadow, delivering essential morning messages from the Golden Acropolis to the far reaches of the realm. Her unwavering loyalty ensures no dispatch is ever missed.",
+  "fieldLog": "Saffron, the steadfast Shiba, is found patrolling the meadows with a laurel collar, her presence a reminder of the importance of timely communication in Olympus.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "courier",
+    "loyalty"
+  ],
+  "tokenId": 1833,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1833,
+    "name": "Saffron",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "adcb1e66fd9a957d1fcd1fb2c953388d53abd40e1768aa714145f696be9ccdb8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:11.136Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Masked Monk",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Acorn was found by the Oracle of Delphi, who noticed his keen protection instincts and sage coat. He was trained to safeguard the sacred paths of the Golden Acropolis.",
+  "fieldLog": "Acorn is often seen patrolling the Golden Acropolis, ensuring that only the pure of heart can pass through its sanctuaries. His presence is both comforting and reassuring.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Oracle",
+    "Sage",
+    "Guardian"
+  ],
+  "tokenId": 680,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 680,
+    "name": "Acorn",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "bb29033a53c7c530159c9d91bfe25db241202a129bb1fb6a5cf1032919240d54",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:14.144Z"
+}

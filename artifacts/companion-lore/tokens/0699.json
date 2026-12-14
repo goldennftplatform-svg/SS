@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Pack Scout Shib",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Born in the heart of Olympus Meadow, Mochi is a Shiba with onyx fur and piercing green eyes. Known for his quick wit and boundless energy, he roams the fields, turning his barks into the light of a thousand stars.",
+  "fieldLog": "Mochi, the pack scout, dashes through the meadows, his onyx coat gleaming under the golden Acropolis sun. His barks echo, turning into a dazzling display of light, guiding lost souls.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "shiba",
+    "olympus",
+    "scout"
+  ],
+  "tokenId": 699,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 699,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "4346a24abf13b49c986f9aa0ec894431ad6947e146e6b9fa8853849bb7060644",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:41.900Z"
+}

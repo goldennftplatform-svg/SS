@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Guardian of the Path",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Nutmeg roamed the lush meadows of Olympus, ever vigilant for those who might seek a hidden trail through the grass. His green eyes and charcoal coat made him the perfect sentry for the private path.",
+  "fieldLog": "Nutmeg, the watchful guardian, has been spotted patrolling the edges of the meadow, ensuring the path remains safe for travelers. His presence is a reassuring presence to those who venture through.",
+  "motto": "Watch over the hidden trail.",
+  "tags": [
+    "guardian",
+    "meadow",
+    "vigilant"
+  ],
+  "tokenId": 636,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 636,
+    "name": "Nutmeg",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "2d0e975ba4042eea6ac1903329a6e9f49d612c61aef4075532bf3e04dc0061c4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:11.560Z"
+}

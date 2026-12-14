@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Pack Scout Shib",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born under the cascade of a sunset, Acorn was destined to be a messenger of the gods, turning a simple bark into a beacon of light for Olympus Companions.",
+  "fieldLog": "Acorn, the pack scout, has been spotted in the Golden Acropolis, bounding through the meadows with a flower in his mouth, its petals glowing faintly under his playful gaze.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "shiba",
+    "messengers"
+  ],
+  "tokenId": 380,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 380,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1766e57e8ad22ecddc67e8079e18178e70496a0f4715f400ca9778b637f34605",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:03.605Z"
+}

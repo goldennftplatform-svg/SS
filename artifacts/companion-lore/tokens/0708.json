@@ -1,0 +1,38 @@
+{
+  "title": "Nori",
+  "epithet": "Liquidity Bandit",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Nori, a raccoon of the Bandit breed, roamed the edges of the Moonlit Pond, where he would catch the eyes of passersby with his amber gaze and maple coat. His keen curiosity led him to discover the pond's hidden liquidity, guiding lost wags back to their owners.",
+  "fieldLog": "Nori, the Laurel-wrapped Bandit, patrols the Moonlit Pond, ensuring every lost wag finds its way home. His presence is a beacon of reliability in the night.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    " liquidity",
+    "raccoon",
+    "Moonlit Pond"
+  ],
+  "tokenId": 708,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 708,
+    "name": "Nori",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "5ba241d3ef7de556d0f8768d39d93c4080b77e276509f4b01f64819caef7fdfc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:54.374Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Nori the Pug",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Nori, a playful pug with a charcoal coat and copper eyes, was born in the verdant fields of Olympus Meadow. Known for his mischievous nature and quick wit, Nori often races through the meadows, delivering the latest news to the gods before the morning dew has dried.",
+  "fieldLog": "Caught Nori sprinting through the meadows, delivering a bundle of leaves that contained the latest gossip to the Oracle of Delphi. His playful spirit ensures that no news is ever too small to share.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "pug",
+    "playful",
+    "messenger"
+  ],
+  "tokenId": 2167,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2167,
+    "name": "Nori",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "0f47ddbc92eb8acadd93c6dd0b30ec84f09628ac8dfb6aa91ce66cbde5e0de50",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:57.604Z"
+}

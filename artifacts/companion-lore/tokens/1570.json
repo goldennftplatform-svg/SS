@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "The Honest Hunter",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Lark roamed the Starry Grove, a guardian of the night, watching over the denizens with keen, blue-eyed vigilance. Her cream coat, speckled with tabby patterns, glistened under the moonlight, earning her the nickname 'the Honest Hunter'.",
+  "fieldLog": "In the Starry Grove, Lark's keen eyesight and playful nature help her track down elusive prey, ensuring the den is well-fed and the peace of the night is maintained.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "nightwatcher",
+    "starry",
+    "hunter"
+  ],
+  "tokenId": 1570,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1570,
+    "name": "Lark",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "3a9d37346d75fd78401a1e495d225a1afd3dca2cdff5a04cc6803ea2b291f08e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:54.841Z"
+}

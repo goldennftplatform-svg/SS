@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Scoop of the Moonlit Pond",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Bloom was found meowing under the moonlight, her tuxedo coat a beacon of mystery. Her amber eyes and snow-white fur hinted at a magical origin, leading the other companions to dub her the pack scout of the moonlit night.",
+  "fieldLog": "Bloom’s playful curiosity often leads her to uncover hidden truths, turning a simple bark into a vast adventure across the mythic landscape.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "mystery",
+    "curiosity",
+    "moonlight"
+  ],
+  "tokenId": 391,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 391,
+    "name": "Bloom",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "d829d1c9ef9e365e8ead07e0e246d72643464b70756f8677507d4a459ab19882",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:20.155Z"
+}

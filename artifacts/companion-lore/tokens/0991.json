@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Laughter's Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Thyme was a stray husky found at the base of Mount Olympus, where he had a natural talent for making the gods laugh. Recognizing his unique ability, the gods adopted him and gave him the role of the green signal keeper, teaching Olympus to find joy and humor in everyday moments.",
+  "fieldLog": "Witnessed by the gods, Thyme's playful antics and keen sense of humor helped transform Olympus into a place where laughter and joy were as common as the morning dew. His presence is a reminder that even the most serious of tasks can be approached with a light heart.",
+  "motto": "Laughter's a gift, share it freely.",
+  "tags": [
+    "humor",
+    "joy",
+    "playfulness"
+  ],
+  "tokenId": 991,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 991,
+    "name": "Thyme",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "3f2af341497ae3bbe3365258031c6e1fb849f41a79eceffee92fad588967ec78",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:37.122Z"
+}

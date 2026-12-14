@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "The Pond Prowler",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Willow roamed the serene shores of Olympus Meadow, where the water whispered secrets of the night. Her charcoal coat and amber eyes made her a master of the shadows, ever curious about the mysteries that lay beneath the surface.",
+  "fieldLog": "Found prowling near the Moonlit Pond, observing the water's surface for signs of disturbance. Her presence is a reminder of the unseen currents that guide life's journey.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "pond",
+    "shadows",
+    "curiosity"
+  ],
+  "tokenId": 1236,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1236,
+    "name": "Willow",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "fe0024f9ec4c6a2d86aaab167b84f7fe1f3037675329b096ea3efde9c1aba8b4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:35.189Z"
+}

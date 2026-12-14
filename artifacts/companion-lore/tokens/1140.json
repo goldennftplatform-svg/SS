@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Morning Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Indigo was born under the golden light of the Acropolis, where he guarded the sacred messages of the gods. His green eyes, like emeralds, never failed to see the path ahead.",
+  "fieldLog": "Indigo patrols the meadows, ensuring that no message is lost. His presence is a reassuring beacon of reliability in the heart of Olympus.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "courier",
+    "reliable",
+    "messager"
+  ],
+  "tokenId": 1140,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1140,
+    "name": "Indigo",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "d3869f00665c4707e5ee20cc479531a2a67059169bdfcfa390979ba487be4d81",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:13.519Z"
+}

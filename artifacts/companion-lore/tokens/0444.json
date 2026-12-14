@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Liquidity Terrier",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Willow was born under the silver light of the Moonlit Pond, where she learned to navigate the waters and waggle her way through the challenges of Olympus Companions.",
+  "fieldLog": "Willow’s keen senses and playful spirit help her track down lost wags, ensuring every companion finds their way back to safety.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "terrier",
+    "pond"
+  ],
+  "tokenId": 444,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 444,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "abae2a41a0397e644b0d218debce277c7fb53035d392029bed3d2fdedd93da3c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:37.692Z"
+}

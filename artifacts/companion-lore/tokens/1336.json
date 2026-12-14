@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Sniffer of Sins",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Wisp roamed the ancient marble steps of Olympus, sniffing out mischief and misdeeds. His sharp nose could detect even the subtlest of sins in the hearts of mortals and gods alike.",
+  "fieldLog": "Wisp’s keen senses have led him to countless hidden treasures and secrets, always on the lookout for the next intriguing scent.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Marble Steps",
+    "Olympian",
+    "Mischief"
+  ],
+  "tokenId": 1336,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1336,
+    "name": "Wisp",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "905a6c4355537d87b00378948ba207faa72020766776d4eb0abffc2d3352c3ff",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:04.040Z"
+}

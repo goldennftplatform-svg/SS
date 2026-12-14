@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Maple was found lounging at the foot of the Golden Acropolis, his golden fur gleaming under the sun. The gods, amused by his laid-back demeanor, granted him the title of 'Good-Boy Governor'.",
+  "fieldLog": "Witnessed in the grand halls of the Golden Acropolis, Maple's serene presence and wisdom guide adventurers through the most trivial quests with a single approving glance.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "dog",
+    "golden",
+    "acropolis"
+  ],
+  "tokenId": 1638,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1638,
+    "name": "Maple",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "d1f6926c6fce2abd3263ffaaa18f19dd3f010719b88bcc567a218010d95e927f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:31.192Z"
+}

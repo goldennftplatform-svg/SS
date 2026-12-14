@@ -1,0 +1,38 @@
+{
+  "title": "Thyme the Ginger",
+  "epithet": "Oinker of Olympus",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Thyme, a capybara of Zen breed, roams the lush meadows of Olympus, known for her curious and mischievous nature. Her amber eyes and ginger coat make her a sight to behold in the Golden Acropolis.",
+  "fieldLog": "In the Golden Acropolis, Thyme's playful demeanor and keen sense of smell often lead her to uncover hidden treasures and mischievous pranks, making her a beloved figure among the gods and mortals alike.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playful",
+    "mischievous",
+    "curious"
+  ],
+  "tokenId": 1677,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1677,
+    "name": "Thyme",
+    "tier": "Epic",
+    "points": 18,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "bf59e638de49c5d7531cc172bde8476f1b2db4b307dbef87ef81583f6f301cef",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:26.314Z"
+}

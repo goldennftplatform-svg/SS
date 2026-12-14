@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Masked Guardian",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Cinder, the red fox with amber eyes, roams the Olympus Meadow. Known for its stealth and speed, it defends the private path through the grass, ensuring only the worthy find their way.",
+  "fieldLog": "Spot Cinder, the masked guardian of the secret path. Its keen senses and agility make it a formidable protector of the meadow’s hidden treasures.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "fox",
+    "guardian",
+    "amber"
+  ],
+  "tokenId": 339,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 339,
+    "name": "Cinder",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "57863b20ae2f1baaa27967451e668d9596e55a48c7e49310405e0147e734eec6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:01.997Z"
+}

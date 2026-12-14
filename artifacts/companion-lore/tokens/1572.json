@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Maple, a ginger-coated husky, was adopted by Zeus to maintain order and approval in Olympus Meadow. Known for his steady demeanor and unwavering support, he ensures every quest, no matter how ridiculous, gets the green light.",
+  "fieldLog": "Maple, the steadfast husky, often accompanies heroes to the Gardens of Olympus. His presence brings a sense of reliability and approval to even the most chaotic quests.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "dog",
+    "husky",
+    "Olympus"
+  ],
+  "tokenId": 1572,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1572,
+    "name": "Maple",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "aad5386d2bc1db468b6843300dd6a7364a3096a10d6b1e2d44ca3b399c892c3d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:57.912Z"
+}

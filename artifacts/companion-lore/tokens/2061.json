@@ -1,0 +1,38 @@
+{
+  "title": "Comet",
+  "epithet": "Waggy Messenger",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born under the shimmering light of the Moonlit Pond, Comet was destined to be the playful guardian of the meadow's secrets, ensuring every wag finds its way home.",
+  "fieldLog": "Observed navigating the meadow paths with ease, Comet often aids lost souls back to their origins, embodying the spirit of the liquidity frog.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Moonlit",
+    "Pond",
+    "Messenger"
+  ],
+  "tokenId": 2061,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2061,
+    "name": "Comet",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6ec2273f6f5317b8033e42d101fb4990e1174cc9c7ef7d81ac727299d009cf14",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:30.664Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Masked Guardian",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the heart of Olympus Meadow, Opal roams the fields, ever watchful for those who need protection.",
+  "fieldLog": "Opal's keen eyes and swift paws make her a formidable guardian of the private path through the grass.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "curious",
+    "watchful",
+    "guardian"
+  ],
+  "tokenId": 9,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 9,
+    "name": "Opal",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "24f0a38d1104348502caba01d793f1765497829d74b73ca4101a939243bcf1d8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:02.226Z"
+}

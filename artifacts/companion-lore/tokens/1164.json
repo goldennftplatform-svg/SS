@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Guardian of the Private Path",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Honey, a curious Husky with a maple coat and amber eyes, roams the Starry Grove, guided by a hidden collar and a laurel branch. Her journey began when she stumbled upon a secret path, now her domain to protect.",
+  "fieldLog": "Witness Honey's keen curiosity and playful nature as she navigates the shadows of Starry Grove, always ready to defend the private path with her swift paws and unwavering spirit.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "curious",
+    "protective",
+    "starry"
+  ],
+  "tokenId": 1164,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1164,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "c5909abad0eb2b981b6c9a640da44f0ce3fcd9fc5d1ddcbc4fe90b751a5da0e0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:49.858Z"
+}

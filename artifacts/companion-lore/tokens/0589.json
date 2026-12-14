@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Scout Shib",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Fern, a River Otter, was born under the watchful eyes of the Golden Acropolis. Her keen curiosity and sharp instincts made her the pack's scout extraordinaire.",
+  "fieldLog": "Found in the Whispering Marshes, Fern's green eyes scan the horizon, her scent trails leading to hidden treasures. A scarf wraps around her neck, a token of respect from the pack.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "Otter",
+    "Scout",
+    "Mythic"
+  ],
+  "tokenId": 589,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 589,
+    "name": "Fern",
+    "tier": "Legendary",
+    "points": 26,
+    "species": "Otter",
+    "breed": "River",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "c7787de364703a28313ea7fd5578e81aae6ae9ccbd22b84de7b85c8aeb8f45bc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:05.804Z"
+}

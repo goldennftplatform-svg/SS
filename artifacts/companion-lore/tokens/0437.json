@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Starlight Paws",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Acorn, a rare black cat with a mapled coat, was born under the watchful gaze of the stars in the enigmatic Starry Grove. His playful demeanor and curious nature have earned him the admiration of the denizens of Olympus.",
+  "fieldLog": "Acorn, with his mischievous grin, is often spotted darting through the gardens, leaving a trail of twinkling star dust in his wake. His playful spirit adds a touch of whimsy to the otherwise serene Starry Grove.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "playful",
+    "curious",
+    "starry"
+  ],
+  "tokenId": 437,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 437,
+    "name": "Acorn",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "59d37331913413edc877724572a33af820d87ce42580d3948029377704cea9f6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:27.924Z"
+}

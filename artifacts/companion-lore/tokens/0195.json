@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Sunkeeper",
+  "domain": "Golden Acropolis",
+  "temperament": "regal",
+  "origin": "Olive was found basking in the golden glow of the Acropolis, her charcoal coat blending with the Cascade Sunset. The people of Olympus named her Sunkeeper, for she brought warmth and light to even the coldest of hearts.",
+  "fieldLog": "Olive, the regal dachshund, is often seen patrolling the Golden Acropolis, her laurel collar glinting in the sun. Her presence is a reminder of the enduring warmth and honesty that should guide the Olympus Companions.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "dachshund",
+    "olive"
+  ],
+  "tokenId": 195,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 195,
+    "name": "Olive",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "5f2fb957cde8f507f94844ce83246800a3807f8e1fc1be15503b77696b4fc775",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:35.162Z"
+}

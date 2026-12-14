@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Pack Scout Shib",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Yuzu, a calico cat with onyx coat and amber eyes, was born on the Golden Acropolis, where she honed her skills as the pack scout. Her curiosity and natural agility made her the perfect lookout for the Companions.",
+  "fieldLog": "On the Golden Acropolis, Yuzu, the pack scout, uses her keen senses to spot potential threats and opportunities, ensuring the safety and success of her companions. Her presence is as stealthy as a shadow and as bright as a thousand headlights.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "curiosity",
+    "safety",
+    "alertness"
+  ],
+  "tokenId": 490,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 490,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "3dfa1eb44bc533f170a7d0dbdb095364b534493eff26554c41cfe9dcb3116ed5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:43.943Z"
+}

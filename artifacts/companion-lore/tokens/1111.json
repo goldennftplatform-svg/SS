@@ -1,0 +1,38 @@
+{
+  "title": "River Runner",
+  "epithet": "Scoop Swift",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Juniper, a dachshund with a copper gaze and charcoal coat, was born in the Starry Grove. She was destined to be the river runner, delivering the scoop before the bell rings, her teal collar marking her path.",
+  "fieldLog": "Found in the winding streams of Starry Grove, Juniper's playful demeanor and quick wit make her a valuable companion for those seeking timely news and secrets.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "river",
+    "scoop",
+    "swift"
+  ],
+  "tokenId": 1111,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1111,
+    "name": "Juniper",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "5a7066f239a5e30f4ddd07c9b3b2d86c3b076f082e0949b1586dd2ab5348111d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:29.718Z"
+}

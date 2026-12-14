@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Maple-Eyed Cartographer",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Honey, a serene raccoon of the Bandit breed, was born under the golden rays of Olympus. Found by the riverbank, she carries the wisdom of the ancients, hidden in her maple coat and blue eyes.",
+  "fieldLog": "Discovered near the cascading fountains of Olympus, Honey's presence is marked by her serene demeanor and the subtle hint of a map within her eyes. A true cartographer of the heart, she guides the lost to the treasures of Olympus.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "serene",
+    "map",
+    "raccoon"
+  ],
+  "tokenId": 1333,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1333,
+    "name": "Honey",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "351bf1d1f86a00356cd56f8f9e1c26bde596aa4ec8920de69481003a96c56006",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:59.854Z"
+}

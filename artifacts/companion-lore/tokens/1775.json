@@ -1,0 +1,38 @@
+{
+  "title": "Rain the Sage",
+  "epithet": "Wagtail of Olympus Meadow",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Rain, a rare Sage Husky, was born under the watchful gaze of the Moonlit Pond. Her playful nature and sharp instincts help her guide lost souls back to their rightful paths.",
+  "fieldLog": "Spotted near the shimmering waters of the Moonlit Pond, Rain's green eyes and sage coat make her a beacon of guidance and friendship in the meadow.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Husky",
+    "Sage",
+    "Moonlit Pond"
+  ],
+  "tokenId": 1775,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1775,
+    "name": "Rain",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "bea6f7d634bdc62e9ccb986f66f594a9e6abdd5c3d4a373fb375c43eb7481522",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:47.123Z"
+}

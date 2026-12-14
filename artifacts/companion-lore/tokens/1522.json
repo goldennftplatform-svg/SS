@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Liquidity Whisper",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Fern, a rare Siamese cat with onyx fur and copper eyes, was born under the golden light of the Acropolis. Rumor has it, she appeared just as the ancient ruins began to shimmer with newfound vitality, destined to guide lost souls and wagging tails alike.",
+  "fieldLog": "Noted for her keen curiosity, Fern is often seen observing the bustling life of the Golden Acropolis. Her presence seems to bring a sense of order to the chaos, ensuring that every lost wag is safely routed home.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "curious",
+    "mystical",
+    "order"
+  ],
+  "tokenId": 1522,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1522,
+    "name": "Fern",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "18b296864c209564bd5492c6c2619d808ff1b6d8c4ac747dffc2b7ee2c0cec49",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:45.645Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Shib",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Biscuit, a lilac Corgi, roamed the Starry Grove, turning a simple bark into a beacon of light, guiding the lost and forgotten.",
+  "fieldLog": "Biscuit, the pack scout, left a trail of glowing embers in his wake, ensuring no one would wander far from the safety of the Starry Grove.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playful",
+    "pack scout",
+    "beacon"
+  ],
+  "tokenId": 1227,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1227,
+    "name": "Biscuit",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "12528e8c600405bd72959b0833ffcc7cdd54f271f5747621c570ad5efb2aabf7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:21.547Z"
+}

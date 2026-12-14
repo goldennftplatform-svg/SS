@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Biscuit, a golden dog with a maple coat, was born under the cascade of a sunset, his serene demeanor and clean hands making him a natural leader among Olympus Companions.",
+  "fieldLog": "Biscuit, the good-boy governor, patrols the Golden Acropolis with a steady gaze, ensuring all quests are approved with his loud paws and clean hands. A sight to behold in the realm of serenity.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "serene",
+    "leader",
+    "approval"
+  ],
+  "tokenId": 1385,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1385,
+    "name": "Biscuit",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "795166c90c4d49245e1f6e42d9e9253d4e5e32f8f1c084c8fe0a2594cfb68a40",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:17.749Z"
+}

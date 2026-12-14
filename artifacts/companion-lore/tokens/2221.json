@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Yuzu was found as a pup, his ginger coat a stark contrast against the golden ruins of Olympus. Now, he governs with a serene demeanor, ensuring every quest is approved and every hero is rewarded.",
+  "fieldLog": "Witness Yuzu's serene approval of quests, his lime collar a beacon of trust in the Golden Acropolis. His bandana adds a playful touch to his regal presence.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "dog",
+    "husky",
+    "approving"
+  ],
+  "tokenId": 2221,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2221,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9bf435baf72bab24ddd4af8a60cc876a557251bd5d4d62b2437d1d7411bbca62",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:40:13.494Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Moss, a tabby cat with cream fur and blue eyes, was born beneath the grand marble temple of Olympus. Since birth, he has been tasked with delivering messages from the gods, ensuring no dispatch is ever missed.",
+  "fieldLog": "Moss, the silver messenger, has been observed flawlessly delivering messages across the Golden Acropolis. His steadfast nature ensures that no task is ever left uncompleted.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "tabby",
+    "messager"
+  ],
+  "tokenId": 1052,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1052,
+    "name": "Moss",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "8ce8b7d2f1b6b1293fc067b11d49e4c4e3c5069d5e25e4af7213e57b8bf53c2a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:03.336Z"
+}

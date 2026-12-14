@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Sun Dog",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Saffron was born under the golden light of Olympus, where she was raised by the gods to be a beacon of stability and trust. Her green eyes reflect the wisdom of the cosmos, guiding the denizens of the Acropolis with a quiet serenity.",
+  "fieldLog": "Witnessed the celestial dance of the gods, Saffron’s presence brings calm to even the most chaotic of gatherings. Her maple coat glows under the sun’s rays, a symbol of the unshakeable trust she embodies.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "pug",
+    "sun"
+  ],
+  "tokenId": 558,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 558,
+    "name": "Saffron",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "b765559e223aa7b17e2ad163093ed7d263e670330f3e4f3343066e9e7142f09c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:20.385Z"
+}

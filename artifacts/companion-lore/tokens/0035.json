@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Mapmaker of the Meads",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Pebble, an epic axolotl with a pink breed and charcoal coat, was born in the hushed gardens of Olympus Meadow. Here, amidst the whispering flowers and shimmering fountains, she learned to navigate the hidden paths of the world.",
+  "fieldLog": "Pebble was discovered in the heart of the gardens, her copper eyes gleaming with the secrets of the land. She carries a map within, crafted from the very essence of the meadows, marking the paths of the gods and heroes.",
+  "motto": "Nakamoto knows: the quiet cartographer who hid the first map inside a block.",
+  "tags": [
+    "map",
+    "gardens",
+    "axolotl"
+  ],
+  "tokenId": 35,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 35,
+    "name": "Pebble",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Axolotl",
+    "breed": "Pink",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "d765086e024ab2a9e90f66dfddb6f1218974247431374fc057eaa0ca96a8de8c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:40.090Z"
+}

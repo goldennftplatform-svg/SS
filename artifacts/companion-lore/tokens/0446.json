@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Pack Scout Shib",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Sorrel, a terrier with a keen sense of smell, roamed the meadows of Olympus, turning one bark into a thousand headlights, leading the pack to hidden treasures and dangers alike.",
+  "fieldLog": "Sorrel's keen nose and sharp bark guide the companions through the meadows, turning a single alert into a chorus of discovery.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "dog",
+    "terrier",
+    "scout"
+  ],
+  "tokenId": 446,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 446,
+    "name": "Sorrel",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6cda49b47e70438a0443521b89bf453533bb3a0bbdf533f1ca8e5c6003888288",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:40.408Z"
+}

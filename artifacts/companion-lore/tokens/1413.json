@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "The Sniffer",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Nutmeg was born under the golden rays of Olympus, where her keen sense of smell was honed by the gods themselves. Her curiosity led her to the bustling markets of the Golden Acropolis, where she serves as a guardian against deception.",
+  "fieldLog": "Nutmeg's sharp nose can detect even the subtlest of lies, making her an invaluable asset in the heart of Olympus. Her presence ensures that the transactions in the Golden Acropolis remain fair and true.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "curious",
+    "guardian",
+    "sniffer"
+  ],
+  "tokenId": 1413,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1413,
+    "name": "Nutmeg",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "77dc63c4754373352400fcf9a800e044eb14c006bba883b5ed5215a5d6b24bf3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:59.398Z"
+}

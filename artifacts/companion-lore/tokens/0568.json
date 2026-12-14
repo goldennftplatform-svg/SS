@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Morning Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Lark is a loyal pug, the morning messenger of Olympus. His copper eyes gleam with the promise of a new day as he delivers messages from the gods to the heroes below.",
+  "fieldLog": "Witness the dawn's first light as Lark, the steadfast pug, delivers sacred scrolls across the acropolis, ensuring no message is ever late or lost.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "morning",
+    "messenger",
+    "pug"
+  ],
+  "tokenId": 568,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 568,
+    "name": "Lark",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "46ee6057d3426a8fd4ca33c55b30957ff5bfdaa6e36e03c1f2bede23c7df2244",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:35.396Z"
+}

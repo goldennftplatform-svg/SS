@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu the Corgi",
+  "epithet": "Guardian of the Grass",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Yuzu was found wandering near the sacred fields of Olympus, his golden collar bearing the emblem of a shield. Believed to be a descendant of the divine Corgi, he was adopted by the gods to protect the sacred meadows from intruders.",
+  "fieldLog": "Yuzu's keen senses and playful demeanor make him an invaluable guide through the meadows, often leading travelers to hidden springs and paths. His flower accessory adds a touch of charm to his watchful presence.",
+  "motto": "Guardian of the grass, keep watchful.",
+  "tags": [
+    "watchful",
+    "corgi",
+    "meadow"
+  ],
+  "tokenId": 1450,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1450,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "2319dbbf851850855cad5f279c691a9a763a31e1af5e3e8ada3d340d2dc947d4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:56.880Z"
+}

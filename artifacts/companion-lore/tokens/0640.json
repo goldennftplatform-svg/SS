@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Whiskered Navigator",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Lark was born under the shimmering stars, her golden fur and green eyes reflecting the celestial light. Her curiosity led her to explore the vast skies and hidden paths of the Starry Grove.",
+  "fieldLog": "Lark's scarf and lime collar are not just accessories; they are tools that help her navigate the night. Her presence is a beacon in the darkness, guiding lost souls to safety.",
+  "motto": "Navigate the night, find your way.",
+  "tags": [
+    "Starry",
+    "Navigator",
+    "Curious"
+  ],
+  "tokenId": 640,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 640,
+    "name": "Lark",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "5629a6fb78f0be101b4ab546c8d82f9f75a27425206741ea0ac2babebb37aa75",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:17.181Z"
+}

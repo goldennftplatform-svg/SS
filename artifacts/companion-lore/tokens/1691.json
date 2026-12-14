@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Proof of Scoop",
+  "domain": "Golden Acropolis",
+  "temperament": "regal",
+  "origin": "Maple was found on the steps of the Golden Acropolis, with a collar that read 'Bitcoin.' Despite her reserved nature, she commands respect with a regal demeanor.",
+  "fieldLog": "Maple, the tuxedo cat with onyx fur and emerald eyes, is often seen atop the Acropolis, wearing lime goggles. Her presence is a testament to the unyielding truth of the world.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "Bitcoin",
+    "Acropolis",
+    "Regal"
+  ],
+  "tokenId": 1691,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1691,
+    "name": "Maple",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "58824caa505c6a422bbd9348598cd7b8bea1d373136f56065a7901b2c3d704b6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:45.982Z"
+}

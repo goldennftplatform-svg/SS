@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Sage Governor",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Mochi was found as a pup under the starlit sky, his coat a soft sage, eyes gleaming with wisdom. The elders of the Starry Grove took him in, recognizing his noble nature and appointed him governor.",
+  "fieldLog": "Mochi, with his serene demeanor, is often seen pacing the star-lit fields, his presence a calming presence. His approval is sought for all quests, a testament to his sage wisdom.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "wisdom",
+    "calm",
+    "approval"
+  ],
+  "tokenId": 846,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 846,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "0e0d731882be04e0fa9e9a6f8ca7c93367d7bd917a245a132edc02c961bbae40",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:07.475Z"
+}

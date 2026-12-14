@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Fern was born in the heart of the Golden Acropolis, where the marble temples whisper secrets of old. Known for his calm demeanor and unwavering loyalty, he is often seen wandering the ancient ruins, his charcoal coat blending with the shadows of the past.",
+  "fieldLog": "Spotter of rare artifacts, Fern’s keen eyes and steady hand ensure that every relic is carefully preserved for future generations to admire. His presence brings a sense of peace to even the most chaotic sites.",
+  "motto": "Doge knows: peace in the midst of chaos.",
+  "tags": [
+    "dog",
+    "shiba",
+    "amber"
+  ],
+  "tokenId": 1627,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1627,
+    "name": "Fern",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "e9a474373a8fd1a496879a0317cf05ce68384f2a91f5e86f184cb941df1500a6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:15.105Z"
+}

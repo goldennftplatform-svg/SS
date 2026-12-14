@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Thyme, the Zen capybara, was born in the grand marble temple of the Golden Acropolis. With a calm demeanor, she has earned her place as the block-by-block keeper, ensuring honesty in every scoop of the park.",
+  "fieldLog": "Thyme, the steady Zen capybara, oversees the marble temple's environs, maintaining order and integrity in the dog park. Her presence is a testament to reliability and trust.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "honesty",
+    "order",
+    "reliability"
+  ],
+  "tokenId": 278,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 278,
+    "name": "Thyme",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "9d2bdc8d9e162f3e7c9cc0396cff8d1553f2c935b51755b0b4783d5442e79131",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:34.087Z"
+}

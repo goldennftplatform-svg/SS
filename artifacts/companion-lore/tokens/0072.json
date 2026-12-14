@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu the Barking Scout",
+  "epithet": "The Pack's Flashlight",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Yuzu, a ginger Maine Coon, was born in the lush fields of Olympus Meadow. With a natural curiosity and a playful spirit, she often amuses the gods with her antics and mischievous barks.",
+  "fieldLog": "Yuzu's playful barks can be heard throughout the meadows, turning simple sounds into a symphony that delights the gods and confounds the unwary. Her bandana adds a touch of whimsy to her otherwise serious role.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "bark",
+    "play",
+    "curiosity"
+  ],
+  "tokenId": 72,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 72,
+    "name": "Yuzu",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "10a11adcd3afa644a0d159b25e04b24bbfa45346b72e99e0c14472adf236e08d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:35.825Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Gnome of the Stars",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Rain, a Dalmatian of sage coat and green eyes, was born under the watchful gaze of the stars in the serene gardens of the Starry Grove. His calm demeanor and wise nature have earned him the title of the good-boy governor, overseeing the approval of every quest with a gentle nod.",
+  "fieldLog": "Found in the tranquil nooks of the Starry Grove, Rain's presence is a beacon of serenity. His sage coat and green eyes reflect the night sky, making him a rare sight among the mythic aura of the grove.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "starry",
+    "serene",
+    "gnome"
+  ],
+  "tokenId": 461,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 461,
+    "name": "Rain",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "3a4d2bee43b75a9fb1e3b2ab32c072fe06f61411e5c768cc6af65db27532eb5c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:02.697Z"
+}

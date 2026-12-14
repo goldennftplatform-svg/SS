@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Vesper roamed the Golden Acropolis, her keen senses alert for any foul play. Her amber eyes, sharp as the dawn, scanned the meadows for signs of deceit, ensuring the purity of the Olympian transactions.",
+  "fieldLog": "Found in the Olympus Meadow, Vesper's presence is a silent sentinel, her black coat a stark contrast against the golden landscape. Her keen eyes and stealthy steps make her a formidable guardian of truth.",
+  "motto": "Pork knows: clean hands, loud paws.",
+  "tags": [
+    "curious",
+    "guardian",
+    "mysterious"
+  ],
+  "tokenId": 1325,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1325,
+    "name": "Vesper",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "b0153f58455f259fd80c562c078ed438da086d771ff74fd6b44ffb1638068584",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:47.853Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born under the golden light of Olympus, Dune was found wandering the marble steps, his green eyes gleaming with an insatiable curiosity.",
+  "fieldLog": "Dune prowls the Golden Acropolis, his golden coat shining in the sunlight, always seeking the next mystery to unravel in the heart of Olympus.",
+  "motto": "Curiouser and curiouser in the Acropolis.",
+  "tags": [
+    "curious",
+    "golden",
+    "mysteries"
+  ],
+  "tokenId": 1633,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1633,
+    "name": "Dune",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "6673db28ff93d7de30fcfa1f544b48d2bf75a741c3001ebfc921ebe1d637fa1e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:24.072Z"
+}

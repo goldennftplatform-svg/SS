@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Honey, a Shiba with a golden collar and a flower as an accessory, was found by the gods in the Cascade Sunset. They deemed her steadfast and appointed her as the block-by-block keeper of the Golden Acropolis.",
+  "fieldLog": "Honey patrols the Golden Acropolis, ensuring all is in order and that no mischief goes unchecked. Her presence is a comforting sight to the denizens of the domain.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "keeper",
+    "saint",
+    "governor"
+  ],
+  "tokenId": 652,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 652,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "adbba6ef30aa620f94d163fc81b42a552106ffffc03537d0594701ba79b96905",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:34.850Z"
+}

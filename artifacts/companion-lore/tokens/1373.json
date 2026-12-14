@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Bandit Monk",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Ginger was found as a young raccoon in the shadows of a marble temple. With a bandana wrapped around his head and a gold collar, he was destined to protect a secret path.",
+  "fieldLog": "Ginger often patrols the Golden Acropolis, keeping a watchful eye on intruders and ensuring the private path remains secure.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "protective",
+    "mystical",
+    "guardian"
+  ],
+  "tokenId": 1373,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1373,
+    "name": "Ginger",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "892c7dae7a1cd5ad853b009cfb6148f49b3b96027a5ed312727a16cd69df07f9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:00.187Z"
+}

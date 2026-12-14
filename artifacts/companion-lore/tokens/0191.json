@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Liquidity Pup",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born under the shimmering moonlight, Wren was found as a stray on the banks of a tranquil pond, quickly becoming the guardian of all lost tails.",
+  "fieldLog": "Wren's cascade sunset fur and teal collar make him a beacon in the Moonlit Pond, guiding lost dogs back to their owners with his playful demeanor.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "dog",
+    "shiba",
+    "moonlit"
+  ],
+  "tokenId": 191,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 191,
+    "name": "Wren",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "971e4412f035df4cc8b9380dc868759c41fb4cd5b3b322194c8d0d8ba5daaf4b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:29.408Z"
+}

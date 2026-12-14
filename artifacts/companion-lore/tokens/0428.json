@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Born in the opulent Golden Acropolis, Biscuit was destined to lead with a serene grace, approving quests with a wisdom that ensured no rug was pulled from beneath adventurers' feet.",
+  "fieldLog": "Biscuit's cream tabby fur and amber eyes are a sight to behold in the Golden Acropolis. His presence brings calm and approval to every quest, ensuring a steady and peaceful path forward.",
+  "motto": "No rug pulls here.",
+  "tags": [
+    "calm",
+    "approval",
+    "wisdom"
+  ],
+  "tokenId": 428,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 428,
+    "name": "Biscuit",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "ae8955921448079a5cc476c166887f048515c4364ef92991fa58e8d2534f6967",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:14.767Z"
+}

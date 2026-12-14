@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Oracle's Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Cedar roamed the fields of Olympus Meadow, his copper eyes observing the world around him. His golden coat shone under the sun, earning him the respect of the gods and mortals alike.",
+  "fieldLog": "Cedar's presence in the Golden Acropolis is often marked by the golden light reflecting off his fur. His serene demeanor and keen observations make him a valuable companion for those seeking wisdom and insight.",
+  "motto": "Wisdom paws all.",
+  "tags": [
+    "wisdom",
+    "observation",
+    "serenity"
+  ],
+  "tokenId": 1504,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1504,
+    "name": "Cedar",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Golden",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "ac39bc5e58a8c7e175143821467b642e892e80cd764824439682273b9fccc385",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:19.162Z"
+}

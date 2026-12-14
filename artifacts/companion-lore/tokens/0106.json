@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Silver Courier",
+  "domain": "Starry Grove",
+  "temperament": "steadfast",
+  "origin": "Born under the watchful gaze of the stars, Clover was destined to carry messages across the heavens, ensuring no dispatch was ever missed.",
+  "fieldLog": "Finds the path through the darkest nights, delivering messages that light the way for the Olympians. A steadfast presence in the Starry Grove.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "starry",
+    "delivery",
+    "watchful"
+  ],
+  "tokenId": 106,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 106,
+    "name": "Clover",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "12149e72f50479613f6807e39eea5b1032c04db5b00bfabce376a6624b40a590",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:27.405Z"
+}

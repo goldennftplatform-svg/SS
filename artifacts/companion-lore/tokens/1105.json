@@ -1,0 +1,38 @@
+{
+  "title": "Hazel the Hound",
+  "epithet": "The Sniffer",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Hazel roams the lush meadows of Olympus, sniffing out mischief and guiding heroes to their quests with her keen sense of smell.",
+  "fieldLog": "Her onyx coat and amber eyes make Hazel a striking sight, while her gold collar and scarf add a touch of regality to her roving adventures.",
+  "motto": "Sniffing out trouble, leading the way.",
+  "tags": [
+    "hound",
+    "meadow",
+    "sniffer"
+  ],
+  "tokenId": 1105,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1105,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "084aa74e43bfebd98bbda9eabf68a9bef283af3fcba012dc60bb0ee25fb5d6ff",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:21.220Z"
+}

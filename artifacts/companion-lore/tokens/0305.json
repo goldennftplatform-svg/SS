@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Sunshine Sniffer",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Wisp was born under the cascade of a sunset, his ginger coat glimmering like gold. His playful nature and curious spirit make him a favorite among the gods and mortals alike.",
+  "fieldLog": "Found napping in the warm rays of the setting sun, Wisp's playful energy and curious nature make him a joy to interact with, always eager to explore and play.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "pug",
+    "sun"
+  ],
+  "tokenId": 305,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 305,
+    "name": "Wisp",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "260af65d46577bcf20fd0f0251eb99035ad1e8d69377271a860174d141079235",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:12.641Z"
+}

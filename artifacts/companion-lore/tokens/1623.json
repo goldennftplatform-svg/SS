@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Pack Scout Shib",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Nutmeg was born under the watchful gaze of the marble temple, destined to be the pack scout who amplifies every bark into a thousand headlights, guiding the companions through the shadows.",
+  "fieldLog": "Nutmeg, the Shiba with a snow-white coat, was spotted near the marble temple, using a single bark to illuminate the path for adventurers. His playful nature ensures he keeps the team on their toes.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "shiba",
+    "scout"
+  ],
+  "tokenId": 1623,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1623,
+    "name": "Nutmeg",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "e63049261ed1f189306c2a77020160df3cf11a2fa509ccbc0c2a5da1146d0010",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:09.619Z"
+}

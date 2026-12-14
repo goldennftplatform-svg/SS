@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Liquidity Husky",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Yuzu was born under the shimmering light of the moon, where the waters of the pond whispered secrets of lost wags and forgotten adventures. He learned to navigate the waves of emotion, guiding all who lost their way back to the safety of home.",
+  "fieldLog": "Yuzu's playful nature and keen senses make him a master of the moonlit pond, often seen paddling through the water, ensuring no wag is left behind in the cascade sunset.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "husky",
+    "moonlit"
+  ],
+  "tokenId": 1742,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1742,
+    "name": "Yuzu",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "f1a50b150998a1b5b94796bd40fff567d2cbf749d3126375795bb80eb2ea8988",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:58.722Z"
+}

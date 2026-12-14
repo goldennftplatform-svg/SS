@@ -1,0 +1,38 @@
+{
+  "title": "Rune",
+  "epithet": "Mapmaker of the Meadows",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Rune, a tabby cat with a cream coat and amber eyes, roamed the vast fields of Olympus Meadow. Here, he mapped out the hidden paths and landmarks, leaving behind the first maps inside blocks of stone.",
+  "fieldLog": "Nestled in the heart of Olympus Meadow, Rune's maps guide travelers to secret groves and ancient ruins. His steady gaze ensures no detail is overlooked.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "mystic",
+    "navigator",
+    "cartographer"
+  ],
+  "tokenId": 497,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 497,
+    "name": "Rune",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "fc98439ca4f3b276850de7d64ea91fe6ea493f0a42f6ddd62c6016c5024d9527",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:53.452Z"
+}

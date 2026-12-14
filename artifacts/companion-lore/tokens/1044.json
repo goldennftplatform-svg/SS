@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Governor's Husky",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Vesper was born under the golden rays of Olympus, where he was raised by the gods to serve as the good-boy governor, approving every quest with his unwavering loyalty.",
+  "fieldLog": "Vesper, with his steadfast nature, roams the Golden Acropolis, ensuring every adventurer's path is clear and safe. His presence brings reassurance and approval to all endeavors.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "loyalty",
+    "approval",
+    "adventure"
+  ],
+  "tokenId": 1044,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1044,
+    "name": "Vesper",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d21b0aab032e21f3fb7615e5d929723007b0f8bfefaf9da7f3a4eeb713e41380",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:52.087Z"
+}

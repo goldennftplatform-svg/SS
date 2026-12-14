@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Liquidity Whisker",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Juniper patrols the tranquil waters of the Moonlit Pond, ensuring that every lost wag finds its way back to its owner. Her playful spirit is as boundless as the pond’s reflection of the moon.",
+  "fieldLog": "Witness Juniper’s agility as she leaps through the pond’s mist, her golden collar glinting in the moonlight. Her maplemark coat and amber eyes make her a sight to behold.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "tabby",
+    "maple"
+  ],
+  "tokenId": 917,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 917,
+    "name": "Juniper",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "ca22cb3270f55e7ee685762f89dfe85d1eb2cf005dd29e50bf0e775fc737e360",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:50.579Z"
+}

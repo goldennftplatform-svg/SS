@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Masked Guardian",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Yuzu roamed the meadows of Olympus, curious about the world and its secrets. She often found herself exploring the private paths, leading to her role as a guardian.",
+  "fieldLog": "Yuzu, the Siamese cat with golden fur and amber eyes, patrols the meadows of Olympus, ensuring the safety of the private paths.",
+  "motto": "Guardian of the hidden ways",
+  "tags": [
+    "cat",
+    "Siamese",
+    "mystic"
+  ],
+  "tokenId": 306,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 306,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "36b745e44f7652ac758f6d93171667c6ac80f5e20eb47f875717638710c2bb8c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:13.920Z"
+}

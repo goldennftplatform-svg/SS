@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Sniffer of Swinish Deceptions",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Biscuit was born in the lush Gardens of Olympus, where he developed an acute sense of smell to detect the slightest hint of deceit among the floral inhabitants. His golden axolotl form, adorned with a playful bandana, makes him a unique guardian of truth.",
+  "fieldLog": "Biscuit patrols the Gardens, using his odd eyes to spot anomalies in the air. His keen nose helps him identify when something isn’t quite right, guiding him to the source of the trouble.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "sniffer",
+    "axolotl",
+    "gardens"
+  ],
+  "tokenId": 2117,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2117,
+    "name": "Biscuit",
+    "tier": "Legendary",
+    "points": 22,
+    "species": "Axolotl",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Odd Eyes",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "eea0e3c08aa4d2620458d7b5c422fd1acd194160369c3f9f62f3885fb31c8f83",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:47.868Z"
+}

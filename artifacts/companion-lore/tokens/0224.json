@@ -1,0 +1,38 @@
+{
+  "title": "Uma the Pond",
+  "epithet": "Liquidity Feline",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Uma roamed the Starry Grove, known for her quick paws and mischievous nature, guiding lost wags back to safety.",
+  "fieldLog": "Witnessed Uma guiding a wandering dog back to its owner, her playful demeanor and sharp instincts making her a guardian of the Starry Grove.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "Starry",
+    "Grove",
+    "Mischievous"
+  ],
+  "tokenId": 224,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 224,
+    "name": "Uma",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Crown",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "48762656e89869c9ba9839ad67eb42a1b760be13585a6f91157a21e1e52138b1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:18.545Z"
+}

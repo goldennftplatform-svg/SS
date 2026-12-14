@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Pepe the Sage",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Sage, a lop-eared rabbit with a ginger coat, was found in the heart of the Olympus Meadow. His wisdom and playful nature quickly made him a beloved figure among the gods and mortals alike.",
+  "fieldLog": "Sage, the sage of the meadow, is often seen frolicking and giggling with the gods. His scarf never quite matches his coat, a testament to his whimsical nature.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "wisdom",
+    "laughter",
+    "playfulness"
+  ],
+  "tokenId": 848,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 848,
+    "name": "Sage",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "f4da199ad1f49a3942727d71b7bc44b9bd4cde2343af08aa7e90a851f6c6fde1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:10.337Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Wag-Worthy",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Pebble was born by the shimmering shores of the Moonlit Pond, where the water’s surface mirrors the night sky. His playful spirit ensures that every lost wag finds its way back to safety.",
+  "fieldLog": "Spot Pebble by the Moonlit Pond where he patrols tirelessly, ensuring no wag is left to wander in the dark. His golden coat glows under the moonlight, a beacon of safety and play.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "dog",
+    "pug",
+    "pebble"
+  ],
+  "tokenId": 180,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 180,
+    "name": "Pebble",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "418314efd2b882ae116251547caac1f59f93ab16af19ffba5a71d939729e96b4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:14.023Z"
+}

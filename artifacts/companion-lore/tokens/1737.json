@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Cinder, a wise and curious Maine Coon from the lush meadows of Olympus, was born under the golden sun of the Acropolis. His sage coat and blue eyes reflect his thoughtful nature.",
+  "fieldLog": "Cinder, the ever-curious governor, is often seen wandering the meadows, his gold collar and bandana catching the light. His presence brings a sense of calm and approval to any quest.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "curious",
+    "calm",
+    "approval"
+  ],
+  "tokenId": 1737,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1737,
+    "name": "Cinder",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "b4791dbb90f1a423e653e12f34e4be018a2b4ec3757068225c6029f2ce45a265",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:50.965Z"
+}

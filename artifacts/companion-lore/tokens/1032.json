@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Masked Protector",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Cinder roams the serene meadows of Olympus, protecting the private path with keen eyes and a sage coat.",
+  "fieldLog": "Cinder patrols the verdant fields, ensuring the safety of travelers along the hidden trail. His star charm glows softly under the moonlight.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "protective",
+    "olympian"
+  ],
+  "tokenId": 1032,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1032,
+    "name": "Cinder",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "32aa88eaf8ef7b47b69dd1600f464a525fc7ef7cb2b7237fa9a73700e06591db",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:34.736Z"
+}

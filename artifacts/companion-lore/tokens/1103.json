@@ -1,0 +1,38 @@
+{
+  "title": "Scoopmarshal",
+  "epithet": "Maple-Eyed Guardian",
+  "domain": "Starry Grove",
+  "temperament": "watchful",
+  "origin": "Hazel, a tuxedo cat with maple coat and amber eyes, hails from the Starry Grove. She patrols the neighborhood, ensuring that every scoop of ice cream is accounted for in her block-by-block walk.",
+  "fieldLog": "Scoopmarshal roams the streets, her leather collar clinking softly as she ensures every ice cream scoop is where it should be. Her flower accessory shines under the moonlight, marking her as a guardian of the night.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "ice cream",
+    "neighborhood",
+    "guardian"
+  ],
+  "tokenId": 1103,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1103,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "98f3f9029b13b349f7453ff0aee9918c578e0b3a8ebcb3da60eea1f2a2487ccf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:18.014Z"
+}

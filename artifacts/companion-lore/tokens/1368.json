@@ -1,0 +1,38 @@
+{
+  "title": "Rune",
+  "epithet": "Liquid Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Rune was found sleeping at the base of the ancient marble temple, his cream coat glistening under the moonlight. He was adopted by the temple's guardians, who noticed his unique ability to guide lost souls back to safety.",
+  "fieldLog": "Observed Rune navigating the pond's shallow waters with ease, his star charm twinkling as he guides a lost traveler to safety. His presence brings a sense of calm and direction.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "Moonlit",
+    "Guidance",
+    "Serene"
+  ],
+  "tokenId": 1368,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1368,
+    "name": "Rune",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "f5bae54172de244a7cd902c9cab97c00a835847e00e22d69c6cfeaf3a75811fa",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:52.726Z"
+}

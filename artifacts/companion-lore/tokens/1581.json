@@ -1,0 +1,38 @@
+{
+  "title": "Miso, Golden Sun",
+  "epithet": "Scooper of Heart",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Miso, a golden dog with a copper gaze, was born under the watchful stars of the Starry Grove. His tranquil demeanor and serene presence bring balance to the mythic realm, much like the constellations that guide the night.",
+  "fieldLog": "Miso, the serene guardian of the Starry Grove, often wanders the celestial paths, ensuring the harmony of the mythic creatures. His halo shines brightly, a beacon of serenity and truth.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "serene",
+    "starry",
+    "guardian"
+  ],
+  "tokenId": 1581,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1581,
+    "name": "Miso",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Golden",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Halo",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "2ebd9e7fdff89bb4821080c0983c5112303ef5cb4b812362f4169e5e5ac1519c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:10.589Z"
+}

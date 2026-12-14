@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Silver Courier",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Olive was born under the golden rays of the dawn in the lush gardens of Olympus, where she inherited the steadfastness of her ancestors, ensuring that morning's first dispatch never faltered.",
+  "fieldLog": "Olive patrols the garden paths with unyielding loyalty, her golden coat shimmering under the morning sun as she ensures no message is ever missed in her domain.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Olympian",
+    "Courier",
+    "Gardens"
+  ],
+  "tokenId": 1811,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1811,
+    "name": "Olive",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9145c56e79ff89bd1aeefb5b5329a59c996ba158a246702ba1082f23f21e254f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:39.796Z"
+}

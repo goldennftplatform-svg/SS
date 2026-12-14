@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Sunny Gazelle",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Born in the idyllic Olympus Meadow, Ziggy is a tuxedo cat with ginger coat and piercing blue eyes. His golden collar and goggles are his signature, making him a standout in the meadow.",
+  "fieldLog": "Ziggy, the playful cat with a golden collar and goggles, is often found chasing butterflies in the lush gardens of Olympus Meadow. His presence brings joy and laughter to all who encounter him.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "cat",
+    "garden",
+    "playful"
+  ],
+  "tokenId": 338,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 338,
+    "name": "Ziggy",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "bafe4667167a534f8db5dae7157038ab86a9d8cbe0a8b1d577ef845a165653c0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:00.603Z"
+}

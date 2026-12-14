@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Green Signal Guardian",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Jasper, a playful Corgi with snow-white fur and emerald eyes, was born in the heart of Olympus Meadow. His role was to keep the green signal clear, ensuring laughter and joy spread throughout the meadow.",
+  "fieldLog": "Jasper’s playful nature and green collar make him a familiar sight in the meadows, often seen chasing after the wind or leading impromptu games of fetch with the children of Olympus.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "playful",
+    "laugh",
+    "meadow"
+  ],
+  "tokenId": 947,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 947,
+    "name": "Jasper",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "444bc547146c6a2d13f6e304048a69b7d47c21ddc30ace2851dabbd1807ab690",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:33.415Z"
+}

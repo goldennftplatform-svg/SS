@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Silver Courier",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born in the bustling markets of the Golden Acropolis, Pepper was raised to be a swift and reliable messenger, delivering messages across the city's many temples and palaces.",
+  "fieldLog": "Found running errands in the market square, Pepper has a keen sense of direction and a steadfast loyalty to her duties.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "messenger",
+    "loyal",
+    "swift"
+  ],
+  "tokenId": 1019,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1019,
+    "name": "Pepper",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "4efb3857da32ead9216b1b3f45572954d109ff5e37bdf99af5d6fe50cbf3a3d0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:16.508Z"
+}

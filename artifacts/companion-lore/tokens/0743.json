@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Barkmaster",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Hazel was born in the lush fields of Olympus Meadow, where she quickly earned the title of pack scout. Her sharp wit and playful energy make her the go-to for turning a simple bark into a thrilling adventure.",
+  "fieldLog": "Witnessed Hazel guiding the companions through a maze of hidden paths, her bandana fluttering like a beacon in the meadow breeze.",
+  "motto": "One bark, a thousand headlights.",
+  "tags": [
+    "playful",
+    "adventurous",
+    "loyal"
+  ],
+  "tokenId": 743,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 743,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "f12d53d31246e1105ed3e6d549a8cb6a51784c4075f87171110f399a84887985",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:44.127Z"
+}

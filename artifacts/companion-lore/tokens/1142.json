@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Masked Monk",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Sorrel, a tabby cat with a charcoal coat and piercing blue eyes, dwells in the shadows of the Golden Acropolis. His calm demeanor and enigmatic presence make him a guardian of the temple's secrets.",
+  "fieldLog": "Spotted near the entrance of the Golden Acropolis, Sorrel is often seen sitting in a meditative pose, his gaze fixed on the path through the grass. His presence is both comforting and awe-inspiring.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "guardian",
+    "shadow",
+    "mystique"
+  ],
+  "tokenId": 1142,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1142,
+    "name": "Sorrel",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "5594b225b6753ab4121751589d20cc78dfa63cbd629c764a4dfea84fc3a6eeb7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:16.592Z"
+}

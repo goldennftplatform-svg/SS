@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Good-Boy Governor",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Juniper, a cream-colored Maine Coon with a gold collar and bandana, was found wandering the streets of Olympus. Known for his approval of every quest, no matter how ridiculous, Juniper has since become the unofficial governor of the Mythic Aura, ensuring that all adventures are embraced with equal enthusiasm and chaos.",
+  "fieldLog": "Juniper, the good-boy governor, oversees the chaotic yet vibrant Mythic Aura, where he approves every quest, ensuring that the spirit of adventure never fades.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "curious",
+    "chaotic",
+    "approval"
+  ],
+  "tokenId": 252,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 252,
+    "name": "Juniper",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "7bb2ed48d7b4fc40e45e850b631787df6b84e7ff5ddbeafc56774ec77f831b6f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:57.173Z"
+}

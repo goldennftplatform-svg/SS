@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Dune was born under the golden light of the Acropolis, where the echoes of ancient wisdom whispered secrets to the young red fox. His playful nature and sharp wit quickly earned him the title of pack scout.",
+  "fieldLog": "Found near the ruins of a forgotten temple, Dune’s playful demeanor and keen senses make him a valuable asset in navigating the mysteries of the Golden Acropolis.",
+  "motto": "One bark, a thousand stories.",
+  "tags": [
+    "fox",
+    "scout",
+    "mysteries"
+  ],
+  "tokenId": 534,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 534,
+    "name": "Dune",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "fd82fb3e09ec488d7dc07e979445e2521ff9fb349a9bad42deaa10bf1122b084",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:46.450Z"
+}

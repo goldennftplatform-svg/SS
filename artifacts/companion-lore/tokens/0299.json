@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Map-Hider",
+  "domain": "Mythic Aura",
+  "temperament": "watchful",
+  "origin": "Basil was born under the watchful gaze of the gods, destined to become the quiet cartographer of Olympus. With a keen sense of purpose, he hid the first map inside a block, ensuring the myths of Olympus would be remembered.",
+  "fieldLog": "Basil, with his stealthy nature, has been sighted near ancient ruins, likely gathering information for his sacred maps. His presence is a whisper in the wind, a silent guardian of history.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "stealth",
+    "myth",
+    "cartography"
+  ],
+  "tokenId": 299,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 299,
+    "name": "Basil",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "c5e12dfac3c5619d6ef252bd5c0da2493177241ecc65fca97be95290653d6890",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:04.471Z"
+}

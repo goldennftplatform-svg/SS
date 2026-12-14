@@ -1,0 +1,38 @@
+{
+  "title": "Nori, the Onyx Bandit",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Nori, the Onyx Bandit, was found scurrying in the marble shadows of the Golden Acropolis. His curious nature and sharp instincts made him an unexpected guardian of the city’s treasures.",
+  "fieldLog": "Nori, the Onyx Bandit, was discovered in the heart of the Golden Acropolis, where his keen eyes and agile paws are ever on the lookout for misplaced treasures and lost artifacts.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "raccoon",
+    "epic",
+    "bandit"
+  ],
+  "tokenId": 934,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 934,
+    "name": "Nori",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "aeb8fa84f4e0de7f2351d55112871cb357189a0e04d9a0c99c182bcf843cd540",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:14.971Z"
+}

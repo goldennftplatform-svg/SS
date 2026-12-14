@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Scout of the Stars",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Born under the watchful gaze of the stars, Yarrow's green eyes shine with a mischievous curiosity, guiding her through the mysteries of the night.",
+  "fieldLog": "Yarrow's scarf, a beacon of warmth, helps her navigate the Starry Grove, her keen senses and playful nature ensuring she never misses a detail.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "starry",
+    "curious",
+    "playful"
+  ],
+  "tokenId": 1546,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1546,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "4b04e4dfe073378578855029a686cf94be099f0cf6c2ad284c888f3bb9e7db19",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:19.552Z"
+}

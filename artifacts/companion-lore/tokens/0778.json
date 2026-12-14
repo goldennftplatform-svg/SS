@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Sunshine Husky",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Ginger was found as a pup beneath the golden Acropolis, with a star charm around her neck. The marble temple guardians, enchanted by her bright spirit, adopted her.",
+  "fieldLog": "Spotted running through the sun-drenched gardens, chasing the shadows of the marble steps. Ginger’s playful nature brings joy to all who witness her.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "husky",
+    "sun"
+  ],
+  "tokenId": 778,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 778,
+    "name": "Ginger",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "87883b39719a72e0f0a1131f6ba45999559b7e4967282a482f873b0c12952c33",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:32.709Z"
+}

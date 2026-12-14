@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Liquidity Hound",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born in the sunlit halls of the Golden Acropolis, Honey was destined to be a beacon of joy and comfort for all who wander its golden paths.",
+  "fieldLog": "Spot Honey bounding through the marble pathways, her golden coat shining like the sun, always ready to catch a lost wag and bring it back home.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "dog",
+    "hound",
+    "acropolis"
+  ],
+  "tokenId": 2171,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2171,
+    "name": "Honey",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "b5e25c03972799c6390bd901943f341c4677611c55fb67334f6aa2149c2a12b4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:03.107Z"
+}

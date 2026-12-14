@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Jester of the Temple",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Indigo, a capybara of the Zen breed, was born in the grand Marble Steps of Olympus. With a coat as creamy as the marble itself and amber eyes that sparkled with mischief, he became the keepers of the green signal, teaching the gods to laugh and find joy in the simplest moments.",
+  "fieldLog": "Indigo, the playful capybara, was found frolicking near the Marble Steps, his bandana fluttering in the breeze. His presence lightens the mood around him, and his antics are a reminder to never take life too seriously.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "playful",
+    "mischief",
+    "motto"
+  ],
+  "tokenId": 694,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 694,
+    "name": "Indigo",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "28b168a40b5f4afcb9c82313dee5a2e189287fa6c38911a1071d768604fce2ad",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:34.386Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Silver Messenger",
+  "domain": "Mythic Aura",
+  "temperament": "steadfast",
+  "origin": "Cinder roams the realms of Olympus, delivering messages with unerring accuracy. His amber eyes and maplecloth coat make him a swift and reliable courier in the pantheon’s affairs.",
+  "fieldLog": "Cinder’s lime collar and flower accessory mark him as a trusted messenger, ensuring his deliveries reach their destinations in the blink of a god’s eye.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "courier",
+    "swift",
+    "reliable"
+  ],
+  "tokenId": 1569,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1569,
+    "name": "Cinder",
+    "tier": "Legendary",
+    "points": 22,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "8d33be861d5061bbaae432b012104dd2a4e8d0af521a571abd655732979194fb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:53.259Z"
+}

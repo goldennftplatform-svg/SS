@@ -1,0 +1,38 @@
+{
+  "title": "Poppy the Honest",
+  "epithet": "The Orange Sun",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Poppy emerged from the ancient marble temple, her golden coat a symbol of prosperity and honesty, often seen basking in the sunlight, ensuring the integrity of the kennel’s secrets.",
+  "fieldLog": "Witness Poppy’s presence in the Golden Acropolis, where her steadfast gaze and golden scales reflect the truth, making her a guardian of the kennel’s most precious treasures.",
+  "motto": "Honesty shines like gold.",
+  "tags": [
+    "honesty",
+    "prosperity",
+    "sunshine"
+  ],
+  "tokenId": 1515,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1515,
+    "name": "Poppy",
+    "tier": "Legendary",
+    "points": 21,
+    "species": "Axolotl",
+    "breed": "Golden",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "3705d9eedd8a3f87ac0e88bac1d1304c103c7e09f3dfeb8db55cdf4c26ec4540",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:35.638Z"
+}

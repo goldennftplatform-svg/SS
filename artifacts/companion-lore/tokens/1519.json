@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Pepe, the Green Signal Keeper",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Acorn was found as a tiny kitten under the golden Acropolis, with a knack for finding the perfect acorns. As he grew, he discovered his unique ability to keep the peace with his playful antics.",
+  "fieldLog": "Acorn can often be seen running through the Golden Acropolis, collecting and scattering acorns, ensuring the harmony of the domain.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "play",
+    "harmony",
+    "acorn"
+  ],
+  "tokenId": 1519,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1519,
+    "name": "Acorn",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "81d12a4253afcb02d8638d2cb4ed09886f4615d8beaecd24f5cf10834fc52d8b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:41.376Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Pack Scout",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the lush gardens of Olympus Meadow, Quill was destined to be a scout. His sharp senses and agile form make him the ideal guardian of the sacred grounds.",
+  "fieldLog": "Quill's charcoal coat and amber eyes make him a master of the shadows. He often leads the way, ensuring the safety of the garden's inhabitants.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "garden",
+    "scout",
+    "black cat"
+  ],
+  "tokenId": 303,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 303,
+    "name": "Quill",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "3e4cff0ab5a0bd2b021d6a5a610aeabd0fc3d7ae56f0cd5edc53c97ac66e3622",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:10.011Z"
+}

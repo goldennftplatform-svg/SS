@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Scoopmarshal",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Vesper patrols the marble steps of Olympus, ensuring that every scoop of ice cream is honestly earned. Her keen eyesight and sense of justice make her the perfect guardian of truth and fairness.",
+  "fieldLog": "Vesper's bandana marks her as a trusted guardian of the marble steps. Her presence ensures that every scoop is earned with integrity and heart.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "guardian",
+    "justice",
+    "fairness"
+  ],
+  "tokenId": 1576,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1576,
+    "name": "Vesper",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "4189cb40831e5708992fbc9ee88c0a187e6e6762752e8bba3be3fab624fe1fa9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:03.425Z"
+}

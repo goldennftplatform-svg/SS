@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Cinder was born under the golden light of Olympus, where she roamed the marble halls of the Acropolis, curious about the secrets hidden within the walls. Her keen sense of smell led her to the sacred gardens, where she discovered the whispers of the ancient stones.",
+  "fieldLog": "In the shadowed corners of the Golden Acropolis, Cinder's lilac coat blends with the stone, making her a master of stealth and discovery. Her scarf marks her as a guardian of the mysteries within.",
+  "motto": "Where shadows meet, Cinder finds the truth.",
+  "tags": [
+    "curious",
+    "guardian",
+    "mysteries"
+  ],
+  "tokenId": 2018,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2018,
+    "name": "Cinder",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "0e6ac68bd07c2d309aa571bc282cca7f26f21aaad355d09ed1b7c944c895fd87",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:31.677Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Starry Grove",
+  "temperament": "watchful",
+  "origin": "Pine, a golden-coated Dalmatian with copper eyes, roamed the Starry Grove, ever watchful for signs of mischief or deceit in the transactions that passed through the grove’s ancient oaks.",
+  "fieldLog": "Pine’s keen nose can detect the faintest traces of corruption, alerting the guardians to cleanse the Starry Grove of any foul influences.",
+  "motto": "Whiskers on watch, shadows to sniff.",
+  "tags": [
+    "watchful",
+    "sniffer",
+    "starry"
+  ],
+  "tokenId": 1314,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1314,
+    "name": "Pine",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Golden",
+    "eyes": "Copper",
+    "collar": "Teal",
+    "accessory": "Laurel",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d488d6b3fda4e8b287059124bbc9add6b1850eae6d67d7419430ecff1808d8d0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:31.236Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Nori",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Nori was found as a tiny, mewling kitten in the heart of Olympus Meadow, where the flowers whispered secrets to the breeze. She was adopted by the local cats, who taught her the importance of order and the joy of mischief.",
+  "fieldLog": "Nori patrols the Gardens with a star charm dangling from her side, ensuring every scoop of myth is honest and every mythic garden is tidy. Her presence brings a playful yet watchful eye to the meadow’s chaos.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cats",
+    "order",
+    "mischief"
+  ],
+  "tokenId": 817,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 817,
+    "name": "Nori",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "3dec02473bca68b46d3f1896f4826bad173541ad61ac72a4c742fb577cf24473",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:27.109Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Basil was found by Zeus himself in the heart of Olympus Meadow, a perfect terrier with a snow-white coat and amber eyes. Zeus, impressed by his cleanliness and loyalty, appointed him governor of the meadows.",
+  "fieldLog": "Basil's presence in the meadows brings good fortune and approval to any quest. His bandana often catches the breeze, a symbol of his serene leadership.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "loyalty",
+    "cleanliness",
+    "leadership"
+  ],
+  "tokenId": 670,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 670,
+    "name": "Basil",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "ace6eec450cdc667cc55680972f57dfa854bc5b8d5c5d4716e59b603c633bd33",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:00.399Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Sniffer of Sins",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born in the sun-kissed meadows of Olympus, Olive's keen nose was honed by the gods themselves, allowing her to detect even the faintest whispers of mischief.",
+  "fieldLog": "Olive's sharp senses have led her to uncover countless misdeeds among the denizens of Olympus, earning her a reputation as the guardian of moral integrity.",
+  "motto": "Nose knows, tail wags.",
+  "tags": [
+    "fox",
+    "mystery",
+    "integrity"
+  ],
+  "tokenId": 1061,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1061,
+    "name": "Olive",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "f6891c7c6ac99850ca8e3b715c69442807c6b18a5b70c8a07dae3ce6a20db0bc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:15.863Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Quill, the Guarded Prowler",
+  "epithet": "Defender of the Hidden Path",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Quill roamed the Golden Acropolis, guarding the private path through the grass. His keen eyes and stealthy movements kept the sacred grounds safe from prying eyes.",
+  "fieldLog": "Quill, the Shiba with a gold collar, was spotted patrolling the marble temple's gardens, ensuring no intruders disturbed the serene beauty of the Golden Acropolis.",
+  "motto": "Guard what is hidden.",
+  "tags": [
+    "dog",
+    "shiba",
+    "guardian"
+  ],
+  "tokenId": 1362,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1362,
+    "name": "Quill",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "02ffc2a0b9e0f9cda452760a23b18cd20168577cf1dffee49bfe0835c6e4746f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:42.936Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Guardian of the Golden Path",
+  "domain": "Mythic Aura",
+  "temperament": "steadfast",
+  "origin": "Honey patrols the Mythic Aura, guarding the sacred path with unwavering loyalty. His golden coat shines under the moonlight, a beacon of protection for travelers.",
+  "fieldLog": "Sighting Honey ensures a safe journey through the Mythic Aura, his presence a calming force against the whims of the gods.",
+  "motto": "Golden path, steadfast heart.",
+  "tags": [
+    "guardian",
+    "moonlight",
+    "sacred"
+  ],
+  "tokenId": 152,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 152,
+    "name": "Honey",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Golden",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "d58fad1a5dac2a01beb6a6f209de1f30ef7067135e761a561750aeb96a5d7c66",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:33.508Z"
+}

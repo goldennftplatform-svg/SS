@@ -1,0 +1,38 @@
+{
+  "title": "Waffle Mapmaker",
+  "epithet": "Mapmaker of the Moonlit Pond",
+  "domain": "Moonlit Pond",
+  "temperament": "watchful",
+  "origin": "Waffles, a Bandit Raccoon with a Charcoal coat, roamed the edges of the Moonlit Pond, his eyes always on the lookout for hidden treasures. One night, he found a cascade sunset and, inspired, decided to create a map of the pond’s secrets, hiding it within a block of waffles.",
+  "fieldLog": "Waffles, the Mapmaker, has crafted a map embedded in a block of waffles, guiding adventurers to hidden treasures in the Moonlit Pond. Seek the block among the waffles to uncover the map’s secrets.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "map",
+    "treasure",
+    "waffles"
+  ],
+  "tokenId": 1817,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1817,
+    "name": "Waffles",
+    "tier": "Epic",
+    "points": 19,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "ee176d2b58cfcd0cb812751cab30aa3eccd58258a6c0642ca4dcbe618263db1d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:48.701Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Kite",
+  "epithet": "Pack Scout Shib",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the rolling fields of Olympus Meadow, Kite is a Shiba with a unique lilac coat and piercing amber eyes. Known as the pack scout, Kite can turn a single bark into a chorus of headlights, illuminating paths for the gods and mortals alike.",
+  "fieldLog": "Found wandering the meadows, Kite's presence can transform the simplest bark into a dazzling display of light, guiding travelers through the dense forests of Olympus.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "mystic",
+    "luminescent",
+    "pack"
+  ],
+  "tokenId": 182,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 182,
+    "name": "Kite",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "37744fc22381f36a3f8b3e4130c61b180859f0dae11c55accf65f6d953894c5e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:17.099Z"
+}

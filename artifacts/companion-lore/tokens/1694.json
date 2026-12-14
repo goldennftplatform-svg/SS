@@ -1,0 +1,38 @@
+{
+  "title": "Nori",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "bold",
+  "origin": "Nori, a cream-colored husky, was born under the watchful gaze of the marble temple. Her agility and speed earned her the title of the river runner, tasked with delivering critical information swiftly.",
+  "fieldLog": "Nori, the bold river runner, has been spotted sprinting through the Golden Acropolis, delivering urgent messages with unwavering speed and precision.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "speed",
+    "delivery",
+    "legend"
+  ],
+  "tokenId": 1694,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1694,
+    "name": "Nori",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "0231ddd9e44dcd4fe500139942fe9f2f09b4e3ce5fa7c86b0e620da88cf8b4d2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:49.963Z"
+}

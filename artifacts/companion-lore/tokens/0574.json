@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "Maple-Eyed Calico",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Echo roamed the vast gardens of Olympus, her calico coat a map of the meadow. Her blue eyes, like the clear sky, held secrets of the past and present.",
+  "fieldLog": "Discovered Echo patrolling the gardens, her map-like coat and curious nature hinting at hidden paths and stories. A true companion for the journey.",
+  "motto": "Maple paths lead to secrets.",
+  "tags": [
+    "garden",
+    "map",
+    "curiosity"
+  ],
+  "tokenId": 574,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 574,
+    "name": "Echo",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d6a629e1aaac2f9f1eaf4e7330021940750da03a71636c31854b4639544b05d0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:43.832Z"
+}

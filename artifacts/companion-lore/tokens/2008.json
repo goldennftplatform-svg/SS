@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Moonlit Whisper",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Mochi was born under the glow of the full moon, his lilac coat shimmering like the night itself. His green eyes, sharp and curious, reflect the secrets of the shadows.",
+  "fieldLog": "Mochi’s scarf, a gift from his forest elders, allows him to navigate the Moonlit Pond undetected. His playful nature makes him a master of stealth and mischief.",
+  "motto": "No rug pulls in the Moonlit Pond.",
+  "tags": [
+    "stealth",
+    "mischief",
+    "shadows"
+  ],
+  "tokenId": 2008,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2008,
+    "name": "Mochi",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "a93efceea53406b8a03ad9b158371136db30e8304ece117b3705a4c0cc6cd6df",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:17.187Z"
+}

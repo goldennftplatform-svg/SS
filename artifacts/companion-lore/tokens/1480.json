@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Scout Paws",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Fern was born under the watchful eyes of the marble steps, where her tuxedo coat and cream fur stood out like a beacon. Her amber eyes, sharp and curious, allowed her to navigate the ancient ruins with ease.",
+  "fieldLog": "Fern's playful nature allows her to blend into the shadows, making her the perfect scout to lead the pack through the labyrinthine corridors of the marble steps.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "scout",
+    "marble steps",
+    "cat"
+  ],
+  "tokenId": 1480,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1480,
+    "name": "Fern",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "c37b801a96b8a6b3c99eca12540eb2b33a8e56d90588c3e60de9b79fa2502f1d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:43.547Z"
+}

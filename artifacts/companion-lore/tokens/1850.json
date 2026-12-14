@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Map-Hider",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Born under the watchful gaze of the stars, Pebble inherited the quiet resolve of its map-hider lineage, always ready to guide and protect.",
+  "fieldLog": "Found on a night of clear skies, Pebble's serene presence and golden coat make it a trusted companion on starlit journeys.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "starry",
+    "serene",
+    "guide"
+  ],
+  "tokenId": 1850,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1850,
+    "name": "Pebble",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1de92da63909950b4bcfe482c78ca7927659697584dd8900aed22a9bcd4c2160",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:35.566Z"
+}

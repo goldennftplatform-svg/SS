@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Liquidity Frog",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born in the lush Olympus Meadow, Ziggy was destined to be the liquidity frog, ensuring every wag finds its way home.",
+  "fieldLog": "Ziggy, the Moonlit Pond's playful liquidity frog, guides lost wags back to safety, ensuring the waters of friendship remain clear and calm.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "feline",
+    "pond",
+    "guidance"
+  ],
+  "tokenId": 939,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 939,
+    "name": "Ziggy",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Golden",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "86bf62d1e112c78f2661562792f92add0701b8fce00839d978045b577b33f24d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:21.721Z"
+}

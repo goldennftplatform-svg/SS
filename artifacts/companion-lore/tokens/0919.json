@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Pack Scout Shib",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Biscuit, a tabby cat with a cream coat and green eyes, roamed the meadows of Olympus, always on the lookout for new adventures and hidden secrets.",
+  "fieldLog": "Biscuit’s quick paws and sharp eyes are invaluable in the meadows, often leading the companions to forgotten treasures and hidden paths.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "scout",
+    "cat",
+    "meadow"
+  ],
+  "tokenId": 919,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 919,
+    "name": "Biscuit",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "162f07d77c6f9b0d48f630366dfe65acb70ff5ad7b652c54ec941faea0b4c2b9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:53.277Z"
+}

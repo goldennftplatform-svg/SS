@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Pack Scout",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Cinder was born under the watchful gaze of the stars in the enigmatic Starry Grove, where the mysteries of the night sky guide his adventurous spirit.",
+  "fieldLog": "Cinder, the pack scout, navigates the starlit paths of Starry Grove, turning a simple bark into a beacon of light for his companions.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "scout",
+    "starry",
+    "adventure"
+  ],
+  "tokenId": 28,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 28,
+    "name": "Cinder",
+    "tier": "Legendary",
+    "points": 22,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Crown",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "4b037d6a96faefc7b1e865e8ffd879c0053c4bcea3b5aadb51009d8e951276a6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:29.671Z"
+}

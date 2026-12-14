@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Hazel was born under the stars in the lush meadows of Olympus, where her green eyes sparkled like the dawn breaking over the horizon.",
+  "fieldLog": "Spotter of hidden treasures, Hazel's playful nature leads her to uncover the secrets of the meadow, from hidden streams to forgotten treasures.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "meadow",
+    "cat",
+    "play"
+  ],
+  "tokenId": 253,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 253,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "e09f781e93a2d83b4390053b899b96a532aa3e9302bfce8d9e574e1a519f6011",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:58.362Z"
+}

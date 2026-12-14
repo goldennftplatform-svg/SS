@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Liquidity Pooch",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Truffle was found as a pup by the shores of the Moonlit Pond, where he quickly learned to guide lost souls back to safety, ensuring no wag went unregistered.",
+  "fieldLog": "Truffle has been spotted at the edge of the pond, his goggles gleaming as he watches over the water, ready to assist any lost wag in need.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "shiba",
+    "moonlit"
+  ],
+  "tokenId": 1082,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1082,
+    "name": "Truffle",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "a8457460f50bc4f57643d9aed686e01c6d0ef002a54658641616dc5d3271bb77",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:47.152Z"
+}

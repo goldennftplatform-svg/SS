@@ -1,0 +1,38 @@
+{
+  "title": "Rune",
+  "epithet": "Honest Corgi",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Rune was born in the verdant meadows of Olympus, where he roamed freely among the gods and mortals. His onyx coat and piercing blue eyes made him a symbol of truth and loyalty.",
+  "fieldLog": "Rune was spotted in the Gardens, his leather collar gleaming under the golden acropolis. His scarf fluttered in the breeze, a playful yet steadfast presence among the flower beds.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "loyalty",
+    "truth",
+    "freedom"
+  ],
+  "tokenId": 965,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 965,
+    "name": "Rune",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "a3ae9734e83eb806210e336d27ec77dcd68e442682b7315f3ea2f967a8179fae",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:00.694Z"
+}

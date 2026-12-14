@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Scout's Whisper",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Born under the shimmering stars, Zinnia roams the gardens, her onyx fur blending with the shadows. Her copper eyes gleam with a mischievous spark, always seeking the next adventure.",
+  "fieldLog": "Found in the twilight of the Starry Grove, Zinnia's presence is both subtle and profound, her flower accessory hinting at a garden’s secrets.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "starry",
+    "garden",
+    "mystery"
+  ],
+  "tokenId": 424,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 424,
+    "name": "Zinnia",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Teal",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "b11e084b1bf0e762aba201326fdcda0efeaf34f0841f0db57ac8791748d47b8b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:08.781Z"
+}

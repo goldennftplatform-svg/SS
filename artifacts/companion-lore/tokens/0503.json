@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "The Onyx Oracle",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Bloom was born under the cascade of a sunset, her onyx coat a symbol of the night's secrets. Her blue eyes see through the illusions, guiding her through the mysteries of the Golden Acropolis.",
+  "fieldLog": "Bloom's presence in the Golden Acropolis is a beacon of tranquility, her onyx fur and teal collar a rare sight among the marble steps. Her serene demeanor and keen insight make her a valuable ally.",
+  "motto": "Silence holds the truth.",
+  "tags": [
+    "serene",
+    "mystical",
+    "night"
+  ],
+  "tokenId": 503,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 503,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "d81ce4097165a1729c87c4c1b8752a6c43da7becef0f39d5623ee9bc184c5981",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:02.059Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "River Runner",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Sage was born under the shadow of the grand marble temple, where the whispers of the gods and the rustle of the river mingled. Curious and agile, it roamed the temple's intricate corridors, learning the secrets of the ancients and the stories of the people.",
+  "fieldLog": "Sage, with its keen green eyes and tuxedo coat, was spotted near the sacred marble steps, where it often observes the comings and goings of travelers, eager to gather tales and knowledge.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curious",
+    "whisper",
+    "sage"
+  ],
+  "tokenId": 616,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 616,
+    "name": "Sage",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "ac8318559cfdd8f17a72ee1de1a681a6a1b05b07e80e41b460b2515eeb8b497f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:43.351Z"
+}

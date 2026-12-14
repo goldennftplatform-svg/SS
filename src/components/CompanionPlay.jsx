@@ -87,6 +87,7 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
   const roundCompleteRef = useRef(false)
   const finalRoundRef = useRef(null)
   const perkTimerRef = useRef(null)
+  const flightTimerRef = useRef(null)
 
   const obstacles = useMemo(() => levelData.obstacles, [levelData])
   const activeTarget = targetFor(level, MAX_THROWS - throwsLeft)
@@ -111,6 +112,7 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
   useEffect(() => () => {
     cancelAnimationFrame(animationRef.current)
     if (perkTimerRef.current) window.clearTimeout(perkTimerRef.current)
+    if (flightTimerRef.current) window.clearTimeout(flightTimerRef.current)
   }, [])
 
   const claimedPerks = Array.isArray(parkPerks.claimed) ? parkPerks.claimed : []
@@ -181,9 +183,31 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
   }, [catches, combo, onFinish, perfectCatches, score])
 
   const animateThrow = useCallback((throwData) => {
+    cancelAnimationFrame(animationRef.current)
+    if (flightTimerRef.current) window.clearTimeout(flightTimerRef.current)
     const started = performance.now()
     const duration = throwData.duration
+    let settled = false
+    const complete = () => {
+      if (settled) return
+      settled = true
+      animationRef.current = null
+      if (flightTimerRef.current) {
+        window.clearTimeout(flightTimerRef.current)
+        flightTimerRef.current = null
+      }
+      finishThrow({
+        hit: !throwData.obstacleHit && throwData.accuracy <= throwData.catchRadius,
+        perfect: !throwData.obstacleHit && throwData.catchType === 'perfect',
+        obstacleHit: throwData.obstacleHit,
+        catchType: throwData.catchType,
+        label: throwData.label,
+        multiplier: throwData.multiplier,
+        points: throwData.obstacleHit ? 0 : throwData.points,
+      })
+    }
     const tick = (now) => {
+      if (settled) return
       const progress = clamp((now - started) / duration, 0, 1)
       const dogProgress = clamp((progress - throwData.dogLag) / Math.max(.1, 1 - throwData.dogLag), 0, 1)
       const easedDogProgress = dogProgress * dogProgress * (3 - 2 * dogProgress)
@@ -196,17 +220,12 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
       setDogState(dogStateAt)
       setFlight({ ...throwData, progress, dogX, dogY, dogState: dogStateAt, slowMo: throwData.perfect && progress > .78 })
       if (progress < 1) animationRef.current = requestAnimationFrame(tick)
-      else finishThrow({
-        hit: !throwData.obstacleHit && throwData.accuracy <= throwData.catchRadius,
-        perfect: !throwData.obstacleHit && throwData.catchType === 'perfect',
-        obstacleHit: throwData.obstacleHit,
-        catchType: throwData.catchType,
-        label: throwData.label,
-        multiplier: throwData.multiplier,
-        points: throwData.obstacleHit ? 0 : throwData.points,
-      })
+      else complete()
     }
     animationRef.current = requestAnimationFrame(tick)
+    // Background tabs and interrupted pointer captures can stop delivering
+    // RAF callbacks. Never leave the disc permanently marked as flying.
+    flightTimerRef.current = window.setTimeout(complete, duration + 250)
   }, [finishThrow])
 
   const getThrow = useCallback((clientX, clientY) => {
@@ -293,11 +312,28 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
     const onKey = (event) => {
       if (event.key === 'Escape') onQuit?.()
     }
+    const onPointerUp = (event) => {
+      if (dragRef.current) releaseThrow(event.clientX, event.clientY)
+    }
+    const onPointerCancel = () => {
+      dragRef.current = null
+      setAim(null)
+    }
     window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
-  }, [onQuit])
+    window.addEventListener('pointerup', onPointerUp)
+    window.addEventListener('pointercancel', onPointerCancel)
+    return () => {
+      window.removeEventListener('keydown', onKey)
+      window.removeEventListener('pointerup', onPointerUp)
+      window.removeEventListener('pointercancel', onPointerCancel)
+    }
+  }, [onQuit, releaseThrow])
 
   const reset = () => {
+    cancelAnimationFrame(animationRef.current)
+    if (flightTimerRef.current) window.clearTimeout(flightTimerRef.current)
+    animationRef.current = null
+    flightTimerRef.current = null
     setThrowsLeft(MAX_THROWS)
     setScore(0)
     setCombo(0)

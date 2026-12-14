@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Pine was found wandering the golden streets of Olympus, his ginger coat shimmering under the sun. The gods, amused by his playful nature, adopted him as a pack scout, teaching him to turn a single bark into a thousand heads turning.",
+  "fieldLog": "Pine's playful barks often lead to grand adventures, drawing the attention of the gods and heroes alike. His presence is a beacon of joy, turning the most mundane moments into memorable events.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "pack",
+    "playfulness",
+    "bark"
+  ],
+  "tokenId": 237,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 237,
+    "name": "Pine",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "9129bac292c9c705417153b089caeedc7a7f84f80d2d9ebd50ef863ea1a4d76e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:36.693Z"
+}

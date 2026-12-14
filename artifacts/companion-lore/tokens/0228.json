@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Golden Sun",
+  "domain": "Golden Acropolis",
+  "temperament": "regal",
+  "origin": "Indigo, an Arctic Fox of golden coat, was found in the ruins of a marble temple, his eyes like amber, and a gold collar adorned with a delicate flower. He carries the wisdom of the past and the warmth of the sun.",
+  "fieldLog": "Indigo was spotted in the Golden Acropolis, his presence regal and his eyes gleaming with ancient knowledge. A rare sight, he is often seen pacing the marble steps, surrounded by the echoes of the past.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "regal",
+    "ancient",
+    "sun"
+  ],
+  "tokenId": 228,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 228,
+    "name": "Indigo",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "ddf952f7f7e0389b57cdc39ad2346cb24eae25c22380cf7e675d647b10b0ff07",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:24.067Z"
+}

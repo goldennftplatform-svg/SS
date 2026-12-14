@@ -1,0 +1,38 @@
+{
+  "title": "Pine the Calico",
+  "epithet": "Sunlit Stargazer",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Born under the cascade of sunset light in the gardens of Olympus, Pine the Calico was named for the pine trees that sheltered her. Her serene demeanor and curious nature made her a favorite among the gods, particularly Apollo, who often shared his wisdom with her.",
+  "fieldLog": "Found basking on the steps of the Golden Acropolis, Pine the Calico's eyes gleam like amber, a testament to her origins. Her goggles hint at a playful yet watchful nature, perfect for navigating the whims of the gods.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "serene",
+    "curious",
+    "goddess-favored"
+  ],
+  "tokenId": 1031,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1031,
+    "name": "Pine",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "8103e6fb181c073897fa625c0323d1d3098938069f65cef7f406b569409d8bb1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:33.544Z"
+}

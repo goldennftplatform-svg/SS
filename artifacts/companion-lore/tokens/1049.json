@@ -1,0 +1,38 @@
+{
+  "title": "Wisp the Wisp",
+  "epithet": "Liquidity Wisp",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Wisp was born under the golden light of the Acropolis, where the ancient stones whisper tales of lost and found. Known for her agile paws and sharp instincts, she guides lost spirits back to their rightful place in the cosmos.",
+  "fieldLog": "Wisp's keen eyes and nimble steps make her a valuable guide in the labyrinthine halls of the Acropolis, ensuring that no spirit is left wandering in the shadows.",
+  "motto": "Guide the lost, find the way.",
+  "tags": [
+    "cat",
+    "tuxedo",
+    "maple"
+  ],
+  "tokenId": 1049,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1049,
+    "name": "Wisp",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "97168ed333067b753720de57c3e1c8425bc4e15ca6a87c330d0d93ca7f5be249",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:59.127Z"
+}

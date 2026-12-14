@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Mapmaster",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Willow roamed the meadows of Olympus, her ginger coat a beacon in the green. Curious by nature, she often hid maps and treasures, marking her domain with a playful mischievousness.",
+  "fieldLog": "In the Gardens of Olympus, Willow's keen nose uncovers ancient maps and hidden paths, her playful spirit ensuring no secret is kept for long.",
+  "motto": "Maps to memories.",
+  "tags": [
+    "Olympus",
+    "Meadow",
+    "Explorer"
+  ],
+  "tokenId": 2180,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2180,
+    "name": "Willow",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "321e2e97337df22da1a9e81cd492a82caa91cab2098377e48ac7464e63b8369f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:15.388Z"
+}

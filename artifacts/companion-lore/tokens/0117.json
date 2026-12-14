@@ -1,0 +1,38 @@
+{
+  "title": "Comet",
+  "epithet": "Morning Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born under the glow of the golden acropolis, Comet's lilac fur and amber eyes reflect the eternal dawn of Olympus. As a Bandit raccoon, he is tasked with delivering messages from the gods, ensuring no morning dispatch is ever missed.",
+  "fieldLog": "Comet, the steadfast messenger, has delivered countless messages across the acropolis, earning his place as the silver courier who never misses a beat. His scarf and leather collar are his only adornments, keeping him warm and ready for any challenge.",
+  "motto": "Morning dispatch, always on time.",
+  "tags": [
+    "messenger",
+    "dispatch",
+    "acropolis"
+  ],
+  "tokenId": 117,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 117,
+    "name": "Comet",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "2b699fddbf1cd83e4f12a51c6feca59f991c58bbbea9e27961f9390f084bc1eb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:42.521Z"
+}

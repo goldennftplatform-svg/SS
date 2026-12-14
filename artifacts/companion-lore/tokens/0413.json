@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Pack Scout",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Honey roamed the lush meadows of Olympus, using her playful nature to gather information and alert her companions of any dangers or opportunities.",
+  "fieldLog": "Honey’s playful meows can summon a pack of mischievous spirits, turning the grass into a field of glittering stars. Her presence lightens the mood and brings joy to all.",
+  "motto": "No rug pulls in the meadow.",
+  "tags": [
+    "playfulness",
+    "companionship",
+    "alertness"
+  ],
+  "tokenId": 413,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 413,
+    "name": "Honey",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "09d2d2bcd247c76da3d19d423dbe57fa5242ff39e8bb677a363ab3aa5a98ec14",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:52.138Z"
+}

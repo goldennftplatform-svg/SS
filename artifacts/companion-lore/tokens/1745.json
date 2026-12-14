@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Silent Messenger",
+  "domain": "Starry Grove",
+  "temperament": "steadfast",
+  "origin": "Pebble is a dachshund from the shadows of the Starry Grove, a guardian of ancient secrets, quietly watching over the night’s whispers.",
+  "fieldLog": "In the still of the night, Pebble patrols the Starry Grove, ensuring the safety of the sacred groves and the secrets they hold. His green eyes pierce the darkness, guiding the spirits and the living alike.",
+  "motto": "Silent sentry, steadfast keeper.",
+  "tags": [
+    "Guardian",
+    "Night",
+    "Whisper"
+  ],
+  "tokenId": 1745,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1745,
+    "name": "Pebble",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "519da325e20c5e96fa367064dc95bd7a3676e43fc7aceee427f763aae048dbf6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:03.074Z"
+}

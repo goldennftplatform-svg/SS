@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Moss, a pug with a lime collar and cream coat, was tasked by the gods to ensure every scoop of ice cream served in the city was of the highest quality. His vigilant presence at the Marble Temple guarantees fairness and cleanliness in every transaction.",
+  "fieldLog": "Observed Moss patrolling the Golden Acropolis, ensuring that no scoop is served without his approval. His presence is as reassuring as it is comforting, a steadfast guardian of the sweetest deals.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "pug",
+    "keeper"
+  ],
+  "tokenId": 630,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 630,
+    "name": "Moss",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "5c3bd3cdcf534409192943b30d05e9e19f3e371a4852e93d1ce64def88f3d011",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:03.051Z"
+}

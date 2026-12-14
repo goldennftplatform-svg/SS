@@ -1,0 +1,38 @@
+{
+  "title": "Hazel the Frost Fox",
+  "epithet": "The Frost Guardian",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Hazel, an Arctic Fox with a lilac coat, was born in the frosty meadows of Olympus. Her curiosity and keen senses make her a natural guardian of the delicate plants and creatures that call this domain home.",
+  "fieldLog": "Hazel often ventures into the Gardens, her green eyes alert for any signs of danger to the flora. Her presence is both comforting and mysterious, as she moves silently through the snow-covered fields.",
+  "motto": "Guardian of the garden's heart",
+  "tags": [
+    "fox",
+    "garden",
+    "arctic"
+  ],
+  "tokenId": 1846,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1846,
+    "name": "Hazel",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "e1eeb290371f5818b41d3665d1718e34d3ba2f718f1f584703c9bca6a7c1c74b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:29.971Z"
+}

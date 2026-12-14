@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "The Sniffer",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the verdant fields of Olympus, Vesper, a Shiba with a ginger coat and blue eyes, is known for her keen sense of smell. She roams the meadows, sniffing out the freshest herbs and, occasionally, the mischievous gods.",
+  "fieldLog": "Vesper, the curious Shiba, explores the meadows, her nose leading her to hidden treasures and the occasional divine disturbance. Her lime collar marks her as a guardian of the greenery.",
+  "motto": "Nose to the ground, truth is found.",
+  "tags": [
+    "mystical",
+    "scent",
+    "guardian"
+  ],
+  "tokenId": 1919,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1919,
+    "name": "Vesper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d6ec1c3ca0262074429344378955dfe6e22a9df752a4d8366e7ef682a87eb530",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:13.200Z"
+}

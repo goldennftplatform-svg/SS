@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Mapkeeper",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Ginger was found wandering the marble steps of Olympus, his coat as dark as the night. He was adopted by the quiet cartographer of Olympus, who imparted upon him the duty to guard the first map hidden within a block of marble.",
+  "fieldLog": "On the marble steps, Ginger's watchful gaze ensures the safety of the first map, a relic of the early days of Olympus' history. His presence is a reminder of the unseen treasures hidden in plain sight.",
+  "motto": "Guard what is unseen.",
+  "tags": [
+    "guardian",
+    "map",
+    "history"
+  ],
+  "tokenId": 717,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 717,
+    "name": "Ginger",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "32672f749cbf2b00e03e82fbabc24236d2b004f3c0cf3cc4ef97c4278d7194aa",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:07.187Z"
+}

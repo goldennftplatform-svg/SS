@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Masked Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Olive was crafted from the essence of the Shiba breed, imbued with the protective spirit of the masked monk who roamed the Golden Acropolis. Her onyx coat and green eyes are a testament to her heritage.",
+  "fieldLog": "Olive patrols the Golden Acropolis, ensuring the safety of the sacred grounds. Her presence is a reassuring beacon to those who seek the wisdom of the Olympian spirits.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Shiba",
+    "Guardian",
+    "Acropolis"
+  ],
+  "tokenId": 625,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 625,
+    "name": "Olive",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "0e97e48ae5a5a0615dca3eb73aa507b016e1512a1bff0535afa2a259155081cd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:56.262Z"
+}

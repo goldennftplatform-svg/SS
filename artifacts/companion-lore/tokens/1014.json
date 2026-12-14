@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Whispering Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Yarrow was born under the soft glow of the moon, a tabby cat with onyx fur and piercing blue eyes. Legends speak of her ability to navigate the shadows and uncover hidden truths.",
+  "fieldLog": "Yarrow often disappears into the moonlit pond, returning with cryptic clues and forgotten artifacts. Her presence is a reminder that even the quietest paths can lead to great discoveries.",
+  "motto": "In the shadows, truths are found.",
+  "tags": [
+    "moonlit",
+    "shadows",
+    "navigation"
+  ],
+  "tokenId": 1014,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1014,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d3b40cbbf15f28bdb4353762d157a1924def8b7b81ce4a335af8306b32144477",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:09.574Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Liquidity Hound",
+  "domain": "Mythic Aura",
+  "temperament": "playful",
+  "origin": "Born under the watchful gaze of Olympus, Clover found her purpose as the liquidity frog in the Mythic Aura domain, ensuring every lost wag found its way home.",
+  "fieldLog": "Spotted near the Moonlit Pond, Clover’s presence is marked by a playful demeanor and a quicksilver dachshund body, always ready to catch the stray wag and guide it back to safety.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "dachshund",
+    "mythical"
+  ],
+  "tokenId": 2039,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2039,
+    "name": "Clover",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "1d91bab704767cf8d919e816dfe489965cc66c993adc025c3a357ac4a9225562",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:59.981Z"
+}

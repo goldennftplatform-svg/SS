@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Good-Boy Governor",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Mochi was born in the grand Marble Steps, where he quickly earned his title as the good-boy governor. His keen approval of every quest, no matter how absurd, brought joy and closure to adventurers.",
+  "fieldLog": "Mochi, the steadfast good-boy governor, approves all quests with a wag of his tail, ensuring every adventure finds its final settlement.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "corgi",
+    "marble steps"
+  ],
+  "tokenId": 1594,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1594,
+    "name": "Mochi",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "1196bd5dd1382473b6bfae833de4a016f64bd6667f5154e268231037f5a49856",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:29.312Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Liquidity Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Saffron roamed the meadows of Olympus, a black cat with a ginger coat, until she found her true role in the mythic landscape, guiding lost wags back to safety.",
+  "fieldLog": "Spot Saffron playing near the pond, her amber eyes gleaming as she wears a bandana, marking her as the liquidity frog who ensures every wag finds its way home.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "cat",
+    "amour",
+    "navigation"
+  ],
+  "tokenId": 730,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 730,
+    "name": "Saffron",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "f64a61dd6d3e7dd869f48fe9f69867a06e2b595446ff17b320d60053c91f8e2e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:26.133Z"
+}

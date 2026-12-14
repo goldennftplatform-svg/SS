@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Liquidity Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Ginger was found wandering the wetlands, her sleek onyx coat shimmering under the moonlight. Her green eyes sparkled with mischief, and she quickly became the resident liquidity frog, ensuring every wag was routed back home.",
+  "fieldLog": "Ginger’s playful nature and golden collar make her a common sight in the Moonlit Pond. Her goggles are always in place, ensuring she’s always ready to jump into action.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "frog",
+    "liquidity"
+  ],
+  "tokenId": 2017,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2017,
+    "name": "Ginger",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "e4730fc8a74b49a07acc494b020030721cfc9c58ffe7d7b8b446eb9d4dac7074",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:30.117Z"
+}

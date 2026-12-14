@@ -1,0 +1,38 @@
+{
+  "title": "Snowy Kite",
+  "epithet": "Proof of Scoop",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Snowy Kite was born under the glow of the marble temple, where the rarest foxes gather. Known for its keen curiosity and boundless energy, it roams the temple’s halls, always seeking the next adventure.",
+  "fieldLog": "Spotter noted Snowy Kite near the golden acropolis, exploring the marble temple’s intricate mosaics and hidden chambers. Its playful nature and mischievous streak make it a beloved companion in the kennel.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curious",
+    "fox",
+    "marble temple"
+  ],
+  "tokenId": 261,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 261,
+    "name": "Kite",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "90a19e69d01b8779b3f1bc816cc3af98a4f3b884da579ef574f9960da4464733",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:09.734Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Pack Scout Shib",
+  "domain": "Golden Acropolis",
+  "temperament": "mischievous",
+  "origin": "Yuzu roams the golden meadows of Olympus, where he uses his odd eyes to spot trouble and turn a simple bark into a thousand headlights, guiding the companions through the myths and mysteries of Olympus.",
+  "fieldLog": "Yuzu, the pack scout, has been spotted leading the way through the Golden Acropolis, his odd eyes catching every detail, turning a single bark into a dazzling beacon of light.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "mischievous",
+    "odd eyes",
+    "pack scout"
+  ],
+  "tokenId": 2052,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2052,
+    "name": "Yuzu",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Charcoal",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "0cf9e418c3090e6cac1560f334c08e344de6b4852c0e76d676a404f9805a7b62",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:18.364Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Scoopmarshal",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Saffron roams the starry skies of the night, ensuring that every scoop of ice cream is a moment of pure, unadulterated joy. Her green eyes, sharp and watchful, never miss a detail.",
+  "fieldLog": "Saffron's presence guarantees that every scoop is measured and perfect, a testament to her unwavering commitment to quality and truth.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "ice cream",
+    "watchful",
+    "joy"
+  ],
+  "tokenId": 1246,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1246,
+    "name": "Saffron",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "5eef7cf0c3e3b5b41b1291a553ca86c7a0fd7176b3e76ea0287b7150ed9eb7a0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:49.879Z"
+}

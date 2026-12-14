@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Sniffer of Truth",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Acorn roamed the lush meadows of Olympus, sniffing out the truth and chasing after the mischievous winds that carried tales of the gods and mortals alike.",
+  "fieldLog": "Acorn’s keen sense of smell helps uncover hidden treasures and lost items in the verdant gardens of Olympus. His playful demeanor endears him to all who encounter him.",
+  "motto": "Sniffing out the real deal.",
+  "tags": [
+    "Sniffer",
+    "Meadow",
+    "Truth"
+  ],
+  "tokenId": 808,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 808,
+    "name": "Acorn",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "b505a426f119653baba95333b16af1415bba8821dd17b0fe88c5d1dbeada1f57",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:14.258Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Pack Scout Shib",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Wisp, a shiba with onyx fur and amber eyes, roams the Golden Acropolis, always on the lookout for new adventures and mysterious glimmers that catch his eye.",
+  "fieldLog": "In the bright light of the Golden Acropolis, Wisp’s goggles reflect the sun’s rays, guiding him through the city’s ancient wonders and shining a light on hidden treasures.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "shiba",
+    "goggles"
+  ],
+  "tokenId": 1073,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1073,
+    "name": "Wisp",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "99d8da4d3ea050c87df35605f280ba9c4d9ec3d381740b0999db8413da6e0cbe",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:33.516Z"
+}

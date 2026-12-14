@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Masked Monk",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Dune patrols the Golden Acropolis, where marble temples whisper secrets of the past. His ginger coat and blue eyes make him a striking figure, ever vigilant against threats to the sacred grounds.",
+  "fieldLog": "Dune's leather collar and goggles mark him as a protector of the Golden Acropolis. His presence ensures that the pathways remain safe and the mysteries of the past are preserved.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "watchful",
+    "protector",
+    "marble"
+  ],
+  "tokenId": 867,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 867,
+    "name": "Dune",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "2ab40089c39e17a7e4ed27f4bafc86f63d2dd7aeeefa097b13c9c821b0a354de",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:37.546Z"
+}

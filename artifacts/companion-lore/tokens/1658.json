@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Honest Pup",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Nutmeg roamed the Golden Acropolis, finding solace in the marble steps and the serene beauty of the ancient ruins.",
+  "fieldLog": "Found in the shadow of the Marble Temple, Nutmeg's presence brings a sense of calm and honesty to the area.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "serene",
+    "honest",
+    "dog"
+  ],
+  "tokenId": 1658,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1658,
+    "name": "Nutmeg",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "e75450548331055cfbb6354a210f762b7b90b40d0278fdb729cc226b5fdc4b5c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:59.205Z"
+}

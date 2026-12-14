@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Maple Eyes",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Truffle, a Siamese cat with maple coat and blue eyes, was born beneath the grand marble steps of the Temple of Athena, where ancient maps and treasures lay hidden.",
+  "fieldLog": "Truffle, the curious cat, often explores the marble steps, leaving paw prints and intriguing hints at the secrets beneath the temple’s grandeur.",
+  "motto": "Maple whispers, step by step.",
+  "tags": [
+    "marble",
+    "curiosity",
+    "treasure"
+  ],
+  "tokenId": 1146,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1146,
+    "name": "Truffle",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9a9404576881f2069389a7bd4ac2ebd8cf54cf884f8e404364b4a93580a00f4c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:22.071Z"
+}

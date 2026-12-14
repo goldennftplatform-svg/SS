@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Sunlit Axolotl",
+  "domain": "Golden Acropolis",
+  "temperament": "regal",
+  "origin": "Ginger was born amidst the golden rays of the sunset, a rare axolotl with a coat as vibrant as the sun's own glow. Her amber eyes, deep and wise, are said to reflect the fiery essence of the sun itself.",
+  "fieldLog": "In the golden acropolis, Ginger is often seen basking in the warm, cascade sunset, her presence a beacon of regal serenity. Her flower collar and leather collar mark her as both a revered and honored member of the kennel.",
+  "motto": "Sunset's golden truth",
+  "tags": [
+    "sun",
+    "axolotl",
+    "regality"
+  ],
+  "tokenId": 899,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 899,
+    "name": "Ginger",
+    "tier": "Epic",
+    "points": 19,
+    "species": "Axolotl",
+    "breed": "Golden",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "64b302e89054575fa266c44d13992248e8c14c6ae31b1d1b8a4241b510b755ac",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:24.099Z"
+}

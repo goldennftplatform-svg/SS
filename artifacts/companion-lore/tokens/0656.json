@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Silver Messenger",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Ginger roamed the lush gardens of Olympus, where the dew-kissed maples whispered secrets of the morning. Her tuxedo coat and green eyes sparkled like the first light of dawn, making her the perfect courier for the gods.",
+  "fieldLog": "Ginger’s swift paws and keen senses ensure no message is left un-delivered. Her presence is as light as a whisper, yet her mission is always clear and precise.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "messager",
+    "garden",
+    "tuxedo"
+  ],
+  "tokenId": 656,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 656,
+    "name": "Ginger",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6ecbce8af597391ea2587f8fab00e175bea6fed4236bf71d0e57105c19cd71b4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:40.525Z"
+}

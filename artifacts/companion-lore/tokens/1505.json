@@ -1,0 +1,38 @@
+{
+  "title": "Rune",
+  "epithet": "Masked Guardian",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Rune was born in the heart of Olympus Meadow, where the grass whispers secrets to those who listen. From a young age, he was chosen to guard the private path, ensuring the sacred journey of the divine remains untainted.",
+  "fieldLog": "Rune's presence is a beacon in the meadow, his steadfast gaze unwavering as he protects the sacred path through the grass. His golden collar glints under the sun, a symbol of his unyielding duty.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "guardian",
+    "mystic",
+    "path"
+  ],
+  "tokenId": 1505,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1505,
+    "name": "Rune",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "68f810b023615fc8d2ef89fb412e24a776b2eb95bca055aea15a8e14689e820c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:20.685Z"
+}

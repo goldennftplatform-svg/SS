@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Pork's Pup",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Saffron was born in the idyllic fields of Olympus, where she roamed freely among the gods and mortals. Her playful nature and sharp sense of smell quickly earned her the moniker 'Pork's Pup,' in honor of her legendary father.",
+  "fieldLog": "Saffron's keen nose can detect even the faintest traces of mischief, leading her to the source of trouble with swift, playful paws. Her presence alone often diffuses tensions in the meadows.",
+  "motto": "Playful paws, swift to sniff out the truth.",
+  "tags": [
+    "dog",
+    "husky",
+    "blue eyes"
+  ],
+  "tokenId": 1864,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1864,
+    "name": "Saffron",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "099aaf97398089d0916304980905b53ef83de3816642662119595663c0495333",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:55.774Z"
+}

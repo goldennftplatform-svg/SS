@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Masked Guardian",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Dune roams the shadowed corridors of the Marble Steps, protecting the sacred path with an unyielding vigilance. His onyx coat and copper eyes reflect the wisdom and caution of ages past.",
+  "fieldLog": "Dune’s presence is felt in the marble shadows, his watchful gaze never straying from the path. A rare and steadfast companion, he ensures the secrets of the temple remain hidden.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "watchful",
+    "stealthy",
+    "historical"
+  ],
+  "tokenId": 1857,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1857,
+    "name": "Dune",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "3de00145d04093425fe6b0a4ced8e6141edf662c2a93e686673b8d363e80e64e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:45.346Z"
+}

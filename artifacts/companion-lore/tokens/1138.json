@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Sniffer of Schemes",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Lark was born in the lush fields of Olympus Meadow, where the air is filled with the scent of ancient herbs and the songs of mythical creatures. Her keen sense of smell led her to the heart of the meadow, where she discovered the mysteries hidden in the soil and the skies.",
+  "fieldLog": "Lark’s sharp nose has detected unusual energy signatures around the meadow’s perimeter, indicating the presence of both hidden treasures and potential threats. Her keen observations are crucial to the safety of Olympus Meadow.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "Sage",
+    "Meadow",
+    "Sniffer"
+  ],
+  "tokenId": 1138,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1138,
+    "name": "Lark",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "59ce3b8967eb0348668146c149d955a34b08b7c1a1501e49c31de3aca8e6b295",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:10.664Z"
+}

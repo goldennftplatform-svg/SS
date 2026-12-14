@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "River Runner",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Willow is a rare tuxedo cat with odd eyes, found wandering the grand marble steps of an ancient temple. Her keen curiosity and mischievous nature have led her to discover hidden tales and secrets.",
+  "fieldLog": "Willow, the tuxedo cat with odd eyes, was spotted near the marble temple, her gaze fixed on the river below. Her agility and wisdom have made her a trusted messenger of the gods.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curious",
+    "mischievous",
+    "messenger"
+  ],
+  "tokenId": 1716,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1716,
+    "name": "Willow",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Sage",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "e07c95be9850439b648c3843456084d7c53e966f710bd4fd8d01cc980a1adf83",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:21.171Z"
+}

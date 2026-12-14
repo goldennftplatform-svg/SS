@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Silver Courier",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Maple was born in the heart of Olympus Meadow, where golden dogs roam freely. Known for their loyalty and unwavering spirit, Maple was chosen to carry the morning dispatches to the gods, ensuring no message was ever delayed.",
+  "fieldLog": "Maple, the golden dog with a copper gaze, has delivered countless messages with precision and speed, earning the respect of both gods and mortals alike. Her lime collar and flower accessory mark her as a trusted messenger.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "messenger",
+    "loyal",
+    "morning"
+  ],
+  "tokenId": 964,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 964,
+    "name": "Maple",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "90249457876deb79d052a9d7a6a760c5f8e55c71ec1162ee53479f8a5d7bdb19",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:59.295Z"
+}

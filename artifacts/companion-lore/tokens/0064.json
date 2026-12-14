@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Zcash",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Poppy, a Corgi with a charcoal coat and green eyes, roams the meadows of Olympus, where she protects the private path through the grass as a masked monk, ensuring the security of the travelers who traverse the sacred grounds.",
+  "fieldLog": "Spot the playful Corgi, Zcash, patrolling the meadows with a lime collar and bandana, safeguarding the secret path through the grass. Her presence is a testament to the steadfast nature of the land.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "Corgi",
+    "meadow"
+  ],
+  "tokenId": 64,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 64,
+    "name": "Poppy",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "b13f4e5caa98763e746d77a0c84c65b5466b159ca84d52c2a9d01aeb139fed28",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:23.295Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Map Whisperer",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Miso was discovered by the Olympians in a hidden grove where the sunlight cascaded like a golden river, revealing his serene presence among the ancient stones.",
+  "fieldLog": "Miso’s ginger coat glows under the setting sun, making him a beacon of tranquility in the Golden Acropolis. His calm demeanor and keen eye for detail make him invaluable in navigating the mythic lands.",
+  "motto": "Silent maps, silent whispers.",
+  "tags": [
+    "serene",
+    "cartographer",
+    "sunlight"
+  ],
+  "tokenId": 1993,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1993,
+    "name": "Miso",
+    "tier": "Epic",
+    "points": 18,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "5e9c6827d0f0f4a5ca8ad16f439f18332437d00801cbf0f752b688ee7f35597e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:56.529Z"
+}

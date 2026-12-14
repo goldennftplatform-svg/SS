@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Pug of Olympus",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Wisp, a curious pug, was found wandering the Golden Acropolis. His kind demeanor and keen curiosity earned him a place among the gods.",
+  "fieldLog": "Wisp, the good-boy governor of Olympus Meadow, often roams the Golden Acropolis, sniffing out new adventures and ensuring the grounds are spotless.",
+  "motto": "Doge knows: clean hands, loud paws.",
+  "tags": [
+    "pug",
+    "curious",
+    "Olympus"
+  ],
+  "tokenId": 1550,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1550,
+    "name": "Wisp",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1d72179676de2d2f19829a73f8a575fc32a2a6cb7e93f81a6e9f2236dc743949",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:25.343Z"
+}

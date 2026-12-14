@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "River’s Whisper",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Basil was born in the heart of the Olympus Meadow, where the flowers whisper secrets of the gods. His curious nature and agile Siamese breed made him the perfect messenger between the mortal world and the heavens.",
+  "fieldLog": "Basil’s sage coat and amber eyes make him a striking sight among the meadows. His lime collar and flower accessory mark him as a messenger of the gods, delivering news with precision and grace.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "messenger",
+    "whisper",
+    "garden"
+  ],
+  "tokenId": 1166,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1166,
+    "name": "Basil",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "60109aca53a75834168b9d6175d52b065fd264352a863d8b39a218ca7516a6dc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:52.715Z"
+}

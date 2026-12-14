@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Ziggy was born in the heart of the Golden Acropolis, where the marble steps whisper tales of ancient wisdom. As a Corgi with a coat of creamy gold, he quickly earned his title as the good-boy governor, his amber eyes always focused and sure.",
+  "fieldLog": "Ziggy has been spotted approving quests in the Golden Acropolis, his presence a testament to his steadfast nature and unwavering approval of every quest. His demeanor is one of serene confidence, much like the statues that line the marble steps.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "good-boy",
+    "approval",
+    "wisdom"
+  ],
+  "tokenId": 2023,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2023,
+    "name": "Ziggy",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "3d30f17b8a6dd5de419a9c6f01ecca3af7759a78aab4db8a70d3bc794d8df686",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:38.462Z"
+}

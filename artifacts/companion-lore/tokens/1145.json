@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "The Laughing Temple Cat",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Honey was found wandering the marble steps of Olympus, his cream coat and amber eyes a stark contrast to the cold stone. He soon became a favorite among the gods, known for his playful antics and cheerful demeanor.",
+  "fieldLog": "Spot Honey near the marble steps, often seen lounging on the temple's grand staircase or chasing after butterflies. His playful nature brings joy to all who encounter him.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "playful",
+    "siamese",
+    "temple"
+  ],
+  "tokenId": 1145,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1145,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "61806a33083485a83c14e5539360082d0c83c52314308ff13d9a4474b8ef2cde",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:20.748Z"
+}

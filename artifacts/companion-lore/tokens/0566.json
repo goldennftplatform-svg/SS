@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "The Oinker of Olympus",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Jasper, a curious Corgi with a cream coat and blue eyes, was found wandering the Golden Acropolis. With a golden collar and a flower as his accessory, he quickly became known for his keen nose and sharp wit.",
+  "fieldLog": "Jasper's keen senses often lead him to uncover deceit and corruption among the gods and heroes, ensuring only the purest intentions are honored in the Golden Acropolis.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curious",
+    "witty",
+    "nose"
+  ],
+  "tokenId": 566,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 566,
+    "name": "Jasper",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "60547291fa5196dd7f71831e9524ef4773316eff0e532406fb6e829829c7567b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:32.583Z"
+}

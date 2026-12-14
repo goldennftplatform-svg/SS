@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Guardian of the Golden Path",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Vesper was born in the lush fields of Olympus Meadow, where the golden sunbeams dance among the wildflowers. A playful spirit from birth, Vesper quickly learned to navigate the meadows with ease, earning the trust of the local deities who tasked him with protecting the sacred path.",
+  "fieldLog": "Found wandering near the golden sunflowers, Vesper’s playful nature and keen senses make him a valuable ally on treks through the meadows. His golden coat and blue eyes are a sight to behold as he leads travelers to safety.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "Olympus",
+    "Dog",
+    "Meadow"
+  ],
+  "tokenId": 1494,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1494,
+    "name": "Vesper",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "5145440597ec88d23c0025220454ca2d00ed8e490668005eb825daf7f7d16fc9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:04.357Z"
+}

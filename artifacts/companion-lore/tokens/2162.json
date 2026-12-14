@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Pack Scout Shib",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Biscuit, a pug with a star charm, roams the meadows of Olympus, turning a single bark into a thousand headlights. His blue eyes sparkle with mischief and curiosity.",
+  "fieldLog": "Biscuit's playful nature and star charm make him a beacon of light in the meadows, guiding travelers with a single bark. His presence is both whimsical and comforting.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playfulness",
+    "mischief",
+    "guidance"
+  ],
+  "tokenId": 2162,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2162,
+    "name": "Biscuit",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "2f0c98fce7fbaf54078b92eae1ddde2752e9ad3ab66b81b1f6443f4349c0b80e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:50.870Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Liquidity Meow",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Honey roamed the marble temple's shadowy corridors, always curious about the secrets hidden in the Pond's depths. Her onyx fur and blue eyes reflect her keen intellect and adventurous spirit.",
+  "fieldLog": "Found in the shadowed corners of the marble temple, Honey’s curiosity leads her to the Pond, where she ensures every wag returns home. Her stealth and intelligence make her a valuable companion in the night’s mysteries.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "curious",
+    "onix",
+    "moonlit"
+  ],
+  "tokenId": 1478,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1478,
+    "name": "Honey",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "7e9601f75824982de9e5e070be83da78dc833f6f277bde7315cef7c0595fbcea",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:40.259Z"
+}

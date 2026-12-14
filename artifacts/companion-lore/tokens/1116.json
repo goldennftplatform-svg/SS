@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "The Oinker of the Meadow",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Poppy was found wandering the fields of Olympus, her black fur speckled like autumn leaves. Curiosity led her to the heart of the meadow, where she became a guardian of the crops and a friend to the local deities.",
+  "fieldLog": "A curious black cat, Poppy roams the meadows, always alert for signs of mischievous activity. Her keen senses help maintain balance in the fields.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curious",
+    "mystical",
+    "guardian"
+  ],
+  "tokenId": 1116,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1116,
+    "name": "Poppy",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "835f75011449fbfc680f48c966b9a1ef5eecd471d1b5b796bb594211fbdcdf64",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:36.757Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Sniffer of Truth",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Yuzu roamed the lush meadows of Olympus, always following his nose to uncover the truth behind every transaction, ensuring fairness and integrity in the mempool.",
+  "fieldLog": "Yuzu's keen sense of smell led him to the heart of the meadow, where he would sniff out the truth, often leading to the resolution of disputes among the gods and mortals alike.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Curiosity",
+    "Integrity",
+    "Meadow"
+  ],
+  "tokenId": 71,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 71,
+    "name": "Yuzu",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "77ccd1e8005aacc49a61ad1dad30180484a13c5df4fbfebd7e7a785ff9d5ae19",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:34.174Z"
+}

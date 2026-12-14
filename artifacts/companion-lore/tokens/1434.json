@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Wagtail of the Cascade",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Hazel was born under the cascade of a moonlit pond, where her playful energy and keen sense of direction helped her navigate the watery realm. Her blue eyes and snow-white coat blend seamlessly into the serene backdrop, making her a guide for lost spirits.",
+  "fieldLog": "Hazel’s playful nature and quick reflexes make her a valuable guide in the Moonlit Pond, ensuring no wag is left behind in the labyrinthine waters.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "pug",
+    "moonlit"
+  ],
+  "tokenId": 1434,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1434,
+    "name": "Hazel",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "3d0953fd867fd90f058bb287f02b0c3cbcc3850c216f9960fe4c09b7075464c6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:30.900Z"
+}

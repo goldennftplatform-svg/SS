@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Meadow Whisker",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born amidst the rolling hills and wildflowers of Olympus Meadow, Juniper's tabby coat and green eyes reflect the meadow's abundant sunlight and verdant beauty.",
+  "fieldLog": "Juniper is often seen sniffing the air for signs of mischief or trouble in the meadow. Her keen sense of smell helps her keep the area safe from any unwelcome intruders.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "meadow",
+    "cat",
+    "curious"
+  ],
+  "tokenId": 2040,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2040,
+    "name": "Juniper",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "67ed24ae5e0c92d26f5a7abbbc095d892415d17c449c7bf7ba4dff17ea4ca4af",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:01.336Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Ginger Crown",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Wisp, a curious ginger cat with odd eyes, found himself on the Golden Acropolis, where the gods tested his wisdom and courage.",
+  "fieldLog": "Wisp, the ginger cat with the crown, roams the Golden Acropolis, his odd eyes always on the lookout for new adventures and mysteries.",
+  "motto": "Odd eyes, golden dreams.",
+  "tags": [
+    "curious",
+    "odd eyes",
+    "cat"
+  ],
+  "tokenId": 1055,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1055,
+    "name": "Wisp",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Ginger",
+    "eyes": "Odd Eyes",
+    "collar": "Leather",
+    "accessory": "Crown",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "e6b71462478e5d80456fdc0c459cd30fd131e2f0d6c311b1aa78bf4e0339be8f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:07.645Z"
+}

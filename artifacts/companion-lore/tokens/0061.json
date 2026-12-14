@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Proof of Scoop",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Quill, a Sage-coated Dachshund with copper eyes, was born under the watchful gaze of the stars. His role in the pack is to gather information and bring back tales, turning a single bark into a chorus of starlight.",
+  "fieldLog": "Quill, the pack scout, has returned from his latest mission with a Star Charm, his eyes aglow with the tales he has gathered. A true proof of scoop, his journey is filled with the whispers of the cosmos.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "scout",
+    "starlight",
+    "pack"
+  ],
+  "tokenId": 61,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 61,
+    "name": "Quill",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Sage",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "78fec1adbda15a37498e2949cd8c9de88dd51d5e93929dd50648b7d36ed3a88f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:18.747Z"
+}

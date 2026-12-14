@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Silent Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born under the marble temple of Olympus, Clover was destined to carry messages swiftly and faithfully, earning the respect of the gods and mortals alike.",
+  "fieldLog": "Observed Clover delivering urgent messages with unwavering speed and accuracy, ensuring no dispatch was delayed, even in the heart of the bustling Golden Acropolis.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "Messenger",
+    "Speed",
+    "Faithfulness"
+  ],
+  "tokenId": 1294,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1294,
+    "name": "Clover",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "87714699a882d32a47d44db0a37e867910424f593aa4338774092fdd98554f1c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:00.785Z"
+}

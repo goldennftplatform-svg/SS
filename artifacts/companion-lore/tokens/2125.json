@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Map-Hider",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Olive was born in the heart of the meadow, where the olive trees whisper secrets to the breeze. Her green eyes, like emeralds, hinted at a life of discovery.",
+  "fieldLog": "Olive was found padding through the meadow, her cream coat blending with the sunlit grass. She carried a small, worn map tucked under her paw, hinting at hidden paths.",
+  "motto": "Map maker, map finder.",
+  "tags": [
+    "Olympus",
+    "Meadow",
+    "Explorer"
+  ],
+  "tokenId": 2125,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2125,
+    "name": "Olive",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "6efa6a23dedc3ba3dc21b53ad59ec95af32ebd9a3d82345a039541de585205fc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:59.243Z"
+}

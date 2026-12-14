@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Block-by-Block Guardian",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Sage roamed the Starry Grove, watching over the celestial patterns and the dreams of those who sought wisdom under the stars.",
+  "fieldLog": "Sage patrols the Starry Grove, ensuring that the dreams of the lost and the wise are guided by the stars' light.",
+  "motto": "Guardian of celestial truths",
+  "tags": [
+    "wisdom",
+    "starry",
+    "watchful"
+  ],
+  "tokenId": 828,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 828,
+    "name": "Sage",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "093c5a87c18ec3842a4f7c7877c378757a0d501f19e8a70ac49c90c85606c694",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:42.778Z"
+}

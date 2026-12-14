@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Clean-Haired Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Truffle was found as a kitten in the sacred gardens of Olympus, where he quickly proved his worth by keeping the area free of unwanted pests. The gods, impressed by his cleanliness and dedication, granted him the title of 'Governor of the Golden Acropolis'.",
+  "fieldLog": "Truffle is often seen patrolling the meadows, ensuring the purity of the land. His golden collar and sage coat make him a sight to behold, especially when he wears his signature scarf. Seek him for quests that require attention to detail and cleanliness.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "cat",
+    "tabby",
+    "scape"
+  ],
+  "tokenId": 835,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 835,
+    "name": "Truffle",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "b4ef6ee598fd608c62155547ceac675fb4151e70b91c38c9959fe6bb64506b5e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:52.623Z"
+}

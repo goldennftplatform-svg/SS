@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Masked Guardian",
+  "domain": "Mythic Aura",
+  "temperament": "steadfast",
+  "origin": "Willow roams the mythical shadows of Olympus, safeguarding the sanctity of the private path through the grass. Legends whisper of her silent vigilance and unwavering dedication.",
+  "fieldLog": "Witness the graceful and steadfast Willow, a tabby cat with ginger coat and amber eyes, patrolling the mystical pathways of Olympus. Her presence ensures the privacy and security of the sacred grounds.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "myth",
+    "guardian",
+    "privacy"
+  ],
+  "tokenId": 1087,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1087,
+    "name": "Willow",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "693e47a6e0a6954626315291edfdc800d9cdcbc81bcc86381f46ec2d75359d8d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:53.763Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Thyme was found by the marble steps of the Acropolis, his golden coat shimmering under the sun. His amber eyes radiate wisdom and serenity, making him a natural leader among his kind.",
+  "fieldLog": "Wandering the Golden Acropolis, Thyme often wears his leather collar and goggles, maintaining his serene demeanor even as he watches over the city. His presence is a beacon of calm in the bustling domain.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "serene",
+    "leader",
+    "good-boy"
+  ],
+  "tokenId": 153,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 153,
+    "name": "Thyme",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "8d64e78f8e54ecf2856534e28d1e59800de1988a855c5513472078b06093ad9c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:34.977Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Maple-Eyed Cartographer",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Mochi, a terrier with maple leaves in its coat, roamed the grand marble steps of Olympus, where he would often be found sketching and hiding maps in unlikely places.",
+  "fieldLog": "Mochi was spotted near the ancient marble steps, leaving tiny paw prints and a cryptic map fragment behind. His playful curiosity has made him a valuable companion for those seeking hidden truths.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "curious",
+    "map",
+    "Olympian"
+  ],
+  "tokenId": 882,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 882,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "85e80eb305ac9cb84b83538a942d67edc1dafbc93898a92ad403a8b95ee55784",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:59.197Z"
+}

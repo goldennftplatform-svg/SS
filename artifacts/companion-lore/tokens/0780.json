@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Clean-Handed Axolotl",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Nutmeg, a Pink Axolotl with Charcoal coat and Copper eyes, emerged from the Cascade Sunset gardens, where she was found by the Olympians, known for her calm and collected demeanor.",
+  "fieldLog": "Nutmeg, the Pink Axolotl with a Charcoal coat, has been sighted near the Golden Acropolis, where she is often seen approving quests with her serene gaze.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "axolotl",
+    "legendary",
+    "serene"
+  ],
+  "tokenId": 780,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 780,
+    "name": "Nutmeg",
+    "tier": "Legendary",
+    "points": 21,
+    "species": "Axolotl",
+    "breed": "Pink",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "4473e9fcdf1ea1396176f6274c35dfc9fb1906e6464939a8975be859a8bcf489",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:35.626Z"
+}

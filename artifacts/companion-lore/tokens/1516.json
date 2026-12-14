@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Masked Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Dune patrols the sacred terraces of Olympus, ensuring the privacy of sacred paths and the safety of the acropolis. His blue eyes and bandana mask make him a familiar figure to those who seek the inner sanctum of the gods.",
+  "fieldLog": "Sighting Dune near the Cascade Sunset terraces confirms the presence of a guardian dedicated to privacy and security. His serene demeanor and vigilant presence are a testament to his role.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "privacy",
+    "guardian",
+    "acropolis"
+  ],
+  "tokenId": 1516,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1516,
+    "name": "Dune",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "d3da181e0d7184a4b810c62352d83feed3f7b19b9c7e14f371c89e5a51d63062",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:37.096Z"
+}

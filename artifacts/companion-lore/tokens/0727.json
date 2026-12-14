@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Pepe the Jester",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Indigo, a playful Corgi with a maple coat and blue eyes, was adopted from the streets of Olympus. Once a mere stray, he became the beloved mascot of the Golden Acropolis, known for his mischief and ability to bring joy to all.",
+  "fieldLog": "Indigo, the star charm-adorned Corgi, has been spotted running through the marble temple’s gardens, leaving a trail of laughter and joy in his wake. His playful spirit is a reminder that even the smallest beings can bring the most significant changes.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playfulness",
+    "mischievousness",
+    "joy"
+  ],
+  "tokenId": 727,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 727,
+    "name": "Indigo",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "a31699f080d892c7f810890f9bfbd2f6b4e2deb74d8d29a4a4c46f58892489b0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:22.165Z"
+}

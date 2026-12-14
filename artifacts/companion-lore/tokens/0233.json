@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Sage Paws",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Born under the cascade of a sunset, Ziggy was found napping amidst the blossoms of the Gardens, his green eyes reflecting the tranquil beauty around him.",
+  "fieldLog": "A serene presence, Ziggy has been observed strolling through the Gardens, his paws leaving a trail of sage-colored footprints on the soft grass.",
+  "motto": "No rug pulls in the Gardens.",
+  "tags": [
+    "serene",
+    "sage",
+    "garden"
+  ],
+  "tokenId": 233,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 233,
+    "name": "Ziggy",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "d3090fa8f945f4eb36d81569d83f9a8d08113b60f23c0a4d6e589304d9d784c5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:31.180Z"
+}

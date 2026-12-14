@@ -1,0 +1,38 @@
+{
+  "title": "Dune the Scoopmarshal",
+  "epithet": "Ginger Guardian",
+  "domain": "Moonlit Pond",
+  "temperament": "watchful",
+  "origin": "Dune, the Arctic Fox, roamed the frosty banks of the Moonlit Pond, ensuring every scoop of ice cream was shared fairly among the denizens of Olympus. His vigilant gaze and golden collar made him the undisputed Scoopmarshal of the pond’s delights.",
+  "fieldLog": "Dune the Scoopmarshal patrols the Moonlit Pond, ensuring that every scoop of ice cream is distributed justly. His scarf keeps him warm while he watches over the festivities.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "ice",
+    "justice",
+    "patrol"
+  ],
+  "tokenId": 597,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 597,
+    "name": "Dune",
+    "tier": "Epic",
+    "points": 18,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "d7a719b29b3e5a161715f1a3db81ddbbb1503cf8ce33c29e669ecbfa6d13bfb1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:16.765Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "River Runner",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Indigo was found scavenging near the ancient marble steps of a long-abandoned temple, his onyx fur glistening under the moonlight. He quickly became the temple's mascot, known for his playful antics and uncanny ability to deliver important messages.",
+  "fieldLog": "Indigo, the onyx Maine Coon with a leather collar and bandana, is often seen running between the marble steps, delivering urgent messages with impeccable timing. His presence is a sign of good fortune and quick news.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "Marble Steps",
+    "Maine Coon",
+    "Onyx"
+  ],
+  "tokenId": 1617,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1617,
+    "name": "Indigo",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "179c8e1187d9779e321eb31ef02a2170f37fdcfddcd882fab7cea3e3d39fe481",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:01.176Z"
+}

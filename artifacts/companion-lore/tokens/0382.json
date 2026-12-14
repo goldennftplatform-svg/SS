@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Sunshine Hound",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Miso, a dachshund with a ginger coat, was born in the golden light of the Acropolis. His playful spirit brings joy to all, especially the gods who find his antics amusing.",
+  "fieldLog": "Miso, the dachshund with a ginger coat, was spotted running through the golden light of the Acropolis. His curiosity and playful demeanor make him a beloved companion to the gods.",
+  "motto": "Sunshine in every step",
+  "tags": [
+    "dog",
+    "dachshund",
+    "ginger"
+  ],
+  "tokenId": 382,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 382,
+    "name": "Miso",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "b4dd0e478114d788d0649040d76986f9ae5b8134abd274802f64897adc3c8ffb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:06.848Z"
+}

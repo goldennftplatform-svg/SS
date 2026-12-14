@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Sage Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Yarrow, an Angora rabbit with a sage coat, was born in the heart of Olympus Meadow, where the air is always green with growth and wisdom. His gentle nature and keen mind have earned him the trust of the gods and mortals alike.",
+  "fieldLog": "In the tranquil Gardens, Yarrow's presence is a balm to the soul. His star charm glimmers with a wisdom that guides and protects all who seek his counsel. A serene guardian of the meadow, his approval is a sign of favor and trust.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "wisdom",
+    "gardens",
+    "rabbit"
+  ],
+  "tokenId": 1396,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1396,
+    "name": "Yarrow",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Rabbit",
+    "breed": "Angora",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "236fc8b76efa7dabf2cb5163b775d006767f5c160eee1b0b20cd1774c134adcb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:34.039Z"
+}

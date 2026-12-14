@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "The Meadow Feline",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Fig, a serene Sphynx cat with ginger fur, resides in the tranquil meadows of Olympus, where she keeps the area's harmony and ensures no wag is left behind.",
+  "fieldLog": "Observed Fig napping in the sun, her green eyes watching over the meadow with a watchful gaze, always ready to assist any lost wag.",
+  "motto": "No wag left behind.",
+  "tags": [
+    "harmony",
+    "watchful",
+    "meadow"
+  ],
+  "tokenId": 103,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 103,
+    "name": "Fig",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "a24b2467ca76a0f36641a13e66d9c2ac64d70070b116051bb54a25ebbd43a926",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:23.456Z"
+}

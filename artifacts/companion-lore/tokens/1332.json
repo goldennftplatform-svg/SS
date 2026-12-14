@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "The Jester of Olympus",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Waffles, a Shiba with onyx fur and copper eyes, found his place among the gods as a mascot, often causing mischief and laughter in the Golden Acropolis. His playful spirit brought joy to the solemn marble steps, though his antics sometimes led to chaos.",
+  "fieldLog": "Waffles, the playful Shiba with an onyx coat, was spotted running through the Golden Acropolis, leaving a trail of giggles and minor chaos in his wake. His scarf, adorned with gold, adds a touch of regality to his mischievous demeanor.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "shiba",
+    "onix"
+  ],
+  "tokenId": 1332,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1332,
+    "name": "Waffles",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "1ce70cba676ab95b5fab9944fef76e7e48dc1175ba9d8474877656ebb5033bb3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:58.202Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Whiskered Watchman",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Born amidst the vibrant blooms of Olympus Meadow, Thyme was adopted by the local cats, quickly learning to keep watch over the garden paths. His playful nature and keen senses made him a natural guardian.",
+  "fieldLog": "Spotted in the lush Gardens, Thyme is often seen napping on a warm stone, his green eyes always alert. A scarf adorns his neck, a gift from the gods, enhancing his playful role.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "garden",
+    "cat",
+    "watchman"
+  ],
+  "tokenId": 760,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 760,
+    "name": "Thyme",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "af930c0102f1dd2b5c90b8bf879f063cdcaeb9f199ffa7b91b6e94aea8361533",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:08.056Z"
+}

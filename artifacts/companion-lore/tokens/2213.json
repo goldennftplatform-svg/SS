@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Cartographer of Shadows",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Sage, a red fox with a charcoal coat, was born within the marble temple of Olympus. His copper eyes reflect the wisdom of ages, hidden behind a veil of quiet contemplation.",
+  "fieldLog": "Discovered within the ancient ruins of the Golden Acropolis, Sage’s star charm glows softly, a beacon of knowledge and mystery. His presence is a reminder of the past, guiding those who seek the wisdom of the ancients.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "wisdom",
+    "history",
+    "lore"
+  ],
+  "tokenId": 2213,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2213,
+    "name": "Sage",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "b10d6cd71a00756e5f21e3841831d00507edc33d211f7e05e1f59057f1d4c737",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:40:02.367Z"
+}

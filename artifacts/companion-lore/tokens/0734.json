@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Sunlit Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born under the cascade of sunset light, Acorn dances through the golden Acropolis, bringing playful energy and good fortune to the denizens of Olympus.",
+  "fieldLog": "Acorn was spotted frolicking across the Golden Acropolis, his golden fur shimmering in the sunset. His presence brings a burst of joy and a reminder of the transient beauty of the day.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "golden",
+    "dog",
+    "acropolis"
+  ],
+  "tokenId": 734,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 734,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "218a119c1d2730f60ddc8c5fcee247826173eb16fd625fb87f36368a68045915",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:31.669Z"
+}

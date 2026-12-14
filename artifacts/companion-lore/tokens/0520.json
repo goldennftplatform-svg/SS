@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Lark patrols the gardens of Olympus, ensuring every scoop of the legendary honey is honest and pure. His keen eyes and nimble paws keep the meadow free from mischief.",
+  "fieldLog": "Lark's presence in the gardens ensures that no one skimps on the honey, maintaining its legendary quality. His vigilant watchfulness is unmatched.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "cats",
+    "gardens",
+    "honey"
+  ],
+  "tokenId": 520,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 520,
+    "name": "Lark",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "fc0fa9eb852213e6fad0760fe8b54fb61775a842322b3ae190d234580e6ec6bb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:26.374Z"
+}

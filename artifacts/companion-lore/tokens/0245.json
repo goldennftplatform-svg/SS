@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born amidst the lush fields of Olympus Meadow, Hazel watches over the meadows with a keen eye, ensuring every scoop of dirt is rightfully earned by the Olympian workers.",
+  "fieldLog": "Found patrolling the borders of Olympus Meadow, her gold collar gleaming under the sun. Hazel is the block-by-block keeper, ensuring the sanctity of the meadows.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "keeper",
+    "meadow",
+    "curious"
+  ],
+  "tokenId": 245,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 245,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "74194fbfe47b3c246a4337ca82bf54c6427014b760c2a63f32f7346258fb1943",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:47.703Z"
+}

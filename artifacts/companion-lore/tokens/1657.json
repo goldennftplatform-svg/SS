@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "Silver Messenger",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Echo, a dachshund with a maplemark coat, was tasked by the gods to ensure swift and reliable delivery of morning dispatches across the meadows of Olympus. His amber eyes and lime collar make him easy to spot as he runs through the fields.",
+  "fieldLog": "Often seen bounding through the meadows, Echo ensures that no message is left unattended. His steadfast nature makes him a trusted companion on the golden acropolis.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "swift",
+    "reliable",
+    "messenger"
+  ],
+  "tokenId": 1657,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1657,
+    "name": "Echo",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "e3c8e1c55bfddb5393db1a9cac9890fe836a1c091aa42a46006589508dbabba1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:58.001Z"
+}

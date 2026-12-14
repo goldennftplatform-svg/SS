@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Flower Collar",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Saffron was found wandering under the starlit sky, with a flower collar that seemed to have grown from the earth itself. Her lilac coat and green eyes speak of a mysterious past.",
+  "fieldLog": "Saffron, with her curious nature, often explores the Starry Grove at night, leaving behind paw prints and flowers wherever she goes.",
+  "motto": "Mystery in every step.",
+  "tags": [
+    "dog",
+    "shiba",
+    "lilac"
+  ],
+  "tokenId": 129,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 129,
+    "name": "Saffron",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d720835d7775c3bdd441e715d106216fc743e85e1e465babad142f3646354ddf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:59.590Z"
+}

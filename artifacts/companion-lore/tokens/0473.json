@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Saffron was found wandering near the sacred rivers of Olympus. Her keen sense of smell and quick mind made her an ideal messenger for the gods, tasked with delivering important news swiftly.",
+  "fieldLog": "Saffron was spotted sprinting across the marble temple grounds, her nose to the ground, sniffing out the latest divine gossip. Her speed and agility are unmatched in the domain of the gods.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "Messenger",
+    "Speed",
+    "Scent"
+  ],
+  "tokenId": 473,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 473,
+    "name": "Saffron",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "1017fce81ee48ce46844291bcede5f83605da4f3e2367eccfbc50946479c4e40",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:19.938Z"
+}

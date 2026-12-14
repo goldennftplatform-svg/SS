@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Vesper was born under the marble temple's watchful gaze, her tuxedo coat a symbol of purity and elegance. As a tuxedo cat, she was chosen to be the silver messenger, ensuring messages are delivered with unwavering precision.",
+  "fieldLog": "Wanders the Golden Acropolis with a silent grace, ensuring messages are delivered on time and with the utmost care. Her green eyes pierce through the marble shadows, guiding her path.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "messenger",
+    "cat",
+    "stability"
+  ],
+  "tokenId": 491,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 491,
+    "name": "Vesper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9fe8d00ac40155d4c5a06a4437fb4937b83742a911896bc6583acec73a631b0b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:45.415Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Laughing Star",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Wisp was born under a starlit sky, with a natural curiosity for the mysteries of the night. His playful nature and sparkling eyes made him a favorite among the stars and the inhabitants of the grove.",
+  "fieldLog": "Wisp's scarf and leather collar are adorned with tiny stars, making him a beacon of fun and adventure. His presence brings laughter and light to the darkest nights.",
+  "motto": "Laugh and the stars shine brighter",
+  "tags": [
+    "playful",
+    "starry",
+    "night"
+  ],
+  "tokenId": 1266,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1266,
+    "name": "Wisp",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "a5b69ab0081fa2fcc9b3b1a7b52dc0dd341a1a7d8120c6a93c5273980069bf13",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:19.391Z"
+}

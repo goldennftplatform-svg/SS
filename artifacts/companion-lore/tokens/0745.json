@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Sunlit Meow",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Honey, a tuxedo cat with cream coat and amber eyes, was found wandering the Golden Acropolis, drawn to the warm cascade of sunset light.",
+  "fieldLog": "Honey, with her leather collar and goggles, is often spotted exploring the marble steps, her curious nature leading her to uncover hidden treasures in the mythic aura.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Sunlight",
+    "Curiosity",
+    "Marble"
+  ],
+  "tokenId": 745,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 745,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "5dfd6b3ca877aa1164eaeddf3a5af2d756382dd083d66f02ec305ac158c62e57",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:46.905Z"
+}

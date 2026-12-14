@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Proof of Scoop",
+  "domain": "Marble Steps",
+  "temperament": "serene",
+  "origin": "Born under the marble steps of the ancient temple, Zinnia was found by the high priestess, who saw in her the essence of proof and approval.",
+  "fieldLog": "Zinnia's serene presence and wise gaze often calm the most chaotic of quests, earning her the title of 'Proof of Scoop'.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "temple",
+    "approval",
+    "wisdom"
+  ],
+  "tokenId": 791,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 791,
+    "name": "Zinnia",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "16689eba1bcf30dd68d35b2524847842943d5b51b381a24eef0a435d733fce20",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:50.881Z"
+}

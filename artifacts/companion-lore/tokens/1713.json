@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Ginger Whisker",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Vesper was found as a tiny ginger kitten in the lush gardens of Olympus Meadow, where she quickly became the resident mischief-maker, charming the gods with her playful antics.",
+  "fieldLog": "Spotter notes Vesper's playful nature and agility in the Gardens, often seen chasing shadows and napping in the sun's warm rays.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "playful",
+    "mischievous",
+    "gardens"
+  ],
+  "tokenId": 1713,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1713,
+    "name": "Vesper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "54412cc23105534d2a5f9d0740df6543b8d3b308bac4dd4b656f374b9f7b222e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:16.878Z"
+}

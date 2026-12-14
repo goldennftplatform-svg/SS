@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Liquidity Pooch",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Mochi, the Golden Onyx-coated dog, was born in the idyllic Olympus Meadow. His unique ability to guide lost souls back to safety earned him the title of the liquidity frog's canine companion.",
+  "fieldLog": "Mochi's keen curiosity and steadfast nature have made him a invaluable guide in the Moonlit Pond. His golden collar shines under the moonlight, marking his path with ease.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "guiding",
+    "curious",
+    "moonlit"
+  ],
+  "tokenId": 466,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 466,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "dad9e922d7a1346999a65e2acb67598b1206f9025dc25773097ae95a2924294f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:10.244Z"
+}

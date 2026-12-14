@@ -1,0 +1,38 @@
+{
+  "title": "Maptamer Uma",
+  "epithet": "Whiskered Navigator",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "From the shadows of Olympus, Uma, the tuxedo cat, roamed the mythic realms, mapping hidden paths and forgotten lore. Her blue eyes saw more than they seemed, guiding heroes and lost souls alike.",
+  "fieldLog": "Caught Uma tracing the Golden Acropolis with her star charm, marking invisible paths in the air. A curious navigator indeed, Uma’s map skills are as ancient as the stars.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "mythic",
+    "navigator",
+    "tuxedo"
+  ],
+  "tokenId": 1454,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1454,
+    "name": "Uma",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Star Charm",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "3eaa44326bb30b51b0b9fe5c674bf7bea7ee7199ca76fc41f2f21ad6f246b168",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:03.815Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Copper-Eyed Cartographer",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Opal roamed the ancient marble temple, her ginger coat blending with the stone. She found solace in the quiet corners, mapping out paths unseen by many.",
+  "fieldLog": "Observed Opal navigating the labyrinthine corridors of the Golden Acropolis with ease, her scarfed form a sight to behold in the shadowed chambers.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "cartographer",
+    "marble temple",
+    "serenity"
+  ],
+  "tokenId": 376,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 376,
+    "name": "Opal",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "1cf8e94c8fa908ee561ce899879a76f407599d25347be19ff985ad5d52ab9eb9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:57.609Z"
+}

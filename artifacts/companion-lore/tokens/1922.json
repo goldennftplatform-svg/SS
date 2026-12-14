@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Sunkeeper",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Truffle, a golden husky with amber eyes, was found wandering the slopes of Mount Olympus. With a collar made of worn leather, he has since become the guardian of the sunlit acropolis, ensuring the balance of light and order.",
+  "fieldLog": "Truffle, the Sunkeeper of the Golden Acropolis, is often seen at the base of the marble steps, watching over the gardens with a serene presence. His golden coat glows under the cascade of sunset hues, a beacon of calm in the bustling realm of Olympus Companions.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "sun",
+    "guardian",
+    "balance"
+  ],
+  "tokenId": 1922,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1922,
+    "name": "Truffle",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "91f83f3bb37043109e9141f269d66bf8f10678b6901b406d8500d5e9fbd330a7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:17.481Z"
+}

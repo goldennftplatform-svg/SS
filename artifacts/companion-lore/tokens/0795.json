@@ -1,0 +1,38 @@
+{
+  "title": "Kite",
+  "epithet": "Scoopmarshal",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Born in the heart of the Marble Steps, Kite patrolled the ancient pathways, ensuring every scoop of ice cream was served with integrity and precision.",
+  "fieldLog": "Found in the shadow of the marble temple, Kite's green eyes watch over the Marble Steps with a steadfast gaze, ready to maintain the order.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "marble",
+    "ice cream",
+    "patrol"
+  ],
+  "tokenId": 795,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 795,
+    "name": "Kite",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "96b60ff0683ca9143122ab23a31ad6938f7219fdfa710eccc4d6f95e4a5be231",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:56.557Z"
+}

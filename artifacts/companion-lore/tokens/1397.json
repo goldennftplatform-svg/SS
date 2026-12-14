@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Quill hails from the winding canals of the Golden Acropolis, where the water flows with the whispers of prophecy and the secrets of the gods. His playful nature and keen curiosity make him the fastest to uncover the latest rumors and truths.",
+  "fieldLog": "Quill, the river runner, navigates the shimmering waters of the Golden Acropolis, always the first to deliver the latest scoop. His odd eyes and goggle accessory make him a sight to behold as he races through the city's secrets.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "river",
+    "otter",
+    "rumor"
+  ],
+  "tokenId": 1397,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1397,
+    "name": "Quill",
+    "tier": "Mythic",
+    "points": 33,
+    "species": "Otter",
+    "breed": "River",
+    "coat": "Onyx",
+    "eyes": "Odd Eyes",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "8eb247342b36684a9f375b3c737bf0159775870af2d60d235e0b48367a8fc45a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:35.632Z"
+}

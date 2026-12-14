@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Liquidity Lynx",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Fig, a rare calico cat with lilac coat and amber eyes, was found wandering the Starry Grove. Her gold collar, adorned with a delicate flower, hints at a history of care and attention.",
+  "fieldLog": "Spot Fig lounging amidst the celestial flowers of the Starry Grove. Her presence brings a sense of tranquility and a hint of mystery.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "cat",
+    "lilac",
+    "serene"
+  ],
+  "tokenId": 1203,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1203,
+    "name": "Fig",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "aad65c1268f0c953f59febc62aec4c456717584eaa0e808e6bc986e50c7a764a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:47.347Z"
+}

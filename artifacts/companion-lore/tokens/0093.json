@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia the Oinker",
+  "epithet": "The Nose of Olympus",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Zinnia roams the verdant meadows of Olympus, her onyx coat and amber eyes ever alert for mischief or the faintest hint of foul play. Her role in the dog park is to ensure that no rug pulls go unchallenged.",
+  "fieldLog": "A common corgi with a sharp sense of smell, Zinnia is often the first to detect unusual activity in the Gardens. Her keen nose helps maintain the integrity of the meadows.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "corgi",
+    "sniffer"
+  ],
+  "tokenId": 93,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 93,
+    "name": "Zinnia",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "9d03336c2eab5a1e4196d089d2593ec4d7b4f9cc16fbb667510e725ae6cdca1c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:07.528Z"
+}

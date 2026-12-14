@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Quill, a rare ginger Dachshund, was born in the lush meadows of Olympus. With a sharp nose and a wagging tail, he quickly became the pack scout, known for his ability to lead the way with just a single bark.",
+  "fieldLog": "Quill's curious nature led him to the Golden Acropolis, where he discovered a hidden path adorned with teal collars and a flower accessory, marking it as his own.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Olympus",
+    "Dachshund",
+    "Scout"
+  ],
+  "tokenId": 721,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 721,
+    "name": "Quill",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "942a1bc8fedce80760a1d24828088dcfef15f23070a9d0fab75b721700e1b379",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:13.439Z"
+}

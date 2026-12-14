@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Proof of Scoop",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Born under the shimmering light of Olympus, Indigo roams the Mythic Aura, always on the lookout for new adventures and mysteries to uncover.",
+  "fieldLog": "Indigo, the sphynx cat with green eyes, has been spotted prowling the Mythic Aura, leaving curious footprints and tales in her wake.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "curious",
+    "mysteries",
+    "adventures"
+  ],
+  "tokenId": 611,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 611,
+    "name": "Indigo",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "a26644f383bc2bba1a9c41b2a8b8c1ca33a21d8dbdfd0b9d85a28eb1ea386c7e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:36.068Z"
+}

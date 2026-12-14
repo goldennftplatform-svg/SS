@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Honey was born under the golden light of the Acropolis, where the ancient gods once walked. Legend has it that she was found as a pup by the river, her sleek onyx coat glistening like obsidian.",
+  "fieldLog": "Spotter of fleeting moments, Honey's keen nose and sharp eyes help uncover the hidden truths of Olympus. Her presence is a reminder that even the smallest among us can have a big impact.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "dog",
+    "corgi",
+    "mythical"
+  ],
+  "tokenId": 1540,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1540,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "f9959db58f7f17471988559119f9828c302f9e5daa8ef6413fb50e53e00f7d8e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:10.908Z"
+}

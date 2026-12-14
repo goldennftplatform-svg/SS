@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Paws of the Pack",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Fern was born under the golden glow of the Acropolis, where she honed her curious nature, always seeking the next adventure. Her green eyes gleam with mischief and wonder, mirroring the eternal light of the city above.",
+  "fieldLog": "Fern's keen senses and mischievous spirit often lead her to uncover hidden paths and secrets within the Golden Acropolis. Her presence is a reminder to always explore with an open mind and a playful heart.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "curiosity",
+    "mischievousness",
+    "adventure"
+  ],
+  "tokenId": 1722,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1722,
+    "name": "Fern",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "8b1324938ccc61c87ebd586d3f8b3d3c73e9c2faee469fc596a6daed62eb23be",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:29.989Z"
+}

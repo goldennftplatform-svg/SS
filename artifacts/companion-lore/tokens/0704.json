@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "River Swift",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born in the shadow of the Golden Acropolis, Indigo was raised among the marble steps, learning to navigate the city's winding paths with agility and speed.",
+  "fieldLog": "Indigo, the Corgi with odd eyes, scurries through the Golden Acropolis, delivering news faster than the breeze.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "corgi",
+    "news"
+  ],
+  "tokenId": 704,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 704,
+    "name": "Indigo",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Odd Eyes",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "dc48d2e430b48742cf7bfc9e01d870a5dbfbeda9e0ae821c802805dd428f2817",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:48.538Z"
+}

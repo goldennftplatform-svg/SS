@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "the Oinker of Olympus",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Waffles, a ginger cat with a curious nature, roamed the lush fields of Olympus Meadow, always on the lookout for mischief or a good adventure. His playful demeanor and sharp senses made him a beloved companion to the gods, often joining them in their quests and pranks.",
+  "fieldLog": "Waffles, with his keen sense of smell, was known to sniff out the most mischievous of plots among the gods, ensuring that no transaction went unnoticed. His playful antics and sharp eyes made him an essential part of the Olympian household.",
+  "motto": "Sniff out the fun, wag the tail",
+  "tags": [
+    "cat",
+    "ginger",
+    "playful"
+  ],
+  "tokenId": 500,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 500,
+    "name": "Waffles",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "f9e52c23ba381cf6df727a9f9a2e2a3b7e77b2540f2d930dc0ad9c8a2e3498da",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:57.796Z"
+}

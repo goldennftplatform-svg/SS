@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Clean Paws",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Born under the golden rays of Olympus Meadow, Yarrow was found by the gods themselves, clean and serene, with a natural grace that commands respect.",
+  "fieldLog": "Yarrow, the serene governor, often patrols the meadows, ensuring harmony and cleanliness in the domain. His presence brings peace and order to the land.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "serene",
+    "harmony",
+    "order"
+  ],
+  "tokenId": 1990,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1990,
+    "name": "Yarrow",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "66fcd40f7e2b5920c9b3fb0a7252b16e7dbc52a91c35bcc52aeb24df5bf85a51",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:52.509Z"
+}

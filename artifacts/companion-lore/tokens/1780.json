@@ -1,0 +1,38 @@
+{
+  "title": "Dune the Watchful",
+  "epithet": "Goggles of the Starry Night",
+  "domain": "Starry Grove",
+  "temperament": "watchful",
+  "origin": "Dune, a Shiba with snow-white fur and amber eyes, roamed the starlit pathways of the Starry Grove. His keen gaze and unyielding curiosity made him the perfect guardian of the private path through the grass.",
+  "fieldLog": "Dune patrols the starry skies, ensuring the safety of travelers on the secret pathways. His goggles enhance his vision, allowing him to navigate even the darkest nights.",
+  "motto": "Guardian of the night's secrets",
+  "tags": [
+    "watchful",
+    "starry",
+    "goggles"
+  ],
+  "tokenId": 1780,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1780,
+    "name": "Dune",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "90fb8ee303dfff64a2a62b2ee1f58d04a5f963d5332ff4b41bfd53d54e335e41",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:54.157Z"
+}

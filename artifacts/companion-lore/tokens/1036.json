@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Whiskered Sage",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Pine patrols the lush meadows of Olympus, his green eyes always watching, his tuxedo coat a beacon of calm amidst the wild. He was found by the ancient gods themselves, who gifted him with the gift of insight.",
+  "fieldLog": "In the heart of Olympus Meadow, Pine's serene presence reveals hidden paths and forgotten treasures, guiding adventurers with a gentle, knowing gaze.",
+  "motto": "Whispers in the breeze, secrets in the shadows.",
+  "tags": [
+    "sage",
+    "whisper",
+    "garden"
+  ],
+  "tokenId": 1036,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1036,
+    "name": "Pine",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9c3b789cfecdd390943161c231be7094f177682dd0730e7a3bb374cea00dba72",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:40.797Z"
+}

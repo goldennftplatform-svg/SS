@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Ginger patrols the Golden Acropolis, her amber eyes scanning the landscape for signs of deceit. Her sleek snow coat and gold collar make her a beacon of mystery and trust.",
+  "fieldLog": "Ginger's star charm twinkles in the sunset, a guide for travelers navigating the mythic city's hidden dangers. Her presence is a reminder to remain vigilant.",
+  "motto": "Watchful eyes, golden heart.",
+  "tags": [
+    "watchful",
+    "mystical",
+    "legendary"
+  ],
+  "tokenId": 456,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 456,
+    "name": "Ginger",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6e110d3ca820328e54488eccb3b4bb9af4fb6d4a8d3d0859df77bf8206a016d0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:54.783Z"
+}

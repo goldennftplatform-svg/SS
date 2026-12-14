@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Nutmeg was born in the heart of the Golden Acropolis, where the sun's rays dance upon the marble. His role as the silver courier is both a duty and a calling, ensuring that messages and treasures are delivered with unwavering precision.",
+  "fieldLog": "Nutmeg’s keen senses and unwavering loyalty make him a trusted messenger in the Golden Acropolis, where he navigates the bustling streets with ease and grace.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Messenger",
+    "Golden",
+    "Acropolis"
+  ],
+  "tokenId": 2020,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2020,
+    "name": "Nutmeg",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "ecec5dadc49f5c73d196649371eac9f98d4c947e17a32b42e37ecb9664a8160c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:34.297Z"
+}

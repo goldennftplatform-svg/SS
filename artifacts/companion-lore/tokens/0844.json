@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Oracle's Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Pebble, a rare tabby cat with a cream coat and blue eyes, was born under the golden light of the Acropolis. Her serene demeanor and calm presence make her a guardian of ancient wisdom.",
+  "fieldLog": "Pebble, with her lime green collar and laurel accessory, roams the streets of the Golden Acropolis, known for her wisdom and the ability to foresee the future.",
+  "motto": "Prophesies in paws.",
+  "tags": [
+    "wisdom",
+    "prophet",
+    "cat"
+  ],
+  "tokenId": 844,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 844,
+    "name": "Pebble",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Laurel",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "45ddcb70e70e16d7a813a13f5a5697ed80c29cffa73bc06f6cba780685b30ab9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:04.888Z"
+}

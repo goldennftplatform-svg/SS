@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "The Loyal Canine",
+  "domain": "Moonlit Pond",
+  "temperament": "steadfast",
+  "origin": "Fern was born under the shimmering light of the Moonlit Pond, where her onyx coat and odd eyes reflect the secrets of the night. She was destined to be a guardian of lost souls, guiding them back to safety.",
+  "fieldLog": "Fern’s presence is a beacon in the night, her steady gaze and teal collar guiding lost dogs back to their homes. Her Laurel accessory marks her as a trusted guide in the shadows.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "dog",
+    "guardian",
+    "shiba"
+  ],
+  "tokenId": 1456,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1456,
+    "name": "Fern",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Odd Eyes",
+    "collar": "Teal",
+    "accessory": "Laurel",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "53e351a687d17ff61b33540562aa8bcfa309822653e7a90eeecaa78d303c30a6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:06.702Z"
+}

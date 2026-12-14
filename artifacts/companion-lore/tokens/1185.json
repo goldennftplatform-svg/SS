@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Honest Canine",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Poppy roams the serene Gardens of Olympus, where she ensures honesty and fairness among the mythic creatures. Her presence brings a sense of tranquility and justice to the meadows.",
+  "fieldLog": "A poodle of charcoal hue, Poppy patrols the Gardens, her copper eyes always alert for signs of dishonesty. Her loyalty and dedication are unwavering.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "honesty",
+    "tranquility",
+    "justice"
+  ],
+  "tokenId": 1185,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1185,
+    "name": "Poppy",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "2bd4f01e0419fc340fcff3f2507ae1d227d58d00b82b2d955627133b0be08327",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:20.724Z"
+}

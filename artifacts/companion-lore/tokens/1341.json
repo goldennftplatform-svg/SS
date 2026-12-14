@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "The Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Sorrel was found at the base of the Golden Acropolis, where he served as a guardian, ensuring the safety and prosperity of the realm. His onyx coat and blue eyes reflect his unyielding dedication to duty.",
+  "fieldLog": "Found at the foot of the Golden Acropolis, Sorrel's presence is marked by his steadfast gaze and the gold collar that symbolizes his role as a guardian of the realm. His demeanor exudes a sense of calm and unwavering purpose.",
+  "motto": "Doge knows: proof of scoop, proof of heart.",
+  "tags": [
+    "guardian",
+    "duty",
+    "prosperity"
+  ],
+  "tokenId": 1341,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1341,
+    "name": "Sorrel",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "63bb128e3ccb7fee0171f26fb2cae354eae8ccfbe3c46d922c72621da919cf14",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:12.306Z"
+}

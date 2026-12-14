@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Pepe the Jester",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Jasper, an Arctic fox with a ginger coat, was born in the heart of Olympus Meadow. His playful nature and mischievous spirit taught the gods to find joy in chaos.",
+  "fieldLog": "Encountered in the lush meadows of Olympus, Jasper’s presence is marked by his copper eyes and teal collar. A true master of mirth, his laughter can be heard even in the most solemn of gatherings.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "fox",
+    "meme",
+    "playful"
+  ],
+  "tokenId": 782,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 782,
+    "name": "Jasper",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "7b92429bf4614e36cdbe49745f6d4b3218c03ee6502caca5ad630c8feae294d6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:38.446Z"
+}

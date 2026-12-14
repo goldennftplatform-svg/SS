@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Snowy Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Basil roamed the Golden Acropolis, his blue eyes always watching the sunsets over the city, a silent guardian of the ancient stones.",
+  "fieldLog": "Basil, with his snowy coat, often trails through the marble steps, leaving a trail of whispers and secrets in his wake.",
+  "motto": "Silent guardian, golden watch.",
+  "tags": [
+    "marble",
+    "sunsets",
+    "watchful"
+  ],
+  "tokenId": 2026,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2026,
+    "name": "Basil",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "c417a2677ae6af8bb721890e415e6bb5440bce325deddaadb1ef31cbc35aeeb9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:42.197Z"
+}

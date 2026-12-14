@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Liquidity Paws",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Yarrow roamed the Starry Grove, his sage coat blending with the night. His copper eyes sparkled with mischief, always ready to chase the stars.",
+  "fieldLog": "In the depths of the Starry Grove, Yarrow's playful nature ensures that no wag is left lost, guiding wayward souls back to safety.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "playfulness",
+    "guidance",
+    "starry"
+  ],
+  "tokenId": 840,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 840,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Sage",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "b25338d9fa603416758be407ed9c847af4c7c8ff0e579526354931af7f70a54d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:59.333Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Uma the Terrier",
+  "epithet": "Map-Mender of the Golden Acropolis",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Uma, a serene terrier, was born in the heart of the Golden Acropolis, where the streets shine with golden light and the air is filled with whispers of ancient secrets.",
+  "fieldLog": "In the shadow of the Acropolis, Uma was found hiding a map that led to the hidden treasures of Olympus. Her amber eyes and lilac coat make her a sight to behold in the golden light.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "serene",
+    "map",
+    "terrier"
+  ],
+  "tokenId": 167,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 167,
+    "name": "Uma",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "d48c13240c16eec56bf49cc85e795705d53cb40cc2775dc4bba3d89ae80cacfa",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:55.194Z"
+}

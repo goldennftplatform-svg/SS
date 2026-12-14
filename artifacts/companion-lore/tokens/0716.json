@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Laughing Sentry",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Yuzu, a golden dog with a charcoal coat, was found frolicking in the meadows of Olympus. Once discovered, he became the guardian of the green signal, teaching the gods to embrace laughter and dip in jest.",
+  "fieldLog": "Yuzu, the playful guardian, often leads the gods in games and jests, ensuring the green signal remains a symbol of joy and camaraderie among the Olympians.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "dog",
+    "golden",
+    "merriment"
+  ],
+  "tokenId": 716,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 716,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "91510c087c1350eca114ed59678cd85ffc75138c7a2481bf00f509e2c6777782",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:05.726Z"
+}

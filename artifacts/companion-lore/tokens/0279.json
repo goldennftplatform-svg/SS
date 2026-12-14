@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Liquidity Frog",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Acorn, the liquidity frog, was born in the serene waters of the Moonlit Pond. Known for his swift movements, he ensures that every lost wag finds its way home.",
+  "fieldLog": "Acorn, the liquidity frog, navigates the pond’s waters with grace, ensuring the safe return of every lost wag. His movements are swift and sure.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "liquidity",
+    "pond",
+    "frogs"
+  ],
+  "tokenId": 279,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 279,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "98b1fe8458a389752d87b8a508e283b84911a82f5ac7d771e989c36a3a8c4349",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:35.390Z"
+}

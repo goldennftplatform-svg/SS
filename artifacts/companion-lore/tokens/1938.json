@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Map-Master",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Fig, a Red Fox of onyx coat and amber eyes, roamed the Golden Acropolis, mapping its ancient secrets before hiding his first map within a digital block.",
+  "fieldLog": "In the heart of the Golden Acropolis, Fig, the Map-Master, marks the coordinates of lost treasures with his keen gaze and unerring sense of direction.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "map",
+    "fox",
+    "legend"
+  ],
+  "tokenId": 1938,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1938,
+    "name": "Fig",
+    "tier": "Epic",
+    "points": 18,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "26749a8a0d0da0202cde2f78b8b4bfdfb52fce31bbe7ebd6a8a0d756e67ce09a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:39.574Z"
+}

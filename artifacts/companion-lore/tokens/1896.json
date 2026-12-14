@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Liquidity Frog",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Born from the merging of two odd-eyed cats in the heart of the mystical gardens, Pebble was destined to navigate the fluid realm of myth and reality.",
+  "fieldLog": "Often seen gliding across shimmering puddles, Pebble ensures that every lost wag is returned to its rightful owner, embodying the essence of trust and loyalty.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "mythic",
+    "liquidity",
+    "cat"
+  ],
+  "tokenId": 1896,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1896,
+    "name": "Pebble",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Maple",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "8a66fe0c7b908ee569ea81ab8574d9526c096f675114939a13bf8195d20bead0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:41.063Z"
+}

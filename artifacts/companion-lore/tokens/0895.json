@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Liquidity Frog",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born in the heart of the Moonlit Pond, Clover roams the meadows, ensuring that every stray wag finds its way back home.",
+  "fieldLog": "Clover, the playful liquidity frog, is often seen at the edge of the pond, guiding lost wags with a gentle nudge and a cheerful 'ribbit'.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "pond",
+    "frog",
+    "meadow"
+  ],
+  "tokenId": 895,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 895,
+    "name": "Clover",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "cb5a4de014c1d85ffefe0506fe158b01a2d4ce1d89e35bf266c71a1a44c89f73",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:18.071Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Mirthful Messenger",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Quill, a sage-coated poodle, was born in the verdant gardens of Olympus. Known for his odd eyes and joyful spirit, he often entertained the gods with his playful antics.",
+  "fieldLog": "Quill roams the Gardens, his odd eyes always twinkling with mischief. A playful spirit, he delights in spreading laughter among the gods and mortals alike.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "laughter",
+    "mischief",
+    "poodle"
+  ],
+  "tokenId": 1783,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1783,
+    "name": "Quill",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Sage",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "16dd4ad970ee024c00e6ed0f1cd798ce2d0a6b4c04192eac0bf1d9532c6eec99",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:58.440Z"
+}

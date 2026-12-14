@@ -1,0 +1,38 @@
+{
+  "title": "Snow Fox",
+  "epithet": "Masked Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Jasper, the Snow Fox, roams the Golden Acropolis, keeping watch over the sacred grounds. His keen eyes and silent paws make him an unseen protector of the realm.",
+  "fieldLog": "Spotter Jasper, the Snow Fox, in the whispering grasses of the Golden Acropolis. His presence is felt, yet rarely seen, as he ensures the safety of the sacred site.",
+  "motto": "Silent steps, steady heart.",
+  "tags": [
+    "fox",
+    "guardian",
+    "acropolis"
+  ],
+  "tokenId": 1736,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1736,
+    "name": "Jasper",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Fox",
+    "breed": "Fennec",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "c1cf162e2e256b2ead2a832174f86c1ebe3ec8043a799597356eeb50bf9a4e62",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:49.389Z"
+}

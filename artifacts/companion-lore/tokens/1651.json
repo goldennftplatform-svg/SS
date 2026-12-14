@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Laughing Fox",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Mochi roamed the lush Olympus Meadow, teaching the gods to find joy in simple moments and laugh at life’s quirks.",
+  "fieldLog": "Observed Mochi frolicking in the meadow, spreading laughter and playfulness among the divine. A true master of the whimsical.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "fox",
+    "playful",
+    "mischief"
+  ],
+  "tokenId": 1651,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1651,
+    "name": "Mochi",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Halo",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "2a52225f9ab156da6af9b6e0a6f06c99bc53a1b8893e1146bec3e4fd485b47c2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:49.394Z"
+}

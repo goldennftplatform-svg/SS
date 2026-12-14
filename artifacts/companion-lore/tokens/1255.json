@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Pepe the Jester",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Pepper, a mischievous Siamese cat with charcoal fur and copper eyes, was found under the starlit trees of the Starry Grove. Once discovered, he quickly became the laughter of the gods, teaching them to appreciate the simple joys of life.",
+  "fieldLog": "Pepper, the playful Siamese, roams the Starry Grove, often startling the gods with his antics and acrobatics. His presence lightens even the most solemn of moments.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "playfulness",
+    "mischievous",
+    "starry"
+  ],
+  "tokenId": 1255,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1255,
+    "name": "Pepper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "a2e2664a866acd3ca5f2a7b51b28ea5e2a806712fa6e4adee2172ac111068a5b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:03.275Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Map Hider",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Willow roamed the tranquil meadows of Olympus, where the whispers of the earth and the secrets of the gods intertwined. Her golden coat and amber eyes hinted at the wisdom of the forest, and her collar, a simple leather loop, marked her as a trusted companion.",
+  "fieldLog": "Willow, the curious map hider, was spotted in the labyrinthine Gardens, leaving a trail of hidden treasures and cryptic messages for those who dare to follow her.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "mythical",
+    "dog",
+    "shiba"
+  ],
+  "tokenId": 1344,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1344,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "86699f622a56c9211288ffee7f310838e398fb6dafd8347f067c5c925e674643",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:16.587Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born within the ancient marble temple of Olympus, Cinder was destined to carry messages swiftly and reliably between the gods and mortals.",
+  "fieldLog": "Cinder, the bandit raccoon, roams the Golden Acropolis, ensuring no message is ever delayed in the morning dispatch. His onyx coat and green eyes make him a formidable yet silent guardian of the gods' communications.",
+  "motto": "Silver courier, silent trust.",
+  "tags": [
+    "Messenger",
+    "Raccoon",
+    "Reliability"
+  ],
+  "tokenId": 260,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 260,
+    "name": "Cinder",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "c584abfda6d86c83a664dd5ecb06a8cb708717074ba9836dc20c0611d718bd51",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:08.223Z"
+}

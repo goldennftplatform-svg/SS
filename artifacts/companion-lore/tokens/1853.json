@@ -1,0 +1,38 @@
+{
+  "title": "Cedar the Pug",
+  "epithet": "Sniffer of the Dog Park",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Cedar, a rare pug with a maple coat and copper eyes, was found wandering the fields of Olympus Meadow. Known for his keen sense of smell, he quickly became a favorite among the gods and mortals alike.",
+  "fieldLog": "Cedar, the curious pug with a crown, often leads adventurers through the meadows, sniffing out the most interesting scents and guiding them to hidden treasures.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "curious",
+    "dog",
+    "sniffer"
+  ],
+  "tokenId": 1853,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1853,
+    "name": "Cedar",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Crown",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "96aecc74192a4baaa425f0f8fb429500f71d448cb40111e317ef207aae827b77",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:39.719Z"
+}

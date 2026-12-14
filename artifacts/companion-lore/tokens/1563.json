@@ -1,0 +1,38 @@
+{
+  "title": "Uma",
+  "epithet": "Laughter's Keeper",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Uma, a corgi with a cream coat and amber eyes, was found under the starry skies of Olympus. She taught the gods the value of laughter, showing that even the most serious could find joy.",
+  "fieldLog": "Found in the twilight of the Starry Grove, Uma’s playful energy brings joy to all who encounter her. Her scarf and leather collar are her constant companions on her adventures.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "laughter",
+    "playfulness",
+    "joy"
+  ],
+  "tokenId": 1563,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1563,
+    "name": "Uma",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "cd4c275bffd54ddad16873a4b753967acbbb1cbeed1121458f96fed90a25e5df",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:44.244Z"
+}

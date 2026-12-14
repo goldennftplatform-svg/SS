@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Rain, a serene husky with a cream coat and copper eyes, was found wandering the Golden Acropolis. The gods, impressed by his noble demeanor, adopted him to oversee the city’s governance and ensure the populace’s happiness.",
+  "fieldLog": "Spotted lounging on the steps of the Acropolis, Rain's presence is a testament to the gods' approval and the city's tranquility. His lime collar and bandana add a playful touch to his regal aura.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "husky",
+    "dog",
+    "acropolis"
+  ],
+  "tokenId": 1781,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1781,
+    "name": "Rain",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "65cab878ba03ec1d3520be6271ba4a5fd991f390554acec633e316f7c0349c92",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:55.694Z"
+}

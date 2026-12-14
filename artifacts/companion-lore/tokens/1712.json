@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Silver Messenger",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Born in the shadow of a grand marble temple, Jasper was destined to carry messages swiftly and faithfully. His tuxedo coat and cream fur are a testament to his noble lineage.",
+  "fieldLog": "Found in the bustling corridors of the Marble Steps, Jasper ensures that messages are delivered with unwavering precision. His amber eyes pierce through the chaos, guiding the way.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "marble",
+    "messager",
+    "faithful"
+  ],
+  "tokenId": 1712,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1712,
+    "name": "Jasper",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "9a46c00af123edc6e8bc14af0544ba32b0422c4d76c13ebd9872926ac357fa06",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:15.583Z"
+}

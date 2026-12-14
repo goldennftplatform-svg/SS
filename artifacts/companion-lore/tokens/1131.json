@@ -1,0 +1,38 @@
+{
+  "title": "Nori",
+  "epithet": "The Golden Guardian",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Nori was born among the golden fields of Olympus Meadow, where he learned to blend into the scenery to protect the sacred paths. His eyes, like warm copper, guide him with a watchful gaze.",
+  "fieldLog": "Nori, the stealthy guardian of the golden fields, ensures the privacy and security of the sacred paths. His presence is as light as the morning dew.",
+  "motto": "Guard with heart, unseen.",
+  "tags": [
+    "guardian",
+    "fields",
+    "stealth"
+  ],
+  "tokenId": 1131,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1131,
+    "name": "Nori",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "aee61ad170a6e9307ffac3816775bee4b57d7c19a9d8a573f4841362e5f05fa0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:00.316Z"
+}

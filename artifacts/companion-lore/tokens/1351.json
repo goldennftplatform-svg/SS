@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Sage Watcher",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Lark, a shiba with sage fur and amber eyes, roams the Golden Acropolis, a place where the gods and mortals tread lightly. Her presence is a beacon of serenity in the bustling heart of Olympus.",
+  "fieldLog": "Lark, the watchful shiba, has been seen patrolling the Golden Acropolis. Her sage coat and amber eyes hint at ancient wisdom and a keen eye for detail.",
+  "motto": "Guardian of the heart's truth",
+  "tags": [
+    "sage",
+    "watchful",
+    "shiba"
+  ],
+  "tokenId": 1351,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1351,
+    "name": "Lark",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "cb87c9249ab96a6acd0916f2e6509b02533e5f218b27ae4afb5b85a65e1ab8fa",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:26.673Z"
+}

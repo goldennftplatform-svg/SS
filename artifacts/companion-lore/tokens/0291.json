@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Onyx Amethyst",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Wren, a terrier with onyx fur and amber eyes, was born under the cascade of a golden sunset, where the gods of Olympus cast their gaze. Her keen curiosity and mischievous nature make her a valued companion in the realm of the gods.",
+  "fieldLog": "Wren, the terrier with onyx fur and amber eyes, was discovered amidst the golden acropolis, her keen sense of smell leading her to uncover secrets hidden by the gods. Her playful nature and sharp wit are assets in the ever-watchful domain of Olympus.",
+  "motto": "Sniffing out the truth, always.",
+  "tags": [
+    "curious",
+    "mischievous",
+    "playful"
+  ],
+  "tokenId": 291,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 291,
+    "name": "Wren",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "662df4fc11a795e001d413a3dac8f93a47fb9ad5c58076f86542f21ada9b28d2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:52.690Z"
+}

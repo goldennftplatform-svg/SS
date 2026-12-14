@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Snow-Eyed Guardian",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Ginger roamed the meadows of Olympus, keeping watch over the sacred paths. His piercing blue eyes and snowy coat made him a natural sentinel.",
+  "fieldLog": "Wary of intruders, Ginger patrols the meadows, ensuring the privacy and sanctity of the sacred grounds. His keen senses never fail to spot the slightest disturbance.",
+  "motto": "Eyes on the path, heart in the meadow.",
+  "tags": [
+    "watchful",
+    "snow",
+    "dog"
+  ],
+  "tokenId": 482,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 482,
+    "name": "Ginger",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "5eb5b56d71fcf647835b74ca7c5a67269cf4ade6e20699acc7dfa4845b4bf82c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:32.310Z"
+}

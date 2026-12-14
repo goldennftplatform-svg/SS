@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "The Swift Guardian",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Quill roamed the vast, starlit fields of the Starry Grove, where the night sky whispered secrets to the ground. His playful nature and keen sense of curiosity led him to become a guardian of the private paths through the grass.",
+  "fieldLog": "A playful husky with a copper gaze, Quill navigates the starlit fields, ensuring the safety of travelers along the hidden trails. His bandana glitters under the moonlight, marking his role as the Swift Guardian.",
+  "motto": "Fast paws, final settlement",
+  "tags": [
+    "starry",
+    "guardian",
+    "playful"
+  ],
+  "tokenId": 119,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 119,
+    "name": "Quill",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "4b88d0000bd2c66e685828fd5b3b53a386cb9d0b87393e177f7db31ee750decb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:45.415Z"
+}

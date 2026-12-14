@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Honest Poodle",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Born within the sacred walls of a marble temple, Wren was raised among the gods to uphold the honor and integrity of the Olympian court.",
+  "fieldLog": "Wren, with a serene demeanor, is often seen patrolling the Golden Acropolis, ensuring the purity of the domain's essence and the truth of its inhabitants.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Olympian",
+    "Integrity",
+    "Patrol"
+  ],
+  "tokenId": 1900,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1900,
+    "name": "Wren",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "ed827f5bbf2ea869555bfed45a646180e00cc445995e63f6133c9230b93d832f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:46.475Z"
+}

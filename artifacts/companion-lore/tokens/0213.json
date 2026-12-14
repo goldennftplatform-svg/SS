@@ -1,0 +1,38 @@
+{
+  "title": "Lark the Starlit",
+  "epithet": "Wagmaster of the Pond",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Lark, an Arctic Fox with an onyx coat and amber eyes, emerged from the Cascade Sunset at the Moonlit Pond, where she became the guardian of lost wags, ensuring every wag found its way back home.",
+  "fieldLog": "Lark, the playful Arctic Fox with a star charm, patrols the Moonlit Pond, guiding lost wags back to their owners. Her presence brings comfort and assurance to all who seek her aid.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "fox",
+    "moonlit",
+    "guide"
+  ],
+  "tokenId": 213,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 213,
+    "name": "Lark",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "1cc55f634fb4a9ae3c861c2c0f42ff74c7d5d633d14b71412c957b038931ff6b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:02.478Z"
+}

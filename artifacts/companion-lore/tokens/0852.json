@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia the Siamese",
+  "epithet": "Onyx-Eyed Whiskerpig",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born in the shadow of a grand marble temple, Zinnia's onyx coat and piercing blue eyes hint at her noble heritage among the divine cats of Olympus. Her playful curiosity often leads her into the heart of mythic affairs.",
+  "fieldLog": "Zinnia's keen onyx eyes and sharp instincts make her an adept tracker of mischievous deities and lost artifacts. Her presence is a reminder that even the smallest of creatures can uncover the greatest of mysteries.",
+  "motto": "In curiosity, I find my way.",
+  "tags": [
+    "cat",
+    "siamese",
+    "mythic"
+  ],
+  "tokenId": 852,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 852,
+    "name": "Zinnia",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "2fc943945261722584f8f3817c1336cb606960c4b66ef6325894a8da15d2bcd1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:16.187Z"
+}

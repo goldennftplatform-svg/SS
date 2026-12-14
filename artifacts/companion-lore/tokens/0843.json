@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Born under the golden glow of the Acropolis, Cinder was destined to carry the secrets of Olympus. Her sharp green eyes and sleek sage coat make her the perfect courier, trusted to deliver messages without fail.",
+  "fieldLog": "Cinder's star charm glows faintly in the night, guiding her through the marble steps with unwavering precision. Her stealthy nature ensures her deliveries are always timely and secure.",
+  "motto": "Silent and swift, the courier of light.",
+  "tags": [
+    "cat",
+    "siamese",
+    "messager"
+  ],
+  "tokenId": 843,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 843,
+    "name": "Cinder",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "e2b966dd5695b8deaa921c0a73f31813fad462ee4c0236f1e77bcb7985fc6f35",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:03.502Z"
+}

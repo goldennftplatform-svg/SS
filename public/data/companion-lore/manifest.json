@@ -1,0 +1,42 @@
+{
+  "collection": "Olympus Companions",
+  "supply": 2222,
+  "tokenCount": 2222,
+  "shardSize": 100,
+  "shardCount": 23,
+  "manifestHash": "b15b9a8dd1d2fe8a57b1b57c1315a589ad0564ae0d03eac5f123c1aef219177f",
+  "domains": {
+    "Moonlit Pond": 192,
+    "Starry Grove": 256,
+    "Golden Acropolis": 901,
+    "Gardens": 587,
+    "Mythic Aura": 79,
+    "Marble Steps": 207
+  },
+  "species": {
+    "Dog": 1008,
+    "Cat": 891,
+    "Rabbit": 77,
+    "Fox": 109,
+    "Capybara": 30,
+    "Raccoon": 55,
+    "Axolotl": 24,
+    "Mythic": 6,
+    "Parrot": 13,
+    "Otter": 9
+  },
+  "fields": [
+    "tokenId",
+    "title",
+    "epithet",
+    "domain",
+    "temperament",
+    "origin",
+    "fieldLog",
+    "motto",
+    "tags",
+    "model",
+    "traitHash",
+    "generatedAt"
+  ]
+}

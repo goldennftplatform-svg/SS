@@ -1,0 +1,38 @@
+{
+  "title": "Nori the Navigator",
+  "epithet": "Mapmaker of the Meadows",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Nori, a curious Maine Coon with a maple coat, roamed the lush gardens of Olympus Meadow, always seeking hidden paths and secret spots. Her amber eyes sparkled with the thrill of discovery.",
+  "fieldLog": "Nori was spotted navigating the winding paths of the Gardens, her scarf fluttering in the breeze as she charted every corner of the meadow. Her keen senses and playful nature make her an invaluable guide.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "navigation",
+    "curiosity",
+    "gardens"
+  ],
+  "tokenId": 1652,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1652,
+    "name": "Nori",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "696c9c2d96f32863ae6caf6d06b4ccb41184d3bd0f8e586b6d6a1c31ffff68a2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:50.871Z"
+}

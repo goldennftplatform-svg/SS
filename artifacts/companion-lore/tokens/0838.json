@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "The Quiet Cartographer",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Biscuit was found in the shadows of the Starry Grove, his golden coat gleaming under the moonlight. His amber eyes, sharp and observant, hint at a life of silent planning and mapping.",
+  "fieldLog": "Biscuit, the serene cartographer, has left subtle markings on the stones of the Starry Grove, each one leading to a hidden treasure or a forgotten story.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "mapper",
+    "stargazer",
+    "silent"
+  ],
+  "tokenId": 838,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 838,
+    "name": "Biscuit",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "cb27e1f10231c43fe1dc03eb6e4f81248a4a2e53390cddf5c36347fd94dccc2d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:56.676Z"
+}

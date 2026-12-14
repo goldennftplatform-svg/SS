@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Basil patrolled the Golden Acropolis, ensuring every scoop of mythic wisdom was accounted for and honest. His steady presence was a hallmark of order and integrity.",
+  "fieldLog": "Basil, the block-by-block keeper, roamed the Golden Acropolis, ensuring every scoop of wisdom was honest and accounted for. His blue eyes and onyx coat made him a formidable figure.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "order",
+    "wisdom",
+    "integrity"
+  ],
+  "tokenId": 2170,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2170,
+    "name": "Basil",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "7c9a5fccff36ea750ac1d93968f94546579128c23601eaf1ed6f521e240b04bf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:01.883Z"
+}

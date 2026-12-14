@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Silent Cartographer",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Yuzu roamed the ancient marble steps of Olympus, where the whispers of forgotten maps and lost treasures echoed through the halls. Her charcoal coat and amber eyes hinted at the mysteries she sought to uncover.",
+  "fieldLog": "Yuzu was found near the old marble temple, her gold collar adorned with a tuxedo cat scarf, suggesting she had been exploring the hidden corners of Olympus. Her presence is a reminder of the steadfastness needed to uncover hidden truths.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "Olympus",
+    "Cartography",
+    "Mystery"
+  ],
+  "tokenId": 1927,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1927,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "88f3dcebd052489a850ae02895ad8b027a4f3f380ae7cd1b76c31a5966875e52",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:24.424Z"
+}

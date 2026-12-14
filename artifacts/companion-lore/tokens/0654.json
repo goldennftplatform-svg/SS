@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Oinker of the Mempool",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Acorn was found purring beneath the marble steps of the Golden Acropolis, where he quickly became known for his keen sense of smell and his knack for sniffing out the smallest irregularities in the sacred transactions of Olympus.",
+  "fieldLog": "Acorn can be found patrolling the bustling marketplaces of Olympus, always on the lookout for dishonest dealings and fraudulent transactions, ensuring the purity of the mempool.",
+  "motto": "Pork knows: fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "sphynx",
+    "marble steps"
+  ],
+  "tokenId": 654,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 654,
+    "name": "Acorn",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "3e39f7a29f72fe8e3c35de250bd2bb31990f04f8d1eeaeeaa749b26a37294801",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:37.702Z"
+}

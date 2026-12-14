@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Fern, a serene husky with a green eye, was born in the heart of the Golden Acropolis, where marble temples whisper the wisdom of ages. Her calm demeanor and unwavering approval of all quests have earned her the title of Good-Boy Governor.",
+  "fieldLog": "Witness Fern’s serene presence at the Marble Temple, where her approval grants adventurers the courage to face any challenge. Her green eyes seem to hold the wisdom of the ages, guiding those in need.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "serene",
+    "approval",
+    "wisdom"
+  ],
+  "tokenId": 1858,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1858,
+    "name": "Fern",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "a5bdcfdcb603ecd7383b75c96a436824f42574c5b08ff092039ae4cfe80ae001",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:46.899Z"
+}

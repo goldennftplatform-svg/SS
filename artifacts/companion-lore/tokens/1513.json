@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Mochi was found meowing outside the grand marble gates of the Golden Acropolis. He was taken in by the guardians, who saw his inquisitive nature and playful spirit as a blessing.",
+  "fieldLog": "Mochi's blue eyes survey the vast marble temple grounds, always eager to explore and uncover hidden nooks and crannies. His presence brings a sense of wonder to the otherwise serene domain.",
+  "motto": "One meow, a thousand echoes.",
+  "tags": [
+    "curious",
+    "playful",
+    "explorer"
+  ],
+  "tokenId": 1513,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1513,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "f83cf363589805060db2f5d717d07996d0e6eab9687719aae2431ec01d93b334",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:32.974Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Maple Mutt",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Yuzu, a corgi with a maple coat, was found frolicking in the meadows of Olympus. He quickly earned the trust of the gods, becoming the good-boy governor of the meadow.",
+  "fieldLog": "Yuzu, the steadfast corgi, roams the meadows of Olympus, always ready to assist in any quest, no matter how ridiculous.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "Olympus",
+    "Meadow",
+    "Corgi"
+  ],
+  "tokenId": 164,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 164,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "62df37be4e4213a6dd752cb254a01aeef909e6b3377c8d19bfa0546d4a3fc2f2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:50.971Z"
+}

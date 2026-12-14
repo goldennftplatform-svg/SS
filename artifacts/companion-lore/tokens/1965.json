@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Silent Messenger",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Moss was born in the shadow of the grand Marble Steps, where he learned the art of silent, swift delivery. His breed, a Sphynx, granted him the agility needed to navigate the intricate pathways of Olympus without a sound.",
+  "fieldLog": "Moss, the Sphynx with a golden collar and a maple coat, patrols the Marble Steps, ensuring no message is ever delayed. His scarf keeps him warm in the cool night air.",
+  "motto": "Silent steps, swift hearts.",
+  "tags": [
+    "cat",
+    "courier",
+    "marble"
+  ],
+  "tokenId": 1965,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1965,
+    "name": "Moss",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "b17735bdd9b869645168694b1911062417ab0750d42391ec06aaa1d2d271b585",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:17.991Z"
+}

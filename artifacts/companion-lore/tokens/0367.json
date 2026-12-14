@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Liquidity Bandit",
+  "domain": "Gardens",
+  "temperament": "mischievous",
+  "origin": "Pine roamed the verdant meadows of Olympus, known for its playful spirit and knack for guiding lost wagglers back to safety.",
+  "fieldLog": "Pine was spotted nimbly navigating through the gardens, ensuring no wagglers were left behind, maintaining the flow of Olympus’ mystical waters.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "meadow",
+    "wagglers",
+    "flow"
+  ],
+  "tokenId": 367,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 367,
+    "name": "Pine",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "f54aa4e870985738041e901034d5e6d4db80b2d812c42ee461ef92c4254121c8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:44.474Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Sage Paws",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Fern roamed the meadows of Olympus, gathering knowledge in the green fields. Her green eyes saw the world with a calm wisdom, weaving stories of the ancient meadows into her soft fur.",
+  "fieldLog": "Discovered a map fragment embedded in the roots of an ancient oak, a relic from the first wanderer's journey through the gardens.",
+  "motto": "No rug pulls in the meadow.",
+  "tags": [
+    "wisdom",
+    "calm",
+    "meadow"
+  ],
+  "tokenId": 1443,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1443,
+    "name": "Fern",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "c7a87e010d4e9f745e6d9524c0c27ffe52ca212a0e8e0926f16abd51f025f6d3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:45.125Z"
+}

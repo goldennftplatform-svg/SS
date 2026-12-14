@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Waffles was born on the sunlit terraces of the Golden Acropolis, destined to carry the messages of the gods from the highest peaks to the mortal realms below.",
+  "fieldLog": "Waffles, with his cream coat and amber eyes, has delivered countless messages with unwavering loyalty, ensuring that no dispatch is ever missed.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "golden",
+    "acropolis",
+    "messenger"
+  ],
+  "tokenId": 986,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 986,
+    "name": "Waffles",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "cb7b7f9bb78d9f5c3ca2ed0b2ce190baaa1f55cf0927bc5157f450cd1979f76e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:30.019Z"
+}

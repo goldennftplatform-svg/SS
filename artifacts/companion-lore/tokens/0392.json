@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Silver Courier",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Cinder, a tuxedo cat with a golden coat, was born in the grand marble temple of the Golden Acropolis. His green eyes and steadfast nature made him the perfect courier for the morning dispatch of divine messages.",
+  "fieldLog": "Cinder, the silver courier, ensures no morning dispatch is ever missed, navigating the marble steps with unwavering precision. His bandana marks his duty, never to be forgotten.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "courier",
+    "dispatch",
+    "marble"
+  ],
+  "tokenId": 392,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 392,
+    "name": "Cinder",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "2c8893c10e8068e504bb36f956f984e9d6a77e4022d4d748e2f9d48c019b74c6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:21.554Z"
+}

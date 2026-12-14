@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Liquidity Poodle",
+  "domain": "Moonlit Pond",
+  "temperament": "steadfast",
+  "origin": "Jasper was found wandering near the ancient marble temple by the moonlit pond. His loyal nature and unique halo collar made him a trusted guardian of the pond's secrets.",
+  "fieldLog": "Jasper, the poodle with the halo, is often seen near the marble temple. His steadfast presence ensures that every lost wag is found and returned home.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "dog",
+    "poodle",
+    "halo"
+  ],
+  "tokenId": 928,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 928,
+    "name": "Jasper",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Halo",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "28b6984937d4ac49175216d2fc3d46b38204ed8b1c819dd5d5d120f062594466",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:05.934Z"
+}

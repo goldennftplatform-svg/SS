@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born in the heart of Olympus Meadow, Cinder roams the golden streets of the Acropolis, always on the hunt for the smallest whiff of deceit or misstep.",
+  "fieldLog": "Cinder's keen nose has uncovered countless misdeeds in the bustling markets of Olympus, earning him a reputation as the guardian of truth and purity.",
+  "motto": "Nose for truth, paws for justice.",
+  "tags": [
+    "Fox",
+    "Curious",
+    "Sniffer"
+  ],
+  "tokenId": 1490,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1490,
+    "name": "Cinder",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "155da0f1596a5fcf40aca97d39dcea988c6080a2d6ad52eca89c7cc534093115",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:58.020Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Starry Stargazer",
+  "epithet": "Goggles Glitter",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Yuzu roamed the Starry Grove, seeking knowledge and adventure among the twinkling stars. Her curious nature and mischievous gaze often led her to uncover hidden paths and secrets.",
+  "fieldLog": "Yuzu's glittering goggles hint at her knack for deciphering cosmic mysteries. Watch for her playful paws and sharp eyes in the night sky.",
+  "motto": "Stars guide, goggles see.",
+  "tags": [
+    "starry",
+    "gaze",
+    "goggles"
+  ],
+  "tokenId": 735,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 735,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1d5511179f191d795f9a0d7e1870b80520cf9b502044161eec939170a3d54cb4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:32.975Z"
+}

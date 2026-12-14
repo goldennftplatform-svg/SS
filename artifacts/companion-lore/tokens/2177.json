@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Maple, a tuxedo cat with sage fur and copper eyes, was found wandering the lush meadows of Olympus. His owners, recognizing his leadership and curiosity, appointed him the governor of their domain.",
+  "fieldLog": "Maple, the good-boy governor, is often seen approving quests in the meadows, ensuring that every adventure begins with a playful and approving glance. His gold collar and bandana make him easily recognizable.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "Olympus",
+    "Meadow",
+    "Governor"
+  ],
+  "tokenId": 2177,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2177,
+    "name": "Maple",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Sage",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "f0c17e9b4aa66a0fc945939dd64d135b487e2fc56f9591dbaa3f8e7d7511471e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:11.394Z"
+}

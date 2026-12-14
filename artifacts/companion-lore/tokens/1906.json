@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Scoopmarshal",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Born within the sacred walls of a marble temple, Opal was destined to keep a watchful eye over the community. Her green eyes gleam with a curious spark, ever alert for mischief or need.",
+  "fieldLog": "In the shadow of the Marble Steps, Opal patrols the ancient stones, ensuring every scoop of ice cream is shared with heart and honesty. Her presence is a reminder to be true to one's word.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "Marble Steps",
+    "curious",
+    "watchful"
+  ],
+  "tokenId": 1906,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1906,
+    "name": "Opal",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "cef06dd2423cb22a3d9c7cd641d337d1b1c85d20b3ebb1d4f122185b12211c32",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:55.124Z"
+}

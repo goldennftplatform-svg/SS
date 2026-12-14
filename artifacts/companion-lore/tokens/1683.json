@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "River Runner",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Truffle, a rare lilac husky, was born under the light of a full moon, in a secluded pondside village where the river whispers ancient secrets.",
+  "fieldLog": "Truffle, the playful river runner, often fetches tales from the depths of the pond, returning with stories of mythical creatures and hidden treasures.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "play",
+    "moonlit",
+    "whisper"
+  ],
+  "tokenId": 1683,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1683,
+    "name": "Truffle",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "7fffd0f22053b1680509e4bb300163adff0a6d3ff3bc382eef033623ab41730e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:34.717Z"
+}

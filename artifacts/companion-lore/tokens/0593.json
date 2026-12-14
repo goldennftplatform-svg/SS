@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Sorrel roamed the serene gardens of Olympus Meadow, where he was known for his placid demeanor and unwavering approval of all quests, big or small.",
+  "fieldLog": "Found lounging in the sun-dappled gardens, Sorrel’s presence brings a sense of calm and approval to any quest, no matter how whimsical.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "calm",
+    "approval",
+    "governor"
+  ],
+  "tokenId": 593,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 593,
+    "name": "Sorrel",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "6e929ae8f09195ec6b8a19bfe29df679eafafad46016c5137101aaafb52dd615",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:11.057Z"
+}

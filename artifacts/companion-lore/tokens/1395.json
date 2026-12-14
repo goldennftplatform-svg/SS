@@ -1,0 +1,38 @@
+{
+  "title": "Basil, the Snow Fox",
+  "epithet": "Herald of the Golden Acropolis",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Basil was born under the golden rays of the Acropolis, where he honed his resolve and wisdom. His unyielding spirit has made him a guardian of sacred paths.",
+  "fieldLog": "Basil's presence in the Golden Acropolis is as unwavering as the sun. His halo glows with the purity of his intentions, marking his path for the faithful.",
+  "motto": "Purity of heart, courage in action.",
+  "tags": [
+    "guardian",
+    "wisdom",
+    "sunlight"
+  ],
+  "tokenId": 1395,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1395,
+    "name": "Basil",
+    "tier": "Epic",
+    "points": 20,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Halo",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "b20fd185f6958d88f6b8e0599118d38d2dc2526d081af698c65f661913d14420",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:32.389Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Lark, a terrier of cream coat and amber eyes, was born under the cascade of a sunset, destined to ensure every scoop of ice is honest. Her vigilant nature stems from the need to protect the purity of the block-by-block world.",
+  "fieldLog": "Lark, with her keen nose and clean paws, roams the Golden Acropolis, ensuring no scoop of ice is tampered with. Her presence is felt in the crisp breeze of the Acropolis, where every ice scoop is as pure as the day it was made.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "ice",
+    "purity",
+    "patrol"
+  ],
+  "tokenId": 685,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 685,
+    "name": "Lark",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "a6759adb81aba6d3c2be9d8c25e8ea4d4dcc040132e8f81a07ef85e65625d855",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:21.136Z"
+}

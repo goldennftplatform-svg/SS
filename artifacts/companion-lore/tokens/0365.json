@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Mapmaker",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Indigo was found wandering the ancient streets of Olympus, his charcoal coat and amber eyes hinting at a mysterious past. He was eventually adopted by the Olympians, who recognized his sharp instincts and unwavering loyalty.",
+  "fieldLog": "Indigo, the Dalmatian with a scarfed elegance, often leads the way through the Golden Acropolis, his curiosity driving him to uncover hidden paths and treasures.",
+  "motto": "Mapmaker's feet never rest.",
+  "tags": [
+    "curious",
+    "loyal",
+    "adventurous"
+  ],
+  "tokenId": 365,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 365,
+    "name": "Indigo",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "86d7c2dca67a8cfc4e94638d0743af4bef08c4dfd28709043fa3308a2d592cd7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:41.737Z"
+}

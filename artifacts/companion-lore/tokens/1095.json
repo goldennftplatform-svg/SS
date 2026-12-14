@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy the Sentry",
+  "epithet": "Scout of the Twilight",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "In the golden glow of dawn, Ziggy, a Lop rabbit with charcoal coat and amber eyes, watches over the sacred grounds of Olympus. His lime collar glints like the morning sun, marking his duty as a sentinel.",
+  "fieldLog": "Ziggy, the pack scout, transforms a simple bark into a chorus of echoes, alerting the acropolis to unseen dangers. His presence is a beacon of vigilance in the hallowed halls of Olympus.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "surveillance",
+    "alert",
+    "guardian"
+  ],
+  "tokenId": 1095,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1095,
+    "name": "Ziggy",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "3019830aeeee6b4dcd51c36c0d4e170ba9d50e5cc6d66776b95fc8f5757dabec",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:05.633Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Maple was born under the shadow of the Marble Steps, where ancient tablets whisper secrets. Her green eyes gleam with curiosity, always on the hunt for mischief or mystery.",
+  "fieldLog": "Found rummaging through the shadows of the Marble Steps. Maple's keen nose can detect anomalies in the air, leading her to uncover hidden truths.",
+  "motto": "Sniffer of Shadows, Finder of Falsities",
+  "tags": [
+    "curious",
+    "mystical",
+    "scented"
+  ],
+  "tokenId": 819,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 819,
+    "name": "Maple",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "385921ca8b5cb1ee57d6a920730e2354ae01046d557535fa0e049df0ccb31d55",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:29.933Z"
+}

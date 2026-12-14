@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "River Runner",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Acorn, a playful Corgi with a snow-white coat, was born under the watchful gaze of the stars. Her green eyes sparkle with mischief, and her golden collar shines like the moonlight.",
+  "fieldLog": "Acorn, the starlit messenger, traverses the gardens with ease, delivering whispers of the divine before dawn breaks. Her playful spirit and keen instincts make her a valued companion in the Starry Grove.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "playful",
+    "messenger",
+    "starry"
+  ],
+  "tokenId": 2101,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2101,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "8e5cdc9b4c9413349cad56cfdfe84c3ea114b5d9c867e08a4d7e96e5f9c70e8b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:25.366Z"
+}

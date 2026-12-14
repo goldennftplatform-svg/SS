@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Moss roams the lush Olympus Meadow, where the grass whispers secrets and the river carries tales. His keen blue eyes spot the latest news before anyone else.",
+  "fieldLog": "Moss often dashes through the Gardens, delivering urgent news from the riverbanks. His presence ensures that no scoop is missed.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "cat",
+    "tabby",
+    "sage"
+  ],
+  "tokenId": 1914,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1914,
+    "name": "Moss",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "39eb1447c29c2cd101ba6f558fa7fd4125357fce9cf212220fd5e3131e355753",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:06.595Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Whiskered Watcher",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Acorn was found as a tiny kitten in the shadow of the Acropolis, where the ancient stones whispered secrets of the past. He grew into a ginger cat with a curious nature, always exploring the golden halls and gardens.",
+  "fieldLog": "Discovered in the labyrinthine gardens of the Acropolis, Acorn’s green eyes seem to hold the secrets of the past. His presence is a reminder of the mysteries that lie within the marble steps.",
+  "motto": "Seek and uncover the truth.",
+  "tags": [
+    "curious",
+    "whiskered",
+    "watchful"
+  ],
+  "tokenId": 1791,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1791,
+    "name": "Acorn",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "ac59a981e4748af8dcaa3a4be13b2010d1e0d5703066f94d4b84ae1dc6b47ae5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:11.145Z"
+}

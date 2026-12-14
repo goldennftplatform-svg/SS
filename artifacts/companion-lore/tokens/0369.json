@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Scout of the Pack",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born amidst the lush fields of Olympus Meadow, Juniper quickly earned her place as the pack scout. With her sharp senses and unerring curiosity, she navigates the meadows with ease, turning a single bark into a chorus of light.",
+  "fieldLog": "Juniper’s sharp eyes and quick paws make her the perfect guide through the dense fields of Olympus Meadow. Her presence ensures safe paths and hidden treasures are uncovered.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "scout",
+    "curious",
+    "meadow"
+  ],
+  "tokenId": 369,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 369,
+    "name": "Juniper",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Snow",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "c1fd2e0366ba81e148f9aa28d6b493e31741594fdca63dc51d916515a3f2e8da",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:47.387Z"
+}

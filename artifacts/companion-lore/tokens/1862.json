@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Maple, a golden retriever with a maple coat, was born in the Cascade Sunsets of Olympus. With a steadfast nature, he became the block-by-block keeper, ensuring every scoop was honest.",
+  "fieldLog": "Maple, the steadfast dog of the Golden Acropolis, has been seen patrolling the marble steps with his trusty leather collar. His presence is a reminder of the importance of honesty in the Olympian communities.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "dog",
+    "keeper",
+    "honesty"
+  ],
+  "tokenId": 1862,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1862,
+    "name": "Maple",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "4653e63639cd84b8a544bd2be8fb604741722dbe27b47558402db435816e1061",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:52.571Z"
+}

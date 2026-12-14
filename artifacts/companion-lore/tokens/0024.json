@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Maple Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Zinnia, a golden dog with a maple coat, was born in the grand halls of the Golden Acropolis. Her steady gaze and tranquil demeanor are said to reflect the calm stability of the city’s foundation.",
+  "fieldLog": "Zinnia, the serene guardian of the Golden Acropolis, often wanders the marble steps, her green eyes observing the world with a steady wisdom that endures the test of time.",
+  "motto": "Steadfast paws, eternal peace.",
+  "tags": [
+    "Golden",
+    "Maple",
+    "Acropolis"
+  ],
+  "tokenId": 24,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 24,
+    "name": "Zinnia",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "096705047ada7576b310456b6cb46cba228f83105c2eac49c91229c8c4f4abfe",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:24.307Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Pond",
+  "epithet": "Liquidity Frog",
+  "domain": "Moonlit Pond",
+  "temperament": "watchful",
+  "origin": "Pond resides by the serene waters of the Moonlit Pond, a guardian of the flow and ebb, ensuring that every wag finds its way home.",
+  "fieldLog": "Pond monitors the waters, ensuring the safe passage of every Siamese cat, maintaining the balance of the pond and the paths of the Olympus Companions.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "guardian",
+    "water",
+    "balance"
+  ],
+  "tokenId": 862,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 862,
+    "name": "Hazel",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "ef6b057a0a81f1a9caefaa327767ab3000b85154475ad32a7f3560b1d9c5a804",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:30.644Z"
+}

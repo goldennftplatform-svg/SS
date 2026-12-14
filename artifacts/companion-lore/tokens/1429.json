@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Swift Paws",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Wren roams the halls of the Marble Steps, a common cat with a keen sense of duty. His blue eyes and ginger coat are a testament to his enduring presence within the ancient temple.",
+  "fieldLog": "Wren often assists travelers navigating the Marble Steps, his quick movements and wise counsel making him a reliable companion. Always ready to lend a paw, he ensures the pathways are clear of danger.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "Marble Steps",
+    "Duty",
+    "Swift"
+  ],
+  "tokenId": 1429,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1429,
+    "name": "Wren",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "6e43b98c9246f0ce4291dbc6fd88937a70ac8b239f92d399039c0b61432969f3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:23.365Z"
+}

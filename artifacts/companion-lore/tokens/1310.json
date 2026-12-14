@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "Laughter’s Herald",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Echo was born in the lush meadows of Olympus, where the sun dances through the trees. A curious Corgi with a cream coat and emerald eyes, Echo was discovered by the gods themselves, who saw in it the spirit of joy and laughter.",
+  "fieldLog": "Echo is often seen frolicking in the meadows, its lime collar and flower accessory adding to its charm. It plays tirelessly, spreading laughter and playfulness among the gods and mortals alike.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "meadow",
+    "laughter",
+    "corgi"
+  ],
+  "tokenId": 1310,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1310,
+    "name": "Echo",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "3fc9bc10950051d0615e9a7ee441417b764ef56609e4bdebc022afcfb804fee4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:25.686Z"
+}

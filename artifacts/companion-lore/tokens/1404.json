@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Silver Courier",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Ginger was born under the golden rays of dawn, destined to deliver messages swiftly and accurately across the realms of Olympus. Her charcoal coat and copper eyes shimmer with the dawn’s first light, ensuring she is always ready for her morning dispatch.",
+  "fieldLog": "Ginger, the rabbit with a gold collar and laurel accessory, zips through the Golden Acropolis with unmatched speed and precision, delivering critical messages from the gods to the mortals.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "rabbit",
+    "epic",
+    "messager"
+  ],
+  "tokenId": 1404,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1404,
+    "name": "Ginger",
+    "tier": "Epic",
+    "points": 18,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "4a8692b3b9064a5e93d464e41a8859fd8d76894ef74a55e5192024ec8ab60256",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:46.060Z"
+}

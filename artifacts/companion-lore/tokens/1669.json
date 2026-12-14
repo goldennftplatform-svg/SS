@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Sunset Corgi",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born under the cascade of a sunset, Bloom was gifted with a unique coat pattern resembling the maples of Olympus, and eyes that shimmer with the promise of new beginnings.",
+  "fieldLog": "Bloom's playful demeanor and unique coat make it a rare sight, often seen frolicking in the golden light of the Acropolis. Its presence brings joy and a sense of renewal to those who witness its boundless energy.",
+  "motto": "New beginnings in every step.",
+  "tags": [
+    "playfulness",
+    "renewal",
+    "sunset"
+  ],
+  "tokenId": 1669,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1669,
+    "name": "Bloom",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "63494a0204762a0988a7bc242aa3fb08ae328e2e3a35a6bed409e9885365bb58",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:15.435Z"
+}

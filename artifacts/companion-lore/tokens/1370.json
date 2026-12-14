@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Scout of the Meadow",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Moss roamed the verdant meadows of Olympus, learning the silent language of the wind and the rustling of leaves. His sharp blue eyes and snow-white coat made him a perfect scout for the gods' domain.",
+  "fieldLog": "In Moss's presence, even the subtlest breeze seems to whisper secrets. His keen senses and playful nature make him a valuable companion in the gardens of Olympus.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "garden",
+    "meadow",
+    "scout"
+  ],
+  "tokenId": 1370,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1370,
+    "name": "Moss",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "b0276e7ed8197059e37ce2ff5f212f8acdd70900a183b6262140af39a9478eb7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:55.793Z"
+}

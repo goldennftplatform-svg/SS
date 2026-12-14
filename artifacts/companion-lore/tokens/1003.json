@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Whiskered Watcher",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Fig, a tuxedo cat with onyx coat and amber eyes, roamed the ancient marble steps, ever watchful for whispers of the past.",
+  "fieldLog": "Observed the marble steps for signs of the ancient past, noting the subtle carvings that tell tales of forgotten heroes.",
+  "motto": "Silent sentinel of stone.",
+  "tags": [
+    "Marble Steps",
+    "Watchful",
+    "Whiskered"
+  ],
+  "tokenId": 1003,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1003,
+    "name": "Fig",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "1e552b732c5cfd8c00e41bb0208dd9b0726b58f50d728432d618532ca5b50e07",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:53.933Z"
+}

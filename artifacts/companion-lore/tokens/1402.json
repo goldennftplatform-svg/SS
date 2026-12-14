@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Sniffer of Scents",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born in the golden fields of Olympus, Thyme was blessed with a keen sense of smell, inherited from his rabbit kin. His green eyes and cream coat make him stand out among the marble steps of the Acropolis, where he plays a crucial role in keeping the air pure and the transactions honest.",
+  "fieldLog": "Thyme's nimble rabbit steps lead him to the heart of the Acropolis, where he sniffs out any foul odors, real or metaphorical, ensuring the sanctity of the sacred grounds.",
+  "motto": "Sniffing out the truth",
+  "tags": [
+    "rabbit",
+    "epic",
+    "scent"
+  ],
+  "tokenId": 1402,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1402,
+    "name": "Thyme",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "c6ceefbe56fbd1055dd46e35369645a9ccd1e04e7564288be222be13d8abb7d3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:43.207Z"
+}

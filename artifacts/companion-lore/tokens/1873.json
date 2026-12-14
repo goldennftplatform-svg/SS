@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Pebble, a rare Dutch rabbit with charcoal fur and copper eyes, was born in the lush fields of Olympus Meadow. Known for its unwavering dedication, Pebble ensures that every scoop in the meadow remains honest and fair.",
+  "fieldLog": "Pebble, the steadfast guardian of the meadow, is frequently seen patrolling the gardens, ensuring that every scoop of earth is scooped honestly and fairly. Its presence brings a sense of order and reliability to the domain.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "garden",
+    "honesty",
+    "order"
+  ],
+  "tokenId": 1873,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1873,
+    "name": "Pebble",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Rabbit",
+    "breed": "Dutch",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "7f68010179ff372395aaffb579a5445cbe2d8db7cc0c28cbab541fb9e3b8ee57",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:08.918Z"
+}

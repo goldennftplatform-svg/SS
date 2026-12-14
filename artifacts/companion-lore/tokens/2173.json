@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Stargazer Prowler",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Born under the shimmering stars, Ziggy was destined to explore the shadows of the night, always on the lookout for new adventures and mysteries.",
+  "fieldLog": "Ziggy's keen eyes spot hidden glimmers in the darkness, guiding companions through the enigmatic paths of the Starry Grove.",
+  "motto": "No rug pulls in the night.",
+  "tags": [
+    "stargazer",
+    "shadows",
+    "explorer"
+  ],
+  "tokenId": 2173,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2173,
+    "name": "Ziggy",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "7832ad157398e501f331edb6658220d327d753f8fc3de20f840847e1fc58d998",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:05.774Z"
+}

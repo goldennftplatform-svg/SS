@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Bark Echo",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born within the sacred halls of the Golden Acropolis, Pepper was destined to become the pack scout of Olympus. With keen senses and an insatiable curiosity, she roams the marble steps, turning a single bark into a chorus that echoes through the gods' domains.",
+  "fieldLog": "Found near the altar of Zeus, where her bark reverberates as a thousand headlights, illuminating the path for the weary travelers.",
+  "motto": "One bark, a thousand lights.",
+  "tags": [
+    "bark",
+    "echo",
+    "scout"
+  ],
+  "tokenId": 2195,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2195,
+    "name": "Pepper",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "8cffeb4c2e77c802ec3f9af25b51fae4b2e62e62974a34ddaf4c6d614bd3f2f7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:36.631Z"
+}

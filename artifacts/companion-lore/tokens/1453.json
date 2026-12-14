@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Jester of Olympus",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Waffles, a rare calico cat with sage coat and copper eyes, was found frolicking in the lush fields of Olympus Meadow. His playful nature and mischievous antics quickly endeared him to the gods, earning him a place among them as a bringer of joy.",
+  "fieldLog": "Waffles, the playful calico with sage coat and copper eyes, was spotted leaping through the meadows of Olympus, leaving a trail of laughter in his wake. His mischievous nature and ability to light up the gardens make him a beloved companion of the gods.",
+  "motto": "No rug pulls in the meadow.",
+  "tags": [
+    "calico",
+    "playful",
+    "gardens"
+  ],
+  "tokenId": 1453,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1453,
+    "name": "Waffles",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Sage",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "e997d930cc9653ea985b9726239154d19a1153c99a532b97653ce3b99064c427",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:02.140Z"
+}

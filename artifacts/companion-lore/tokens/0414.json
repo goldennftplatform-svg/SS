@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Silver Paws",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born under the golden sunlight of Olympus Meadow, Zinnia is a ginger cat with a charcoal coat, known for her sharp curiosity and the silver collar she wears, a symbol of her role.",
+  "fieldLog": "Zinnia, the silver courier, has been seen delivering messages across the meadow, her amber eyes always alert and her steps always swift.",
+  "motto": "Silver paws, final settlement.",
+  "tags": [
+    "cat",
+    "courier",
+    "curious"
+  ],
+  "tokenId": 414,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 414,
+    "name": "Zinnia",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "54eaac95f17ebc9d8994925c24eb24d0ae0e211984fb23a1c6a04808ced2229e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:53.650Z"
+}

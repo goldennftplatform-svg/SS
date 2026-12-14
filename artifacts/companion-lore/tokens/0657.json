@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Sunlit Bandit",
+  "domain": "Golden Acropolis",
+  "temperament": "mischievous",
+  "origin": "Fern is a raccoon of the Bandit breed, her coat as golden and as unpredictable as a cascade sunset. Her amber eyes gleam with the wisdom of the golden acropolis, guiding her through the kennel with a playful yet steadfast curiosity.",
+  "fieldLog": "Found scurrying through the golden sands of the Acropolis, Fern's presence is as mysterious as the twilight. Her playful nature and sharp intellect make her a guardian of the kennel's secrets.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "mischievous",
+    "playful",
+    "regal"
+  ],
+  "tokenId": 657,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 657,
+    "name": "Fern",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "7c2ecdb4a823287bed312ef197dea620a5f7ddd28a2f9155cdb686d8e7dbc711",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:42.027Z"
+}

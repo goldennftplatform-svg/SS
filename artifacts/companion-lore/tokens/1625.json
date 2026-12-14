@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "Amber Eye",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Echo roamed the halls of the Marble Temple, her curious nature leading her to the Golden Acropolis where she found a pair of leather goggles, symbolizing her adventurous spirit.",
+  "fieldLog": "In the shimmering light of the Golden Acropolis, Echo's mapley coat shimmers, making her a striking figure among the marble steps and gardens.",
+  "motto": "Orange sun, honest paws.",
+  "tags": [
+    "curious",
+    "adventurous",
+    "shimmering"
+  ],
+  "tokenId": 1625,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1625,
+    "name": "Echo",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1f657c0d4918671b95f374d46f5506b06adeb22565963d952d8376b5c242f9f9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:12.224Z"
+}

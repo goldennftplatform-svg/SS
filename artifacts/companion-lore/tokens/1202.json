@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Olive, a rare Siamese cat with onyx fur and odd eyes, was born under the golden light of Olympus. Her role as the block-by-block keeper ensures every scoop of truth is measured and honest in the bustling streets of the Acropolis.",
+  "fieldLog": "In the heart of the Golden Acropolis, Olive patrols the marble steps, ensuring no scoop of myth or rumor is left untamed. Her gold collar and scarf are symbols of her steadfast vigilance.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "keeper",
+    "truth"
+  ],
+  "tokenId": 1202,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1202,
+    "name": "Olive",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Onyx",
+    "eyes": "Odd Eyes",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "e29b3d785b1507f0aa8cfb1b18eba0a3a030570364bfb3bfae1fa49ca31a0d2a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:45.969Z"
+}

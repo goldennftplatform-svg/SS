@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Masked Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Willow was crafted from the dreams of the ancient marble temple, where she guards the sacred path with unyielding vigilance.",
+  "fieldLog": "Willow, the rare Dalmatian with a lilac coat, was spotted near the temple's entrance, her golden collar gleaming in the golden light of the Acropolis.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "guardian",
+    "dalmatian",
+    "watchful"
+  ],
+  "tokenId": 1945,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1945,
+    "name": "Willow",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "b1f0965ea9f0a162df42d74ee8c460f8f941da85926b44e5bb204d7ca4bbec39",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:49.513Z"
+}

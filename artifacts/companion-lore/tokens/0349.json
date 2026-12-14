@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Sage Paws",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Born under the watchful gaze of the marble temples of Olympus, Indigo roams the ancient halls, seeking knowledge and wisdom in every shadow.",
+  "fieldLog": "Indigo's bandana marks his curiosity and wisdom, as he explores the Marble Steps in search of hidden treasures and lost secrets.",
+  "motto": "Wisdom paws first.",
+  "tags": [
+    "wisdom",
+    "curiosity",
+    "Olympian"
+  ],
+  "tokenId": 349,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 349,
+    "name": "Indigo",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "4da384abbecd86475974d07e81824bc18e83bc0ca8646e0ecd41e43a46ce7652",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:17.139Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Jasper, a tuxedo cat with charcoal fur and copper eyes, was found lounging in the fields of Olympus Meadow. He quickly became known for his calm demeanor and approval of every quest, no matter how absurd.",
+  "fieldLog": "Jasper, the serene governor of Olympus Meadow, is often seen napping in the sun or observing the bustling activity around him. His presence brings a sense of tranquility to the meadow, and his approval is highly sought after.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "cat",
+    "tuxedo",
+    "Olympus"
+  ],
+  "tokenId": 1682,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1682,
+    "name": "Jasper",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "73eb313eb4e9e036132a125e83eeebb2451c88aa2d5f769ccf4f9817a1428256",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:33.437Z"
+}

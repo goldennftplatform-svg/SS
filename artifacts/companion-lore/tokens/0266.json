@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Mapmaker of the Snowy Fields",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Fig, a golden dog with snow-white fur, roamed the cascading sunsets of Mount Olympus, mapping the paths of the divine with unwavering grace. His green eyes, sharp and wise, guided him through the mythic terrain, where he discovered the first map, inscribed with the secrets of the gods.",
+  "fieldLog": "In the Golden Acropolis, Fig's serene demeanor and sharp gaze revealed hidden paths and mysteries, marking the first map with his trusty lime collar. His adventures remain etched in the sands of time, a testament to his quiet cartographic prowess.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "map",
+    "wisdom",
+    "serenity"
+  ],
+  "tokenId": 266,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 266,
+    "name": "Fig",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "eedc40632bd441654ff4fd502284434f707ad084fed37f734537062e3901a639",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:16.915Z"
+}

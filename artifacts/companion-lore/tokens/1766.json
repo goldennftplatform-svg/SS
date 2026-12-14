@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "the Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Sage was born in the bustling streets of the Golden Acropolis, where the foxes are known for their sharp wit and keen observations. His amber eyes, as clear as the sunlit marble, are said to hold the wisdom of the ancient stones.",
+  "fieldLog": "Often seen trotting through the grand avenues, Sage’s bandana is a beacon of the pack. His barks echo through the city, turning into a chorus of laughter and tales.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "wisdom",
+    "observation",
+    "pack"
+  ],
+  "tokenId": 1766,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1766,
+    "name": "Sage",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "965afbcde49e9a7a4c66e20419b1a2d8bc52f8f2eb5b7c9b587e2fb2b260ee7e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:33.825Z"
+}

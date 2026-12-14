@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Green Signal Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Cedar was born under the cascade of a sunset, his onyx coat shimmering like the night sky. He learned to laugh from the gods themselves, turning their solemnity into joy with his playful spirit.",
+  "fieldLog": "Cedar's golden collar glints in the sun, a beacon of playful energy. His green eyes sparkle with mischief as he dances through the Golden Acropolis, leaving laughter in his wake.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "playfulness",
+    "laughter",
+    "sunsets"
+  ],
+  "tokenId": 1101,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1101,
+    "name": "Cedar",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "baf4bbd1c670bd332c997785e898f042377c964cce78de077f5f0e944a2ba9b3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:14.600Z"
+}

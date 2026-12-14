@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Honey, a calico cat with a ginger coat and amber eyes, was found wandering the golden streets of Olympus. Filled with a natural curiosity, she soon became known as the guardian of the Golden Acropolis, sniffing out hidden dangers and mischief.",
+  "fieldLog": "Honey, the curious calico, roams the Golden Acropolis, her keen sense of smell leading her to uncover secrets and protect the domain from unseen threats.",
+  "motto": "Nose knows; protect and find.",
+  "tags": [
+    "curious",
+    "cat",
+    "guardian"
+  ],
+  "tokenId": 16,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 16,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "c5d4c8fc51433b0a408becc78bc3386aadc6247250215de602a3f000e27bafae",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:12.425Z"
+}

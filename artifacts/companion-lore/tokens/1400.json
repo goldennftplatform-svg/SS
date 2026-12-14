@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Moss roamed the lush fields of Olympus Meadow, where the flowers whispered tales of the gods. His keen curiosity led him to the sacred gardens, where he became the block-by-block keeper, ensuring every scoop of dirt was honest.",
+  "fieldLog": "In the Gardens, Moss patrols the flower beds, ensuring the dirt is always honest. His blue eyes and cream coat blend into the landscape, making him the perfect guardian of the sacred soil.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "gardens",
+    "dog",
+    "keeper"
+  ],
+  "tokenId": 1400,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1400,
+    "name": "Moss",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "fd4793c43b649eb7679d8367231e5a49c3616dd4c9354cb399602612f3d991a6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:40.111Z"
+}

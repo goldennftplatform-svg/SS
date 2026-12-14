@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Routes and Restores",
+  "domain": "Moonlit Pond",
+  "temperament": "steadfast",
+  "origin": "Vesper was born under the shimmering moon, guiding lost souls and playful pups back to safety. Her calm presence ensures that no wag is left behind.",
+  "fieldLog": "Witness Vesper's unyielding loyalty as she navigates the Moonlit Pond, ensuring every lost otter is found and brought home. Her steadfast nature makes her a guardian of the pond’s tranquility.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "loyalty",
+    "tranquility",
+    "navigation"
+  ],
+  "tokenId": 873,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 873,
+    "name": "Vesper",
+    "tier": "Epic",
+    "points": 18,
+    "species": "Otter",
+    "breed": "River",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "2c5e6fe2a19be79e049f6b47f1d95bc9607b60c1dca473f65f688d9d1ae7a4b6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:45.816Z"
+}

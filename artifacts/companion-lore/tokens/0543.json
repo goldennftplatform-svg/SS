@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Liquidity Paws",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Fig roams the starry fields of the Starry Grove, guiding lost wags back to their owners with serenity and grace.",
+  "fieldLog": "Observed Fig navigating the starry skies, ensuring every wag finds its way home with unwavering calm and precision.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "starry",
+    "serene",
+    "paws"
+  ],
+  "tokenId": 543,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 543,
+    "name": "Fig",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "13d7a79cbb09efa3290cc3f5635f7b896d37fe3a44fa5af05f126c2d67653652",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:58.612Z"
+}

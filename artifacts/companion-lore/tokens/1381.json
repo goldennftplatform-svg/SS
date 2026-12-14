@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Proof of Scoop",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born in the shadow of the Marble Temple, Yuzu quickly learned the value of quick wit and stealth. His keen eyes and sharp bark made him the perfect scout for the Olympus Companions.",
+  "fieldLog": "Yuzu’s agile form and sharp senses make him an invaluable scout. His presence alone can turn a simple mission into a grand adventure.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "scout",
+    "raccoon",
+    "stealth"
+  ],
+  "tokenId": 1381,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1381,
+    "name": "Yuzu",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "cc7ba7f31cc170c04752e3f5285918affb62eee8d12282a86a1d9df1cc5a6b0d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:11.520Z"
+}

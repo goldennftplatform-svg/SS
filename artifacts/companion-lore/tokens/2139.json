@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "The Sniffer",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Bloom roamed the Gardens of Olympus, where the flowers whispered secrets and the breeze carried tales. His onyx coat and amber eyes made him a natural for sniffing out mischief and misdeeds.",
+  "fieldLog": "Bloom's keen sense of smell allows him to detect the faintest whispers of trouble in the Gardens, ensuring the purity of the sacred grounds.",
+  "motto": "Sniffing out truth, tail wagging trust.",
+  "tags": [
+    "dog",
+    "gardens",
+    "sniffer"
+  ],
+  "tokenId": 2139,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2139,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "c682154da40c3191efb6aed4b3cde76ebd3507e256173de0ade0e4b23a2655d1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:18.800Z"
+}

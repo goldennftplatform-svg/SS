@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Wren was born in the shadows of the marble temple, where the golden rays of dawn kiss the ancient stones. She was destined to be the fastest of the dogs, a messenger of the gods, tasked with delivering messages from the heights of Olympus to the mortal world below.",
+  "fieldLog": "Wren patrols the Golden Acropolis, her ginger coat gleaming in the sun. Her blue eyes scan the horizon, always on alert for the morning dispatch. A leather collar adorned with a small silver medallion marks her as the trusted courier of the gods.",
+  "motto": "Silver courier, steadfast heart.",
+  "tags": [
+    "dog",
+    "messenger",
+    "marble temple"
+  ],
+  "tokenId": 381,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 381,
+    "name": "Wren",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "34fc052a26a5ff229c8f4403c9264431553b2839569458d20eb61501883677ed",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:05.319Z"
+}

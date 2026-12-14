@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Silent Cartographer",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Juniper, a Shiba with a snow-white coat, roamed the Starry Grove, mapping its secrets with unassuming curiosity. Her green eyes held the wisdom of ages, hidden behind a veil of quietude.",
+  "fieldLog": "Found Juniper near the ancient oak in the Starry Grove. Her presence, though subtle, reveals the intricate maps she has etched into the very fabric of the grove’s history.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "maps",
+    "quiet",
+    "wisdom"
+  ],
+  "tokenId": 222,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 222,
+    "name": "Juniper",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "e42352580cd962306f4e9802f93ff2e510f1c5f17c9888a7e7251f0e9e0958f0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:16.069Z"
+}

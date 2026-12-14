@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Liquidity Husky",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Jasper, a playful husky with snow-white fur and amber eyes, roamed the Starry Grove, ensuring that every lost wag found its way back home, earning him the title of the liquidity frog.",
+  "fieldLog": "Jasper, the Snow-coated Husky of Starry Grove, is known for his swift and playful nature, always ready to guide lost wags back to their owners.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "wag",
+    "starry",
+    "hound"
+  ],
+  "tokenId": 1874,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1874,
+    "name": "Jasper",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "3917cb635ef631ecf51416eda2d4403bdf0d7864b7cd70dea03594ec50dabdce",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:10.304Z"
+}

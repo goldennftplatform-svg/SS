@@ -1,0 +1,38 @@
+{
+  "title": "Cascade Sniffer",
+  "epithet": "Pork's Pup",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Fern, a Shiba with a keen nose, was born under the cascade of a golden sunset. Her green eyes sparkled with curiosity, always ready to sniff out the next adventure.",
+  "fieldLog": "Fern, the playful Shiba with a snow-white coat, roams the Golden Acropolis, her nose leading her to uncover mysteries and mischief alike.",
+  "motto": "Nose to the grind, tail between my legs.",
+  "tags": [
+    "sniffer",
+    "adventure",
+    "curiosity"
+  ],
+  "tokenId": 434,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 434,
+    "name": "Fern",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "2b09db078cde790e6bc74bf66bb821d73453165f93e673ebb4193969cccde4cb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:23.217Z"
+}

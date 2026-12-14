@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "In the Golden Acropolis, Ziggy, a Dalmatian with onyx fur and amber eyes, was born under the cascade of a sunset. His keen sense of smell and unwavering vigilance make him a guardian of the sacred grounds.",
+  "fieldLog": "Ziggy, the Dalmatian of the Golden Acropolis, has been known to sniff out anomalies in the sacred groves, ensuring the purity of the mythic aura.",
+  "motto": "Guardian of the golden light",
+  "tags": [
+    "Dalmatian",
+    "Onyx",
+    "Amber"
+  ],
+  "tokenId": 786,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 786,
+    "name": "Ziggy",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "e9fe791f6322305899824c3ad91b2a49a129119ba4ed1ed116ff011f331b8996",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:43.992Z"
+}

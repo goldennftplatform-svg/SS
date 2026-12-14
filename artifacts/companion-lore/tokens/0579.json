@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Swift Messenger",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Opal roamed the realms of Olympus, delivering messages swiftly and faithfully. Her cream coat and blue eyes are a testament to her keen senses and the trust placed in her by the gods.",
+  "fieldLog": "Opal's golden collar and bandana make her easy to spot, yet her swift paws ensure she delivers messages without delay. Her demeanor is always alert and inquisitive, as if she's always on the lookout for new adventures.",
+  "motto": "swift paws, final settlement",
+  "tags": [
+    "swift",
+    "faithful",
+    "messenger"
+  ],
+  "tokenId": 579,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 579,
+    "name": "Opal",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "85f061058d40437668e8f77a0f2f396ef85256c978adb2985800669d3db06b56",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:51.749Z"
+}

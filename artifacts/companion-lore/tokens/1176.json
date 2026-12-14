@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Good-Boy Governor",
+  "domain": "Marble Steps",
+  "temperament": "serene",
+  "origin": "Sorrel was born under the watchful gaze of the Marble Steps, where he learned the art of governance and the importance of approval. His serene demeanor and wise eyes have made him a trusted advisor to many.",
+  "fieldLog": "Sorrel's presence is as calming as the Marble Steps themselves, often seen pacing the steps with a thoughtful expression, offering sage advice to adventurers in need. His approval is highly sought after.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "governance",
+    "wisdom",
+    "approval"
+  ],
+  "tokenId": 1176,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1176,
+    "name": "Sorrel",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "ca61f9c17788bc42dad89837045e061a8e01faece505c3d729aa1a87c1d04546",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:07.669Z"
+}

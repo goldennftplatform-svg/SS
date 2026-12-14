@@ -1,0 +1,38 @@
+{
+  "title": "Rune",
+  "epithet": "Block-by-Block Guardian",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Rune was born under the watchful gaze of the Marble Steps, where the ancient stones whispered tales of duty and honor. From a young age, he was chosen to protect the sacred ground and ensure that no mischief went unchecked.",
+  "fieldLog": "Rune patrols the Marble Steps with unwavering loyalty, often seen leading wayward spirits back to the path of righteousness. His presence is a reassuring balm to the weary travelers seeking solace.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "husky",
+    "guardian"
+  ],
+  "tokenId": 773,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 773,
+    "name": "Rune",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Halo",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "441d39e44ed1cad059efd7b9406dd5a33cb1c59d2452bad06a06b19c4e67f578",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:26.025Z"
+}

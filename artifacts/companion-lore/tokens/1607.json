@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Jester of the Paws",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Born under the watchful gaze of the marble temple, Juniper learned to find humor in the chaos. Her playful spirit brought laughter and light to the otherwise serious Olympians.",
+  "fieldLog": "Juniper's cream coat and green eyes make her a familiar sight on the Marble Steps. She often shares her joy with visitors, spreading laughter wherever she goes.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "dalmatian",
+    "fun"
+  ],
+  "tokenId": 1607,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1607,
+    "name": "Juniper",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "85c18c0c8fb13aed53f5fe82eb8a729a8547107a6c48e4acf7dce395ab7c62ea",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:47.161Z"
+}

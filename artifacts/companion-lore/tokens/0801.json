@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Guardian of the Whispering Paths",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Sage roamed the Starry Grove, a guardian of ancient wisdom, keeping the secrets of the night safe from prying eyes.",
+  "fieldLog": "Sage often befriends travelers at the edge of the Starry Grove, offering guidance and protection as they navigate the hidden paths.",
+  "motto": "Guardian of the Whispering Paths",
+  "tags": [
+    "wisdom",
+    "night",
+    "guardian"
+  ],
+  "tokenId": 801,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 801,
+    "name": "Sage",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "4c3040c52a9ee1ccccea51510d5e930fd2442ed37f60faa896b2386690853329",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:04.366Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Silver Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Poppy roams the meadows of Olympus, delivering messages swiftly and accurately, ensuring no dispatch is ever delayed.",
+  "fieldLog": "Spotted bounding across the Golden Acropolis, delivering urgent messages with unmatched speed and precision.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "tuxedo",
+    "messengers"
+  ],
+  "tokenId": 634,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 634,
+    "name": "Poppy",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "1a8a3d35073de21262ac03aabb5145c2053671998147fc8dfe18d83fdde191ef",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:08.638Z"
+}

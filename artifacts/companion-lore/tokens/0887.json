@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Swift Messenger",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Honey was born in the lush gardens of Olympus, where the air is sweet with the scent of nectar. Her playful spirit and keen sense of direction have made her the preferred messenger among the gods and demigods.",
+  "fieldLog": "In the gardens, Honey dashes between the flowers, delivering messages with the grace of a dancing breeze. Her loyalty and speed are unmatched, making her a valuable companion in the bustling heart of Olympus.",
+  "motto": "Honey never misses a beat.",
+  "tags": [
+    "Messenger",
+    "Playful",
+    "Swift"
+  ],
+  "tokenId": 887,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 887,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "01b44eec946b5ff069a3b353b90acef280581e085dc606ff6b4fff6ead5e2d62",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:06.334Z"
+}

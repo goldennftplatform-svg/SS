@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Liquidity Husky",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Mochi roams the moonlit ponds of Olympus, guiding lost souls back to their homes with a wag and a comforting bark.",
+  "fieldLog": "Witness Mochi’s playful antics as he navigates the serene waters, ensuring no wag is left behind in the vast meadows of Olympus.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "hound",
+    "compassion",
+    "navigation"
+  ],
+  "tokenId": 411,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 411,
+    "name": "Mochi",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "bf8578164102e95c132eac76be3da6bddb2fd611bed53c1f1379271153510d02",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:49.176Z"
+}

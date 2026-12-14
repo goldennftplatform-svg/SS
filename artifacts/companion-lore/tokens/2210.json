@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "The Approved Governor",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Ziggy, a rare pug with snow-white fur and odd eyes, is the governor of the Marble Steps. Known for his clean hands and loud paws, he ensures every quest is deemed worthy.",
+  "fieldLog": "Spot the rare pug, Ziggy, with his snow-white coat and odd eyes. He is the governor of the Marble Steps, always approving quests with his steadfast approval.",
+  "motto": "Doge knows: the good-boy governor who approves every ridiculous quest.",
+  "tags": [
+    "dog",
+    "pug",
+    "approval"
+  ],
+  "tokenId": 2210,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2210,
+    "name": "Ziggy",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Snow",
+    "eyes": "Odd Eyes",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "66479c30bdd68a7c232f5160b55b1f34815be0cdf0d4a53a20785ee2a135c2f3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:57.916Z"
+}

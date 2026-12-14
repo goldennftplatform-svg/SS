@@ -1,0 +1,38 @@
+{
+  "title": "Rune the Good-Boy",
+  "epithet": "Governor's Pup",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Rune was born in the heart of Olympus Meadow, destined to lead. His serene demeanor and unwavering approval of all quests earned him the title of the good-boy governor.",
+  "fieldLog": "Rune, the serene cat, is often found in the Golden Acropolis, where his calm presence and approval of any quest can be seen. His scarf and leather collar make him easily recognizable among the gods and heroes.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "serene",
+    "approval",
+    "good-boy"
+  ],
+  "tokenId": 1308,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1308,
+    "name": "Rune",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "0a9173afadb275049645f128c2276429de9bfbd81970a89a8eb6ac855443c638",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:22.708Z"
+}

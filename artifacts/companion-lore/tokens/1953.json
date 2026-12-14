@@ -1,0 +1,38 @@
+{
+  "title": "Uma the Scout",
+  "epithet": "the Flashing Ginger",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Uma roams the lush gardens of Olympus, her green eyes always on the lookout for new adventures. Her quicksilver presence and sharp bark can summon the attention of all who hear it.",
+  "fieldLog": "Witness Uma’s agile leaps and sharp barks as she navigates the gardens, turning simple sights into tales of wonder and discovery.",
+  "motto": "One bark, a thousand headlights.",
+  "tags": [
+    "dog",
+    "shiba",
+    "curiosity"
+  ],
+  "tokenId": 1953,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1953,
+    "name": "Uma",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "e5d30089149645a3671e522567c9d31db921264f70af235df53751fdfef725e9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:00.733Z"
+}

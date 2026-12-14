@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Pond",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Acorn, the tuxedo cat with odd eyes, was found wandering near the marble temple, his paws leading him to the serene waters of the Moonlit Pond. Here, he discovered his role as the liquidity frog, ensuring every lost wag finds its way back home.",
+  "fieldLog": "Acorn, the curious tuxedo cat, was spotted near the marble temple, his odd eyes leading him to the calm waters of the Moonlit Pond, where he became the liquidity frog, guiding lost wags to safety.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "odd eyes",
+    "liquid"
+  ],
+  "tokenId": 1269,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1269,
+    "name": "Acorn",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Sage",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "30e59854b329d5d63be17f9f93a2b540b38eec5235fa39e10e02f691e657c861",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:23.966Z"
+}

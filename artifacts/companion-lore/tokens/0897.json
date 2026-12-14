@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Pack Scout Shib",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Waffles was found wandering the Starry Grove, his onyx fur glistening under the moonlight. He quickly proved his worth as a pack scout, turning a single bark into a chorus of lights.",
+  "fieldLog": "Waffles, the starlit messenger, leaves trails of glowing light in his wake, guiding the pack through the darkest nights.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "pack",
+    "scout",
+    "starry"
+  ],
+  "tokenId": 897,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 897,
+    "name": "Waffles",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "3bcc629a9ab2a62c8fe7ce83920a869805f91eef0928379ccb7baaa1d126d628",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:21.024Z"
+}

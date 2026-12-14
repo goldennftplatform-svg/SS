@@ -1,0 +1,38 @@
+{
+  "title": "Hazel the Onyx",
+  "epithet": "Guardian of the Path",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Hazel roamed the sacred meadows of Olympus, where the fields of clover and golden wheat whispered secrets to the breeze. Her keen curiosity and protective nature made her the perfect guardian of the hidden path.",
+  "fieldLog": "In the heart of the meadow, Hazel marks the path with her onyx coat, ensuring the safety of those who follow. Her presence is a silent sentinel in the verdant landscape.",
+  "motto": "Proof of heart, proof of path.",
+  "tags": [
+    "Guardian",
+    "Curiosity",
+    "Meadow"
+  ],
+  "tokenId": 141,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 141,
+    "name": "Hazel",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Rabbit",
+    "breed": "Dutch",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "05c76666d87512175595b3a1d6b78c335d4279b284f623d102999d27e984b983",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:17.215Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "bold",
+  "origin": "Cedar was born under the golden light of Olympus, destined to lead the pack. His amber eyes and maple coat reflect the warmth of the sunset, guiding his path with unwavering determination.",
+  "fieldLog": "Cedar's star charm glows in the night, marking trails and ensuring the pack finds its way. His boldness and speed make him an invaluable guide in the Olympian gardens.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "pack",
+    "guidance",
+    "determination"
+  ],
+  "tokenId": 2074,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2074,
+    "name": "Cedar",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "4e488726ce44a705b2599cf1eb6d5c0a5b9a1b1192ca46d50cbdadfdda0e2529",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:48.680Z"
+}

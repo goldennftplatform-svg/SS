@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Snowcoat",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born under the cascade of a golden sunset, Yuzu's fur glows like fresh snow on the marble steps of Olympus. Her playful spirit is a beacon of joy, often seen frolicking among the gods and mortals alike.",
+  "fieldLog": "Yuzu’s playful antics have earned her the affection of many. Her snow-white coat and green eyes stand out in the Golden Acropolis, making her a beloved figure among the companions. Her presence is a reminder of the simple joys in life.",
+  "motto": "Snow and play, Yuzu’s way.",
+  "tags": [
+    "snow",
+    "dog",
+    "corgi"
+  ],
+  "tokenId": 856,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 856,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "17f494b491711c941d89db925be9dbafe8e3fdb20bca304fc25a50fed010498b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:22.395Z"
+}

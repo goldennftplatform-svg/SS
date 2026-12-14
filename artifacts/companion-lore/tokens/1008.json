@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Silver Messenger",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Biscuit, a Bandit Raccoon, was entrusted with the sacred task of delivering messages across Olympus. His charcoal coat and blue eyes make him both stealthy and wise, ensuring no missives are ever delayed.",
+  "fieldLog": "Biscuit, the Bandit Raccoon, zips through the meadows with messages, his golden collar glinting under the sun. A flower in his fur adds a touch of whimsy to his solemn duty.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "messenger",
+    "Olympus",
+    "raccoon"
+  ],
+  "tokenId": 1008,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1008,
+    "name": "Biscuit",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "7a74cdfade9178e6a7cc04c59a77eefd275bd3e97cbf1126483c2585792e54e5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:01.451Z"
+}

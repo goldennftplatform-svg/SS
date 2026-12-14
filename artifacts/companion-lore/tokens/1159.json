@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Pond's Pooch",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Juniper was born in the cool waters of the Moonlit Pond, where she developed her quick and nimble nature. Her role as the liquidity frog’s loyal companion ensures that every lost wag finds its way home.",
+  "fieldLog": "Found near the Moonlit Pond, Juniper is known for her playful energy and her ability to guide lost Shiba wag-tails back to safety. Her sage coat blends perfectly with the night, making her a stealthy yet friendly guardian.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "shiba",
+    "pond"
+  ],
+  "tokenId": 1159,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1159,
+    "name": "Juniper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "147bdaf45d1887691266aeb34d95abf9a508e98db2c9140193dcfb05edd84dd5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:42.370Z"
+}

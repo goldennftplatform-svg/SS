@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Pork",
+  "domain": "Marble Steps",
+  "temperament": "mischievous",
+  "origin": "Sorrel, a curious tabby cat with a cream coat and blue eyes, roams the ancient Marble Steps, often sniffing out trouble and mischief among the marble statues and visitors.",
+  "fieldLog": "Sorrel, the oinker of the mempool, was spotted near the Temple of Athena, using her sharp senses to investigate a suspicious transaction. Her presence ensured the transaction was completed with integrity.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "cat",
+    "marble",
+    "sniffer"
+  ],
+  "tokenId": 1259,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1259,
+    "name": "Sorrel",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "db52b77fc36c46dc8f08743458ecb7a8da8bc6497d3a83ee02ad11aa84cbb39c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:09.164Z"
+}

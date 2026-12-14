@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Dune was born under the golden rays of the Acropolis, where the morning sun whispers secrets to the marble steps. Known for its keen intelligence and agility, Dune has always been a swift courier, delivering messages with unmatched precision.",
+  "fieldLog": "Found in the bustling market of Olympus Meadow, Dune is a Siamese cat with a cream coat and copper eyes, often seen wearing a leather collar adorned with a sparkling Star Charm. Its presence is a reminder of the swift and silent courier who ensures messages are delivered without delay.",
+  "motto": "Swift paws, final settlement.",
+  "tags": [
+    "messanger",
+    "cat",
+    "olympus"
+  ],
+  "tokenId": 1459,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1459,
+    "name": "Dune",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "56ac50935e562e35893bb4623a0a01a9a2e5b6a2151425e20e7d6087e45ecf7f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:11.421Z"
+}

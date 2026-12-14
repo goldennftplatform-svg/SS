@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Pack Scout Shib",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born beneath the marble steps of Olympus, Acorn quickly learned to bark with power, turning a single bark into a chorus of lights. His curiosity and agility made him the perfect pack scout, always ready to explore the mysteries of the Golden Acropolis.",
+  "fieldLog": "Acorn's barks illuminate hidden paths and reveal treasures in the Golden Acropolis. His keen eyes and alert nature make him an invaluable guide to the companions.",
+  "motto": "One bark, a thousand headlights.",
+  "tags": [
+    "bark",
+    "light",
+    "explorer"
+  ],
+  "tokenId": 83,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 83,
+    "name": "Acorn",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "c53072effc4df6237f9b0dfb7da32bce836d087c5daaee26133fa18b5e30ac68",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:52.066Z"
+}

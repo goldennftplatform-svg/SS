@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Sunlit Meanderer",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Fig, a calico cat with a cream coat and green eyes, was found wandering the golden streets of Olympus, where the sun bathes everything in a cascade of warm hues. Her presence is said to bring peace and clarity to those who can see her.",
+  "fieldLog": "Fig, the serene sunlit meanderer, is often spotted padding through the golden streets of Olympus. Her bandana adds a playful touch to her regal demeanor, making her a favorite among the Olympians.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "cat",
+    "golden",
+    "peace"
+  ],
+  "tokenId": 1878,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1878,
+    "name": "Fig",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "991ea50060f2fd26f2c6a76a11693ad350031cb643b2ab985c0dbc51bd759991",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:16.262Z"
+}

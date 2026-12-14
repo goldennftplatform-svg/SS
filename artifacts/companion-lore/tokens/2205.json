@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Pork",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Mochi roams the lush meadows of Olympus, ever on the lookout for mischief and mayhem. His keen sense of smell helps him detect any foul play in the mempool of transactions.",
+  "fieldLog": "Mochi’s presence in the meadows is a sign of prosperity and good fortune. His blue eyes and tuxedo coat make him a striking figure among the flora.",
+  "motto": "Pork knows: clean hands, loud paws.",
+  "tags": [
+    "mischief",
+    "meadow",
+    "cat"
+  ],
+  "tokenId": 2205,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2205,
+    "name": "Mochi",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "6014a664f2f72c2c56f9b45d4a3d78dcef5dba1f5163218db694da2e6d2508d5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:51.105Z"
+}

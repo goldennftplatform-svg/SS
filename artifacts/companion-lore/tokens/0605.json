@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born in the golden light of the Acropolis, Honey roamed the marble steps, following the whispers of the ancient stones and the secrets they held.",
+  "fieldLog": "Honey's keen eyes and curious nature have led her to the cascading fountains, where she delivers timely news to the citizens of Olympus.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "cat",
+    "tuxedo",
+    "amber"
+  ],
+  "tokenId": 605,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 605,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "95b521dd47c08499634f9ad0f5354c0a4add5a589ec1c76ad9e7d430d753a0df",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:27.912Z"
+}

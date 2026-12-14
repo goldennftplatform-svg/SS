@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Yarrow, a tuxedo cat with charcoal coat and amber eyes, was found basking in the golden light of the Acropolis. Known for his calm demeanor and approval of all quests, he was quickly named the good-boy governor of Olympus.",
+  "fieldLog": "Yarrow, the serene good-boy governor, is often spotted lounging atop the Acropolis, his presence a beacon of tranquility and approval for all who seek his blessing.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "cats",
+    "Olympus",
+    "approval"
+  ],
+  "tokenId": 1033,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1033,
+    "name": "Yarrow",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "98d8ca46c330b08730042bb168be475e450932431d1d9b71a5501110f7184b1d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:36.206Z"
+}

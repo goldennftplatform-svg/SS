@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Scout of the Stars",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Zinnia was born under the watchful gaze of the stars, her green eyes reflecting the cosmic mystery that surrounds her. She prowls the skies of Olympus, her tuxedo coat a map of the constellations.",
+  "fieldLog": "Zinnia's sharp green eyes spot the faintest star, turning a simple glow into a beacon of guidance. Her playful nature makes her the perfect scout for navigating the mysteries of the night.",
+  "motto": "No rug pulls in the starry night.",
+  "tags": [
+    "starry",
+    "curious",
+    "navigator"
+  ],
+  "tokenId": 2118,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2118,
+    "name": "Zinnia",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Goggles",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "037dfd4ebd8ff737413ca8eb98abcc0feb12ab2416cdde26cec34c6e76ffb0f7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:49.328Z"
+}

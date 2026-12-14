@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Maple the Meticulous",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Maple, a serene Dutch rabbit with a golden coat, was born in the opulent Golden Acropolis. Known for her meticulous nature, she spent countless hours mapping the vast grounds, ensuring no corner went uncharted.",
+  "fieldLog": "Discovered a hidden path leading to a secluded garden within the Golden Acropolis, marked by an ancient, golden compass. Only the most patient and observant companions can find it.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "meticulous",
+    "golden",
+    "mapper"
+  ],
+  "tokenId": 13,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 13,
+    "name": "Maple",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Rabbit",
+    "breed": "Dutch",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "3160897f722ebc078d6cc737ae04a2ab3552cd93ed89937ad876934794ece110",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:08.115Z"
+}

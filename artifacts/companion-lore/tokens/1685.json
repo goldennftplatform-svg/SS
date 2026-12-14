@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Map-Hider",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Ginger roamed the meadows of Olympus, always curious about the world beyond. She found a way to leave marks without drawing attention, ensuring the safety of her discoveries.",
+  "fieldLog": "Ginger left subtle paths and markers in the meadows, guiding travelers unseen. Her green eyes saw what others missed, embedding her in the landscape’s lore.",
+  "motto": "Mark the path, stay unseen.",
+  "tags": [
+    "mystery",
+    "navigator",
+    "meadow"
+  ],
+  "tokenId": 1685,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1685,
+    "name": "Ginger",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "35cd0e848cb3c8cb42fda12bfbdf7aa6f39b266acd05003f273dd56ae3bc5b54",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:37.514Z"
+}

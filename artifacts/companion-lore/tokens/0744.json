@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Silver Courier",
+  "domain": "Mythic Aura",
+  "temperament": "steadfast",
+  "origin": "In the hazy dawn of Mythic Aura, Jasper was born under the watchful gaze of the gods. His lineage, though humble, is steeped in the sacred duties of the realm, ensuring no task is ever left untended.",
+  "fieldLog": "Jasper, the steadfast silver courier, carries the weight of the gods' will across the realms, his blue eyes never straying from his purpose. His charcoal coat and leather collar are but a shadow of the honor he bears.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "mythic",
+    "honesty",
+    "duty"
+  ],
+  "tokenId": 744,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 744,
+    "name": "Jasper",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "7b01039b00a02a8cc867984e7db6ad576c91538c32701fcfd5e32b177cddf914",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:45.630Z"
+}

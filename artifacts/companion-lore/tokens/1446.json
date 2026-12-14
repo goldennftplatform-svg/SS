@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Whiskered Watchman",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Basil was born in the shadow of the Golden Acropolis, where he learned to discern the subtle signs of mischief and deceit. His keen eyes and curious nature make him an adept guardian of the sacred grounds.",
+  "fieldLog": "Basil's sage coat and amber eyes make him an adept tracker of those who tamper with the sanctity of the Acropolis. His scarf and leather collar are his trusted allies in discerning the truth.",
+  "motto": "In shadows, truths are found.",
+  "tags": [
+    "guardian",
+    "sage",
+    "tracker"
+  ],
+  "tokenId": 1446,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1446,
+    "name": "Basil",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "4e406cd455d0c0e1aa5019114a626abc312781cb31ea44e2a4971044f8ff794b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:50.052Z"
+}

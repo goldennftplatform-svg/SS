@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Mystic Paws",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Poppy roamed the lush gardens of Olympus, her calico coat blending with the flowers, and her onyx fur a shadow among the light. Her blue eyes held the wisdom of the meadow, guiding travelers with quiet grace.",
+  "fieldLog": "Found meandering through the meadow, Poppy's curious nature led her to discover the hidden paths and secrets of the garden. Her presence adds a touch of mystery to the serene landscape.",
+  "motto": "curiouser and curiouser",
+  "tags": [
+    "mystic",
+    "garden",
+    "cat"
+  ],
+  "tokenId": 1582,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1582,
+    "name": "Poppy",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "e0c7b41a9b7a765da3595219d25765830c938e79d4eed835ac959cce51f1ae4b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:12.096Z"
+}

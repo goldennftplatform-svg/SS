@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Whiskered Watcher",
+  "domain": "Starry Grove",
+  "temperament": "watchful",
+  "origin": "Fern was found under the stars, a stray Siamese with a charcoal coat and green eyes. Her presence in the gardens is said to bring good fortune and clarity to the realm.",
+  "fieldLog": "Fern's bandana and leather collar are common sights in the gardens, but her true nature remains a mystery, keeping watch over the realm from her perch under the starlight.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "Starry",
+    "Grove",
+    "Watchful"
+  ],
+  "tokenId": 1537,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1537,
+    "name": "Fern",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "e1f1b955e1e371b9cbc2f6772e20886f436241ceb8ad88b9312f2793f6cc9b53",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:06.682Z"
+}

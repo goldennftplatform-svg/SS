@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "The Honest Sun",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Vesper was born under the cascade of sunset light, where the golden Acropolis glitters with the wisdom of ages. Her odd eyes reflect the mysteries of the cosmos, and her presence brings calm to all who gaze upon her.",
+  "fieldLog": "Wanders the Golden Acropolis at dusk, her odd eyes scanning the horizon, ensuring the truth of the setting sun is never hidden.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "sunset",
+    "wisdom",
+    "calm"
+  ],
+  "tokenId": 1933,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1933,
+    "name": "Vesper",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Onyx",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "039aa914519f0b64a13a5524c68e3f96f08421f4b2146bdab6c96500f7abb32a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:32.556Z"
+}

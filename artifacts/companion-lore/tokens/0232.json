@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Green Signal Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Jasper, born under the cascade sunset, discovered the joy of laughter in the heart of Olympus. As a capybara of Zen breed, his cream coat and green eyes sparkled with mischief, teaching the gods to embrace chaos in jest.",
+  "fieldLog": "Found amidst the golden ruins, Jasper's playful spirit is evident in his cream coat and green eyes. His bandana and leather collar hint at his role as a guardian of laughter and chaos.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "laughter",
+    "chaos",
+    "mischief"
+  ],
+  "tokenId": 232,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 232,
+    "name": "Jasper",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "75547a4a1447f274f882d07099c2f298ee9b9e3429c8f53bbc56a72b31fd914b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:29.914Z"
+}

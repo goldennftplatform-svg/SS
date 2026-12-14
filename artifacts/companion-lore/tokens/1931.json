@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Proof of Scoop",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Yarrow was born under the golden rays of the Acropolis, where the light of wisdom and courage guides the denizens. Always on the lookout for new discoveries, this Arctic Fox delights in uncovering hidden truths.",
+  "fieldLog": "Yarrow’s bandana has seen countless adventures, from deciphering ancient inscriptions to guiding lost travelers to safety. Its soft cream coat and copper eyes remain ever vigilant.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "fox",
+    "arctic",
+    "adventure"
+  ],
+  "tokenId": 1931,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1931,
+    "name": "Yarrow",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6cea25b7b3dc91244edd798686cc622e5c6bb0a31d1f586f2d3a7b07f781fcbd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:29.885Z"
+}

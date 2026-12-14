@@ -1,0 +1,38 @@
+{
+  "title": "Moonlit Whisper",
+  "epithet": "Nyx's Feline Messenger",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Fern, a rare calico cat with onyx fur and copper eyes, roamed the shadowy banks of the Moonlit Pond, often seen darting between the whispers of the night. Her playful nature and keen senses made her a valued companion to the denizens of the pond.",
+  "fieldLog": "Spotted under a silver moon, Fern, the playful cat with onyx fur and copper eyes, was seen frolicking through the misty waterside, her presence felt by all who dwell in the enigmatic Moonlit Pond.",
+  "motto": "Whispers in the night are mine to hear.",
+  "tags": [
+    "cat",
+    "moonlit",
+    "whisper"
+  ],
+  "tokenId": 2175,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2175,
+    "name": "Fern",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "7232412ee50cc0d3fa810af7d223ebdab073257d1fb5a22a9b6a64757693eb03",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:08.594Z"
+}

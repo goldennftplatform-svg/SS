@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Liquidity Cat",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Bloom was born under the glow of the moon, his ginger fur a beacon in the night. His playful nature ensures every lost wag is returned home, earning him the title of the liquidity frog’s feline counterpart.",
+  "fieldLog": "Bloom’s playful antics and keen eyesight ensure the safe return of any lost wag in the realm, making him indispensable in the Moonlit Pond.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "amber eyes",
+    "ginger"
+  ],
+  "tokenId": 1214,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1214,
+    "name": "Bloom",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "969d1e5b78a50469f697841533b9866416a0bacde09b9890883a8153dd9a1334",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:03.294Z"
+}

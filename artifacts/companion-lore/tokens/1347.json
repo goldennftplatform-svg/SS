@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Corgi of the Marble Steps",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Willow, a corgi with a cream coat and copper eyes, was found wandering near the ancient marble temple. Known for her playful demeanor, she now serves as a guardian and guide to the sacred grounds.",
+  "fieldLog": "Willow, the playful corgi, often leads explorers through the Marble Steps with her mischievous antics, ensuring they find their way to the hidden treasures of the temple.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "corgi",
+    "guardian"
+  ],
+  "tokenId": 1347,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1347,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "21789eed15f783f3dbe2d1a3df00725b33ea8c8cc9afe77a024d9db7e85d5a8b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:21.085Z"
+}

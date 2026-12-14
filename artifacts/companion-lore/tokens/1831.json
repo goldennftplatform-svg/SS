@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Born under the watchful gaze of the stars, Honey's charcoal coat and green eyes reflect the wisdom of the cosmos. Her curiosity often leads her on adventures through the mythic grove.",
+  "fieldLog": "Honey's keen sense of smell helps her detect anomalies in the grove, often leading her to uncover hidden treasures or warn of danger. Her presence is a beacon of curiosity and discovery.",
+  "motto": "Where shadows meet the light, Honey sniffs out truth.",
+  "tags": [
+    "curious",
+    "watchful",
+    "starry"
+  ],
+  "tokenId": 1831,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1831,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "601e5db8b4230ce419c91854cd7b74df571780c2a23146a86540ec4396226174",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:08.259Z"
+}

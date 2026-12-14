@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Whiskered Warden",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Sage, a rare tabby cat with a lilac coat and blue eyes, was born in the heart of the Olympus Meadow. Known for its wisdom and calm demeanor, Sage was chosen to uphold the sacred balance of the meadow, ensuring that no mischief disrupts the harmony of the gods' garden.",
+  "fieldLog": "Witnessed the blooming of the sacred meadow flowers, ensuring their purity and health. Sage's presence is a soothing balm to the meadow's inhabitants, maintaining the tranquility of the domain.",
+  "motto": "Harmony in balance.",
+  "tags": [
+    "wisdom",
+    "harmony",
+    "balance"
+  ],
+  "tokenId": 674,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 674,
+    "name": "Sage",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Halo",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "895bfcd4b6cb290c6d5f07202e0a0af0c369903636b1452143b539a2f79512c3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:06.128Z"
+}

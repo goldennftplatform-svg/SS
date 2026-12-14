@@ -1,0 +1,38 @@
+{
+  "title": "Lucky",
+  "epithet": "the Liquidator",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Lucky emerged from the moonlit reeds, guiding lost wags back to their homes with a gentle serenity.",
+  "fieldLog": "Often found in the moonlit shallows, Lucky’s presence is marked by a series of calm ripples, ensuring safe passage for all.",
+  "motto": "Seven ripples, one clean signal.",
+  "tags": [
+    "serene",
+    "liquid",
+    "reeds"
+  ],
+  "tokenId": 777,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 777,
+    "name": "Lucky",
+    "tier": "Mythic",
+    "points": 8,
+    "species": "Axolotl",
+    "breed": "Golden",
+    "coat": "Golden",
+    "eyes": "Odd Eyes",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag home through the moonlit reeds",
+      "mood": "seven ripples, one clean signal",
+      "line": "Pond knows: the deepest liquidity is quiet. Motto: “seven ripples, one clean signal.”"
+    }
+  },
+  "traitHash": "aeb457b128682809da0fd84f054dd35d759a28649cf4c09efe935d4106c87ae7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:31.449Z"
+}

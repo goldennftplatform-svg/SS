@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Honest Husky",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Miso, a steadfast husky, was born in the Olympus Meadow, where he roamed freely among the gods and mortals alike, earning his reputation as the honest sentinel of the kennel.",
+  "fieldLog": "Miso, the steadfast husky, has been sighted patrolling the Golden Acropolis, his green eyes scanning the grounds with unwavering vigilance. Known for his loyalty and integrity.",
+  "motto": "Honesty is the best policy.",
+  "tags": [
+    "loyalty",
+    "honesty",
+    "watchful"
+  ],
+  "tokenId": 2219,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2219,
+    "name": "Miso",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "7b7df145c731eba3d16130140b03c6a6a256d587e2ca9a1acfc04bd023b16ff7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:40:10.754Z"
+}

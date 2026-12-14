@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Born in the lush Olympus Meadow, Vesper was destined to run the rivers, delivering the latest news with a wag of her tail and a playful snort.",
+  "fieldLog": "Vesper’s agile body and curious nature make her a master of the meadows. She always brings back the freshest gossip from the riverbanks.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "river",
+    "news",
+    "playfulness"
+  ],
+  "tokenId": 1672,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1672,
+    "name": "Vesper",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "64650e676367fb4dac6307a5509dd52c808c86b02749881cbc9612d5f23f4d32",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:19.328Z"
+}

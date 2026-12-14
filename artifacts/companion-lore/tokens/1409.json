@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Green Signal Whiskers",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Thyme was a lop rabbit with snow-white fur and copper eyes, born in the Cascade Sunset. His playful nature and mischievous spirit brought laughter to the hallowed grounds of Olympus, teaching the gods to appreciate the simple joys of life.",
+  "fieldLog": "Thyme’s cascade sunset coat and playful demeanor make him a beloved figure in the Gardens, known for his role as the green signal keeper and his ability to light up the day with his presence.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "rabbit",
+    "gardens",
+    "playful"
+  ],
+  "tokenId": 1409,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1409,
+    "name": "Thyme",
+    "tier": "Epic",
+    "points": 19,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Teal",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "3906b34b8e16861657c0076d6a159248d8733e781c090e97ac934149b86308cf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:53.576Z"
+}

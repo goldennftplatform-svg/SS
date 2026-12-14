@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "Green Signal Guardian",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Echo, a Golden Corgi with Odd Eyes, was born in the serene Gardens of Olympus. Trained by the gods themselves, Echo learns to keep the peace and spread laughter among the meadows.",
+  "fieldLog": "Spotted in the lush Gardens of Olympus, where Echo, the Golden Corgi, keeps the green signal for all to enjoy. A playful guardian of laughter and joy.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "laughter",
+    "garden",
+    "corgi"
+  ],
+  "tokenId": 1926,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1926,
+    "name": "Echo",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Golden",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "b96c47c37f71539ea0a6652c990b26eb9f9dbe4105477e168d8dee20c8240908",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:22.946Z"
+}

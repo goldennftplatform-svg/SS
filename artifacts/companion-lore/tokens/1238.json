@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born in the shadows of the Marble Temple, Pepper was destined to explore the vast realms beyond. His onyx fur and amber eyes hinted at his shrewd nature, making him the perfect pack scout.",
+  "fieldLog": "Observed Pepper navigating the Golden Acropolis with ease, his curiosity leading him to uncover hidden paths and secrets. His presence is both enigmatic and reassuring.",
+  "motto": "No rug pulls in the pack.",
+  "tags": [
+    "curious",
+    "shrewd",
+    "explorer"
+  ],
+  "tokenId": 1238,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1238,
+    "name": "Pepper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "9d1fd99e5214833d242ff4ca1d658b74ff3cb948cc3df4a28f04b2b5278bedee",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:37.987Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Gold-Collared Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Willow was found as a stray in Olympus Meadow, his calico coat and copper eyes hinting at a noble past. The people of Olympus adopted him, recognizing his wisdom and leadership.",
+  "fieldLog": "Willow, the gold-collared governor, roams the Golden Acropolis with a serene demeanor, often seen approving quests in his regal domain. His presence brings calm and reassurance to all who seek his approval.",
+  "motto": "No rug pulls in my park.",
+  "tags": [
+    "calico",
+    "serene",
+    "governor"
+  ],
+  "tokenId": 1803,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1803,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "24e9774130b718e49dca617c1dc08cac86bb8e9b216e75d5a8114fe22ef65cbf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:28.020Z"
+}

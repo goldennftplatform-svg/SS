@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "Liquid Pug",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Echo, a playful pug with cream fur and green eyes, was born in the serene Olympus Meadow. Driven by the need to return lost wags, Echo developed a unique ability to navigate the labyrinthine paths of Olympus, becoming the liquidity frog in disguise.",
+  "fieldLog": "In the depths of the Moonlit Pond, Echo can be found darting through the water, using its pug nose to sniff out stray wags, ensuring they find their way back to their owners.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "Pug",
+    "Moonlit",
+    "Liquidity"
+  ],
+  "tokenId": 719,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 719,
+    "name": "Echo",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "b1d1e07c4c94a289d245aa9d99d11c0ba22e6414b03d9ae788c15993b30318b5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:10.227Z"
+}

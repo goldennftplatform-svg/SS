@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Liquidity Husky",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Basil was born in the cool embrace of the Cascade Sunset, his onyx coat a beacon of mystery. His amber eyes gleam with curiosity and mischief, always ready to chase the next adventure.",
+  "fieldLog": "Wanders the Moonlit Pond, Basil’s keen nose detects lost wags, ensuring every tail finds its way home. His playful demeanor makes him a favorite among companions and a guardian of lost spirits.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "hound",
+    "hounddog",
+    "wag"
+  ],
+  "tokenId": 1324,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1324,
+    "name": "Basil",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "0d76c9149f23f11d4da89da441690025bce8e01b70e6e8f87a9744d7c8465eba",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:46.273Z"
+}

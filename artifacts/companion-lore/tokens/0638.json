@@ -1,0 +1,38 @@
+{
+  "title": "Cedar the Messenger",
+  "epithet": "Swift Feather",
+  "domain": "Mythic Aura",
+  "temperament": "playful",
+  "origin": "Cedar, a Cockatiel with a parrot’s curiosity, was born in the realm of the gods. With a playful spirit, Cedar was tasked with delivering messages swiftly and accurately, ensuring no important news was lost in transit.",
+  "fieldLog": "Cedar, the playful messenger, zips through the skies, delivering urgent messages from the gods to the heroes below. Watch for his vibrant Maple coat and quick wit as he flutters by.",
+  "motto": "No news is bad news",
+  "tags": [
+    "messenger",
+    "swift",
+    "curious"
+  ],
+  "tokenId": 638,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 638,
+    "name": "Cedar",
+    "tier": "Legendary",
+    "points": 22,
+    "species": "Parrot",
+    "breed": "Cockatiel",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "354d287fd94307c56029bec09cbf69dd752b1ac6510fb352d784245df71820d4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:14.406Z"
+}

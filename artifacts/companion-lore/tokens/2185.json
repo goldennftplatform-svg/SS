@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Silver Messenger",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Pebble roamed the lush fields of Olympus Meadow, delivering vital messages between the gods. His copper eyes and dalmatian coat marked him as a trusted courier.",
+  "fieldLog": "Pebble, the dalmatian with the laurel, has delivered countless missives across the gardens, ensuring no morning dispatch is ever missed.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "Olympian",
+    "Courier",
+    "Meadow"
+  ],
+  "tokenId": 2185,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2185,
+    "name": "Pebble",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "0fcac9ce86ff8e6884a1f4d14e2f89ce7989796a23e357ad5cc437b87cdec24b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:22.562Z"
+}

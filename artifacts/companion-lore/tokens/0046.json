@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Mapmaster",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Dune was found wandering the Olympus Meadow, his cream coat and amber eyes hinting at a mysterious past. He was often seen sniffing around the ancient ruins, as if searching for hidden treasures.",
+  "fieldLog": "Dune's keen sense of smell led him to a forgotten chest in the meadow, revealing an old map with a symbol of a block at its center. A relic from the first days of the gods' creation.",
+  "motto": "Silent paths lead to great truths.",
+  "tags": [
+    "map",
+    "pug",
+    "olympus"
+  ],
+  "tokenId": 46,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 46,
+    "name": "Dune",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "dee50b70a5a5e4b372839a5f0490d930a4b5c33979585ae1300436292ea891f8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:55.829Z"
+}

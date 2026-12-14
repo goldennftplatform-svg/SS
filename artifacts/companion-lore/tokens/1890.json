@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Masked Monk’s Pup",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Willow was found by the masked monk in the heart of Olympus Meadow, where she quickly became his loyal companion and protector of the private path.",
+  "fieldLog": "Willow, with her lilac coat and copper eyes, roams the meadows, ensuring the safety of the path with her playful yet watchful nature.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "dog",
+    "corgi",
+    "olympus"
+  ],
+  "tokenId": 1890,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1890,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "d69af00c361cfedd695ff28d1a27f2fd74a2507ef51cd7d8d7623c701d04b3d2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:32.827Z"
+}

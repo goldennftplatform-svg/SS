@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Maple Whiskers",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Truffle roamed the meadows of Olympus, mapping the hidden paths and secrets of the divine. His serene nature allowed him to navigate the gardens with ease, often leaving behind clues for the curious to find.",
+  "fieldLog": "Truffle's map, hidden within a maple leaf, marks the location of the sacred spring, a rare find for any adventurer seeking the heart of the meadow.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "map",
+    "meadow",
+    "whiskers"
+  ],
+  "tokenId": 1861,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1861,
+    "name": "Truffle",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "826ca1084dfce0ab2286f3ba15d6206e47f01645ac97820fee13593625e6af55",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:51.124Z"
+}

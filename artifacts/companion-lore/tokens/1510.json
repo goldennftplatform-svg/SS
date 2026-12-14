@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Scoopmarshal",
+  "domain": "Mythic Aura",
+  "temperament": "steadfast",
+  "origin": "Guardian of the sacred grounds, Cedar ensures the purity of the myths, patrolling the realms with unwavering vigilance.",
+  "fieldLog": "Spotless of heart and keen of nose, Cedar marks the boundary between truth and myth with precision and grace.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "myth",
+    "guardian",
+    "vigilance"
+  ],
+  "tokenId": 1510,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1510,
+    "name": "Cedar",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "f39e2065171fa575fcae3dcbbce461e101babe41098ae47dcb420f439e87193e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:28.549Z"
+}

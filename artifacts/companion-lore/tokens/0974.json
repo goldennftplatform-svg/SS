@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born in the heart of Olympus Meadow, Pine quickly learned the importance of vigilance and speed, traits essential for his role as the pack scout.",
+  "fieldLog": "Pine's keen eyes and swift paws have saved the companions on countless occasions, turning a single bark into a chorus of headlights.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "Olympian",
+    "Scout",
+    "Husky"
+  ],
+  "tokenId": 974,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 974,
+    "name": "Pine",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "c74b4ac902d2bb5ab6a9819a20d62676dc1825b83ae81f856ae8cddbad74d711",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:13.425Z"
+}

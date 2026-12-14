@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Masked Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Hazel was born in the shadows of the Marble Temple, a Shiba with a coat as sage as the ancient stones. She became a guardian of the private path, a protector of the sacred paths of the Golden Acropolis.",
+  "fieldLog": "Scoured the Golden Acropolis for intruders, leaving only the proof of her vigilant presence in the form of hidden pathways and watchful eyes.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "guardian",
+    "Shiba",
+    "masked"
+  ],
+  "tokenId": 1901,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1901,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "a9f81ed3fc72f0ad0b0cd025d0c3371aee9dd9a7565608f81010efd23113e7d3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:47.825Z"
+}

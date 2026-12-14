@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Oinker of the Mempool",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Waffles was born under the watchful gaze of the stars, a mischievous Corgi with a ginger coat and amber eyes. His boundless energy and curiosity often lead him to the shimmering edges of the Starry Grove, where he helps maintain the balance of the mempool.",
+  "fieldLog": "Waffles, with his playful nature, often patrols the boundaries of the Starry Grove, ensuring that no transactions slip through unnoticed. His keen sense of smell helps him detect any foul play in the mempool, making him an invaluable guardian.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "corgi",
+    "playful"
+  ],
+  "tokenId": 1974,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1974,
+    "name": "Waffles",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "36d894058fbe09926b4bb39d5033b97d5ae29f6528c8a24f48ef11c72caca9e1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:30.711Z"
+}

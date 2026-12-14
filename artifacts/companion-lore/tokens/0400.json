@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Feline Navigators",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born among the dew-kissed grasses of Olympus Meadow, Lark's tuxedo coat glistens under the moonlight, guiding lost souls back to their homes with his playful paws.",
+  "fieldLog": "Often seen leaping gracefully across the pond, Lark ensures that every wag and mewl finds its way back to safety, his gold collar glinting in the night.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "navigation",
+    "playfulness",
+    "homeward"
+  ],
+  "tokenId": 400,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 400,
+    "name": "Lark",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "76a43adaddca90dd0b7e8e39bef2d726a853ad7b2334dbdb3f10c789386f2043",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:33.572Z"
+}

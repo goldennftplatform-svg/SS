@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Saffron patrolled the meadows of Olympus, ensuring every scoop of nectar was fair and honest. Her green eyes watched over the domain with a steady gaze, never wavering in her duty.",
+  "fieldLog": "Saffron's presence in the meadows is a testament to her unwavering commitment to fairness. Her gold collar glints in the sunlight as she keeps watch.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "mystical",
+    "fairness",
+    "watchful"
+  ],
+  "tokenId": 850,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 850,
+    "name": "Saffron",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "35d63755ffac554058a4c22d770eec748de3e765459bf136d1b8606c6ff04823",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:13.165Z"
+}

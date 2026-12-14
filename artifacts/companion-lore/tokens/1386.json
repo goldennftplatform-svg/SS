@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "River Rouser",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Born amidst the lush meadows of Olympus, Fig was always drawn to the flow of life around him. His playful nature and keen curiosity often led him to the banks of the river, where he would deliver the freshest news to the gods and heroes alike.",
+  "fieldLog": "Witnessed the birth of a legend, Fig the Calico Cat, known for his playful antics and his role in delivering timely news. Found in the meadows of Olympus, his presence is as unexpected as it is welcome.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "news",
+    "curiosity",
+    "meadow"
+  ],
+  "tokenId": 1386,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1386,
+    "name": "Fig",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "632667bea45a12fa4dfb42ec83b796c742a7b7cb518e6a33c3ef185a43599157",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:19.351Z"
+}

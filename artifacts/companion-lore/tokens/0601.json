@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Ginger was born in the shadow of the Marble Temple, destined to carry the sacred scrolls between the gods and heroes. Her copper eyes gleam with the wisdom of ages, and her pug nose is always on the scent of the truth.",
+  "fieldLog": "Ginger's keen senses and unwavering loyalty make her the ideal messenger. Her journey through the Golden Acropolis ensures that no message is ever delayed.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Messenger",
+    "Pug",
+    "Sacred"
+  ],
+  "tokenId": 601,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 601,
+    "name": "Ginger",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "33fc1d3f8c5b29352ac71b80c4169f06a52ab07d23d9d6805cfb0d04ad5f4a71",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:22.488Z"
+}

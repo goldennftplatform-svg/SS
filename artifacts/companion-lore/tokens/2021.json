@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu the Honest",
+  "epithet": "Sunkeeper of Olympus",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Yuzu roams the serene Golden Acropolis, where he patrols the meadows with a steady gaze, ensuring the balance of the realm is maintained.",
+  "fieldLog": "Found in the heart of the Golden Acropolis, Yuzu's presence brings a sense of peace and honesty to the surroundings.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "honesty",
+    "serenity",
+    "acropolis"
+  ],
+  "tokenId": 2021,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2021,
+    "name": "Yuzu",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "05dc33726ccb32e74935155e647439f87a7d1c97e39dbedd88c36244fd32fdbe",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:35.525Z"
+}

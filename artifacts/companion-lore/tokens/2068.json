@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born under the watchful eyes of the gods in the Golden Acropolis, Ziggy was destined to explore and uncover the mysteries that lie beneath the surface.",
+  "fieldLog": "Witnessed a sacred ritual at the Marble Temple, Ziggy delivered a message that changed the course of events for the Olympians.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "poodle",
+    "amber"
+  ],
+  "tokenId": 2068,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2068,
+    "name": "Ziggy",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "aa521e847e4cf5884d294d996043e9feb7fdfd194c2060ca707be89cce8bfa86",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:40.228Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "The Sniffer",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Olive was found wandering the ancient marble halls of the Golden Acropolis, her ginger coat a stark contrast to the grandeur of the temple. She quickly became a favorite among the priests, known for her sharp nose and keen sense of smell.",
+  "fieldLog": "Olive's nose can detect the faintest scent of deceit, making her an invaluable guardian of the sacred treasures of the Golden Acropolis. Her presence ensures that only the purest intentions are allowed to approach the holy grounds.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "corgi",
+    "ginger"
+  ],
+  "tokenId": 2095,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2095,
+    "name": "Olive",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "82eb1a3d3bf1e872122dd1e7c2ab22c02975be6fd93ad84cd57ef495c3a319fb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:17.539Z"
+}

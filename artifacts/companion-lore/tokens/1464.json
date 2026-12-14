@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Laughter Keeper",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Mochi, a rare Siamese cat with snow-white fur and odd eyes, was found by the gods in the meadows of Olympus. Known for its playful demeanor and mischievous antics, Mochi taught the gods to find joy and laughter in even the most mundane tasks.",
+  "fieldLog": "Mochi, the playful cat of the meadows, is often seen running through the fields, leaving a trail of giggles in its wake. Its odd eyes seem to hold secrets that only a few dare to uncover.",
+  "motto": "Laughter finds its way.",
+  "tags": [
+    "playful",
+    "mischief",
+    "laughter"
+  ],
+  "tokenId": 1464,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1464,
+    "name": "Mochi",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Snow",
+    "eyes": "Odd Eyes",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d5b51d45a2a02a368a1e10b1e02ed513771bcd8b4867593f7d32c8b6aa0eb0b5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:19.150Z"
+}

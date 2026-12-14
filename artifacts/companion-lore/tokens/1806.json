@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Silent Cartographer",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Born within the ancient walls of the Golden Acropolis, Clover was raised by the gods to be a silent cartographer. Known for her ability to navigate the most treacherous paths without a trace.",
+  "fieldLog": "Found in the shadowy halls of the Golden Acropolis, Clover's presence is marked by the subtle glow of her blue eyes and the bandana tied around her golden coat. A true guardian of hidden maps and secret routes.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "navigator",
+    "silent",
+    "map"
+  ],
+  "tokenId": 1806,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1806,
+    "name": "Clover",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Golden",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "d1f3100829ca81b99a0ad7fedd9e0ae8f5ba92ddf5dbb69bfd613269af8af39f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:32.428Z"
+}

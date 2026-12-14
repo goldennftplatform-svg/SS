@@ -8,6 +8,10 @@
     "test:e2e": "playwright test",
     "dev": "vite --host 0.0.0.0",
     "build": "vite build && node scripts/build-worker.mjs && node scripts/pack-offline.mjs",
+    "lore:generate": "node scripts/generate-companion-lore.mjs",
+    "lore:normalize": "node scripts/normalize-companion-lore.mjs",
+    "lore:export": "node scripts/export-companion-lore.mjs",
+    "lore:server": "node scripts/lore-server.mjs",
     "metadata:mainnet": "node scripts/mainnet-metadata.mjs",
     "preview": "vite preview --host 0.0.0.0"
   },

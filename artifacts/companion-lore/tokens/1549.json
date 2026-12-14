@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Zcash the Terrier",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Pepper, a sprightly terrier with a coat as white as snow, roamed the meadows of Olympus, always curious about the ancient paths and hidden secrets. His copper eyes sparkled with a mischievous gleam, and his lime collar stood as a beacon to those seeking guidance.",
+  "fieldLog": "In the heart of Olympus Meadow, Pepper, the terrier with a silver scarf, prowls the grassy paths, seeking treasures and tales of the gods. His swift paws lead him to the private paths, where he ensures the safety of travelers.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "olympus",
+    "terrier",
+    "meadow"
+  ],
+  "tokenId": 1549,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1549,
+    "name": "Pepper",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d8c7e6c25e65350c71817cddcae7c5886f4e38c38aa5a9263fae4324080e732b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:24.026Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Starry Guardian",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Born under the watchful gaze of the stars, Quill was nurtured by the celestial light to become a guardian of laughter and joy.",
+  "fieldLog": "Found frolicking near the shimmering starlight, Quill's playful nature makes him a perfect companion for wandering the Starry Grove.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "laughter",
+    "starlight",
+    "guardian"
+  ],
+  "tokenId": 936,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 936,
+    "name": "Quill",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "98b0b3fceed3239aec30f12fa24d7ab7e3a65b43f0a65b9152ec754e38dafa69",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:17.615Z"
+}

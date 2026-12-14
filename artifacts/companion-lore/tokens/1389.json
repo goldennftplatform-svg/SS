@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Truffle, a Golden breed dog with snow-white fur and piercing blue eyes, roams the meadows of Olympus, ensuring every scoop of ambrosia is measured justly.",
+  "fieldLog": "Truffle, the block-by-block keeper, ensures each Olympian receives their due share of ambrosia, sniffing out any imbalances in the meadows.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "ambrosia",
+    "keeper",
+    "olympian"
+  ],
+  "tokenId": 1389,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1389,
+    "name": "Truffle",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "b671f10bd66975cc1589172c9b2194194b2a22b1aff7c53986325163b7afd291",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:23.849Z"
+}

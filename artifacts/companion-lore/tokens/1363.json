@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Ziggy was born in the tranquil Gardens of Olympus, where he roamed the meadows and patrolled the flower-filled paths. Known for his calm and collected demeanor, he quickly became the governor of the area, ensuring all was in order.",
+  "fieldLog": "Spot Ziggy lounging in the shade of an olive tree, his copper eyes observing the meadow. He’s a sight to behold, with his sleek cream coat and regal air, always ready to approve any quest or mission with his benevolent gaze.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "serene",
+    "governor",
+    "dog"
+  ],
+  "tokenId": 1363,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1363,
+    "name": "Ziggy",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "a3a332ed412ab911fc0c74788510ff8f51c8057f2e64394ca82132ad4eee1666",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:44.632Z"
+}

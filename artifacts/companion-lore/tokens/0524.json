@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Silver Courier",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born amidst the verdant fields of Olympus Meadow, Pebble is a tabby cat with a cream coat and odd eyes, ever curious about the world beyond. His silver fur hints at his role as a courier of the gods, tasked with swift and secret missions.",
+  "fieldLog": "Pebble, with his odd eyes and cream coat, has been spotted racing through the Gardens at dawn, delivering messages with unmatched speed and precision. His silver fur gleams in the morning light, a testament to his role as a guardian of the Olympian secrets.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "courier",
+    "curious",
+    "gods"
+  ],
+  "tokenId": 524,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 524,
+    "name": "Pebble",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "49d424e0ed67cbef58ffaf35aa458c7ed6b4f5f78c1b2f53e700771e3f352129",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:32.279Z"
+}

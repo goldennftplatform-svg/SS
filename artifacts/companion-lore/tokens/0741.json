@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "The Waggy Liquidity Frog",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Honey, a ginger Corgi, was found by the shimmering edges of the Moonlit Pond, where she quickly adopted the role of the liquidity frog, ensuring every lost wag found its way home under the moonlight.",
+  "fieldLog": "Found near the Moonlit Pond, Honey uses her playful nature to guide lost wags back to their owners, her presence a beacon of heart and proof of scoop.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "pond",
+    "dog",
+    "corgi"
+  ],
+  "tokenId": 741,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 741,
+    "name": "Honey",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "bf149875b89417d319a9f6efa7f61ed2732ba7efddc3b2765a084ef7076bc862",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:41.308Z"
+}

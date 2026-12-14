@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Morning Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Ziggy roamed the Golden Acropolis, delivering messages for the gods with unwavering dedication. His amber eyes sparkled with a promise of punctuality and loyalty.",
+  "fieldLog": "Ziggy, the Golden Acropolis' steadfast messenger, has been seen delivering critical missives throughout the meadows. His bandana fluttering in the breeze is a familiar sight.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "messenger",
+    "loyal",
+    "punctual"
+  ],
+  "tokenId": 898,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 898,
+    "name": "Ziggy",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "04bfa57fb8612783ae22ffa83d6e3d7a6f60a3a7e32b81e99cb900c922128e6a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:22.437Z"
+}

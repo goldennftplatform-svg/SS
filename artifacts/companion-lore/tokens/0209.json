@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Swift Paws",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Sorrel roams the night paths of the Starry Grove, her curious nature leading her to uncover the secrets of the stars and the whispers of the night.",
+  "fieldLog": "Witness Sorrel's playful antics as she dashes across the Starry Grove, her bandana fluttering behind her like a comet's tail.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "night",
+    "whispers",
+    "starry"
+  ],
+  "tokenId": 209,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 209,
+    "name": "Sorrel",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "f77521d0850871d8c6373490459eb040d6ab2ce0921e77bb3a4f7f8a3170dbd6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:55.862Z"
+}

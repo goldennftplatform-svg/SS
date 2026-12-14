@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Cartographer's Paws",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Mochi roamed the quiet meadows of Olympus, his blue eyes always scanning the horizon, mapping out paths unseen to the gods. His golden collar held the first map ever hidden, a symbol of his role as the quiet cartographer.",
+  "fieldLog": "In the lush Gardens, Mochi's keen eyesight and quick paws uncover hidden paths and landmarks, ensuring no corner of Olympus Meadow remains uncharted.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "mapper",
+    "rabbit",
+    "quiet"
+  ],
+  "tokenId": 739,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 739,
+    "name": "Mochi",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "75de5a6ee8e1dffbf8c35f8bfba4d79ad96dbf7b9b70d598888ecb4c7361a06b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:38.493Z"
+}

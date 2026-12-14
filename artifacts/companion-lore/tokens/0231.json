@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the lush gardens of Olympus Meadow, Olive is known for her keen sense of smell and her boundless curiosity. She runs the meandering rivers, delivering the scoop before the bell rings.",
+  "fieldLog": "Olive is often seen running through the gardens, her cream coat shining under the golden acropolis. Her keen sense of smell ensures she never misses a beat in the bustling meadow.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curiosity",
+    "scoop",
+    "olympus"
+  ],
+  "tokenId": 231,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 231,
+    "name": "Olive",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "85348afdb02e59e471a614e15f12c2d979dbc1f304fa11693832ac404b283028",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:28.444Z"
+}

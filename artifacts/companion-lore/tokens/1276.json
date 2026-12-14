@@ -1,0 +1,38 @@
+{
+  "title": "Rune, River Runner",
+  "epithet": "Scoopmaster of Olympus",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Rune was born in the lush gardens of Olympus, where the scent of nectar and the sound of whispers filled the air. Her green eyes, sharp and observant, quickly earned her the title of the garden’s most inquisitive feline.",
+  "fieldLog": "Rune patrols the gardens, gathering whispers and secrets, leaving only the truth in her wake. Her scarf, a gift from the nymphs, catches the breeze as she scampers through the greenery.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "scoop",
+    "garden",
+    "whisper"
+  ],
+  "tokenId": 1276,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1276,
+    "name": "Rune",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "370134608bfafc23e39b776d989c568b79593f6d615866fb1c121c1eb0c5971a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:34.348Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Green Signal Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Vesper was born under the golden rays of Olympus, where the raccoons of the city's elite guard the secrets of the ancients. Known for her playful spirit and quick wit, she often leads the younger raccoons in games and pranks that test their courage and wit.",
+  "fieldLog": "Observed Vesper guiding the younger raccoons through the Golden Acropolis with her signature green signal, teaching them the value of laughter and the importance of unity. Her playful demeanor makes her a beloved figure among the inhabitants of Olympus.",
+  "motto": "Laughter is the key to the kingdom.",
+  "tags": [
+    "playful",
+    "raccoon",
+    "guardian"
+  ],
+  "tokenId": 793,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 793,
+    "name": "Vesper",
+    "tier": "Epic",
+    "points": 19,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "ecfbce947cf6a48b6263973a96b640db09cb32a3871fb21040135147673d2071",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:53.863Z"
+}

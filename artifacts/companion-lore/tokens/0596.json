@@ -1,0 +1,38 @@
+{
+  "title": "Rune",
+  "epithet": "Mapmaker of the Shadows",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Rune, the Bandit Raccoon, roamed the meadows of Olympus, mapping out secret paths and hiding treasures. His coat, a tapestry of sage, blended into the shadows, allowing him to chart the unseen.",
+  "fieldLog": "In the heart of Olympus Meadow, Rune’s sage coat and leather collar blend with the surroundings, making him the perfect cartographer of hidden paths and forgotten secrets.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "map",
+    "shadows",
+    "treasure"
+  ],
+  "tokenId": 596,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 596,
+    "name": "Rune",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "cef9f2fa092b200db61313b2b5a8ddb3b9f2e5e164104c879e29c0180b57ae3c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:15.252Z"
+}

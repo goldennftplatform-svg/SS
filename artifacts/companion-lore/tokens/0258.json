@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "The Sniffer",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Thyme, a sphynx cat with a cream coat and amber eyes, roams the lush meadows of Olympus, always on the lookout for mischief. Her keen sense of smell helps her uncover hidden secrets and playful pranks.",
+  "fieldLog": "Thyme's sharp nose leads her to the heart of the meadow, where she detects the faint scent of adventure and mischief. Her agile leaps and curious gaze are a sight to behold.",
+  "motto": "Where there’s a whiff, there’s a why.",
+  "tags": [
+    "curious",
+    "meadow",
+    "sphynx"
+  ],
+  "tokenId": 258,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 258,
+    "name": "Thyme",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "44f0600166d9a29505f935548fe3bf2164f37aee82963761016fafd85061e820",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:05.558Z"
+}

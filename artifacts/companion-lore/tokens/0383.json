@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Guardian of the Hidden Path",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Poppy was born under the marble temple where the sacred dogs of Athena roam. She was chosen to guard the hidden path through the grass, a secret route known only to the companions of Olympus.",
+  "fieldLog": "Poppy marks the path with her presence, ensuring no intruder can find the secret route through the maze of the Golden Acropolis. Her steadfast gaze is a beacon to those in need.",
+  "motto": "Hidden paths are safe with Poppy.",
+  "tags": [
+    "guardian",
+    "dog",
+    "marble"
+  ],
+  "tokenId": 383,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 383,
+    "name": "Poppy",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "1caab2165c84bd6775e3b41a6f289ea2eddafd34cf4cf571d315a163073216d4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:08.420Z"
+}

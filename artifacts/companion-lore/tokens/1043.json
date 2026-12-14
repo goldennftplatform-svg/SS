@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Zcash",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Born under the green canopy of Olympus Meadow, Clover patrols the sacred grounds, ensuring the safety of the private path through the grass.",
+  "fieldLog": "Found napping by the sacred meadow's edge, Clover is a watchful guardian of the private path through the grass, known for its unique green eyes and cream coat.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "guardian",
+    "meadow",
+    "patrol"
+  ],
+  "tokenId": 1043,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1043,
+    "name": "Clover",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "c9c8d9a753e1c832d445512d4b403d6632e9f6fd87fedb0c25c317de7d6204b8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:50.751Z"
+}

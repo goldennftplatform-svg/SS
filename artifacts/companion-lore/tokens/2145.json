@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "River Runner",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Wren was born under the shimmering stars of the Starry Grove, where the rivers whisper secrets to the night. With a keen sense of timing and a tail that never stops wagging, Wren ensures that the latest news and gossip find their way to the right ears.",
+  "fieldLog": "Wren's playful spirit and sharp instincts make him a valuable ally in navigating the whispers and secrets of the Starry Grove. His golden collar and snow-white coat are a beacon in the night, guiding those who seek the truth.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "River",
+    "Gossip",
+    "Stargazer"
+  ],
+  "tokenId": 2145,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2145,
+    "name": "Wren",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "86d454df4354276da4fc9a7ad0fbc0f29e3711e93082ebff167453859339c791",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:27.672Z"
+}

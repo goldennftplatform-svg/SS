@@ -1,0 +1,38 @@
+{
+  "title": "Rune the Tuxedo",
+  "epithet": "Coin of the Meadow",
+  "domain": "Golden Acropolis",
+  "temperament": "regal",
+  "origin": "Rune, a tuxedo cat with sage coat and green eyes, was found under the golden acropolis of Olympus. He carries the wisdom of the meadow, guiding the companions with his steadfast presence.",
+  "fieldLog": "Rune, the regal tuxedo cat, roams the Golden Acropolis, his presence a beacon of wisdom and honesty among the companions. His sage coat and green eyes reflect the meadow's calm, and his leather collar and flower accessory add a touch of elegance.",
+  "motto": "Honesty under the golden sun.",
+  "tags": [
+    "cat",
+    "tuxedo",
+    "wisdom"
+  ],
+  "tokenId": 690,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 690,
+    "name": "Rune",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "cdaec63d587a0b94df4e9059107eb7b23e96bbc18d4b4aae3db3b29f8a7c3db8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:28.207Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Moonlit Whisper",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Olive, a sleek black cat with copper eyes, roamed the shadowy paths of the Starry Grove, always seeking the next whisper of the night's secrets.",
+  "fieldLog": "In the cool, starlit groves, Olive's onyx coat glimmers, making her a beacon of mystery among the trees. Her copper eyes pierce the darkness, seeking hidden truths.",
+  "motto": "Whisper secrets, reveal truths.",
+  "tags": [
+    "starry",
+    "whisper",
+    "mystery"
+  ],
+  "tokenId": 1966,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1966,
+    "name": "Olive",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "aefedc50c88a273c7aedcbdcc2e60836f0da64135c137e36f999b43b643aec0a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:19.321Z"
+}

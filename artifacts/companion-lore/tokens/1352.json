@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Yarrow, a serene ginger cat with odd eyes, was found lounging atop the ancient walls of Olympus. His calming presence and wise approval of quests have earned him a seat among the gods.",
+  "fieldLog": "Yarrow, with his serene demeanor, is often seen patrolling the Golden Acropolis, his lime collar glowing in the sun. His approval is highly sought after, as it brings good fortune to those on perilous quests.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "serene",
+    "odd eyes",
+    "cats"
+  ],
+  "tokenId": 1352,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1352,
+    "name": "Yarrow",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Maple",
+    "eyes": "Odd Eyes",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "52232712af4a3fbb69a94fb6c0deb6d88c3078f58befd5d9444ebbcfa870f672",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:28.166Z"
+}

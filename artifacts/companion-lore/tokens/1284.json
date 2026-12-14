@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "The Honest Hound",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Bloom was found wandering the fields of Olympus Meadow, his cream coat and green eyes a stark contrast against the greenery. With a collar of none and a scarf as his only accessory, he quickly became a beloved member of the meadow's denizens.",
+  "fieldLog": "Bloom's curious nature and green-eyed wonder make him a frequent visitor to the gardens and marble steps, always eager to explore and sniff out new adventures.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "Olympus",
+    "Meadow",
+    "Dachshund"
+  ],
+  "tokenId": 1284,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1284,
+    "name": "Bloom",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "ec6837ab99a1ab63d3335c750c0b0cbe4723e5af54f55e129831e23ff2993313",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:46.202Z"
+}

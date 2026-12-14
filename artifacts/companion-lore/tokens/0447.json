@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Morning Courier",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Rain, a Shiba with a coat as golden as the Acropolis, was born to deliver messages across the sacred city. His loyalty and unwavering dedication make him the trusted courier of the gods.",
+  "fieldLog": "Observed Rain traversing the bustling markets of Golden Acropolis with a stack of scrolls, ensuring no message is left undelivered. His steadfast nature is evident in his unwavering pace and unwavering focus.",
+  "motto": "Silver courier, morning dispatches, no delay.",
+  "tags": [
+    "Courier",
+    "Golden",
+    "Acropolis"
+  ],
+  "tokenId": 447,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 447,
+    "name": "Rain",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "1a0a18af74a795c40b0e5f3525dffdb69ce4a517fee5a796ff3d507584b8c3cc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:41.901Z"
+}

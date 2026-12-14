@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Masked Guardian",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Born amidst the lush meadows of Olympus, Opal was found as a kitten, with a tuxedo coat and amber eyes, destined to protect the sacred paths.",
+  "fieldLog": "Opal patrols the meadows with unwavering dedication, ensuring the privacy and sanctity of the ancient trails remain unmarred.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "cat",
+    "guardian",
+    "amber"
+  ],
+  "tokenId": 911,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 911,
+    "name": "Opal",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "76d1610f22f831c8b4f71f5d4c3cc4a103b840e99fd3f304a02bd2750857755e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:41.199Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Liquidity Meowt",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Honey, a Siamese cat with a golden collar, was found meandering near the shimmering edges of the Moonlit Pond. Her playful nature and keen sense of direction quickly earned her the title of the liquidity frog’s trusted companion.",
+  "fieldLog": "Spot Honey’s playful antics near the pond’s edge; her presence often draws lost spirits back to the safety of the waters. A rare sight, she’s always ready to chase away any shadows with her curious meows.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "cat",
+    "Siamese",
+    "Moonlit Pond"
+  ],
+  "tokenId": 642,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 642,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "ceae575a304adf2a3899f3ab825b89817d67892a6b97fb4df92a4c2b55e3c670",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:20.271Z"
+}

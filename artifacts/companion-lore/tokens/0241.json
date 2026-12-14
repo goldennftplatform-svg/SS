@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Doge of Approval",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Vesper, born in the golden light of the Acropolis, was adopted by the gods themselves, who deemed him the perfect governor. His calm demeanor and unwavering approval of every quest have made him a beloved figure among the companions.",
+  "fieldLog": "Found lounging on a marble temple, Vesper offers a serene presence and a nod of approval. His cream coat and copper eyes reflect his wisdom and benevolence.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "approval",
+    "serenity",
+    "governor"
+  ],
+  "tokenId": 241,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 241,
+    "name": "Vesper",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "c0d950f38f1171c6895aa4ec91094475bc2fb5d6dc61e56355b5b029066efc9f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:42.309Z"
+}

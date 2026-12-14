@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Sunset Stargazer",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born under the cascade of a sunset, Maple roams the gardens of Olympus, her calico coat reflecting the hues of twilight. Her blue eyes capture the essence of the evening, guiding her through the mysteries of the night.",
+  "fieldLog": "Spot Maple napping on a cascading leaf, her calico fur blending with the sunset's hues. A curious observer of nocturnal wonders, she brings a serene yet playful energy to the garden.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "Twilight",
+    "Curiosity",
+    "Nocturne"
+  ],
+  "tokenId": 1218,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1218,
+    "name": "Maple",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "e14321e2f0c99c8c9933364778792ab2a1006e48e8d89e792f940e61d88f21d8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:09.206Z"
+}

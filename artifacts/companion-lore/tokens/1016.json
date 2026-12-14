@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Liquidity Wisp",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Wisp, a ginger Siamese cat, roams the lush meadows of Olympus, guiding lost souls back to their paths. Known for her mischievous streak, she ensures that every wag finds its way home.",
+  "fieldLog": "Wisp, the playful liquidity wisp, navigates the moonlit ponds of Olympus, ensuring that every lost wag is returned to its rightful place. Her amber eyes and lime collar make her easily identifiable in the night.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "cat",
+    "siamese",
+    "meadow"
+  ],
+  "tokenId": 1016,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1016,
+    "name": "Wisp",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "640901d6ba39944a7a94834fed4e0414f81b251bf8b8f66f94093aee95095ef9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:12.612Z"
+}

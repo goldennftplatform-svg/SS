@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Bark Scout",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Fern was born under the watchful gaze of the stars, destined to be the pack's eyes and ears in the night. Her copper eyes and golden coat gleam like the moonlight on the dewy grass, guiding her through the shadows.",
+  "fieldLog": "Fern's bandana is adorned with the constellation Canis Major, marking her as a loyal and wise scout who can navigate the darkest nights with ease.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "scout",
+    "stargazer",
+    "nightly"
+  ],
+  "tokenId": 1821,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1821,
+    "name": "Fern",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "20bd90f43593f16b099cd741c53eb4bc9ba58326480e4e38934b8dfe9a3de767",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:54.454Z"
+}

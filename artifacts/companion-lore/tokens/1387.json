@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Pepe the Jester",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Sage, a tuxedo cat with onyx fur and amber eyes, roamed the Olympus Meadow, teaching the gods to find joy in chaos. His golden collar, a gift from Apollo, symbolized his wisdom and playful nature.",
+  "fieldLog": "Found in the heart of the Gardens, Sage, the tuxedo cat, is known for his playful mischief and ability to lighten the mood of even the grumpiest of Olympians.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "cats",
+    "mishief",
+    "laughter"
+  ],
+  "tokenId": 1387,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1387,
+    "name": "Sage",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "4ef3c90c657f2c17331691d4082b0e2b6695eb4db73b4ef415e78e7e971f8130",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:20.869Z"
+}

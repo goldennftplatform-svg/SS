@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Whiskered Sage",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Truffle roamed the gardens of Olympus Meadow, where the herbs and flowers whispered ancient secrets to him. His green eyes held the wisdom of the earth.",
+  "fieldLog": "In the quiet corners of the gardens, Truffle often found hidden treasures, his scarf a testament to his playful yet curious nature.",
+  "motto": "Seek and find the truth in whispers.",
+  "tags": [
+    "wisdom",
+    "gardens",
+    "curiosity"
+  ],
+  "tokenId": 1421,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1421,
+    "name": "Truffle",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "28926467dd2b7ffb96260bb575dd195ea295576bee76149ae8f2f2fda2dab9a4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:10.910Z"
+}

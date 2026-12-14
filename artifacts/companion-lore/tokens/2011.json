@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "The Feline Guardian",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Miso roamed the meadows of Olympus, his amber eyes always curious and his snow coat a beacon of mystery. He was discovered by the gods themselves, who tasked him with protecting the sacred path through the grass from prying eyes.",
+  "fieldLog": "Miso's presence in the meadows is a sight to behold, his gold collar glinting under the sun as he keeps watch over the private path. A playful but steadfast guardian, his presence ensures the privacy and sanctity of the gods' domain.",
+  "motto": "Guardian of the sacred path",
+  "tags": [
+    "guardian",
+    "amethyst",
+    "mystery"
+  ],
+  "tokenId": 2011,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2011,
+    "name": "Miso",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "4ddc73cb3e64dfc5757c34f574d258e83a33a0a60741789155cd086642e692c3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:21.653Z"
+}

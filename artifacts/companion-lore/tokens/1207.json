@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Golden Terrier",
+  "domain": "Golden Acropolis",
+  "temperament": "regal",
+  "origin": "Born in the opulent Golden Acropolis, Biscuit is a terrier with a crown, symbolizing his regal lineage among the divine canines of Olympus.",
+  "fieldLog": "Biscuit, with his cream coat and blue eyes, patrols the Golden Acropolis with a steadfast demeanor, ensuring the sanctity of the domain’s treasures.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "dog",
+    "terrier",
+    "regal"
+  ],
+  "tokenId": 1207,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1207,
+    "name": "Biscuit",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Crown",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "5f14d418c3fddeed03f6fcc4c3e4bfab0c8c1fb92c6a9c898df84f02c6bbbba6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:52.903Z"
+}

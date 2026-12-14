@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Masked Guardian",
+  "domain": "Moonlit Pond",
+  "temperament": "watchful",
+  "origin": "Cinder roams the shadows of the Moonlit Pond, ever vigilant and protective of the secluded paths. His green eyes pierce the darkness, guiding the curious and wary.",
+  "fieldLog": "Cinder, the watchful husky with a golden collar, marks the hidden trails of the Moonlit Pond, ensuring the privacy of those who seek solace under the moon’s gaze.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "shadow",
+    "protective",
+    "vigilant"
+  ],
+  "tokenId": 2022,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2022,
+    "name": "Cinder",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "84c19d77dab9b75f5ca84efde57b3bff0c34b34ac56d87b044727a35c77a280f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:36.856Z"
+}

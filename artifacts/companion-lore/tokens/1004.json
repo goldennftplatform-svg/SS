@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Acorn was born in the heart of Olympus Meadow, where the fields of wildflowers and groves of trees provide endless play. His keen curiosity often leads him to explore every nook and cranny of the meadow, ensuring that every scoop of dirt is accounted for.",
+  "fieldLog": "Acorn's agile paws have uncovered hidden treasures and resolved disputes among the meadow's inhabitants, earning him the title of Scoopmarshal in the Golden Acropolis.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "curious",
+    "black cat",
+    "amber eyes"
+  ],
+  "tokenId": 1004,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1004,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "c3dbd3ac20a5c64ed8586f741d7ed4638e126dc0446254acbbb1b991c173bd42",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:55.460Z"
+}

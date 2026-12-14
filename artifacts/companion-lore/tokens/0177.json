@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Green Signal Guardian",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Thyme was a lop rabbit with a penchant for laughter. In the idyllic meadows of Olympus, it spread joy and taught the gods to embrace their inner memes.",
+  "fieldLog": "Found frolicking among the flowers, Thyme’s cream coat and lime collar stand out in the vibrant garden. Its playful nature ensures the laughter of all who encounter it.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "humor",
+    "laughter",
+    "playfulness"
+  ],
+  "tokenId": 177,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 177,
+    "name": "Thyme",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "bbd4c5dc6a10692b985c5b0821a7499646cea743360acdf4511ed0224a8a1dc2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:09.641Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "The Golden Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Willow, a golden dog with a maple coat, resides in the Golden Acropolis, where he guards the sacred paths with unwavering dedication.",
+  "fieldLog": "Willow, the steadfast guardian, ensures the safety of travelers along the ancient routes of the Golden Acropolis. His presence is a beacon of trust and security.",
+  "motto": "Guardian of the path, steadfast and true.",
+  "tags": [
+    "dog",
+    "guardian",
+    "steadfast"
+  ],
+  "tokenId": 1692,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1692,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "271d6bdcd6c40e3e22342942945a4f3e44433488c207b7034f78fddea5e00384",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:47.271Z"
+}

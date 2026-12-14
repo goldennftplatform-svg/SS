@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "River Runner",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Thyme was a corgi who found her true calling as a messenger of the gods, delivering messages across the celestial rivers of the Starry Grove with unmatched speed and playfulness.",
+  "fieldLog": "Witness Thyme’s agility as she zips across the shimmering rivers of the Starry Grove, leaving a trail of stars in her wake. A true river runner, she ensures no message is lost in transit.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "messenger",
+    "dog",
+    "playfulness"
+  ],
+  "tokenId": 1782,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1782,
+    "name": "Thyme",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Onyx",
+    "eyes": "Odd Eyes",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "e84c265484b4c7d17f462c4a0b8e32b36c681847416a82ff17181ad640f55833",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:57.092Z"
+}

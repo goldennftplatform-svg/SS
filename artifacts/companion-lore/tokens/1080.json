@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Cartographer's Cat",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Mochi roamed the vast gardens of Olympus, mapping out secret paths and hidden treasures with meticulous care, often leaving behind clues in the form of small, intricately drawn sketches.",
+  "fieldLog": "Found in the quiet corners of the garden, Mochi's paw prints lead to a hidden alcove where a tiny, folded map is tucked away, its edges worn from countless turns and paws.",
+  "motto": "Maps are made to be explored.",
+  "tags": [
+    "map",
+    "garden",
+    "curiosity"
+  ],
+  "tokenId": 1080,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1080,
+    "name": "Mochi",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "2c6890c154507dc62056a25d8867259f3ab51cee4b3440a70b1be5a6dd08fd7f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:44.612Z"
+}

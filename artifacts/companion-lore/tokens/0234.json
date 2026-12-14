@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Scoopmarshal",
+  "domain": "Moonlit Pond",
+  "temperament": "watchful",
+  "origin": "Moss roamed the winding paths of the Moonlit Pond, ensuring that every scoop of ice cream was measured and honest. His keen blue eyes never missed a trick, earning him the title of Scoopmarshal.",
+  "fieldLog": "Moss, the watchful guardian of the Moonlit Pond, ensures that every scoop of ice cream is justly measured, maintaining the integrity of the ice cream stalls.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "ice cream",
+    "Moonlit Pond",
+    "honesty"
+  ],
+  "tokenId": 234,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 234,
+    "name": "Moss",
+    "tier": "Legendary",
+    "points": 21,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "da96e02b05e5ea1a34fea2b3df380f985c43c7b80421c0313e0aedb4f8d42918",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:32.563Z"
+}

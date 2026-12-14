@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Pond's Purr-fect Route",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Nutmeg was found by Pond at the edge of the Moonlit Pond, where they often meet to discuss the flow of events. Nutmeg’s presence is said to guide lost souls back to safety.",
+  "fieldLog": "Nutmeg’s presence is often detected near the Marble Temple, where she ensures that every lost wag finds its way home. Her serenity is a beacon in the chaotic dog park.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "serene",
+    "route",
+    "purr"
+  ],
+  "tokenId": 158,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 158,
+    "name": "Nutmeg",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "def7e709269c8a41650711819a8bc1a7e05ea8704e82c3cc827ef6c23ab10f4e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:42.042Z"
+}

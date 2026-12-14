@@ -1,0 +1,38 @@
+{
+  "title": "Nori the Good-Boy",
+  "epithet": "Scoop of Proof",
+  "domain": "Mythic Aura",
+  "temperament": "serene",
+  "origin": "Nori, a serene tabby cat with a maple coat, was born under the watchful gaze of the gods, destined to lead by example. His steady presence and approving nature have made him a guardian of the Mythic Aura.",
+  "fieldLog": "Nori, the good-boy governor, often wears a bandana, symbolizing his approval and guidance through the chaotic realms of Olympus. His presence is a beacon of reliability and wisdom.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "cat",
+    "tabby",
+    "watchful"
+  ],
+  "tokenId": 406,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 406,
+    "name": "Nori",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "543d6203aea6dd862d85744563ef7b6430b018812c2b1a1230c54b6a1293a8a7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:42.205Z"
+}

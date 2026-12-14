@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "The Sniffer",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Hazel roamed the meadows of Olympus, her onyx coat blending with the shadows. Her sharp senses led her to the heart of the Golden Acropolis, where she became known for her uncanny ability to sense mischief and deceit.",
+  "fieldLog": "In the bustling markets of Olympus, Hazel’s keen nose detects shady dealings, ensuring the purity of the coinage and the integrity of transactions.",
+  "motto": "Sniffing out the truth in every trade.",
+  "tags": [
+    "Curiosity",
+    "Integrity",
+    "Senses"
+  ],
+  "tokenId": 1303,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1303,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "0eaa6c702e7d49619123cbb500393d678a9946d8e6ed8b01095eabb91151f455",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:14.822Z"
+}

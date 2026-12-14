@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Pug of the Cascade",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Bloom was found on the edge of Olympus, a lost pug with a golden collar. His curious nature and keen sense of adventure soon earned him a place among the gods.",
+  "fieldLog": "Bloom’s cream coat and blue eyes make him stand out among the gods. His golden collar glimmers with each step, a symbol of his special role within the Olympian household.",
+  "motto": "Doge knows: explore with purpose.",
+  "tags": [
+    "dog",
+    "pug",
+    "golden collar"
+  ],
+  "tokenId": 879,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 879,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "81c73aaa5744ad65e9284206f3c2b6c32b5cdccc8c6e4a899ad3427a908d6fe7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:54.754Z"
+}

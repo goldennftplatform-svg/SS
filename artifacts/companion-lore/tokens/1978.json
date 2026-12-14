@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "The Guard of the Hidden Path",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Born in the heart of Olympus Meadow, Ziggy patrols the hidden paths, ensuring only the worthy may traverse the grass without incident.",
+  "fieldLog": "Found in the gardens near the private path, Ziggy’s presence is a testament to the watchfulness required to navigate the meadow’s hidden secrets.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "guardian",
+    "mystic",
+    "dog"
+  ],
+  "tokenId": 1978,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1978,
+    "name": "Ziggy",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "ee420e5be7f12832259d9c69497dfa3bfb447ebb0eb21880eb810192cc01a1d2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:36.076Z"
+}

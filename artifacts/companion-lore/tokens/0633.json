@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Blinking Watcher",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born amidst the vibrant flora and fauna of Olympus Meadow, Ziggy's odd eyes grant him a unique perspective on the world, making him a keen observer and pack scout.",
+  "fieldLog": "Ziggy's tuxedo coat and gold collar mark him as a rare sight in the meadow, where he skillfully turns a single bark into a thousand headlights, guiding the pack with his mischievous gaze.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "curious",
+    "mischievous",
+    "observer"
+  ],
+  "tokenId": 633,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 633,
+    "name": "Ziggy",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Ginger",
+    "eyes": "Odd Eyes",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "49c33894dbe2e9bf906cf9319e684a2b617dd97624f9ec6e3a30d4f7a185497f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:07.567Z"
+}

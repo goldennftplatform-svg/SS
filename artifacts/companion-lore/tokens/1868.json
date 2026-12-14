@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Snowy Sentinel",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Vesper was born under the watchful eyes of the marble steps, where the ancient stones whispered secrets of the past. Her blue eyes and snow-white coat make her a beacon of loyalty and trust.",
+  "fieldLog": "Found patrolling the sacred marble steps, Vesper's presence ensures the safety of the path. Her steadfast nature and keen senses protect the mysteries of the temple grounds.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "loyalty",
+    "watchful",
+    "ancient"
+  ],
+  "tokenId": 1868,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1868,
+    "name": "Vesper",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "8d08411a96ab62de5c7d6617c0c4dc0ce7989d1294504d4b0409e9e2b1f537ed",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:01.496Z"
+}

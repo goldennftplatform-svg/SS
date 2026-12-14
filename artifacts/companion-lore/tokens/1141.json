@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Scoopy Heart",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Indigo was found as a stray beneath a marble temple, his ginger coat and blue eyes hinting at a noble lineage. Ever since, he has roamed the Golden Acropolis, his curiosity driving him to explore every corner of the sacred grounds.",
+  "fieldLog": "Indigo has been spotted near the Temple of Apollo, where his playful nature and keen curiosity often lead him into the sacred groves, much to the amusement of the temple priests and the delight of the visiting gods.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "curious",
+    "playful",
+    "noble"
+  ],
+  "tokenId": 1141,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1141,
+    "name": "Indigo",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "3199f1944dc925198aca671f64f14280a07da1fdbd24fb5eac2e39d1d5f7e66e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:15.065Z"
+}

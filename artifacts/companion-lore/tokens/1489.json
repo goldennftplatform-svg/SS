@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Liquidity Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born under the watchful eye of the Moonlit Pond, Juniper roams the marble temple's gardens, ensuring no wag goes unaccounted for.",
+  "fieldLog": "Found patrolling the marble temple's gardens, Juniper's golden coat glistens under the moonlight, always ready to guide lost souls back home.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "Moonlit",
+    "Pond",
+    "Liquidity"
+  ],
+  "tokenId": 1489,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1489,
+    "name": "Juniper",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "447d4e0a54087bec35de86be2b413a448c73d63946a523f96283463a5a9add2b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:56.706Z"
+}

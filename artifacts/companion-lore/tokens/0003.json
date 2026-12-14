@@ -1,0 +1,38 @@
+{
+  "title": "Scoopmarshal",
+  "epithet": "Custodian of Cakes",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Waffles, a ginger cat with a golden collar and a scarf, was appointed by the gods to ensure the integrity of every scoop of cake in Olympus, preventing any mischievous deities from skimping on their desserts.",
+  "fieldLog": "Waffles, the steadfast Scoopmarshal, patrols the Golden Acropolis, ensuring that each scoop of cake is perfect, no rug pulls in the dog park.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "cake",
+    "patrol",
+    "integrity"
+  ],
+  "tokenId": 3,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 3,
+    "name": "Waffles",
+    "tier": "Legendary",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "8153c88ad97f0fe8bb292f69bee276aebf0229f6e5dfc292aff88831b4a84a71",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:46:53.628Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Whisper of the Marble Steps",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Bloom, a sphynx cat with a lilac coat, was found wandering the ancient marble temple, her green eyes gleaming with curiosity. She has since become the quiet cartographer of the temple, mapping out its secrets with a meticulous paw.",
+  "fieldLog": "Bloom often lingers near the temple’s enigmatic statues, her keen senses detecting hidden paths and forgotten artifacts. She leaves behind paw prints in the dust, marking new discoveries for the temple’s scholars.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "curious",
+    "mystical",
+    "meme"
+  ],
+  "tokenId": 772,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 772,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "da9977a6b7e5469bad63044f82099d7370993977a16ffbe91fcdf61305288f72",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:24.560Z"
+}

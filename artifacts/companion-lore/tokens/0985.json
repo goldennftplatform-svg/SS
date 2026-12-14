@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Shib the Pack Scout",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Born under the shimmering stars, Opal learned to turn a single bark into a chorus of lights, guiding her pack through the night.",
+  "fieldLog": "Opal’s sage coat and lime collar mark her as a skilled scout, leaving a trail of glowing footsteps wherever she goes.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "scout",
+    "pack",
+    "stargazer"
+  ],
+  "tokenId": 985,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 985,
+    "name": "Opal",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "117ab12fdfb560e13ca4ac6841856a44023992e88f2fa0e63b7304600e1258a7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:28.775Z"
+}

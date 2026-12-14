@@ -1,0 +1,38 @@
+{
+  "title": "Fern the Corgi",
+  "epithet": "Honest Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Fern was found as a stray beneath the marble steps of an ancient temple, where she guarded the entrance with unwavering loyalty. Her blue eyes and cream coat were soon adorned with a leather collar, and a small flower became her signature accessory.",
+  "fieldLog": "Spotter Fern patrols the Golden Acropolis with a steadfast gaze, ensuring the temple’s treasures remain safe from intruders. Her presence is both comforting and reassuring to the denizens of Olympus Companions.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "loyalty",
+    "guardian",
+    "ancient"
+  ],
+  "tokenId": 1020,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1020,
+    "name": "Fern",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "d679847407e72c84aa247513ab4a2a2f3267229a7618e5b6a75025d33b36efcc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:18.060Z"
+}

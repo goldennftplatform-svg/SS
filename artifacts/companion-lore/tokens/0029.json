@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Silver Paws",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the lush Olympus Meadow, Jasper’s keen curiosity and silver fur mark him as a guardian of the gardens, ensuring the timely delivery of messages.",
+  "fieldLog": "Found padding the meadows, Jasper’s swift and silent steps make him the preferred courier for urgent messages, his eyes gleaming with the promise of adventure.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "gardens",
+    "messengers",
+    "amber eyes"
+  ],
+  "tokenId": 29,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 29,
+    "name": "Jasper",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "ce6bc1c434b59c90f1ee97c19da9caee6d7177aed6bb93cff631754983c1e973",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:30.928Z"
+}

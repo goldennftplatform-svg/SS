@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Fox of the Frozen Fells",
+  "domain": "Mythic Aura",
+  "temperament": "playful",
+  "origin": "Cedar, an Arctic Fox, roams the icy tundras of Olympus, using its keen sense of smell to uncover mischief and maintain harmony in the celestial realm.",
+  "fieldLog": "Cedar's onyx fur and piercing blue eyes make it a master of stealth, often leading adventurers to hidden treasures and secrets in the Mythic Aura.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "fox",
+    "arctic",
+    "playful"
+  ],
+  "tokenId": 962,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 962,
+    "name": "Cedar",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "4221344b4cc611f2c42ef3e62bd21cb03a182a22b47c52e872e5a55646ab0d19",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:56.097Z"
+}

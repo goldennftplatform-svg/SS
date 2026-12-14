@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Masked Monk",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Fig patrols the sacred grounds of the Golden Acropolis, ever vigilant against threats to the private path through the grass. His blue eyes never stray from the shadows.",
+  "fieldLog": "In the heart of the Golden Acropolis, Fig guards the secret passage with unwavering dedication, ensuring that only those worthy find their way.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "watchful",
+    "guardian",
+    "masked"
+  ],
+  "tokenId": 592,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 592,
+    "name": "Fig",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "6a5afd4ed24cfab6863566d7e0fddf44190071f97dbd021b1c5351700a593646",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:09.745Z"
+}

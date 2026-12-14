@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Proof of Scoop",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Nutmeg, the sphynx cat, roamed the gardens of Olympus, mapping the hidden paths and secret spots. Her fur, a vibrant ginger, mirrored the sun's warmth, and her amber eyes held the mysteries of the meadows.",
+  "fieldLog": "Discovered in the heart of the Garden of Olympus, Nutmeg's presence is marked by the subtle laurel wreath she carries, a symbol of her status as a cartographer of the divine grounds.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "map",
+    "mysteries",
+    "gardens"
+  ],
+  "tokenId": 1366,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1366,
+    "name": "Nutmeg",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "603806dc7450cf90f1146c21ca4cb17137415a786fa2d7d33a4eb2ed39b38046",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:49.693Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Nori",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Nori, a mischievous Siamese cat with a green gaze and a lime collar, roamed the idyllic meadows of Olympus, ensuring that every scoop of ice cream was shared fairly among the gods and heroes. Legend has it, she was appointed as the block-by-block keeper, known as the Scoopmarshal.",
+  "fieldLog": "In the lush meadows of Olympus, Nori, the playful Scoopmarshal, ensures that every scoop of ice cream is distributed with fairness and joy, leaving a trail of laughter and good spirits.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "ice cream",
+    "cat",
+    "meadow"
+  ],
+  "tokenId": 1477,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1477,
+    "name": "Nori",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "40c2facbc29dce1a7b292b07ae5ef88885a09b3363a85b067db57259ef551c56",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:38.746Z"
+}

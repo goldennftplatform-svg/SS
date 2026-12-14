@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Liquidity Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Bloom, a black cat with a lilac coat and amber eyes, was born under the cascade of a moonlit sunset. Her haloed collar glows like a beacon, guiding lost souls back to safety.",
+  "fieldLog": "Bloom’s serene presence and glowing collar make her a beacon in the twilight, ensuring no wag is lost to the night. Her haloed halo illuminates paths back to safety.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "cat",
+    "halo",
+    "moonlit"
+  ],
+  "tokenId": 1346,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1346,
+    "name": "Bloom",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Halo",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "91729e8c3bc53519fe1a53e7f446ceb4ba19bbef28405217c8ecdaa6b0344f5e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:19.493Z"
+}

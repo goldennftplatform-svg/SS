@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "The Oinker",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Jasper, a curious Shiba with a cream coat and amber eyes, roams the Starry Grove, always sniffing the night air for the faintest hint of mischief or misdeed.",
+  "fieldLog": "Jasper, the oinker of the mempool, has a keen sense for detecting foul play in the night, often leading to the resolution of mysterious disputes in the Starry Grove.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "mystery",
+    "detective",
+    "night"
+  ],
+  "tokenId": 324,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 324,
+    "name": "Jasper",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "6dedada19a4ca76c985945c63f536891d99be5990a9db869e77a72c7daf7cd11",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:39.789Z"
+}

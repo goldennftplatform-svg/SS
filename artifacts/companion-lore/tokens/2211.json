@@ -1,0 +1,38 @@
+{
+  "title": "River Runner",
+  "epithet": "Swift Messenger",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Jasper, a curious calico cat with a green gaze, roams the ancient marble steps of Olympus, delivering vital information before the gods can react. His swift and silent steps make him the perfect river runner in the bustling city of gods.",
+  "fieldLog": "Spotter of hidden truths, Jasper often scampers across the Marble Steps, his green eyes gleaming with the knowledge of impending events. His presence is a reminder that even the smallest among us can carry the weight of prophecy.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "swift",
+    "knowledgeable",
+    "messenger"
+  ],
+  "tokenId": 2211,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2211,
+    "name": "Jasper",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "843b7e55559aa3fe9f8fef4bda863275336a527582521529c44e6311b147b367",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:59.418Z"
+}

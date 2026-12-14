@@ -1,0 +1,38 @@
+{
+  "title": "Rune the Bandit",
+  "epithet": "Laughing Signal",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Rune, a raccoon of the Bandit breed, was once a thief in the shadows. However, he discovered the joy of laughter and shared it with Olympus, teaching the gods to lighten their burdens with humor.",
+  "fieldLog": "Rune's onyx coat and golden collar make him easy to spot. His playful spirit and mischievous nature make him a sought-after companion for those in need of a smile.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "humor",
+    "playfulness",
+    "mischievous"
+  ],
+  "tokenId": 771,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 771,
+    "name": "Rune",
+    "tier": "Epic",
+    "points": 19,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "cf670dc5af72678df58b2d4fe070817d794a6af3e59d65260ae56468314ba5f5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:23.018Z"
+}

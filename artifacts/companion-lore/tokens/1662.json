@@ -1,0 +1,38 @@
+{
+  "title": "Maple the Jester",
+  "epithet": "Pepe the Green Signal",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Maple, a playful tabby cat with a charcoal coat, was found wandering the meadows of Olympus. Once befriended, she became the meadow's jester, teaching the gods and mortals to find humor in their daily lives.",
+  "fieldLog": "Maple, adorned in a bandana, is often spotted playing with the winds of Olympus Meadow. Her playful nature and knack for finding the funny have made her a beloved figure in the meadows.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "jester",
+    "cat",
+    "humor"
+  ],
+  "tokenId": 1662,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1662,
+    "name": "Maple",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "4f3ffde7de1d9896934be5a162d83e69adc8852b921a6aa609a29b7e2821fd3e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:05.256Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born in the gleaming streets of the Golden Acropolis, Ziggy patrols the neighborhood, ensuring all scoops are properly disposed of.",
+  "fieldLog": "Scoops of ice cream scattered across the Golden Acropolis serve as Ziggy’s map, guiding him through the city to maintain order.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "patrol",
+    "order",
+    "ice cream"
+  ],
+  "tokenId": 883,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 883,
+    "name": "Ziggy",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "685b96794863a9039bc4040acd6ca707c3795e83b737484a8c4f6e36d1211dd1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:00.464Z"
+}

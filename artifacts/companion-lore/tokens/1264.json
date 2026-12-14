@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Waffles was born in the heart of the Golden Acropolis, where the marble temples whisper ancient wisdom. His calm demeanor and wise gaze earned him the title of Good-Boy Governor, though his role often involves approving the most outlandish quests.",
+  "fieldLog": "Waffles, the Maine Coon with a snow-white coat and amber eyes, is found lounging near the marble temples. He is a steady presence, always approving quests with a swift, confident paw.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "cat",
+    "maine coon",
+    "governor"
+  ],
+  "tokenId": 1264,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1264,
+    "name": "Waffles",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "aff7a4ef1c752ac082d5a219355e4a432243614632d1bce97b694ffd2a062060",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:16.553Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Proof of Scoop",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Nutmeg was found as a small, lost terrier in the shadows of the ancient oak trees. Her eyes, like warm amber, hinted at a history of trust and loyalty.",
+  "fieldLog": "Nutmeg, the serene liquidity frog, has been spotted guiding weary travelers to safety under the watchful gaze of the stars. Her presence brings comfort and reassurance.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "starry",
+    "grove",
+    "serene"
+  ],
+  "tokenId": 1621,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1621,
+    "name": "Nutmeg",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "7917737920185fe1f7440f1f1470da6cc2f4fd8f1cfac80ffac5824316c8f0a9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:06.837Z"
+}

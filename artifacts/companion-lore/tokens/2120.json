@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "The Honest Pouncer",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Sorrel roamed the lush gardens of Olympus Meadow, where the scent of honeysuckle and the hum of bees inspired her to play and hunt. Her blue eyes, sharp like the morning light, kept her alert for any signs of mischief or danger.",
+  "fieldLog": "A tabby cat with a snow coat, Sorrel's presence in the gardens brings a sense of order and serenity, keeping the wildlife and the more mischievous creatures in check. Her watchful gaze and silent steps make her a valuable guardian of the meadow.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "gardens",
+    "tabby",
+    "watchful"
+  ],
+  "tokenId": 2120,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2120,
+    "name": "Sorrel",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "6ece941d3a5a65ae88c58ad2ca6144b6f8739b36a71ddd2d15f813750abc4266",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:52.286Z"
+}

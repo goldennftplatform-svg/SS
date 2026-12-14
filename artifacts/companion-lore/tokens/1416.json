@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Sunlit Tail",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Miso, a serene Shiba with a ginger coat and blue eyes, was born under a cascade sunset in the Golden Acropolis, where the light of day and night intertwined, bestowing upon him a calm and noble demeanor.",
+  "fieldLog": "Miso was found sunbathing near a lime collar, his tail a gentle cascade of joy, blending seamlessly into the golden hues of the Acropolis. A true beacon of serenity in the midst of the divine city.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "serenity",
+    "sunlight",
+    "nobility"
+  ],
+  "tokenId": 1416,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1416,
+    "name": "Miso",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "a10ba58251b6250312d8fd813ada68fcacc205a7c28798ebd814bf9b0b5e86fc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:03.700Z"
+}

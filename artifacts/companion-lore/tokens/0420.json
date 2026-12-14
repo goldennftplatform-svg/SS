@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Maple-Eyed Cartographer",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Saffron was born under the watchful eyes of the gods in the Golden Acropolis, where she learned the secrets of cartography from the ancient mappers. Her calm demeanor and sharp mind make her a trusted companion in navigating the mythic lands.",
+  "fieldLog": "Saffron's maple coat and blue eyes are said to guide travelers through the most treacherous paths, her presence a beacon of serenity in the tumultuous world.",
+  "motto": "Maple paths lead to golden truths.",
+  "tags": [
+    "cartography",
+    "serenity",
+    "guidance"
+  ],
+  "tokenId": 420,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 420,
+    "name": "Saffron",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "51b3a0b446fb206d39f07d34bac618edc29065f8f15422ba0c2aa2244cc73b44",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:02.814Z"
+}

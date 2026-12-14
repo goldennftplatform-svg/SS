@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Yuzu was found wandering the Golden Acropolis, her eyes bright with curiosity. She quickly adapted to her new home, becoming the pack scout.",
+  "fieldLog": "Yuzu's green eyes gleam under the golden light of the Acropolis as she scouts the territory, her bandana fluttering in the breeze.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "maine coon",
+    "scout"
+  ],
+  "tokenId": 1029,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1029,
+    "name": "Yuzu",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "34fc89af14770de7a8cea252697df28b6a8d2c3b010d71a6b76dbaa91c06de20",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:30.398Z"
+}

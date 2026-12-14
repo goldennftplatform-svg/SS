@@ -1,0 +1,38 @@
+{
+  "title": "Rain the Tuxedo",
+  "epithet": "Gaze of Amber",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Rain, a tuxedo cat with snow-white fur and amber eyes, was found meowing softly in the sunlit gardens of Olympus Meadow. She was adopted by the divine, who saw in her a calm and watchful presence, perfect for the Golden Acropolis.",
+  "fieldLog": "Observed Rain lounging atop a marble pillar, her serene gaze surveying the bustling gardens below. She wears a leather collar with goggles, a curious choice that adds to her enigmatic charm.",
+  "motto": "Amber eyes see through the fog.",
+  "tags": [
+    "serene",
+    "watchful",
+    "gaze"
+  ],
+  "tokenId": 1493,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1493,
+    "name": "Rain",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "5c807528d9837824e8cd9964c3fc1303e094a7f995190e6d8c6cd1e184538058",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:02.659Z"
+}

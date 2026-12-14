@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Willow, a Shiba with cream coat and blue eyes, was found on the outskirts of Olympus by the demigods. They recognized his wisdom and appointed him as the good-boy governor of the Golden Acropolis, where he ensures every quest is approved with a nod and a 'doge knows'.",
+  "fieldLog": "Willow, the steadfast good-boy governor, is often spotted overseeing the Golden Acropolis with a pair of goggles. His approval is sought for all quests, ensuring they are deemed worthy by his discerning gaze.",
+  "motto": "Doge knows: every quest must be approved.",
+  "tags": [
+    "doge",
+    "shiba",
+    "approval"
+  ],
+  "tokenId": 1407,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1407,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "4c4d40b1d59607b402ca5e5be7a72d88ee8d88271b2e81daf3d9e7ff78d7b8ce",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:50.411Z"
+}

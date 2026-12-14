@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Silver Messenger",
+  "domain": "Mythic Aura",
+  "temperament": "steadfast",
+  "origin": "Nutmeg roamed the mythic landscapes of Olympus, delivering messages with unwavering precision and speed. His amber eyes and snow coat made him a sight to behold, feared and revered by all.",
+  "fieldLog": "Nutmeg, the silver messenger, has delivered countless messages through the realms, ensuring no missives were ever delayed. His gold collar shines under the starlight.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "mythic",
+    "silver",
+    "delivery"
+  ],
+  "tokenId": 788,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 788,
+    "name": "Nutmeg",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "1d3e693866cc9a36dac6ae0b41a34eaf3deebf1254ec2f9b18e8eb5378ab7890",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:46.871Z"
+}

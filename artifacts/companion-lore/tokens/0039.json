@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Scout of the Pack",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Jasper was born under the cascade of a golden sunset, his cream coat shimmering like the dawn's first light. His amber eyes, sharp and watchful, reflect the wisdom of ages past.",
+  "fieldLog": "In the golden light of dawn, Jasper's bark echoes through the Acropolis, turning a simple sound into a beacon of hope for travelers lost in the labyrinthine streets.",
+  "motto": "One bark, a thousand headlights.",
+  "tags": [
+    "dog",
+    "scout",
+    "golden"
+  ],
+  "tokenId": 39,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 39,
+    "name": "Jasper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "67d1c94b683280d220e99ab4b4717d33b3c6050d69019f03accc999af71b8152",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:45.429Z"
+}

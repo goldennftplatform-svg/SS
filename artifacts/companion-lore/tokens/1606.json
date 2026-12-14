@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "River Runner",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Bloom roamed the mythic landscapes, delivering news and secrets faster than the wind, earning the title of the river runner in the heart of Olympus.",
+  "fieldLog": "Spotting Bloom's dachshund form, adorned with a leather collar and bandana, is a rare sight in the mythic gardens, known for her swift and curious nature.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "mythic",
+    "dog",
+    "curious"
+  ],
+  "tokenId": 1606,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1606,
+    "name": "Bloom",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "155a3e2ff82ed99d052b225382abc7b6bc40bab6a65839df29da7b21eb7e6796",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:45.853Z"
+}

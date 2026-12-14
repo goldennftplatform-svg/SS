@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born under the golden light of dawn, Mochi was destined to carry messages swiftly across Olympus. His tuxedo coat and amber eyes reflect his unwavering loyalty and keen intelligence.",
+  "fieldLog": "Mochi, the silver messenger, has delivered countless messages with precision and grace. His scarf adds a touch of elegance to his travels.",
+  "motto": "Swift and sure, no missin' my dispatch.",
+  "tags": [
+    "cat",
+    "tuxedo",
+    "messager"
+  ],
+  "tokenId": 1283,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1283,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "f716ae03c9a4b9bbd2b216ae597bdcd521c28c36661fb257bf0f4a3bc18b52fa",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:44.639Z"
+}

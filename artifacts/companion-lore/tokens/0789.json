@@ -1,0 +1,38 @@
+{
+  "title": "Fig the Tabby",
+  "epithet": "Honest Guardian",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Fig roams the lush meadows of Olympus, where the fields whisper ancient secrets to his blue eyes. His presence brings a sense of calm and trust to the companions he meets.",
+  "fieldLog": "Fig, the serene tabby with a golden collar, roams the meadows, ensuring the balance of the natural world. His maple coat and steady gaze make him a familiar and comforting sight to travelers.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "tabby",
+    "meadow"
+  ],
+  "tokenId": 789,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 789,
+    "name": "Fig",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "2c1bb362ba1318d7a9a65aefcc8b2210cbb5a28330618137710c55879ef246d0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:48.253Z"
+}

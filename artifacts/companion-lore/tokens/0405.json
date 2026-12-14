@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Masked Monk",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Moss, a pug with a pelt as golden as a maple leaf, was found wandering near the sacred groves. He was adopted by the gods, who saw in him a steadfast protector of the private paths through the grass.",
+  "fieldLog": "Moss, the masked monk, has been seen guiding travelers along the hidden paths of Olympus Meadow. His unwavering presence and steady protection are a comfort to all who seek the sacred grounds.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "protector",
+    "grasslands",
+    "pug"
+  ],
+  "tokenId": 405,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 405,
+    "name": "Moss",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "59e2e1fe11d8f7424f7ac43d2f76f1366b932b45e5269ec41e15fd39b8a2a55d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:40.714Z"
+}

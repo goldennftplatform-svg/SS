@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Pepper was born in the heart of the Olympus Meadow, where the flowers are always in bloom. Known for his unwavering dedication to maintaining the balance of the meadow, he ensures that every scoop of ice cream is served with integrity.",
+  "fieldLog": "Pepper patrols the gardens, ensuring the health and harmony of the flora and fauna, often seen with a flower in hand and a vigilant expression.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "ice cream",
+    "harmony",
+    "garden keeper"
+  ],
+  "tokenId": 2005,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2005,
+    "name": "Pepper",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "63e289ee32de04dff3a84a2dd4601ac619e964daa3fe2ab9a4bf3cadfcb1dec7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:12.894Z"
+}

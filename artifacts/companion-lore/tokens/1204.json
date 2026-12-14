@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Oinker of the Mempool",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Truffle was born within the shadow of the grand Marble Steps, where the hustle and bustle of the blockchain world often collide with the tranquility of Olympus. His keen sense of smell and playful spirit help him navigate the often murky waters of digital transactions.",
+  "fieldLog": "Truffle's presence is a beacon for clarity, sniffing out fraudulent activities and ensuring the purity of the mempool. His playful nature makes him a beloved guardian of the network’s integrity.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "playful",
+    "guardian"
+  ],
+  "tokenId": 1204,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1204,
+    "name": "Truffle",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d16a0b8664734787e56e0413f426f256c920629344cecef56884894672a3e526",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:48.839Z"
+}

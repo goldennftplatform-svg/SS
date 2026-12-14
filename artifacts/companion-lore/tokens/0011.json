@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Scoopmaster",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born amidst the rolling meadows of Olympus, Maple eagerly sniffs out the latest news, ensuring that every story reaches its destination with alacrity.",
+  "fieldLog": "Found frolicking by the riverbank, Maple’s golden coat gleams under the sun, hinting at its rare and swift nature in delivering the scoop.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "scoop",
+    "meadow",
+    "pug"
+  ],
+  "tokenId": 11,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 11,
+    "name": "Maple",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "fdc7b45e1a9c4afcf908e6ba3f987c958c2be97da04dbadccb35e36aac9514b4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:04.952Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "The Honest Hound",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born under the watchful gaze of the marble temples, Cinder was raised to uphold the virtues of honesty and integrity, just as the ancient statues of Olympia do.",
+  "fieldLog": "Cinder, the pug with a teal collar, is often found patrolling the golden steps of the Acropolis, ensuring that all who pass live up to the standards of the honest canine.",
+  "motto": "Honesty is the best policy.",
+  "tags": [
+    "honesty",
+    "pug",
+    "watchful"
+  ],
+  "tokenId": 327,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 327,
+    "name": "Cinder",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Teal",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "2ffadbbddf1e033f5282495e6bf62421bd25d44cb1ff995caf2a00f560ac5cee",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:44.359Z"
+}

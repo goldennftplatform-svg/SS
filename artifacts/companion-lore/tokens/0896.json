@@ -1,0 +1,38 @@
+{
+  "title": "Uma the Oinker",
+  "epithet": "Scoop of the Pools",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born in the cascading sunsets of Olympus, Uma the Lop Rabbit is known for her keen sense of smell, which helps her discern the truth in the mempool. Her curiosity drives her to investigate suspicious transactions.",
+  "fieldLog": "Uma, the Snow Lop with a green gaze, is often spotted at the edge of the Golden Acropolis, sniffing the air for any signs of deceit. Her presence is a reminder of the importance of truth and integrity.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curiosity",
+    "integrity",
+    "sniffer"
+  ],
+  "tokenId": 896,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 896,
+    "name": "Uma",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "aea1e8a167408c8f3347ca0fc5b4677e7d3622380265d0f8e63cea16e6adf87a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:19.688Z"
+}

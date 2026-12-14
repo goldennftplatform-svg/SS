@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Saffron roams the meadows of Olympus, ensuring that every scoop of ice cream is served with the utmost integrity, much to the delight of the gods and mortals alike.",
+  "fieldLog": "Spot Saffron patrolling the meadows, her golden collar shimmering under the sun, ensuring every scoop meets the high standards of Olympus Meadow.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "ice cream",
+    "garden",
+    "keeper"
+  ],
+  "tokenId": 157,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 157,
+    "name": "Saffron",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "147a808aefa18e66e758e4908118ee337a09986d4222aa8c1f7fd71174f4f8b8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:40.558Z"
+}

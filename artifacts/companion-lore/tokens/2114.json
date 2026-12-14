@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Maple Crown",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Lark, a terrier with a maple coat, was born under the cascade of a sunset, destined to navigate the golden acropolises of Olympus. Her keen curiosity led her to uncover ancient maps hidden within the marble steps, guiding heroes on their quests.",
+  "fieldLog": "Lark, the curious terrier, discovered a hidden map within the Golden Acropolis, leading adventurers to long-lost treasures. Her presence is a beacon of exploration and discovery.",
+  "motto": "Maple paws, golden paths.",
+  "tags": [
+    "curious",
+    "explorer",
+    "terrier"
+  ],
+  "tokenId": 2114,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2114,
+    "name": "Lark",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Crown",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "0c41866a47c65a90f6734e953fc33f520cae21937b9f4c1e269f16dbbf848ad4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:43.591Z"
+}

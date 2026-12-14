@@ -115,6 +115,9 @@ SCUPH-SAFARI/
 └── package.json
 ```
 
+The Olympus Companions **Field Log** (sealed lore + on-device Q&A, no server
+required) is documented in [`docs/FIELD_LOG.md`](docs/FIELD_LOG.md).
+
 ---
 
 ## Wiring in your existing platform tech

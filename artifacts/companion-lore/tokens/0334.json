@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Liquidity Pug",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Pine was born under the shimmering moonlight of the Moonlit Pond, where his blue eyes sparkled like the night's first stars. His onyx coat blended seamlessly with the dark waters, making him a natural guide for the lost and weary.",
+  "fieldLog": "Pine's playful nature ensures that every wag finds its way back home, making him a trusted guide in the enigmatic waters of the Moonlit Pond.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "pug",
+    "moonlit",
+    "guiding"
+  ],
+  "tokenId": 334,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 334,
+    "name": "Pine",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "b6ca479b3b87782979d0ecf910dfb4f9b321cff5f5482d37995bb8693ed20487",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:54.251Z"
+}

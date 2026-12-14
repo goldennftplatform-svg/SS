@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Proof of Scoop",
+  "domain": "Marble Steps",
+  "temperament": "serene",
+  "origin": "Born under the watchful gaze of the marble steps, Clover embodies the wisdom and calm of the ancient gods. Its lilac coat and blue eyes reflect the serene beauty of the sacred temples.",
+  "fieldLog": "Found in the shadow of a marble temple, Clover’s presence is marked by a gentle, enduring calm that resonates with the essence of the divine.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "serene",
+    "ancient",
+    "watchful"
+  ],
+  "tokenId": 756,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 756,
+    "name": "Clover",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Teal",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "ee745cb0c1ba7d98da2f07f7a3552e0b31ea6885f3788e187f07ca08b1a72e19",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:02.449Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "The Honest Husky",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Jasper was born beneath the marble temple of Olympus, where he learned the importance of honesty and loyalty from the gods themselves.",
+  "fieldLog": "Found near the Temple of Apollo, Jasper is known for his serene demeanor and the star charm that hangs from his lime-colored collar.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "Honesty",
+    "Loyalty",
+    "Mythology"
+  ],
+  "tokenId": 613,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 613,
+    "name": "Jasper",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "f64fca8f65e23aa8e58da7922961912a4246eb6c7799c2c009c4dcdbb52e60e4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:38.653Z"
+}

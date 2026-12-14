@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Pork the Oinker",
+  "domain": "Mythic Aura",
+  "temperament": "playful",
+  "origin": "Indigo, a rare corgi with a cream coat and green eyes, roamed the realms of Olympus, known for its playful demeanor and sharp nose for mischief.",
+  "fieldLog": "Indigo, the mythic oinker, can often be found in the gardens, sniffing out the latest mischief or simply enjoying the company of its fellow companions.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Olympus",
+    "Corgi",
+    "Mythic"
+  ],
+  "tokenId": 610,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 610,
+    "name": "Indigo",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "d26d606b68d6f07db932b64544fb3e420714b633f6113188e0785b1faa3146f2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:34.786Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Pack Scout",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Truffle was found as a tiny pug in the lush meadows of Olympus, where he quickly became the pack scout, turning a single bark into a chorus of laughter and light.",
+  "fieldLog": "Truffle's unique coat of maple leaves and sharp green eyes make him a standout in the meadows, where he leads the companions on quests and plays mischief with the winds.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "mystical",
+    "mischievous",
+    "pack"
+  ],
+  "tokenId": 732,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 732,
+    "name": "Truffle",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "f7468de3924c9873f8f06cb8e923690253eb7c36e5f39026080c27dcbd23ee9e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:28.923Z"
+}

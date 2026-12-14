@@ -1,0 +1,38 @@
+{
+  "title": "Uma, the Oinker",
+  "epithet": "The Sniffer of Olympus Meadow",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Uma, a playful poodle with charcoal fur, roams the lush fields of Olympus Meadow. Her amber eyes sparkle with mischief, always ready to sniff out the next adventure or a juicy rumor.",
+  "fieldLog": "Uma, the oinker of Olympus Meadow, is known for her keen sense of smell and quick paws. She often leads the way, alerting companions to any suspicious activity or hidden treasures.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "playful",
+    "scented",
+    "adventurous"
+  ],
+  "tokenId": 2194,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2194,
+    "name": "Uma",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d111d98df4c8ad0b1ae022dee5308e34f3ff34cd073cc9fac207e4efd7e3f7b4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:35.245Z"
+}

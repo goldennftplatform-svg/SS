@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Whiskered Watcher",
+  "domain": "Starry Grove",
+  "temperament": "watchful",
+  "origin": "Thyme, a Maine Coon with a charcoal coat and amber eyes, was adopted from the shadows of the Starry Grove. She was known for her keen observations and subtle yet effective ways of ensuring the safety and harmony of the grove.",
+  "fieldLog": "Thyme, the watchful guardian of the Starry Grove, is often seen patrolling the paths under the starlight, her presence a silent reassurance to all who dwell within.",
+  "motto": "Silent sentinel, watchful guardian.",
+  "tags": [
+    "guardian",
+    "starry",
+    "watchful"
+  ],
+  "tokenId": 687,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 687,
+    "name": "Thyme",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "9d1893c75efb21453de0b5783c0e00332179734924f0689ae67a8eaaf035fd6d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:23.899Z"
+}

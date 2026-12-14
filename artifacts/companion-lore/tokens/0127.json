@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Starlight Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born under the cascade of sunset hues, Vesper was destined to be a beacon of playful energy, her onyx coat shimmering like the night sky. Her green eyes, sharp as the mountains, watched over the Acropolis with a watchful gaze, always ready for mischief and adventure.",
+  "fieldLog": "A Dalmatian with a star charm, Vesper dashes through the golden halls of Olympus, her playful bark echoing like a thousand headlights. Her presence is as enchanting as the sunset, guiding the companions with her curious spirit.",
+  "motto": "One bark, a thousand headlights.",
+  "tags": [
+    "playful",
+    "mischief",
+    "bark"
+  ],
+  "tokenId": 127,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 127,
+    "name": "Vesper",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Star Charm",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "afe078aa42d8b57751bffb0a7942df87bcb5c55d1f67e1f283af252481968c7c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:56.748Z"
+}

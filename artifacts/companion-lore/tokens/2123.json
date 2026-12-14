@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Bloom was born under the golden rays of the Acropolis, where the city's tales whisper and the ancient stones hold secrets. Her blue eyes, sharp and observant, catch every detail of the bustling city life.",
+  "fieldLog": "Bloom's bandana catches the breeze as she darts through the bustling streets, always the first to spot the next big story in the Golden Acropolis.",
+  "motto": "First to break the scoop, every time.",
+  "tags": [
+    "curious",
+    "storyteller",
+    "swift"
+  ],
+  "tokenId": 2123,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2123,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "41a3ef0af334c36ca480b095318aa7a11b29d26ac58b980b6eee40e2f77d4252",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:56.502Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "Scented Sentinel",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Echo, a corgi of onyx coat and amber eyes, was born in the Golden Acropolis, where the echoes of the past linger. Known for his keen sense of smell, he roams the grand marble halls, ensuring the sanctity of the domain.",
+  "fieldLog": "In the Golden Acropolis, Echo patrols the sacred grounds, his leather collar adorned with a scarf, always alert for any intruders or anomalies. His presence is a reassuring watchful gaze, ensuring the safety and integrity of the revered domain.",
+  "motto": "Guardian of the Golden Halls",
+  "tags": [
+    "watchful",
+    "scented",
+    "acropolis"
+  ],
+  "tokenId": 1941,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1941,
+    "name": "Echo",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "ef3ed6e129677f716f248104bbbe71f34f704698eaa3b9423e20f10d0d281b2e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:44.093Z"
+}

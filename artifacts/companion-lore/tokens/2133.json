@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Governing Fox",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Quill was a young Red Fox from the Olympus Meadow, known for his calm and composed demeanor. He quickly gained the trust of the gods, earning a position as the governor of the Golden Acropolis, where he ensures harmony and order.",
+  "fieldLog": "Spotted patrolling the Golden Acropolis, ensuring the peace and tranquility of Olympus. Quill’s presence is a calming balm to the bustling city.",
+  "motto": "No rug pulls in the Golden Acropolis.",
+  "tags": [
+    "governor",
+    "harmony",
+    "calm"
+  ],
+  "tokenId": 2133,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2133,
+    "name": "Quill",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "260eef5e480534228fe8ef601e22add0ad13a217a8f862d2a51666294219a42f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:10.286Z"
+}

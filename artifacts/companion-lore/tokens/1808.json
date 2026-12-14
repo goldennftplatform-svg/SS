@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Maple-Eyed Messenger",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Biscuit, a gentle Dutch rabbit with a maple coat and copper eyes, was born under the watchful gaze of the stars in the peaceful gardens of Olympus. Legends say he was chosen by the gods to ensure every lost wag found its way home.",
+  "fieldLog": "Biscuit, the playful messenger of the Starry Grove, has been spotted numerous times guiding lost wag back to their owners, earning him the nickname 'the liquidity frog' among the companions.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "rabbit",
+    "maple",
+    "starry"
+  ],
+  "tokenId": 1808,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1808,
+    "name": "Biscuit",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Rabbit",
+    "breed": "Dutch",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "6b4eef0d2996b6d0c423f2ca29ee0dc605ce8296898fe9ae95a01000d3d8a491",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:35.387Z"
+}

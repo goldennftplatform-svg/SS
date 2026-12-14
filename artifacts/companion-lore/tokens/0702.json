@@ -1,0 +1,38 @@
+{
+  "title": "Wren, the Silent Guardian",
+  "epithet": "Silent Sentinel",
+  "domain": "Mythic Aura",
+  "temperament": "watchful",
+  "origin": "Wren roams the hallowed grounds of Olympus, ever vigilant in the shadows, ensuring that the sacred paths remain hidden and protected from prying eyes.",
+  "fieldLog": "Spot Wren's regal yet watchful presence near the sacred gardens, where the mythical aura is most potent, guiding travelers in the art of stealth and secrecy.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "watchful",
+    "shadow",
+    "guardian"
+  ],
+  "tokenId": 702,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 702,
+    "name": "Wren",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "30407cdcf2d88172685090fcc7f445e7f4dcb51d97ddf75f3b86bbbe908d059d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:45.902Z"
+}

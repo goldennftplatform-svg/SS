@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "River Runner",
+  "domain": "Mythic Aura",
+  "temperament": "playful",
+  "origin": "Truffle was born in the enigmatic halls of the Mythic Aura, where the very air whispers tales of the past. His pug nose, sharp and inquisitive, was always drawn to the flow of information that coursed through the realms, making him the perfect messenger.",
+  "fieldLog": "Truffle, the pug with the charcoal coat, is a master of delivering timely information. His presence in any gathering ensures that the latest news is shared before the stars fade.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "messenger",
+    "inquisitive",
+    "swift"
+  ],
+  "tokenId": 2002,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2002,
+    "name": "Truffle",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "338a99f73277775462d11da68487a02531d243d6563ce7e914e0841397f675d3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:08.566Z"
+}

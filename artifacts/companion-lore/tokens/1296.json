@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Copper Eyes",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Maple, a Shiba with copper eyes, watches over the sacred pathways of Olympus. Her presence is a beacon of peace, guiding travelers with her serene demeanor.",
+  "fieldLog": "Maple, the serene Shiba with copper eyes, guards the Golden Acropolis. Her calm and collected nature ensures the pathway remains safe and untroubled.",
+  "motto": "Silent sentinels keep the peace.",
+  "tags": [
+    "guardian",
+    "peace",
+    "Shiba"
+  ],
+  "tokenId": 1296,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1296,
+    "name": "Maple",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "e8ade53a9a726d3e5646ab36cca7bf1744c4f1bc9d6cffc1fb59090008f75124",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:03.858Z"
+}

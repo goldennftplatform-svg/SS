@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Mapmaker of the Shadows",
+  "domain": "Mythic Aura",
+  "temperament": "serene",
+  "origin": "In the depths of the Whispering Marshes, Yarrow, a Pink Axolotl with Onyx coat and Amber eyes, was born to chart the hidden paths of the underworld. Known for his serene demeanor and meticulous cartography, he often hid maps within the very fabric of the marsh, guiding those brave enough to seek the unknown.",
+  "fieldLog": "Discovered in the murky depths of the Whispering Marshes, Yarrow's bandana conceals a map that leads to untold secrets. His presence is a mystery, whispered about by those who dare to venture into the shadows.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "map",
+    "marsh",
+    "serene"
+  ],
+  "tokenId": 211,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 211,
+    "name": "Yarrow",
+    "tier": "Legendary",
+    "points": 23,
+    "species": "Axolotl",
+    "breed": "Pink",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "4458e788892f6784b4957c4367da4443992d80c59eafbae944c92dcede97b803",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:59.438Z"
+}

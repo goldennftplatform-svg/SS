@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Silent Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Mochi roams the Golden Acropolis, a silent guardian of ancient scrolls and secrets, ensuring that no message is ever lost.",
+  "fieldLog": "Mochi has been spotted patrolling the grand marble halls, ensuring that all messages are delivered with precision and care.",
+  "motto": "Silent, swift, and sure.",
+  "tags": [
+    "cat",
+    "black",
+    "maple"
+  ],
+  "tokenId": 2163,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2163,
+    "name": "Mochi",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "5bb02a01f69ff77d2f64f2931fb205ef35491854093b92d1801534eefbc0b104",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:52.016Z"
+}

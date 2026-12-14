@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Cartographer's Pup",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Hazel was born under the golden light of Olympus Meadow, where the first map was hidden. Her eyes, like amber, held the world's mysteries.",
+  "fieldLog": "Found in the ancient meadows of Olympus, Hazel's presence adds a regal touch to any quest. Her steadfast nature ensures every step is carefully planned.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "map",
+    "mystery",
+    "Olympus"
+  ],
+  "tokenId": 1410,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1410,
+    "name": "Hazel",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "eb0ad64a2c835d5d047084e1d41c8fa1f12bfb3262066e151091b2ba5fe40233",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:54.855Z"
+}

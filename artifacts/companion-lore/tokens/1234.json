@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Mapmaker's Paws",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Basil roamed the meadows of Olympus, always seeking new paths and hidden secrets. His green eyes sparkled with the curiosity of a cartographer eager to chart new territories.",
+  "fieldLog": "Basil left paw prints and tiny maps across the meadows, each marking a unique path or hidden flower. His presence ensures the meadows are never lost to the companions.",
+  "motto": "Map the path, leave the mark.",
+  "tags": [
+    "curious",
+    "cartographer",
+    "meadow"
+  ],
+  "tokenId": 1234,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1234,
+    "name": "Basil",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "b3773223996e97eb8d5933acc27c2e2d0693d2ad9157d9df7be0069e862af4af",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:32.154Z"
+}

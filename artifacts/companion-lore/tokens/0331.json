@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Green Signal Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Ginger was a stray husky found on the Golden Acropolis, where the gods and heroes once frolicked. He quickly became the keeper of the green signal, teaching Olympus to laugh and find joy in the simplest moments.",
+  "fieldLog": "A playful husky from the Golden Acropolis, Ginger's bandana and green signal charm make him a beloved figure in the realm, known for his infectious laughter and joyful spirit.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "hound",
+    "joy",
+    "signal"
+  ],
+  "tokenId": 331,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 331,
+    "name": "Ginger",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "b1b7d3cfa2b55c5c7de22ec9e96636ee228424d356090ce5c148687e69a22e9b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:50.101Z"
+}

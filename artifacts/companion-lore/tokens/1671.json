@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Sorrel hails from the sunlit peaks of the Golden Acropolis, where golden foxes are said to bring good fortune and wise counsel.",
+  "fieldLog": "Sorrel, the Arctic Fox of the Golden Acropolis, is often seen with a Laurel wreath, embodying wisdom and governance in the realm of Olympus.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "wisdom",
+    "governance",
+    "fortune"
+  ],
+  "tokenId": 1671,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1671,
+    "name": "Sorrel",
+    "tier": "Legendary",
+    "points": 22,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Laurel",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "f1047c6b60f5b25aae7cd6ba3e4ef6f0a01022b0c3d3e837f1aba002fe9eb403",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:18.113Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "The Honest Hound",
+  "domain": "Marble Steps",
+  "temperament": "serene",
+  "origin": "Cinder, a dachshund with a cream coat and blue eyes, finds solace in the serene marble steps of Olympus, where she keeps watch over the sacred grounds with her steadfast gaze.",
+  "fieldLog": "Cinder, the dachshund with the serene demeanor, often seen patrolling the marble steps, serves as a silent guardian, ensuring the purity and integrity of the sacred domain.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "guardian",
+    "serene",
+    "marble steps"
+  ],
+  "tokenId": 1460,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1460,
+    "name": "Cinder",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "7385d20423891a2e7288b76bf97abbc390abe87c5cc5c478b3e57a6a228593f6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:12.874Z"
+}

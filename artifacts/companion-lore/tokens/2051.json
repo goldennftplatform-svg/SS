@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Lark, a golden axolotl with sage coat and amber eyes, was found in the ancient, marble temple of Olympus, where she serves as a guardian of the sacred texts, using her keen sense of smell to detect deceit and injustice.",
+  "fieldLog": "Lark's presence in the marble temple has been noted for her ability to sniff out false narratives and misalignments, ensuring the integrity of the mythic records.",
+  "motto": "Truth whispers in Lark’s nose.",
+  "tags": [
+    "guardian",
+    "scent",
+    "truth"
+  ],
+  "tokenId": 2051,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2051,
+    "name": "Lark",
+    "tier": "Epic",
+    "points": 20,
+    "species": "Axolotl",
+    "breed": "Golden",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "3b57df8f8546ed5d3ca3f16fbf5dfb9174db5f133ccf7e895c0115fe94f944b7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:16.977Z"
+}

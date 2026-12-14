@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Zen Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Dune was born in the heart of the Golden Acropolis, where the marble steps whisper the wisdom of the ages. His tranquil demeanor and unyielding approval of all quests earned him the respect of the Olympus Companions.",
+  "fieldLog": "Found amidst the sacred ruins, Dune exudes a serene aura, often seen lounging under the golden light of the Acropolis. His approval is sought for any mission, as he ensures every quest is handled with the utmost care and respect.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "wisdom",
+    "approval",
+    "serenity"
+  ],
+  "tokenId": 2056,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2056,
+    "name": "Dune",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "1034b6d917fa32c3d075e8a6853dc36306ceb24242c89b4dd022a3da0bf21e80",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:23.833Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Liquidity Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Vesper was born under the shimmering light of the Moonlit Pond, where she learned to navigate the watery paths with grace and speed. Her odd eyes and onyx coat make her a unique guardian of the pond's secrets.",
+  "fieldLog": "Witness Vesper's agility as she zips through the pond's waterways, always ensuring that every wag finds its way home. Her lime collar and goggles mark her as a trusted guide in the depths of the pond.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "terrier",
+    "onyx"
+  ],
+  "tokenId": 1544,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1544,
+    "name": "Vesper",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Onyx",
+    "eyes": "Odd Eyes",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "1f6ecab12796f6b58bfa4edf6b5ffe803ce6d95163cc14dda1f359c929fbe6d1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:16.709Z"
+}

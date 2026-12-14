@@ -1,0 +1,38 @@
+{
+  "title": "Nori the Sage",
+  "epithet": "Pack Scout Shib",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Nori, a Lop rabbit with sage coat and green eyes, roamed the ancient marble temple of Olympus, always curious about the secrets it held. His keen eyes and ears made him the perfect pack scout.",
+  "fieldLog": "Nori's presence in the Golden Acropolis is marked by the faint scent of sage and the soft rustle of marble. His green eyes, ever watchful, have seen much of the temple's hidden passages and treasures.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "curious",
+    "watchful",
+    "rabbit"
+  ],
+  "tokenId": 1128,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1128,
+    "name": "Nori",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "185717a0040d1c49ce031a76dd9e6503415a51449476995688ddf4533e9197dd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:55.572Z"
+}

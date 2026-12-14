@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Silver Courier",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Moss was born under the watchful gaze of the Acropolis, where he learned the art of silent, swift deliveries. His blue eyes and sleek, snow-white coat make him a beacon of trust in the bustling hub of Olympus.",
+  "fieldLog": "Moss has delivered countless messages across the Acropolis without a single mishap, earning his place as the steadfast messenger of the gods. His keen eyes and agile form make him a sight to behold on his daily routes.",
+  "motto": "No rug pulls on my watch.",
+  "tags": [
+    "Olympus",
+    "Courier",
+    "Sphynx"
+  ],
+  "tokenId": 513,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 513,
+    "name": "Moss",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "25e440d185d5ae6437900394d719271c9a18491474d7167510187218b7c69e0b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:16.674Z"
+}

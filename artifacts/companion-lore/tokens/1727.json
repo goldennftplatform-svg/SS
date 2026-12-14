@@ -1,0 +1,38 @@
+{
+  "title": "River Runner",
+  "epithet": "Maple-Furred Swift",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Olive, a terrier with a maple coat, was born in the shadow of a grand marble temple. Her quick wit and curious nature led her to become the legendary river runner, delivering news and gossip before the bell rings.",
+  "fieldLog": "Olive, the swift terrier, was spotted sprinting across the marble temple's grounds, her golden collar glinting in the sunlight. She's always the first to bring the latest scoop, leaving a trail of curiosity in her wake.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "swift",
+    "curious",
+    "terrier"
+  ],
+  "tokenId": 1727,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1727,
+    "name": "Olive",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "d0b739e4df77d1c8289afc4916d656ee4a1c69cec5ff264079b45671317e51f4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:37.227Z"
+}

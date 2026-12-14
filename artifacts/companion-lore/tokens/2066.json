@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Whiskered Watcher",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Cedar, a ginger cat with a green gaze, roams the meadows of Olympus, protecting the private path through the grass from prying eyes. His scarf and leather collar are his symbols of guardianship.",
+  "fieldLog": "Spot Cedar patrolling the meadow paths, his scarf fluttering in the breeze. He's the watchful guardian of the private path, ensuring only those with a pure heart and keen sight may traverse.",
+  "motto": "Guardian of hidden paths",
+  "tags": [
+    "guardian",
+    "meadow",
+    "whiskers"
+  ],
+  "tokenId": 2066,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2066,
+    "name": "Cedar",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9ce03a0cfe427fcf3802a8f280fb934c0be78d923ef2e2c19c17ff69ff5a2519",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:37.690Z"
+}

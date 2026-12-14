@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "River Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Hazel was born in the heart of the Golden Acropolis, where the streets are paved with gold and the fountains flow with nectar. Her playful spirit and sharp wit make her the perfect guide for any journey through the opulent heights of Olympus.",
+  "fieldLog": "In the Golden Acropolis, Hazel's playful barks resonate through the halls of power, alerting the gods and heroes alike to hidden treasures and secret paths.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "scout",
+    "otter",
+    "legendary"
+  ],
+  "tokenId": 2085,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2085,
+    "name": "Hazel",
+    "tier": "Legendary",
+    "points": 21,
+    "species": "Otter",
+    "breed": "River",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "485fa9cd43a6552c4fafdb99e1333db661865cb552b6da315ba1e5b764517a6a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:04.062Z"
+}

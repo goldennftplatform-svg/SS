@@ -1,0 +1,38 @@
+{
+  "title": "Pack Messenger",
+  "epithet": "Sunset Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Hazel, a curious pug with a maple coat, was born under the cascade of a sunset. Her keen sense of smell and playful nature make her the perfect pack scout, turning a simple bark into a beacon of light for her companions.",
+  "fieldLog": "In the twilight, Hazel's copper eyes pierce the darkness, guiding her pack with her scarf as a beacon through the shadows. Her presence is as warm as the setting sun.",
+  "motto": "One bark, a thousand lights.",
+  "tags": [
+    "pug",
+    "dog",
+    "scout"
+  ],
+  "tokenId": 1920,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1920,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "71756db7bf2a53e743d7ab9d8450cc8a833d88f47aee22d6c7e63288ced747ea",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:14.616Z"
+}

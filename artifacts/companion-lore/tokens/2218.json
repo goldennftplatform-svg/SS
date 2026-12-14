@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "Morning Messenger",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Echo roams the lush fields of Olympus Meadow, ensuring the timely delivery of messages between the gods. With a reliable streak as long as the goldenrod in spring, Echo is a trusted companion in the eternal garden.",
+  "fieldLog": "Spotted in the morning dew, delivering a scroll from Zeus to the Pantheon. Echo’s steady pace and unwavering loyalty make it a familiar sight in the gardens.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "morning",
+    "garden",
+    "messager"
+  ],
+  "tokenId": 2218,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2218,
+    "name": "Echo",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "13c086d91a53cfee2e955ae2e111bfdc9a4026de738249afb6bc00368209c0fb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:40:09.339Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Bloom was born under the golden light of Olympus, a tuxedo cat with charcoal fur and piercing blue eyes. Always curious, she roams the Golden Acropolis, turning a single bark into a chorus of echoes.",
+  "fieldLog": "Bloom, the Pack Scout, was spotted near the cascading fountains of the Golden Acropolis, her bandana tied tightly around her neck. Her charcoal coat shone like starlight, and her blue eyes sparkled with mischief.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "curious",
+    "mischief",
+    "echoes"
+  ],
+  "tokenId": 512,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 512,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "5ad7d5f5458b5e6e3ee4d3cf040dec85033b6488e6e17ce2de89b38f407c3fa5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:15.158Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "The Oinker",
+  "domain": "Golden Acropolis",
+  "temperament": "mischievous",
+  "origin": "Born within the sacred marble walls of the Golden Acropolis, Opal was destined to guard the treasures with unorthodox charm and a nose for mischief.",
+  "fieldLog": "Opal's keen sense of smell has led her to the heart of the Acropolis, where she often unearths forgotten artifacts and hidden chambers.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "guardian",
+    "mischief",
+    "treasure"
+  ],
+  "tokenId": 1050,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1050,
+    "name": "Opal",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "e6db7f345428445a3d1425975b011cd3b8f55e6a928284b7f42015602722a18a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:00.413Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Whiskered Cartographer",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Thyme was born under the watchful gaze of the stars, her green eyes reflecting the celestial patterns. She roamed the grove, mapping the night sky with her paws, hiding the first map inside a block of stone.",
+  "fieldLog": "Thyme, the serene cartographer, marks the night skies with her graceful paws, leaving behind a map hidden in a block of stone. Her presence is as steady as the stars.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "starry",
+    "map",
+    "night"
+  ],
+  "tokenId": 189,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 189,
+    "name": "Thyme",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "504c762404f233e6a08942811fbed9d42fdd728c37f5348abadb685d99a9d767",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:26.734Z"
+}

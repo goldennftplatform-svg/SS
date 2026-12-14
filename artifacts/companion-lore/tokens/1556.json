@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Sniffer of Truth",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Bloom roamed the sacred marble steps of Olympus, curious about the world and its mysteries. His golden coat shone like the marble under the sun's gaze.",
+  "fieldLog": "In the hallowed halls of the Marble Steps, Bloom’s keen green eyes detect deceit, ensuring only the purest transactions pass through.",
+  "motto": "Sniffing out the truth, Bloom.",
+  "tags": [
+    "truth",
+    "curiosity",
+    "marble"
+  ],
+  "tokenId": 1556,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1556,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "ffd82d5d9603c5417b5efab30ec18d37e59bb5903a5915d5e7c3e37b302156df",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:33.701Z"
+}

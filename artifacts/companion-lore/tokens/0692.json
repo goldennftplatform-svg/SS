@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Gold-Eyed Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Opal was found as a kitten under the ruins of an ancient temple, where her golden coat and green eyes shone like the dawn. The priests, smitten by her intelligence and charm, named her Governor and raised her to be the protector of the Golden Acropolis.",
+  "fieldLog": "Opal's golden coat and green eyes make her a sight to behold, especially at the cascade sunset. Her curiosity often leads her to uncover hidden treasures and forgotten lore.",
+  "motto": "Doge knows: meme first, mess last.",
+  "tags": [
+    "curious",
+    "protective",
+    "intelligent"
+  ],
+  "tokenId": 692,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 692,
+    "name": "Opal",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "31901a597a45af803aec05c67f43fd96b63178d31344de1e3cb65278d8404b58",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:31.155Z"
+}

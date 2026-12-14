@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "The Golden Governor",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Ziggy was found at a marble temple, his golden coat and blue eyes marking him as a rare Shiba. He quickly became the governor of the dog park, known for his unwavering approval of every quest.",
+  "fieldLog": "Ziggy, the Golden Governor, is often spotted at the marble temple, his steadfast presence a comfort to all. His approval is never questioned.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "shiba",
+    "marble"
+  ],
+  "tokenId": 98,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 98,
+    "name": "Ziggy",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Golden",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "bcfcbfeba9cdd2a29fed4b4ea524f429e8ba1ff2e088b4a9369e2319f97af95d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:15.838Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Swift Kite",
+  "epithet": "Whiskered Watcher",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Born under the golden rays of the Acropolis, Swift Kite patrols the perimeter of the sacred grounds, ensuring no intruders disturb the peace.",
+  "fieldLog": "Spotted soaring over the marble steps, keeping a keen eye on the gardens below. A true guardian of the Golden Acropolis.",
+  "motto": "Eyes on the prize",
+  "tags": [
+    "guardian",
+    "acropolis",
+    "watchful"
+  ],
+  "tokenId": 833,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 833,
+    "name": "Kite",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Golden",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "adf30aebf400fff8f9aa284c68def89fdedb36886ad1e875977020e3fdb42e18",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:49.714Z"
+}

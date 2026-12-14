@@ -1,0 +1,38 @@
+{
+  "title": "Comet",
+  "epithet": "Starlit Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "regal",
+  "origin": "Comet roams the Golden Acropolis, a loyal protector of the sacred paths, ensuring only the worthy may pass.",
+  "fieldLog": "Spotted near the Marble Temple, Comet's onyx coat glistens under the starlight, a beacon of guidance and protection.",
+  "motto": "Guarding the path, no rug pulls.",
+  "tags": [
+    "Golden",
+    "Acropolis",
+    "Protector"
+  ],
+  "tokenId": 1648,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1648,
+    "name": "Comet",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "1c2271ca3810ab4be8d3f8cac3340a2bfd52638c63605601be1e5338ef6cfc5d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:45.608Z"
+}

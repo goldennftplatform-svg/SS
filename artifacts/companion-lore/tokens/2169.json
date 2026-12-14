@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Cartographer's Cat",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Maple, a ginger cat with onyx coat and blue eyes, was found under the first map Nakamoto ever created. She became the quiet cartographer’s companion, always curious about the world beyond the maps.",
+  "fieldLog": "Maple, with her lime collar and goggles, explores the skies of the Starry Grove, often leading to the discovery of hidden pathways and forgotten landmarks.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "map",
+    "explorer",
+    "starry"
+  ],
+  "tokenId": 2169,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2169,
+    "name": "Maple",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "5dc1064e5d6ea3eb24eec4c0b6c5580fc743cf8dff333c09aaecd95c0e056ca6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:00.577Z"
+}

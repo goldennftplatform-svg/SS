@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Miso was found as a small, ginger kitten wandering the grand marble halls of Olympus. His sharp curiosity and playful nature quickly earned him the role of pack scout among the Olympian denizens.",
+  "fieldLog": "Miso’s distinctive teal collar and laurel accessory make him easily recognizable. He often dashes through the Golden Acropolis, his green eyes aglow with mischief, gathering insights for the gods and heroes.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "curious",
+    "playful",
+    "pack scout"
+  ],
+  "tokenId": 655,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 655,
+    "name": "Miso",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Laurel",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "cdfc8d3072fe8d768a3202f7d3d418546866ff8e208e11a5eddb0a0449216dd1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:39.082Z"
+}

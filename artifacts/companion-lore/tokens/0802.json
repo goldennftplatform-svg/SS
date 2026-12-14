@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Clover was found in the heart of Olympus Meadow, his gentle presence and keen approval of every quest making him a beloved figure among the companions. His amber eyes and snow-white coat are a testament to his pure and serene nature.",
+  "fieldLog": "Spot Clover grazing peacefully in the meadow, his star charm glinting in the sun. Approaching him grants access to the approval of every quest, boosting companions' spirits and morale.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "serene",
+    "approval",
+    "rabbit"
+  ],
+  "tokenId": 802,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 802,
+    "name": "Clover",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "6f27810155a721411992e4ab4e3456a0d51a5c985abf558020cb7cd95ae5b9c0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:05.789Z"
+}

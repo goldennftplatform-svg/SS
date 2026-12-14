@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Mapmaker of the Meads",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Cedar was born in the heart of the Olympus Meadow, where the wildflowers whispered secrets of the world beyond. Always drawn to the stars, he learned to map their constellations in the soft soil of his home.",
+  "fieldLog": "In the shadow of Mount Olympus, Cedar has hidden a map within the glow of his golden collar, guiding companions through the gardens with the precision of a celestial navigator.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "mapmaker",
+    "garden",
+    "star"
+  ],
+  "tokenId": 1597,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1597,
+    "name": "Cedar",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "46164fd7aff4ce2949aeb697164749afb7e3db30aeebe8ee5b42cca2d4cb2cb8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:33.399Z"
+}

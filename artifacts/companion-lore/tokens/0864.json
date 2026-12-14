@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Wisp was born under the golden light of Olympus, destined to be the pack scout of the Acropolis pack. With a keen sense of curiosity and a natural charisma, he turned simple barks into signals that guided his companions through the most treacherous terrains.",
+  "fieldLog": "Wisp's keen eyes and playful demeanor allow him to navigate the Golden Acropolis with ease, turning his simple bark into a beacon that guides the pack to safety.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "curiosity",
+    "guidance",
+    "beacon"
+  ],
+  "tokenId": 864,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 864,
+    "name": "Wisp",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Crown",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "3626fedf79e066a6ac82866164e0721ee373c2a632932d27796e12c39fb4767f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:33.492Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Moonlit Governor",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Pine, a rare black cat with a lilac coat, was found wandering the shores of the Moonlit Pond. With his calm demeanor and a penchant for approval, he quickly became the governor of the area, ensuring that every quest, no matter how absurd, was sanctioned.",
+  "fieldLog": "Pine, the serene governor of the Moonlit Pond, often oversees mysterious quests under the light of the moon. His presence brings a sense of tranquility to even the most chaotic situations.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "governor",
+    "cat",
+    "peace"
+  ],
+  "tokenId": 197,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 197,
+    "name": "Pine",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "a54607b4fc2f87af424825380345cd3ef540494c5d7ec303f0b8029182f587ae",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:38.247Z"
+}

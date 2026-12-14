@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Pebble, a golden dog with a charcoal coat, was found lounging under the cascade of sunset light. His calm demeanor earned him the role of the good-boy governor, approving every quest with a wise nod.",
+  "fieldLog": "Pebble, the serene dog of the Golden Acropolis, can be found basking in the cascade sunset, always ready to approve your most whimsical quests with a knowing look.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "dog",
+    "golden",
+    "serene"
+  ],
+  "tokenId": 2111,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2111,
+    "name": "Pebble",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "24d6a22516496316c61aff174bf0743392cec9c862fcf1e260bbd9eb621c2494",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:39.341Z"
+}

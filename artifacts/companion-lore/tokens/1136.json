@@ -1,0 +1,38 @@
+{
+  "title": "Starry Messenger",
+  "epithet": "Scoopmarshal",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Uma, a rare red fox with lilac coat and amber eyes, roams the Starry Grove, ensuring every scoop of ice cream is a testament to heartfelt moments. Her presence brings a sense of calm and trust to the sweet world of flavors.",
+  "fieldLog": "Uma, the serene Starry Messenger, often seen under the twinkling stars, ensures that every scoop of ice cream is a genuine reflection of its maker’s heart. Her presence is a reminder of the simple joys in life.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "fox",
+    "ice cream",
+    "starry"
+  ],
+  "tokenId": 1136,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1136,
+    "name": "Uma",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "7db2a324ef51709e4a3f3db369d402fa5ab4902f005a4c687645e2405b7a3918",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:07.483Z"
+}

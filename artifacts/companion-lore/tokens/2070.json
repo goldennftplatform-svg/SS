@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Mapmaker's Pup",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Fern was born in the shadow of a marble temple, where she learned to navigate the ancient pathways from her human companion, Nakamoto. Her keen sense of smell and boundless curiosity make her an invaluable cartographer's helper.",
+  "fieldLog": "Fern often leads her companions to hidden treasures, her nose always on the lookout for new paths and secrets. Her charcoal coat and amber eyes seem to glow with the wisdom of the temple steps.",
+  "motto": "Nose knows the way.",
+  "tags": [
+    "navigation",
+    "history",
+    "companionship"
+  ],
+  "tokenId": 2070,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2070,
+    "name": "Fern",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "f36436f6784232c59b153e7440867c2380d2a7e5626da16c78b56daf41456d18",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:43.033Z"
+}

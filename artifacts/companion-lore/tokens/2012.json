@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Clover was found as a kitten nestled in the ruins of an ancient temple, his coat a soothing sage, eyes as warm as amber. The citizens of Olympus adopted him, and his serene demeanor quickly earned him the title of the good-boy governor.",
+  "fieldLog": "Clover, with his serene presence, often sits atop marble steps, observing the bustling life below with a calm and steady gaze. His wisdom and approval are sought for every quest, ensuring that even the most chaotic adventures begin with a sense of order.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "black cat",
+    "serene"
+  ],
+  "tokenId": 2012,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2012,
+    "name": "Clover",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "9e11f89212c06a9b0f10099ebcd50b146a1bcdd99e7744c9ca45d3dc49c03eb6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:23.211Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Masked Guardian",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Mochi roams the lush Olympus Meadow, where he watches over the private path through the grass with keen green eyes and nimble paws.",
+  "fieldLog": "Mochi patrols the Gardens, ensuring the safety of travelers on the hidden path. His keen curiosity never wanes.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "curious",
+    "protector",
+    "Olympus"
+  ],
+  "tokenId": 2209,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2209,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "b5cf60815ba7b809d4c4a7bb8b5d69b04ed14bc96dc4fc8d0b92ae551fc01e4d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:56.503Z"
+}

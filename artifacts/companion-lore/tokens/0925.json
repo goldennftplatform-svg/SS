@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Laughter's Whisker",
+  "domain": "Mythic Aura",
+  "temperament": "playful",
+  "origin": "Born under the watchful eyes of the gods, Juniper's playful demeanor and mischievous nature brought joy and laughter to Olympus, even teaching the ancient pantheon to appreciate the simple pleasures of life.",
+  "fieldLog": "Found frolicking among the clouds, Juniper's cream coat and striking blue eyes make it a rare sight in the clouds of Olympus. Its playful spirit and mischievous streak are a joy to behold.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Mythic",
+    "Playful",
+    "Whisker"
+  ],
+  "tokenId": 925,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 925,
+    "name": "Juniper",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "95ceb4e10dcc5fc0412f323ecd6ad95f342422f92dd490b39a2bb5e404fb90e6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:01.782Z"
+}

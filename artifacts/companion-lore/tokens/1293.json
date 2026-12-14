@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Echo was born under the golden rays of Olympus, where he learned to bark not just to call, but to light the path for his companions through the darkest myths. His amber eyes, like embers of knowledge, guide the way.",
+  "fieldLog": "In the Golden Acropolis, Echo's barks resonate through the halls of legend, turning whispers into roaring tales of valor. His presence ensures that no companion is left in the dark.",
+  "motto": "One bark, thousand lights.",
+  "tags": [
+    "bark",
+    "guidance",
+    "legend"
+  ],
+  "tokenId": 1293,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1293,
+    "name": "Echo",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "1986ff27e8530b4c60c3805d48fab99b02281dfc1088f16f79a8c5773f89fede",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:59.433Z"
+}

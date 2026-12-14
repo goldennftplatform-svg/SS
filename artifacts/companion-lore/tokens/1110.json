@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Clean Hands, Loud Paws",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Sage was found under a starry night, his onyx fur glistening like the cosmos, his amber eyes twinkling with wisdom. He quickly became the governor of the Starry Grove, known for his serene demeanor and keen approval of all quests.",
+  "fieldLog": "Sage, the serene governor, often patrols the Starry Grove, ensuring peace and order. His presence brings a sense of calm to even the most chaotic scenarios.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "wisdom",
+    "governor",
+    "starry"
+  ],
+  "tokenId": 1110,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1110,
+    "name": "Sage",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "e0fcba05d6612937c26cbff8562568de39850afc95941e232662c8c041764387",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:28.337Z"
+}

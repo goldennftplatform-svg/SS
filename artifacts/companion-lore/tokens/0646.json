@@ -1,0 +1,38 @@
+{
+  "title": "Nori, the Honest",
+  "epithet": "Proof of Heart",
+  "domain": "Marble Steps",
+  "temperament": "serene",
+  "origin": "Nori, a sphinx cat with a cream coat, was found wandering near the ancient marble steps of the Temple of Athena. Her presence there was seen as a sign of Athena's favor, granting her the serenity to observe and protect the temple's secrets.",
+  "fieldLog": "Nori, the serene sphinx cat, is often seen lounging near the marble steps, her blue eyes watching over the temple with a quiet, watchful gaze. Her bandana, a gift from the goddess, is a symbol of her role in maintaining the temple's integrity.",
+  "motto": "Proof of heart, keeper of peace.",
+  "tags": [
+    "serene",
+    "watchful",
+    "temple"
+  ],
+  "tokenId": 646,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 646,
+    "name": "Nori",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "967a1c134dcfe305bd07c2a0b6d72a5ee4478aae3b303bfb14d7273532024ab9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:26.302Z"
+}

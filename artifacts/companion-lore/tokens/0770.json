@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "River Runner",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Cinder, a ginger tabby cat, roams the ancient corridors of the Marble Steps, delivering vital news before the Oracle can even speak.",
+  "fieldLog": "Cinder’s playful demeanor and sharp instincts ensure that important messages are delivered swiftly, often sprinting through the marble halls like a river in flood.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "news",
+    "marble",
+    "cat"
+  ],
+  "tokenId": 770,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 770,
+    "name": "Cinder",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1a977c94358aa7156aa4e4c0de229f96ed85eed3bb30acdcc2ee264a33649dbd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:21.572Z"
+}

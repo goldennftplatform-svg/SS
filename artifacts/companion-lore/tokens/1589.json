@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "the Piker",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "In the frosty expanse of the Moonlit Pond, Clover's playful nature ensures that even the most somber of myths find moments of joy and laughter.",
+  "fieldLog": "Witness Clover's playful antics as they frolic through the moonlit glades, always in search of the next adventure or a good belly rub.",
+  "motto": "Joy in the frost, laughter in the night.",
+  "tags": [
+    "fox",
+    "arctic",
+    "playful"
+  ],
+  "tokenId": 1589,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1589,
+    "name": "Clover",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "5549eb9748f3f487d483394404f5e7eca18bb7a3611fc4dfee8c185c7dad1092",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:22.293Z"
+}

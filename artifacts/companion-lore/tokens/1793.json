@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Swift Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Yarrow, a lop-eared rabbit with a lilac coat and amber eyes, was born in the heart of Olympus Meadow. Known for his swift and steady nature, he often brings news from the divine to the mortal realm.",
+  "fieldLog": "Yarrow, the lilac lop with a leather collar, traverses the Golden Acropolis delivering urgent messages with unmatched speed and precision.",
+  "motto": "Swifter than the gods' decree.",
+  "tags": [
+    "rabbit",
+    "messenger",
+    "swift"
+  ],
+  "tokenId": 1793,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1793,
+    "name": "Yarrow",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "9c5b85b9673db9540abfc85710454ae67ea7f4485e27dadc998eb810dbe5aa21",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:14.339Z"
+}

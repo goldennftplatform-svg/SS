@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xmeml>
+<xmeml version="5">
+  <sequence id="SCUPH Companions 10s Final">
+    <name>SCUPH Companions 10s Final</name>
+    <duration>300</duration>
+    <rate><timebase>30</timebase><ntsc>FALSE</ntsc></rate>
+    <media><video><format><samplecharacteristics><rate><timebase>30</timebase><ntsc>FALSE</ntsc></rate><width>540</width><height>960</height><anamorphic>FALSE</anamorphic><pixelaspectratio> square</pixelaspectratio><fielddominance>none</fielddominance></samplecharacteristics></format>
+      <track><clipitem id="scuph-10s-final"><name>scuph-companions-10s-final.mp4</name><duration>300</duration><rate><timebase>30</timebase><ntsc>FALSE</ntsc></rate><start>0</start><end>300</end><in>0</in><out>300</out><file id="scuph-file-10s"><name>scuph-companions-10s-final.mp4</name><pathurl>file:///C:/Users/PreSafu/Desktop/ScuphAUTOBOT/SCUPH-SAFARI/artifacts/companion-reels/scuph-companions-10s-final.mp4</pathurl><rate><timebase>30</timebase><ntsc>FALSE</ntsc></rate><media><video><samplecharacteristics><width>540</width><height>960</height></samplecharacteristics></video><audio><channelcount>2</channelcount></audio></media></file></clipitem></track>
+    </video><audio><track><clipitem id="scuph-audio-10s"><name>scuph-companions-10s-final.mp4</name><duration>300</duration><start>0</start><end>300</end><in>0</in><out>300</out><file id="scuph-audio-file-10s"><name>scuph-companions-10s-final.mp4</name><pathurl>file:///C:/Users/PreSafu/Desktop/ScuphAUTOBOT/SCUPH-SAFARI/artifacts/companion-reels/scuph-companions-10s-final.mp4</pathurl></file></clipitem></track></audio></media>
+  </sequence>
+</xmeml>

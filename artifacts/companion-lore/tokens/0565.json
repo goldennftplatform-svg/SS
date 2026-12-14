@@ -1,0 +1,38 @@
+{
+  "title": "Hazel, the Liquid Cat",
+  "epithet": "Pond's Purr",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Hazel was found by the shores of a moonlit pond, her tabby coat glistening under the silver glow, and her green eyes shimmering with curiosity. She quickly became the guardian of the pond, ensuring no wag is lost to the night.",
+  "fieldLog": "Discovered by the reflective waters of the Moonlit Pond, Hazel’s playful nature ensures the safety and prosperity of all who seek her guidance. Her star charm shines bright, guiding lost souls back to safety.",
+  "motto": "Purrs and guides, liquidity abounds.",
+  "tags": [
+    "cat",
+    "pond",
+    "guidance"
+  ],
+  "tokenId": 565,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 565,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "934fe85508ad7df5d30f68ff6825110b6a96ec368ed2937b4435007182d3e61c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:31.154Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Scout of the Shadows",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born under the glow of the Acropolis, Pebble was destined to explore the vast and mysterious terrains of Olympus. With a keen sense of adventure, Pebble roams the marble steps, seeking the secrets of the ancient stones.",
+  "fieldLog": "Pebble was found sprinting through the shadowy corridors of the Marble Temple, its blue eyes gleaming with intrigue. A map of the Golden Acropolis lies hidden in its fur, marking the paths of countless adventures yet to come.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "explorer",
+    "curiosity",
+    "marble"
+  ],
+  "tokenId": 930,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 930,
+    "name": "Pebble",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "3b89c2ec0fad1de166330870027c7cab759b56180a57b07d09ae5a118eb2bd75",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:09.212Z"
+}

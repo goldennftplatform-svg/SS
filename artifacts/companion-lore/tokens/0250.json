@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Oracle Poodle",
+  "domain": "Marble Steps",
+  "temperament": "serene",
+  "origin": "Biscuit, a poodle with a maple coat, was born in the grand marble temple, where the echoes of ancient wisdom guide his serene demeanor.",
+  "fieldLog": "Biscuit's presence in the marble temple is said to bring clarity and truth to those seeking guidance, his blue eyes piercing through the shadows of doubt.",
+  "motto": "Truth lies in the light.",
+  "tags": [
+    "oracle",
+    "wisdom",
+    "poodle"
+  ],
+  "tokenId": 250,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 250,
+    "name": "Biscuit",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "670e0d63d0e96808d9029c08a17e5abc947c382f05e101d29843cb27ab9c1c9d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:54.280Z"
+}

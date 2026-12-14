@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Mapmaker",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Wren roamed the meadows of Olympus, gathering whispers and secrets. One fateful day, he hid the first map inside a block, sowing the seeds of discovery.",
+  "fieldLog": "Wren's map leads to hidden treasures, guiding adventurers through the labyrinthine paths of Olympus. Seek his wisdom and uncover new realms.",
+  "motto": "Map first, mess last.",
+  "tags": [
+    "map",
+    "raccoon",
+    "discovery"
+  ],
+  "tokenId": 332,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 332,
+    "name": "Wren",
+    "tier": "Epic",
+    "points": 18,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "867596002daf4ca9e9956edb0af73c41a1a1e4ba46fb76f5a16af740540feb04",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:51.347Z"
+}

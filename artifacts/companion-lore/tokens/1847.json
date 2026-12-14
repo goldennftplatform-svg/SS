@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Wren, a serene tabby with ginger fur and amber eyes, was found wandering the Golden Acropolis. The citizens, impressed by his composed demeanor, elected him as the good-boy governor, approving every quest with a knowing nod.",
+  "fieldLog": "Wren, the good-boy governor, can often be seen patrolling the Golden Acropolis, his eyes always serene and wise, ready to approve any quest that comes his way.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "serene",
+    "composed",
+    "approving"
+  ],
+  "tokenId": 1847,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1847,
+    "name": "Wren",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "854a79ffbf042980a0b57accfb47f8a963b735d450d395274418e2e8e1083022",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:31.380Z"
+}

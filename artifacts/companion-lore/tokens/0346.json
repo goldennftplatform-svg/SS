@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Ginger Eye of the Night",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Born under the shimmering stars of the Starry Grove, Olive's curiosity led her to explore the celestial patterns that guide the denizens of Olympus. Her sharp blue eyes and ginger coat make her a striking figure, ever on the lookout for new mysteries.",
+  "fieldLog": "Olive's keen blue eyes and curious nature lead her to uncover hidden celestial patterns, making her a valuable asset to any night-time expedition. Her gold collar and goggles are her trusted companions in the cosmic dance of the stars.",
+  "motto": "Guide me, starlight, in the night’s embrace.",
+  "tags": [
+    "curious",
+    "starry",
+    "night"
+  ],
+  "tokenId": 346,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 346,
+    "name": "Olive",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "e690ae593d7676655b196595c20d4b55cee62aa40d46064c2e446f36b55066a3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:13.125Z"
+}

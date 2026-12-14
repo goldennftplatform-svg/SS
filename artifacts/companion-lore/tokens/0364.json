@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Laughing Sentinel",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Cinder was adopted from the shadows of the Starry Grove, where he learned to laugh and play under the twinkling stars. His playful nature spread joy throughout Olympus, making him a beloved guardian of mirth.",
+  "fieldLog": "Wanders the Starry Grove, spreading laughter and playfulness. Often seen chasing after comets or playing fetch with the stars themselves.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "play",
+    "joy",
+    "guardian"
+  ],
+  "tokenId": 364,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 364,
+    "name": "Cinder",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Golden",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "4eb3cf27bda64c7f0724842de0ff1201a0bec6cf855ee2e1da2936727ffa6c6d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:40.240Z"
+}

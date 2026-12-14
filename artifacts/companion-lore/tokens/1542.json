@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Silent Cartographer",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Poppy roamed the Marble Steps, her onyx coat blending with the shadows. She was often found scavenging for ancient maps and artifacts, her green eyes always on the hunt for clues.",
+  "fieldLog": "Poppy was spotted near the Marble Steps, nose buried in the dirt, searching for hidden treasures. Her curiosity never waned, always on the lookout for the next adventure.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "curious",
+    "cartographer",
+    "shiba"
+  ],
+  "tokenId": 1542,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1542,
+    "name": "Poppy",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "98a70939e5feb949724e3b0d13ed2535ead36f335da86512a1490b7e8b47c22d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:13.875Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Pork",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Quill, a dachshund with a maple coat, roams the lush fields of Olympus Meadow, always on the lookout for mischief or trouble. His sharp sense of smell helps him uncover the most devious of plots.",
+  "fieldLog": "Quill, the oinker of the mempool, has sniffed out a suspicious transaction involving a rare golden acorn. His keen nose leads him to the foot of the Golden Acropolis.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "dog",
+    "mischief",
+    "sniffer"
+  ],
+  "tokenId": 731,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 731,
+    "name": "Quill",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "727ab680cc0106d1f5dafc0f0fc69fb3e5ff41113b79339f6bf98d06eaa8c61c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:27.585Z"
+}

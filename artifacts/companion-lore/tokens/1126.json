@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Frosty Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Born under the shimmering moonlight in the tranquil waters of the Moonlit Pond, Lark's coat is as white as snow, reflecting the serene beauty of the night sky.",
+  "fieldLog": "A guardian of the pond's ecosystem, Lark is often seen patrolling the water's edge, ensuring the safety of all who seek shelter in the Moonlit Pond.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "serene",
+    "snow",
+    "moonlit"
+  ],
+  "tokenId": 1126,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1126,
+    "name": "Lark",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "81ba940143fe2fdb87d2b298499e35cf59ba0b33fd79d16bed05bba7c39effc9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:52.220Z"
+}

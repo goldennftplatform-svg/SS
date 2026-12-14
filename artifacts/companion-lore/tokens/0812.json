@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Masked Monk",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Fig roams the lush, rolling fields of Olympus Meadow, a Siamese cat with blue eyes and a cream coat, always curious about the secrets hidden in the grass. His presence is marked by a leather collar, a relic from his ancient past.",
+  "fieldLog": "Fig’s keen eyes and inquisitive nature have led him to uncover numerous mysteries in the meadows, often leaving a trail of curious footprints behind him.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "curious",
+    "leather",
+    "fields"
+  ],
+  "tokenId": 812,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 812,
+    "name": "Fig",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "74fcd8191640d6443e31c0a71a167a4a6aea9fa7c1f8a4d85aefc6d17640beab",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:19.983Z"
+}

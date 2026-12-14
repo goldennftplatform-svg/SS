@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Bitcoin's Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Truffle was born beneath the marble temple's shadow, where the scent of ancient wisdom and the echo of timeless secrets intertwined. His eyes, like amber, reflected the wisdom of the gods, guiding him through the halls of the Golden Acropolis.",
+  "fieldLog": "Truffle, adorned in a bandana, prowls the marble temple's courtyards, ensuring the cleanliness and order of the sacred grounds. His presence is as steady as the golden steps leading to the gods’ throne.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "cat",
+    "tabby",
+    "ginger"
+  ],
+  "tokenId": 2010,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2010,
+    "name": "Truffle",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "a090b8ce76bf6784cb3887fd4bd7f87d814c993edfb69efb8d7b03e10bf4b68a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:20.078Z"
+}

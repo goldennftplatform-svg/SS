@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu the Sniffer",
+  "epithet": "Cascade Sunset Sniffer",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Yuzu roamed the Golden Acropolis, alert and watchful, ever on the lookout for any irregularities that might disrupt the harmony of the realm.",
+  "fieldLog": "Yuzu, with a keen nose, patrols the Golden Acropolis, ensuring that all is well and that no foul deeds go unnoticed.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "Golden Acropolis",
+    "watchful",
+    "dog"
+  ],
+  "tokenId": 82,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 82,
+    "name": "Yuzu",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "4b37029a2c88ef3729ee20ad7ea0e15da1a702259025a8efea6fa0732811f2ae",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:50.512Z"
+}

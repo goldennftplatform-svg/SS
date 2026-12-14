@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Laurel Crowned",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Basil, a Dutch rabbit with snow-white fur and green eyes, was found under the moonlight in the enigmatic gardens of the Starry Grove. His playful nature and curious disposition quickly made him a favorite among the denizens of the grove.",
+  "fieldLog": "Basil, the playful rabbit with a teal collar and a laurel crown, was spotted frolicking in the starlit meadows. His presence brought laughter and joy to the otherwise serene grove.",
+  "motto": "Laughter in the night, mischief in the light.",
+  "tags": [
+    "playful",
+    "curious",
+    "starry"
+  ],
+  "tokenId": 712,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 712,
+    "name": "Basil",
+    "tier": "Epic",
+    "points": 19,
+    "species": "Rabbit",
+    "breed": "Dutch",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Laurel",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "5acb558c2d7f57edf076deb5af1182b89e6efa42c71f7525d2e738aae9fc1d32",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:00.239Z"
+}

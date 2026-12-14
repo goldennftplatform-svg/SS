@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Silver Courier",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Hazel was born in the lush gardens of Olympus Meadow, where she learned the importance of swift and reliable delivery. Her copper eyes gleam with determination, ensuring that no message or parcel ever goes unattended.",
+  "fieldLog": "Sighting Hazel in the meadows, her steady gait and gleaming collar reveal her role as the silver courier. Her presence is a testament to reliability and speed.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "silver",
+    "courier",
+    "reliable"
+  ],
+  "tokenId": 1261,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1261,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "d00acf49ef860569a3d17b2ca61558413f49a678b7434e53317a9250c01d0082",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:11.833Z"
+}

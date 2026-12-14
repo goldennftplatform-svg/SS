@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born on the banks of the River Styx, where he delivered messages to Hades, Clover learned the value of speed and precision. His playful nature kept him agile and quick.",
+  "fieldLog": "A tabby cat with a golden collar, Clover roams the Golden Acropolis, delivering urgent messages with his characteristic grace and speed. His blue eyes always alert for the next challenge.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "speed",
+    "messengers",
+    "agility"
+  ],
+  "tokenId": 330,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 330,
+    "name": "Clover",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "92be676bf8a3d27c91eafb0ac63221c2266bcf0355a313c431e837fc686cd90d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:48.707Z"
+}

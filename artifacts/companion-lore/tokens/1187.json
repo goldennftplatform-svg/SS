@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Ginger was found wandering the meadows of Olympus, his golden fur and amber eyes catching the sun's rays. The gods, amused by his presence, adopted him, granting him the title of 'Good-Boy Governor' of the meadows.",
+  "fieldLog": "Ginger, with his playful demeanor, often leads the way in exploring new meadows, his curiosity leading to unexpected discoveries and adventures. His presence ensures the meadows remain a place of joy and wonder.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "curious",
+    "amused",
+    "explorer"
+  ],
+  "tokenId": 1187,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1187,
+    "name": "Ginger",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "70e986fd3ecb2643349276c734a953d3cf4f7fc9f7a1b916d3026514c4df8dfa",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:23.961Z"
+}

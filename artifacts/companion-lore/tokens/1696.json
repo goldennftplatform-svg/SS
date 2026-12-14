@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Silent Cartographer",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Wisp, a calico cat with a cream coat and amber eyes, was found meandering the halls of the Golden Acropolis. Her presence was marked by a serene grace, as if she carried the weight of ancient lore.",
+  "fieldLog": "Wisp is often seen patrolling the marble temple grounds, her gold collar and bandana adding a touch of elegance to her silent, observant nature. Her presence is a reminder of the quiet wisdom that lies within the grandeur of the Acropolis.",
+  "motto": "Silent wisdom whispers.",
+  "tags": [
+    "serene",
+    "ancient",
+    "observant"
+  ],
+  "tokenId": 1696,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1696,
+    "name": "Wisp",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "065aca4e83f2e12dbbb6ad906c81cb5cf569b49b1379cffa275c77d63216aecf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:52.947Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Mapmaker of the Shadows",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Wren was found wandering the ancient marble steps of the Acropolis, her blue eyes gleaming with curiosity. She seemed to know the secrets of the old stones, leading her to be adopted by the companions as their silent cartographer.",
+  "fieldLog": "Wren was seen skittering across the shadowy corners of the Golden Acropolis, her black fur blending with the night as she mapped the hidden paths and treasures of the domain.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cartography",
+    "shadow",
+    "curiosity"
+  ],
+  "tokenId": 1377,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1377,
+    "name": "Wren",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "8e1783c614c8c57d9c14573f657c418fc2f257b61d57d5a2c62a6237a17cfbb7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:06.035Z"
+}

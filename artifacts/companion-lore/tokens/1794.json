@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Laughing Signal",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Dune was found as a kitten in the bustling market of the Golden Acropolis, where he quickly learned to balance on high ledges and watch over the people below with a mischievous gaze.",
+  "fieldLog": "Dune patrols the Golden Acropolis, known for his acrobatic leaps and love of bandanas. Spot him atop the Acropolis, where he observes the comings and goings with a playful curiosity.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "playful",
+    "curious",
+    "mischievous"
+  ],
+  "tokenId": 1794,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1794,
+    "name": "Dune",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "3e0514b2cf69aae1238348d6b739e5ccb6aae3d02484f0d8429f655aa77f07a8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:15.856Z"
+}

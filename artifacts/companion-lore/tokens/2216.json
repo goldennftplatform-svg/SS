@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Sniffer of Sins",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born among the golden meadows of Olympus, Juniper’s keen sense of smell allows her to detect the faintest scents of mischief and deceit.",
+  "fieldLog": "Juniper, with her snow-white coat and piercing blue eyes, roams the meadows, her teal collar gleaming as she seeks out hidden truths and misdeeds.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Meadow",
+    "Dog",
+    "Shiba"
+  ],
+  "tokenId": 2216,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2216,
+    "name": "Juniper",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "8e0e51d890db4b05fe39178e01bbd05756b18ff4226d39ecb42274875b3b190b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:40:06.437Z"
+}

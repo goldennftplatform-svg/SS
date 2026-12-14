@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Map-Hider",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Jasper, a black cat with ginger highlights and amber eyes, was found wandering the Golden Acropolis. He quickly became known for his curious nature and knack for finding hidden treasures.",
+  "fieldLog": "Discovered a hidden map within a cascade sunset pendant, leading to a secret location within the Golden Acropolis. Jasper, the Map-Hider, always seems to know more than he lets on.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "curious",
+    "mysterious",
+    "treasure"
+  ],
+  "tokenId": 827,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 827,
+    "name": "Jasper",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "b8033ac2efd7c656597122337d7105693371e733d199ad3c19e7168b166825a1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:41.615Z"
+}

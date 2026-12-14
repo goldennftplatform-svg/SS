@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Block-by-Block Guardian",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Sage was born in the heart of the meadow, where the fields of golden wheat sway under the watchful eyes of the gods. Always curious, Sage roamed the lands, learning the secrets of the earth and the heavens.",
+  "fieldLog": "Sage patrols the meadow, ensuring that every scoop of earth is accounted for and honest. A master of balance and fairness, Sage's presence brings tranquility to the fields.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "curious",
+    "fair",
+    "mystic"
+  ],
+  "tokenId": 1554,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1554,
+    "name": "Sage",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "a204fd2cb1b7db16ede74f237085cd27dee9f3e0cd346547465a114741e0f15b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:30.998Z"
+}

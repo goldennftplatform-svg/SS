@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Dune, a poodle with a sage coat, roamed the mythic gardens of Olympus, where his keen curiosity and steadfast nature made him the perfect guardian of the sacred meadows. His role as the block-by-block keeper, ensuring every scoop of myth is honest, is a testament to his dedication.",
+  "fieldLog": "In the meadows of Olympus, Dune, the poodle with a sage coat, keeps watch over the sacred ground. His unwavering curiosity and steadfast nature ensure that every myth is recorded with integrity.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "myth",
+    "gardens",
+    "keeper"
+  ],
+  "tokenId": 322,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 322,
+    "name": "Dune",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "d44051bfe0eebdf1ebde69d4d96ee9d411dedb84cea2514ed16822f80c84f187",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:37.005Z"
+}

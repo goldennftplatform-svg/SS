@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born amidst the golden glow of the Acropolis, Ziggy was destined to carry messages swiftly and accurately. His amber eyes and cream coat reflect the sacred light of the marble temple, making him a revered figure among the gods and mortals alike.",
+  "fieldLog": "Ziggy patrols the bustling streets of the Acropolis, delivering messages with unwavering precision. His laurel collar is a symbol of his steadfast commitment to his duty.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "messenger",
+    "acropolis",
+    "calico"
+  ],
+  "tokenId": 2130,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2130,
+    "name": "Ziggy",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "3b70eb43b5ad6bdae8a8ae58d25a98033b9f4f354a20f426651211d5aa9e3b4d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:06.253Z"
+}

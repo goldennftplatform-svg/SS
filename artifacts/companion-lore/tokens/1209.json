@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Wisp was born in the grand halls of the Golden Acropolis, where he quickly earned the title of the good-boy governor by approving every quest with his wise blue eyes and playful corgi demeanor.",
+  "fieldLog": "Wisp, the rare corgi with a teal collar and a laurel accessory, roams the Golden Acropolis, ensuring every quest is a success. His presence is a beacon of approval and steadfastness.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "corgi",
+    "acropolis"
+  ],
+  "tokenId": 1209,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1209,
+    "name": "Wisp",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Teal",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "86e83f5af5b49a37e1f0f27ca76c20cc06361621f9b8425478620d18e25c82c8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:55.825Z"
+}

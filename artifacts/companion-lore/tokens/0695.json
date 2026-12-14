@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Mapmaker's Paws",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Biscuit roamed the lush fields of Olympus Meadow, his keen eyes and curious nature leading him to discover ancient maps hidden within the roots of a sacred tree. These maps, believed lost, detailed the hidden paths and secrets of Olympus.",
+  "fieldLog": "Biscuit's keen nose led him to uncover a gold collar with a map pin, hidden beneath a ginger bush in the heart of Olympus Meadow. This discovery may hold the key to untold mysteries.",
+  "motto": "Nakamoto's map, Biscuit's paw.",
+  "tags": [
+    "map",
+    "Olympus",
+    "maine coon"
+  ],
+  "tokenId": 695,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 695,
+    "name": "Biscuit",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "5a015adfdcf5e93861b7a21891482774e60bb1eb1e0f12b39caae867e401db47",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:35.942Z"
+}

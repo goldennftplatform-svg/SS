@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Honey, a Maine Coon with lilac fur and amber eyes, patrols the Golden Acropolis, ensuring the blocks of the city are properly aligned and honest in their construction.",
+  "fieldLog": "Sighting Honey near the Marble Temple confirms her presence as the block-by-block keeper of the Golden Acropolis, ensuring the city's integrity with her steadfast presence.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "keeper",
+    "alignment",
+    "honesty"
+  ],
+  "tokenId": 1917,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1917,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "498bf5a6ec89d35263b5af5342604a8dfcc707a40ef55c0958568ffdd545eef4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:10.413Z"
+}

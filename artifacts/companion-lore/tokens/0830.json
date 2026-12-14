@@ -1,0 +1,38 @@
+{
+  "title": "Nori, the Tuxedo Sniffer",
+  "epithet": "Pork's Paws",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Nori, the curious tuxedo cat, roams the lush meadows of Olympus, always on the lookout for mischief or foul play among the gods and mortals alike.",
+  "fieldLog": "Nori's keen sense of smell helps detect dishonest transactions and unscrupulous dealings in the heart of Olympus. A vigilant guardian of purity and integrity.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Olympian",
+    "Meadow",
+    "Mystery"
+  ],
+  "tokenId": 830,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 830,
+    "name": "Nori",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "bfac10f253307a9f83c8ca6e38e1ab778806cd15336999bff8ca110c690b4f4a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:45.624Z"
+}

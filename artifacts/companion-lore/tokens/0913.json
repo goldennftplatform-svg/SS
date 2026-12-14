@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Biscuit, a Lop rabbit with onyx fur and amber eyes, resides in the lush gardens of Olympus Meadow. Known for its quick and steady pace, Biscuit ensures the timely delivery of news and gossip across the realm.",
+  "fieldLog": "Often seen frolicking through the meadows, Biscuit's agility and keen senses make it a vital messenger in the Golden Acropolis. Its gold collar glints with every step, marking it as a trusted courier.",
+  "motto": "The scoop before the bell rings.",
+  "tags": [
+    "messenger",
+    "rabbit",
+    "news"
+  ],
+  "tokenId": 913,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 913,
+    "name": "Biscuit",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "49b709979cd245ca1576d25fd086b0f7f3d9ed42fbd0483ccc647a38a9dc424b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:44.313Z"
+}

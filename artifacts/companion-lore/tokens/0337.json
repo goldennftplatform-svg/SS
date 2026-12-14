@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Silver Courier",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Pine patrols the hallowed Gardens of Olympus, delivering messages with unwavering precision. His green eyes gleam with the wisdom of the morning sun.",
+  "fieldLog": "Witnessed by the dewy meadows, Pine swiftly delivers scrolls and missives, ensuring the Olympian order remains intact.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "calico",
+    "cream",
+    "green"
+  ],
+  "tokenId": 337,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 337,
+    "name": "Pine",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "4b38258e8511dc366d289603e934cd336044abc969539eb5695eaabd5c382df4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:59.003Z"
+}

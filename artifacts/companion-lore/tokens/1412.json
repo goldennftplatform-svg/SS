@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Liquidity Bandit",
+  "domain": "Moonlit Pond",
+  "temperament": "mischievous",
+  "origin": "Truffle, a bandit raccoon, roams the Moonlit Pond, using his cunning to guide wayward wags back to safety, ensuring no wag is left behind in the murky depths.",
+  "fieldLog": "Truffle, the Sage-coated bandit, has been spotted near the Marble Temple, where he often plays tricks on travelers, ensuring they find their way back to the safety of the Moonlit Pond.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "mischievous",
+    "bandit",
+    "Moonlit Pond"
+  ],
+  "tokenId": 1412,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1412,
+    "name": "Truffle",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "4aa89a199b43792df3bb15d4071e3f17987ee5ad2d0b4ae1bbb502677facfb0d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:57.822Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Pack Scout Shib",
+  "domain": "Mythic Aura",
+  "temperament": "playful",
+  "origin": "Thyme, a rare Shiba, was found scurrying through the mythic shadows of Olympus, her eyes aglow with mischief. She quickly earned her name by turning a single bark into a thousand headlights, leading the way for the companions.",
+  "fieldLog": "Thyme, with her playful nature, can turn a simple trail into an adventure, lighting up the path with her tales and tricks. Her green eyes gleam with curiosity and mischief, guiding the way with a scarf around her neck.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "mythic",
+    "shiba",
+    "pack"
+  ],
+  "tokenId": 1832,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1832,
+    "name": "Thyme",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "a83ce4aa9220b4de33e4e04e66b59502ebb3d3dc70705a3fed6e92d86fe7f540",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:09.791Z"
+}

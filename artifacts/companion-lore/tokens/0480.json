@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Juniper, a husky with onyx fur, was born from the union of two swift dogs. Raised in the Golden Acropolis, she was chosen for her unwavering loyalty and speed.",
+  "fieldLog": "Found wandering the Golden Acropolis, Juniper proved her steadfast nature by delivering a message swiftly and accurately, earning her the title of Silver Messenger.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "swift",
+    "loyal",
+    "messenger"
+  ],
+  "tokenId": 480,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 480,
+    "name": "Juniper",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "7dd6cfbbb0f5d02f374759c01423687ef4ecd582eebb159025858f0668c8e84b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:29.693Z"
+}

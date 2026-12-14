@@ -1,0 +1,38 @@
+{
+  "title": "Lark the Fox",
+  "epithet": "Liquidity Lark",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Lark, a red fox with a maple coat, roams the Golden Acropolis, always on the lookout for lost wags, ensuring every wag finds its way home.",
+  "fieldLog": "Spotter of lost wags, Lark the Fox is a familiar sight in the Golden Acropolis, known for her keen eye and playful nature.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "fox",
+    "golden acropolis",
+    "wag"
+  ],
+  "tokenId": 1115,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1115,
+    "name": "Lark",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "14c7c5bcf52e471450370205ab202c2f2da62c5bf9535db76049c04e0b8815e0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:35.150Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Yarrow was born in the heart of the Golden Acropolis, where marble temples and golden statues stand. His role as the block-by-block keeper ensures that every scoop of ice cream served is measured and honest.",
+  "fieldLog": "Found Yarrow patrolling the marble pathways, ensuring the integrity of ice cream servings. His presence is a reassuring constant in the bustling temple grounds.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "ice cream",
+    "Marble Temple",
+    "keeper"
+  ],
+  "tokenId": 1840,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1840,
+    "name": "Yarrow",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "5fae513d6cafadde8e1dc4f05b61658f86316fdd6b9904c6b38f94de389bcc7c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:21.484Z"
+}

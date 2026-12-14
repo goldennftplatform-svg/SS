@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Maple Pug",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Waffles was found wandering the Starry Grove, his coat a unique map of amber stars on a cream background. He was taken in by the guardians and quickly became the guardian's mascot, spreading joy and mischief.",
+  "fieldLog": "Waffles often leads the way in patrols, his playful demeanor brightening the gloom of the Starry Grove. His keen sense of smell helps the guardians find lost items and creatures alike.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playful",
+    "mischief",
+    "guardian"
+  ],
+  "tokenId": 1437,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1437,
+    "name": "Waffles",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "d506696d1a1b7514e77639bb2c5bfd94a684217eb897013a5a01f3f26d4580bc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:35.565Z"
+}

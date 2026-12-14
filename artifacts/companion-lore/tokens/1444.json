@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Nutmeg patrols the Golden Acropolis, ensuring every scoop of mythic truth is accurate and honest. Her role as the block-by-block keeper is essential in maintaining the integrity of Olympus Companions.",
+  "fieldLog": "Nutmeg's onyx coat gleams under the golden light of the Acropolis, always ready to enforce the rules and ensure fairness in the realm of myth and legend.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "keeper",
+    "honesty",
+    "myth"
+  ],
+  "tokenId": 1444,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1444,
+    "name": "Nutmeg",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "de78fde3161c0c7f4884dd0704dbdccd28ef7803be488de60734cc13e30b53fa",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:46.619Z"
+}

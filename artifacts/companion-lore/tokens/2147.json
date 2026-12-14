@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "Maple Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Echo, a golden dog with a maple coat, was born under the cascade of a sunset. Found wandering the Golden Acropolis, her calm demeanor and serene presence quickly endeared her to the Olympians.",
+  "fieldLog": "Observed Echo in the Golden Acropolis, where she calmly navigates the marble steps, her maple coat glistening under the golden light. Her presence is a soothing balm amidst the bustling domain.",
+  "motto": "Silent shadows, steadfast heart.",
+  "tags": [
+    "serene",
+    "Golden",
+    "Maple"
+  ],
+  "tokenId": 2147,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2147,
+    "name": "Echo",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "faae5e47839fdfd2eae08258cdadeec96742b89238457d2603c97aa1dfa2f245",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:30.361Z"
+}

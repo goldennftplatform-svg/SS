@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Whiskered Sentinel",
+  "domain": "Starry Grove",
+  "temperament": "watchful",
+  "origin": "Born under the watchful gaze of the stars, Cedar navigates the night with precision and purpose, often found patrolling the edges of the grove, ensuring its secrets remain hidden.",
+  "fieldLog": "Cedar, the stealthy sentinel, has been spotted near the ancient oak, likely investigating a disturbance in the underbrush. His odd eyes seem to pierce through the darkness.",
+  "motto": "In the shadows, I see what others miss.",
+  "tags": [
+    "night",
+    "stargazer",
+    "patrol"
+  ],
+  "tokenId": 90,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 90,
+    "name": "Cedar",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Lilac",
+    "eyes": "Odd Eyes",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "36f0718e79c9dcb312b5a6fdd5eda120c16c1add58c7fd4d74a0f213e6376d56",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:02.815Z"
+}

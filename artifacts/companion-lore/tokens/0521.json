@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Proof of Scoop",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Yarrow, a Sphynx cat with a maple coat, was born under the cascade of a moonlit pond. Her green eyes and gold collar make her a beacon of tranquility in the nightly reflections.",
+  "fieldLog": "Yarrow, the liquidity frog who routes every lost wag back home, is often seen patrolling the edges of the Moonlit Pond, ensuring no wag is left unaccounted for in the night.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "pond",
+    "cat",
+    "serene"
+  ],
+  "tokenId": 521,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 521,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "a51259da872dd50e2c49279f469eb3f6bfef3bb2a4d18d29441287ea4b7a8650",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:27.814Z"
+}

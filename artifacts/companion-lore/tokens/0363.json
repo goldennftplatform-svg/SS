@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Truffle, a mischievous Corgi with a coat as white as winter snow, was born in the grand halls of a marble temple. Known for his playful spirit and keen nose, he roams the Golden Acropolis, always on the lookout for the next adventure.",
+  "fieldLog": "Truffle, the curious Corgi, often leads the Olympus Companions on quests to uncover hidden treasures. His keen sense of smell and playful demeanor make him an invaluable member of the team.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "corgi",
+    "marble"
+  ],
+  "tokenId": 363,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 363,
+    "name": "Truffle",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "203a402472ce905eda9c6cbaf305d2e7b07337586064aac7feed98be979d97c8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:38.938Z"
+}

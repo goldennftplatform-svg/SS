@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Masked Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Cedar, a rare dachshund with a cream coat and copper eyes, was found pacing the golden ramparts of the Acropolis. His steadfast presence and watchful gaze are said to ward off any who would threaten the sacred grounds.",
+  "fieldLog": "Cedar, the masked guardian of the Golden Acropolis, is often seen patrolling the perimeter. His presence is both comforting and reassuring to those who seek refuge in the serene domain.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "dog",
+    "guardian",
+    "dachshund"
+  ],
+  "tokenId": 1912,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1912,
+    "name": "Cedar",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "b8ade81ffaa2ffd53fd7d2218d6be152a84cf440edfa6d54e4d7803c0bc3ecb5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:03.890Z"
+}

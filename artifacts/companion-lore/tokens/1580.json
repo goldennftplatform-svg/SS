@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Silver Courier",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Ginger is a loyal Corgi who serves as the silver courier in Olympus Meadow, never missing a morning dispatch. Her reliability ensures that messages and treasures are delivered on time.",
+  "fieldLog": "Ginger, the steadfast Corgi, was seen sprinting across the meadow with a gleaming silver satchel, her green eyes focused and determined.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "Courier",
+    "Reliable",
+    "Meadow"
+  ],
+  "tokenId": 1580,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1580,
+    "name": "Ginger",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "09d286617df7d806af1da64391eb1ff696920ecdc3527c170b8458212fcf5a58",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:09.005Z"
+}

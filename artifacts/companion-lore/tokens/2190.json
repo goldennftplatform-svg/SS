@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Green Signal Guardian",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Juniper, a capybara of Zen breed, roamed the Starry Grove, teaching the gods to find joy in simple moments and laughter in the absurd.",
+  "fieldLog": "Witness Juniper’s antics as the green signal guardian, where his playful nature and zest for life light up the night with unexpected humor.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Starry Grove",
+    "playful",
+    "guardian"
+  ],
+  "tokenId": 2190,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2190,
+    "name": "Juniper",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "ecccce6227b845361cebbac86b0758809011e9300a6a4a16c40af89eda7e0b86",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:29.544Z"
+}

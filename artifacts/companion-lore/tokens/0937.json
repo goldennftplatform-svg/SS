@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Map-Mender",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Olive roamed the serene Golden Acropolis, where she mapped the paths of the gods with her golden paws, ensuring that no traveler would get lost in the mythic maze.",
+  "fieldLog": "Found a hidden map in the ancient laurel grove, where Olive first marked the paths of Olympus. This map is now her guide through the ever-changing landscape.",
+  "motto": "Map the path, mend the way.",
+  "tags": [
+    "map",
+    "serenity",
+    "paw"
+  ],
+  "tokenId": 937,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 937,
+    "name": "Olive",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "311fda1d37b0328c7055cefb3ed6e2069f91d9f994a3e1ed66c79039a2c92cc7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:19.003Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Sniffer of Sillies",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Willow, a ginger-eyed Siamese cat, roams the lush meadows of Olympus, always on the lookout for mischief and mayhem. Her amber gaze can pierce through even the thickest of lies.",
+  "fieldLog": "Willow’s keen sense of smell leads her to the heart of Olympus Meadow, where she inspects every nook and cranny, ensuring that no misdeed goes unnoticed. Her golden collar shines under the sun, a beacon of her vigilant presence.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "Olympus",
+    "cat",
+    "meadow"
+  ],
+  "tokenId": 2062,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2062,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "bec71c379201f4eb710940cb3807d9be813442969c9f2e05a79e62492f229e05",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:32.206Z"
+}

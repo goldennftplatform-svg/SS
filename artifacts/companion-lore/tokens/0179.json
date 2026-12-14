@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Pebble, a rare dachshund with onyx fur and amber eyes, was found by Zeus in Olympus Meadow. He was adopted to ensure every scoop of mythic events was recorded accurately.",
+  "fieldLog": "In the Gardens, Pebble, the Crowned Keeper, watches over the sacred soil, ensuring no mythic tale is lost or altered.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "keeper",
+    "myth",
+    "Olympus"
+  ],
+  "tokenId": 179,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 179,
+    "name": "Pebble",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "81116b0ddc52eac86fdbad86710ef44bc59e54d111903ee74a0033626761e52e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:12.565Z"
+}

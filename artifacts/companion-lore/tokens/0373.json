@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Sorrel was found lounging on the marble steps of the Acropolis, his onyx coat gleaming under the golden light. The gods, moved by his serene presence, bestowed upon him the title of Good-Boy Governor.",
+  "fieldLog": "Wearing goggles, Sorrel surveys the Golden Acropolis with a steadfast gaze, ensuring all is in order. His blue eyes never miss a detail.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "cat",
+    "tuxedo",
+    "acropolis"
+  ],
+  "tokenId": 373,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 373,
+    "name": "Sorrel",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "ee1df0ccd21663dd04d97b4d627225e9315efc12564a24c5166fd8bc1c33b73f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:53.428Z"
+}

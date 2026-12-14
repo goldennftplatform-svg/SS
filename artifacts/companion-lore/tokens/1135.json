@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Map-Hider",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Sage was born under the golden rays of Olympus, where he learned the art of cartography from the gods themselves. His serene nature and sharp mind made him the ideal guardian of sacred maps.",
+  "fieldLog": "Found nestled in the shadow of the Acropolis, Sage carries a map that reveals hidden paths to forgotten treasures. His presence is calm, yet his eyes are always alert for danger.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "cartography",
+    "guardian",
+    "maps"
+  ],
+  "tokenId": 1135,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1135,
+    "name": "Sage",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "96ad8b6c55c80af450807c2d6a81f04b77d8a58821cabcb09b28eb34eadddce7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:05.872Z"
+}

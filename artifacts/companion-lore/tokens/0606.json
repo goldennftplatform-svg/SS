@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Jester of Olympus",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born under the cascade of a sunset, Clover's playful nature was discovered by the gods themselves, who found joy in his antics and adopted him as their court jester.",
+  "fieldLog": "Witnessed the dawn of Olympus' golden era, Clover's presence lightened the spirits of the gods and mortals alike with his whimsical nature and mischievous pranks.",
+  "motto": "Laughter is the best dip.",
+  "tags": [
+    "jester",
+    "dog",
+    "play"
+  ],
+  "tokenId": 606,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 606,
+    "name": "Clover",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "598e369c4bdfe9f83540f34e4f8450d72c9a3e978b52d6a02f66247876a9abd1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:29.222Z"
+}

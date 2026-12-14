@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "The Liquidator",
+  "domain": "Mythic Aura",
+  "temperament": "steadfast",
+  "origin": "Miso, the capybara of Zen breed, was born under the shimmering light of the moon, where the waters of the Mythic Aura domain whisper ancient secrets. His cream coat and copper eyes reflect the wisdom of the ages, guiding lost souls back to their rightful places.",
+  "fieldLog": "Miso's laudable journey ensures that every wag, whether lost or found, finds its way home. His steadfast presence and keen eye make him a guardian of the domain's tranquility.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "legendary",
+    "capybara",
+    "Mythic Aura"
+  ],
+  "tokenId": 510,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 510,
+    "name": "Miso",
+    "tier": "Legendary",
+    "points": 24,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "24c11e797997449bb2892f839f901d4844c0d23bc8e75b0de3ff1e25645cad5c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:12.159Z"
+}

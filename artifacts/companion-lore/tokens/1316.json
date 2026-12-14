@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Born under the golden rays of the Acropolis, Yuzu was destined to carry messages swiftly and faithfully.",
+  "fieldLog": "A tuxedo cat with a keen sense of duty, Yuzu is often seen zipping through the Golden Acropolis, delivering urgent missives.",
+  "motto": "Swift and sure, Yuzu delivers.",
+  "tags": [
+    "messager",
+    "tuxedo",
+    "stealth"
+  ],
+  "tokenId": 1316,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1316,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6d7488e731fc543faa28f95069903315405aebbcd80d4a3c9522cb140b447257",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:33.771Z"
+}

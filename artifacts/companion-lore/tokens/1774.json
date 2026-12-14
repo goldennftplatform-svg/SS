@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "regal",
+  "origin": "Yuzu is a dachshund with a coat as white as snow and amber eyes, patrolling the Golden Acropolis with a regal demeanor, ensuring every scoop of mythic ice is served with the utmost integrity.",
+  "fieldLog": "Yuzu, the regal dachshund, roams the Golden Acropolis, maintaining order and fairness among the ice sellers. His presence is a reminder of the importance of honesty and respect.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "dachshund",
+    "regal"
+  ],
+  "tokenId": 1774,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1774,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "6a885f891d6cd89c4fc827437491790451642a2ce67ae5eea02c89f3fe51b24f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:45.748Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Rain the Shiba",
+  "epithet": "Onyx Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Born under the golden light of Olympus Meadow, Rain the Shiba was destined to be the guardian of peace and tranquility. His calm demeanor and gentle spirit made him a beloved companion to the gods, ensuring harmony in their domain.",
+  "fieldLog": "Found wandering the Golden Acropolis, Rain the Shiba's onyx coat and golden collar stand out, marking him as a rare and noble guardian. His presence brings a sense of peace to even the busiest of gods.",
+  "motto": "Peaceful governance, golden heart.",
+  "tags": [
+    "Shiba",
+    "Onyx",
+    "Guardian"
+  ],
+  "tokenId": 901,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 901,
+    "name": "Rain",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Crown",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6a75f5224bfc4d965f8cb034aa15814a553295738779cda5918fc65b5b885eff",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:27.036Z"
+}

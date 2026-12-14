@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Honey, a ginger cat with a charcoal coat, was found wandering the meadows of Olympus. With a keen interest in the world around her, she quickly became the block-by-block keeper, ensuring every scoop of honey is honest and sweet.",
+  "fieldLog": "Observed Honey patrolling the meadows, ensuring the honey is always shared fairly among the Olympians. Her presence is a comforting reminder of the importance of honesty and community.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "honesty",
+    "community",
+    "cat"
+  ],
+  "tokenId": 1356,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1356,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "1f49986c88c0ec527a209ea4732513004c8ee096312ab1b93390a5a9fdf43542",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:34.331Z"
+}

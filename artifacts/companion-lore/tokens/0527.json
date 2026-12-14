@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Maple-Green Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Vesper, the Sphynx cat with a maple coat and green eyes, was found wandering the Golden Acropolis. He quickly became the governor, known for his orderly nature and unwavering dedication to his role.",
+  "fieldLog": "In the shadow of the Marble Temple, Vesper, the steadfast Sphynx cat, is often seen tending to the gardens. His bandana and gold collar make him easily recognizable as the good-boy governor of the Golden Acropolis.",
+  "motto": "Order in chaos, always.",
+  "tags": [
+    "governor",
+    "Sphynx",
+    "steadfast"
+  ],
+  "tokenId": 527,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 527,
+    "name": "Vesper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "b2c2ee3d003b28b093bedc3d83d4b5f9f96503d0411ae8464b8533d1c3b75c67",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:36.642Z"
+}

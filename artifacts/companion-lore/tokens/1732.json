@@ -1,0 +1,38 @@
+{
+  "title": "Maple the Meme",
+  "epithet": "Whiskered Watcher",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Maple patrols the grand Marble Steps, ever vigilant for any signs of mischief. Her onyx fur and amber eyes make her the perfect guardian against the mempool's chaos.",
+  "fieldLog": "Spotted Maple perched atop a marble pillar, her sharp senses alert for any disturbance in the realm. Her presence ensures the purity of the Marble Steps.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "watchful",
+    "guardian",
+    "whiskered"
+  ],
+  "tokenId": 1732,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1732,
+    "name": "Maple",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "a48a83f54c2cc6e10201d6838b542935f79dc81e53dbe4625caa9adbd0877ab5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:43.954Z"
+}

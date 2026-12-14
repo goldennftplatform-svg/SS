@@ -1,0 +1,38 @@
+{
+  "title": "Poppy the Scoopmarshal",
+  "epithet": "Scoopkeeper",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Poppy was born in the lush gardens of Olympus Meadow, where she learned the importance of honesty and integrity. Her role as the Scoopmarshal was bestowed upon her to ensure every scoop of ice cream is measured accurately and served with a true heart.",
+  "fieldLog": "Found in the heart of Olympus Meadow, Poppy the Scoopmarshal watches over the gardens, ensuring every scoop is genuine and honest. Her presence brings peace and trust to the sweet realm.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "ice cream",
+    "garden",
+    "honesty"
+  ],
+  "tokenId": 1301,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1301,
+    "name": "Poppy",
+    "tier": "Epic",
+    "points": 18,
+    "species": "Axolotl",
+    "breed": "Pink",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "7e0baca6a62efdf26531096997beb267f254ee570508f37cf4a88ba2ae22b99d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:11.634Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Uma the Ginger",
+  "epithet": "Pack Scout Shib",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born in the gleaming halls of the Golden Acropolis, Uma was destined to explore the mysteries of Olympus. Her curious nature and quick wit made her the pack scout, turning a single bark into a chorus of headlights.",
+  "fieldLog": "Found in the shadowed corners of the Acropolis, Uma's presence is both enigmatic and comforting, her amber eyes always seeking the next adventure.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "curious",
+    "amber eyes",
+    "ginger cat"
+  ],
+  "tokenId": 347,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 347,
+    "name": "Uma",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "ae622f42ea19559afb9983fa13a50b5212d3045e277a77ee97d6b7dab6aea38a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:14.571Z"
+}

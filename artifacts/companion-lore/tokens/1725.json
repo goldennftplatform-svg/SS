@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Paws of the Meadow",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Nutmeg was born in the lush fields of Olympus Meadow, where she roamed freely until she discovered the secret path used by the Olympians. Intrigued by the tales of her elders, she vowed to protect this sacred route.",
+  "fieldLog": "Nutmeg's keen nose has led her to uncover hidden treasures in the gardens, from ancient seeds to lost golden apples. Her presence is a beacon of curiosity among the flora and fauna of Olympus.",
+  "motto": "Nose to the ground, always on the hunt.",
+  "tags": [
+    "golden",
+    "curious",
+    "gardens"
+  ],
+  "tokenId": 1725,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1725,
+    "name": "Nutmeg",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "40b338c01b10a29128151d4f1acf09669e46b7096fdf46a1b61dc1a7f5a0120b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:34.141Z"
+}

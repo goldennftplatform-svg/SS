@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "River Runner",
+  "domain": "Mythic Aura",
+  "temperament": "playful",
+  "origin": "Basil roams the mythic realms, delivering gossip and legends faster than the swift-flowing rivers. His bandana is a symbol of his quick wit and the speed of his delivery.",
+  "fieldLog": "Basil's playful nature ensures that news and stories spread like wildfire across the mythic landscape. His Green eyes gleam with mischief as he navigates the Golden Acropolis with ease.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "fox",
+    "red fox",
+    "gossip"
+  ],
+  "tokenId": 517,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 517,
+    "name": "Basil",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "72f7be851901ba294d8ed3f943f30ff069c3c1682a0a37a3a2b710a324792c45",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:22.405Z"
+}

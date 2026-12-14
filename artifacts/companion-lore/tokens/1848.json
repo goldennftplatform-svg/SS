@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "River Runner",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Indigo was born under the shimmering stars of the Starry Grove, where she developed a keen sense of timing and a zest for adventure. Her playful spirit and quick wit have made her a favorite among the denizens of the grove, always eager to share the latest gossip.",
+  "fieldLog": "Indigo, the playful River Runner, is often seen sprinting across the glades, her ginger coat glistening in the moonlight. She is known for her sharp eye and quick paws, always the first to bring news of the grove’s latest happenings.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "starry",
+    "playful",
+    "gossip"
+  ],
+  "tokenId": 1848,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1848,
+    "name": "Indigo",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "28af26abdcfedf39df088f049838910909fe61dc8169c0cc94ebd853537cdc4c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:33.050Z"
+}

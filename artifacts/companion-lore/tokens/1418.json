@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Arctic Governor",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Born under the watchful gaze of the stars, Clover's calm demeanor and wise leadership inspire trust and admiration in the denizens of the Starry Grove.",
+  "fieldLog": "A rare Arctic Fox with a serene presence, Clover's presence is often sought after for its diplomatic and calm approach to resolving disputes in the grove.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "serene",
+    "starry",
+    "fox"
+  ],
+  "tokenId": 1418,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1418,
+    "name": "Clover",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "d4a2fce8e51bf97878d7416bf046619e8c734a50f88b40c6c976ce7fbe705a13",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:06.377Z"
+}

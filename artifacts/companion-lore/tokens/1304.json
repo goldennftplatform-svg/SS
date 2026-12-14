@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Scout of Shadows",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Ginger prowled the ancient streets of Olympus, her black fur a shadow in the golden light. Her blue eyes, sharp and discerning, roamed the vast expanses of the Acropolis, seeking the unseen.",
+  "fieldLog": "Ginger's presence is felt through the whispers of the marble steps, her curious nature uncovering hidden paths and forgotten secrets.",
+  "motto": "Shadows guide, curiosity leads",
+  "tags": [
+    "curious",
+    "shadow",
+    "marble"
+  ],
+  "tokenId": 1304,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1304,
+    "name": "Ginger",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "5c122a22b2802e503d9faa2cfcbabe3e7b977c67ff0b45b0b1e9c783eb0dd35d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:16.256Z"
+}

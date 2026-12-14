@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Amber Gleam",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Born within the sacred walls of the Marble Temple, Opal's eyes gleam like amber, reflecting the curious nature of the ancient stones that surround her.",
+  "fieldLog": "Discovered scurrying through the shadowy corridors of the Marble Steps, Opal's presence is marked by her insatiable curiosity and the golden light of her eyes.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curious",
+    "amber",
+    "marble"
+  ],
+  "tokenId": 866,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 866,
+    "name": "Opal",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "c1b044bd57c78f93a7bd88fd8cfff7e58daed3455f2a236e2881899c49ec0d17",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:36.217Z"
+}

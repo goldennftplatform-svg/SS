@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Proof of Scoop",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Quill, a pug with a maple coat, was found under the stars by the gods themselves. They deemed him fit to be the good-boy governor of the Starry Grove, tasked with approving every quest that comes his way.",
+  "fieldLog": "Witness Quill’s serene demeanor as he grants permission to adventurers, ensuring that every quest is both heartwarming and justified.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "governor",
+    "approval",
+    "adventure"
+  ],
+  "tokenId": 186,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 186,
+    "name": "Quill",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9b42cdb81fe5877d794ef25ddb762ec1afad0d5d70eb101d0c8c2772029718ae",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:22.647Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Gleaming Meow",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Born under the shimmering stars of the Starry Grove, Opal's fur glows like polished opal, drawing curious glances from all who cross her path.",
+  "fieldLog": "Opal's sparkling coat and keen green eyes make her a beacon in the Starry Grove, often leading lost souls to the moonlit pond.",
+  "motto": "Stars guide, paws lead",
+  "tags": [
+    "glow",
+    "curiosity",
+    "starry"
+  ],
+  "tokenId": 1075,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1075,
+    "name": "Opal",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "8b6f917187ab4292d46ae8c338dbd65f39d3a84ba259fc7a901b1f33da57743e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:36.068Z"
+}

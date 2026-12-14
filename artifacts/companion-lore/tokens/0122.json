@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Green Signal Guardian",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Born in the lush meadows of Olympus, Juniper learned to play and frolic among the gods. Her playful nature and keen sense of humor quickly made her a favorite among the Olympians.",
+  "fieldLog": "Often seen running through the meadows, Juniper’s playful antics and cheerful spirit add joy to the otherwise serious atmosphere of Olympus. Her presence is a reminder to keep things light-hearted and fun.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "playfulness",
+    "Olympian",
+    "meadow"
+  ],
+  "tokenId": 122,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 122,
+    "name": "Juniper",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "1f16c0849f953bbf72bd928d28c6186a95804411c007e767b98a1d2033adfa31",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:49.635Z"
+}

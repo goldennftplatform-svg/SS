@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "The Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Rain, a corgi of creamy hue with piercing blue eyes, was born into the grand halls of Olympus. His steadfast nature and unyielding approval of quests earned him the title of the Good-Boy Governor.",
+  "fieldLog": "Spot him lounging in the Golden Acropolis, Rain's presence is a testament to unwavering loyalty and approval. His blue eyes always seem to understand the heart of the quest at hand.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "loyalty",
+    "approval",
+    "steadfast"
+  ],
+  "tokenId": 1451,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1451,
+    "name": "Rain",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "513fc061fb986850c02a0e5f1244f54bc4972ffeb48dfc956d27cdfea82e4d5e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:58.549Z"
+}

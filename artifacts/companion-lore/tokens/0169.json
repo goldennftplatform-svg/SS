@@ -1,0 +1,38 @@
+{
+  "title": "Cedar the Fennec",
+  "epithet": "Pond's Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Cedar was born under the light of the crescent moon, in a marble temple by the whispering waters of the Moonlit Pond. His quick, agile paws were meant to navigate the winding paths of the sacred grounds.",
+  "fieldLog": "Cedar's playful spirit guides lost travelers back to safety, ensuring that every wag finds its way home. His star charm glimmers with the promise of safe passage.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "fox",
+    "fennec",
+    "moonlit"
+  ],
+  "tokenId": 169,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 169,
+    "name": "Cedar",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Fox",
+    "breed": "Fennec",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "6e7a65d7af33420463a7d52e982787fe75716b00013f8e28cf4c6bbe0de46da0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:58.055Z"
+}

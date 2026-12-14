@@ -1,0 +1,38 @@
+{
+  "title": "Fig the Greenkeeper",
+  "epithet": "Mirthful Messenger",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Fig, a lop-eared rabbit with a coat of fiery ginger, was born in the lush meadows of Olympus. Known for his playful spirit, he taught the gods to find humor in their mundane tasks, turning even the most serious of duties into a joyous jest.",
+  "fieldLog": "Spotted Fig frolicking among the flowers, his green eyes twinkling with mischief. His presence brings laughter and light to even the darkest of days. A true master of mirth in the Gardens of Olympus.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "mirth",
+    "playfulness",
+    "laughter"
+  ],
+  "tokenId": 67,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 67,
+    "name": "Fig",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "4af3a3426955e148109dfd6fb0008a3d4f6093cc310cd09a001ecb424936ef7d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:28.030Z"
+}

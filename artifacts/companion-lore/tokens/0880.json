@@ -1,0 +1,38 @@
+{
+  "title": "Maple the River Runner",
+  "epithet": "Scoop Scout",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Maple, a capybara of the Zen breed, found her calling in the serene waters of the Starry Grove. Her playful nature and keen sense of timing allow her to deliver the freshest news before the sun sets.",
+  "fieldLog": "Maple often glides through the night waters, her ginger coat reflecting the starlight. She ensures that every important tidbit reaches the right ears first.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "river",
+    "scoop",
+    "zen"
+  ],
+  "tokenId": 880,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 880,
+    "name": "Maple",
+    "tier": "Epic",
+    "points": 19,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "025c5aceb5bbbd7d6b96bc999db914f8c9c3ee3d1502a651ac0e59fbb1c65fef",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:56.262Z"
+}

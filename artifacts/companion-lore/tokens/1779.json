@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Honest Canine",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Bloom was born under the lilac sky of Olympus Meadow, a rare Shiba with copper eyes and a lime collar, known for its keen curiosity and steadfast nature.",
+  "fieldLog": "Observed Bloom bounding through the Gardens, its lilac coat shimmering under the golden light. Its copper eyes always seem to be searching for the next adventure.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "lilac",
+    "shiba"
+  ],
+  "tokenId": 1779,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1779,
+    "name": "Bloom",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "3758fef77fbfc405ae605af5921fe9a74753ffd04c5e5426273bb91ca16fa0aa",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:52.679Z"
+}

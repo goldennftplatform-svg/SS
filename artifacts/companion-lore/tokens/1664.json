@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "bold",
+  "origin": "Pepper hails from the ancient Golden Acropolis, where the marble temples echo with the whispers of history. As a rare fennec fox, she patrols the city's bustling streets, ensuring every scoop of mythic lore is accurately recorded.",
+  "fieldLog": "Pepper's keen eyes and swift paws allow her to spot discrepancies in the mythic records, ensuring the truth prevails in the Golden Acropolis. Her presence is a testament to the importance of accuracy and integrity.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "fox",
+    "temple",
+    "historian"
+  ],
+  "tokenId": 1664,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1664,
+    "name": "Pepper",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Fox",
+    "breed": "Fennec",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "7b37dad2738519ec375668be81fc0cb44447e2318faa63f9fb731b401e83bced",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:08.252Z"
+}

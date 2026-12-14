@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Oinker of the Mempool",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born under the shimmering light of the moon, Yuzu learned to sniff out dishonest transactions, earning the title of the oinker of the mempool.",
+  "fieldLog": "Yuzu's star charm glows faintly in the night, guiding travelers through the shadows of the Moonlit Pond. Her keen nose always detects the foul scent of deceit.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "Moonlit",
+    "Sniffer",
+    "Oinker"
+  ],
+  "tokenId": 1149,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1149,
+    "name": "Yuzu",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "a7aecb378ef979e3feae48dbfd5254a524af078a394b76bafbe7490a48669b89",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:26.606Z"
+}

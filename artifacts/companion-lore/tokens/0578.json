@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Yarrow, a Corgi with a maple coat, was born under the golden light of Olympus, destined to be the pack scout of the divine dogs. His keen eyes and playful nature make him the ideal guide for those lost in the labyrinthine streets of the Acropolis.",
+  "fieldLog": "Yarrow, the pack scout, has been spotted leading the way through the winding marble steps, his amber eyes scanning for hidden paths and secret entrances. His bark echoes like a thousand headlights, guiding the way for all.",
+  "motto": "One bark, thousand headlights.",
+  "tags": [
+    "dog",
+    "scout",
+    "amber"
+  ],
+  "tokenId": 578,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 578,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "a28970854a38863b2824ba2bb976d7db75f0ce91e35b607707e3697f450b2ce7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:50.283Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Governing Good-Boy",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Willow was found at the foot of the Golden Acropolis, a serene pup with a natural leadership presence, appointed by the gods to guide the people of Olympus with wisdom and grace.",
+  "fieldLog": "Found in the bustling Golden Acropolis, Willow is a ginger terrier with a star charm, known for his steadfast guidance and approval of every quest, no matter how absurd.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "serene",
+    "leadership",
+    "wisdom"
+  ],
+  "tokenId": 43,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 43,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "34d46661367dcbc635caa616f712234209d3f61ab449951894973d9ead226526",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:51.535Z"
+}

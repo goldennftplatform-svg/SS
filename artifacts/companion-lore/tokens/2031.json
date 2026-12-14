@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born under the gleaming marble temple's shadow, Mochi was raised to deliver messages swiftly and with precision, much like the morning sun's first rays.",
+  "fieldLog": "Spotter of secrets and bearer of news, Mochi’s keen eyes and nimble paws ensure no message is ever left undelivered in the Golden Acropolis.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Messenger",
+    "Gleaming",
+    "Precision"
+  ],
+  "tokenId": 2031,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2031,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "60d744f8514ee900a252075e3ccdbe8376d68a7fbe60eed6156406e6cc74e5ce",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:48.877Z"
+}

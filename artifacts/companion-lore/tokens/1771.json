@@ -1,0 +1,38 @@
+{
+  "title": "Uma the Scoop Runner",
+  "epithet": "the Starry Messenger",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Born under the watchful gaze of the stars, Uma was destined to traverse the night. Her tuxedo coat and creamy fur make her a beacon in the darkest nights, while her amber eyes pierce through the shadows, seeking the truth.",
+  "fieldLog": "Witnessed the whispered tales of the night and delivered them to the heart of Olympus before dawn breaks. Uma’s presence is a sign of impending revelations.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "starry",
+    "scoop",
+    "messenger"
+  ],
+  "tokenId": 1771,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1771,
+    "name": "Uma",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "7aa6d008302b086bdecc7b0041a5cec5b32638c7a7429d4bf8622c3476e5c34c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:41.419Z"
+}

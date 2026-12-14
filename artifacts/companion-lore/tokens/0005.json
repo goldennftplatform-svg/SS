@@ -1,0 +1,38 @@
+{
+  "title": "Pepper the Oinker",
+  "epithet": "Pork's Pup",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born within the gleaming halls of the Golden Acropolis, Pepper was discovered sniffing around the marble temple, quickly earning the nickname 'Pepper the Oinker' due to her mischievous nature and keen sense of smell.",
+  "fieldLog": "Pepper roams the Golden Acropolis, her sharp green eyes always on the lookout for oddities and her lime collar a beacon through the marble steps. Her curiosity often leads her to uncover hidden treasures and strange occurrences.",
+  "motto": "sniffing out secrets, not sausages",
+  "tags": [
+    "curious",
+    "mischievous",
+    "golden"
+  ],
+  "tokenId": 5,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 5,
+    "name": "Pepper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "b4783597e04f76444e9e8ed146a20875cb12b42982d6b8086ffb075d636c8577",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:46:56.620Z"
+}

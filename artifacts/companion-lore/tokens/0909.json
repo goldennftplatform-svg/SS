@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born under the marble temple of Olympus, Sorrel has been a loyal courier of the gods, ensuring that messages are delivered swiftly and accurately.",
+  "fieldLog": "A tuxedo cat with onyx fur and green eyes, Sorrel is known for its unwavering dedication to its duties, often seen racing across the Golden Acropolis with important dispatches.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "Courier",
+    "Olympian",
+    "Swift"
+  ],
+  "tokenId": 909,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 909,
+    "name": "Sorrel",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "fa80f7412f66988242495497839d027064d2faaa32d99818ddd45da5592c7551",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:38.572Z"
+}

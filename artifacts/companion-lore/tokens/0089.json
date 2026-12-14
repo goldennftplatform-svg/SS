@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Laughing Pug",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Miso, a curious pug with a blue gaze, roamed the Golden Acropolis, where he learned the joy of laughter from the gods. His playful spirit spread joy among the marble steps.",
+  "fieldLog": "Spot Miso, the playful pug, near the Marble Temple. His scarf and maple coat make him easy to spot, adding a splash of color to the golden terrain.",
+  "motto": "Laugh, and the world laughs with you.",
+  "tags": [
+    "play",
+    "joy",
+    "curiosity"
+  ],
+  "tokenId": 89,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 89,
+    "name": "Miso",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "c385e4cfdcddce6a017143ca4f3d1c91beb51cd9a86a5beaf41d0c5694e3a520",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:01.331Z"
+}

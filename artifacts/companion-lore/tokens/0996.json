@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Proof of Scoop",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the lush meadows of Olympus, Pebble was destined to be a pack scout, learning the whispers of the wind and the secrets of the earth.",
+  "fieldLog": "Pebble's sage coat and odd eyes make him an invaluable scout, alerting the companions to hidden dangers and treasures in the Gardens.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "scout",
+    "mythic",
+    "curious"
+  ],
+  "tokenId": 996,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 996,
+    "name": "Pebble",
+    "tier": "Mythic",
+    "points": 39,
+    "species": "Mythic",
+    "breed": "Cerberus Pup",
+    "coat": "Sage",
+    "eyes": "Odd Eyes",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "8935fdb9afab7003224f5f984b3849275cf9bce4affba723b4964432e674edd0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:44.098Z"
+}

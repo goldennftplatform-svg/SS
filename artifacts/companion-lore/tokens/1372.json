@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Gnome of the Meadows",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Rain, a Zen-bred capybara with snow-white fur and green eyes, was found wandering the lush gardens of Olympus. Known for its playful nature and keen curiosity, Rain quickly became the guardian of the meadows, ensuring the balance of nature's secrets was maintained.",
+  "fieldLog": "Rain, the capybara with the curious gaze, roams the Gardens of Olympus, often seen diving into the streams and ponds. Its playful nature and keen curiosity make it a beloved figure among the meadow creatures.",
+  "motto": "Nature's balance, curiosity's key.",
+  "tags": [
+    "curious",
+    "playful",
+    "guardian"
+  ],
+  "tokenId": 1372,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1372,
+    "name": "Rain",
+    "tier": "Legendary",
+    "points": 22,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "5087569252399eab6bccd0cf7ac2cd9ce1a01c4c1796a9989e269ebf4362d14b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:58.816Z"
+}

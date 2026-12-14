@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Frostwhisker",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Frostwhisker, a rare Red Fox with a coat as white as snow, was born under the shimmering stars. His keen curiosity and playful nature led him to explore the secrets of the night, often returning with tales of wonders unseen by other foxes.",
+  "fieldLog": "Frostwhisker, the Snow-coated fox, is a beacon of curiosity in the Starry Grove. His green eyes, like emeralds, pierce the darkness, seeking hidden truths and shining light on the unknown.",
+  "motto": "Curiosity in the night’s embrace",
+  "tags": [
+    "snow",
+    "curious",
+    "starry"
+  ],
+  "tokenId": 8,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 8,
+    "name": "Acorn",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "3ee33b6515a40bfd69e4a91c38769a28c293964283a3b8371b856ea4ad8bb431",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:01.084Z"
+}

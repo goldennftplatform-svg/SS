@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "the Oinker of Olympus",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Basil was born in the grand Marble Temple, where he honed his sense of smell. His keen nose can detect even the faintest hints of deceit, earning him the title of the Oinker of Olympus.",
+  "fieldLog": "Basil's golden coat and onyx fur make him blend into the marble steps, where he discreetly investigates suspicious transactions. His amber eyes gleam with mischief as he uncovers foul play.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "golden",
+    "marble"
+  ],
+  "tokenId": 522,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 522,
+    "name": "Basil",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "22ff9ec759e011b2a1f651256502d6903f9e8debc9747024b327db93e6cc463c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:29.241Z"
+}

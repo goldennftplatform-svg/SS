@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Swift Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Yuzu, a golden dog with charcoal markings, was born in the grand marble temple. Raised to be the fastest courier, his role is to ensure the timely delivery of messages.",
+  "fieldLog": "Witness the agility and reliability of Yuzu, the golden dog who traverses the Golden Acropolis with unerring speed and precision.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "Courier",
+    "Speed",
+    "Reliability"
+  ],
+  "tokenId": 799,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 799,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "b1c3655aa25985ac6c9c1c1c32bdef9d78a8097caed8371653f979c741875f8b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:01.837Z"
+}

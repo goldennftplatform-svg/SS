@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Sniffer of Scams",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born under the cascade of a golden sunset, Pepper was destined to uncover the truths hidden in the shadows of Olympus. His keen sense of smell and unwavering curiosity led him to the heart of the Golden Acropolis, where he became the guardian of purity and honesty.",
+  "fieldLog": "Pepper's nose knows the scent of deceit. He prowls the Golden Acropolis, sniffing out the truth in every corner, ensuring the purity of the transactions that flow through Olympus Companions.",
+  "motto": "Truth is where the nose leads.",
+  "tags": [
+    "dog",
+    "shiba",
+    "scent"
+  ],
+  "tokenId": 1281,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1281,
+    "name": "Pepper",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "5e9daa0629afe886683b627a7198f8eab5eee5f2a35a9e3feb4ec93b90e45f1e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:41.684Z"
+}

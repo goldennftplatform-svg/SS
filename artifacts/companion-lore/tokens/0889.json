@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Masked Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Cedar, a rare Corgi with a crown, roamed the Golden Acropolis, where he guarded the sacred path with unwavering watchfulness.",
+  "fieldLog": "Cedar, the masked corgi, patrols the Golden Acropolis, ensuring the safety of the sacred path with his sharp green eyes and swift paws.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "corgi",
+    "guardian"
+  ],
+  "tokenId": 889,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 889,
+    "name": "Cedar",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "543d7939d58471777f9cbfda88c8d434146e45b183a7c1b566b4e054fb99fc60",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:09.179Z"
+}

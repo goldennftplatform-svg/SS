@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Arctic Scout",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Willow roamed the Starry Grove, her golden coat a beacon under the moonlight. She was known to the ancients for her calm presence and keen eyesight, often seen guiding lost souls to safety.",
+  "fieldLog": "Willow’s laurel collar glows with the same starlight that guides her through the grove’s mysterious paths. Her presence is a beacon of peace and direction.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "stargazer",
+    "guiding",
+    "serenity"
+  ],
+  "tokenId": 728,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 728,
+    "name": "Willow",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "ce82089d95e4ca124712bab7e835f41483611aaa15c2375e7e86b9eeadc04201",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:23.551Z"
+}

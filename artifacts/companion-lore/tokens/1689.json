@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "the Swift Whisker Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "mischievous",
+  "origin": "Poppy was born under the golden rays of the Acropolis, her sleek black fur and ginger coat a testament to the sun's embrace. Her amber eyes gleam with the curiosity of one who paws through secrets.",
+  "fieldLog": "In the shadowed corners of the Acropolis, Poppy’s quick paws uncover hidden paths and whispered tales, her presence a silent sentinel among the marble steps.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "black cat",
+    "amber eyes"
+  ],
+  "tokenId": 1689,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1689,
+    "name": "Poppy",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "54cd8fc6bc8edbb7b4533d175ff423766ee426fe00c4d2859bde73d4b9ea116d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:43.256Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Liquidity Feline",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born under the soft glow of the crescent moon, Thyme was found meowing in a cascade of sunset hues, destined to guide lost souls back to their homes.",
+  "fieldLog": "Observed Thyme navigating the shimmering waters of the pond, her movements graceful and curious, always ensuring no wag is left behind.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "pond",
+    "cat",
+    "sunset"
+  ],
+  "tokenId": 961,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 961,
+    "name": "Thyme",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "ed8e9ee47f03d376db7ee681a58527db8974beb9dadfe70fa240243b50eedd09",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:54.687Z"
+}

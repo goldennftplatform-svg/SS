@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Born under the watchful gaze of the stars, Clover's keen sense of smell guides her through the night, uncovering secrets hidden in the dark.",
+  "fieldLog": "In the depths of the Starry Grove, Clover's lilac coat glows like a beacon, her blue eyes searching for the faintest scent of mischief or malice.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "corgi",
+    "lilac"
+  ],
+  "tokenId": 104,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 104,
+    "name": "Clover",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "b2a6bebb58bb37b4ce814f729b9dc51b898a6a01cef4914ba9e043872bbc7d17",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:24.758Z"
+}

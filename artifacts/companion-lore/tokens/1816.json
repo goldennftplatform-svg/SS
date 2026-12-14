@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Laughing Poodle",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Basil, a poodle with odd eyes, was once the green signal keeper on Olympus Meadow. He taught the gods to laugh at the dip, bringing joy and playfulness to their somber existence.",
+  "fieldLog": "Basil, the playful poodle, roams the Golden Acropolis, his golden coat shining under the sun. His odd eyes always seem to sparkle with mischief and joy.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "playfulness",
+    "joy",
+    "oddity"
+  ],
+  "tokenId": 1816,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1816,
+    "name": "Basil",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Golden",
+    "eyes": "Odd Eyes",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "34e1a90a80a8d98e8fd5fe28847f4f1678c657c0830afdc28ab18ab11bbe3e37",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:46.929Z"
+}

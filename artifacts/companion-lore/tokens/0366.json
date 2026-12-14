@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Nutmeg was born in the heart of Olympus Meadow, where the earth is soft and the grass is always green. Her role is to ensure that every scoop of life is measured with sincerity and truth.",
+  "fieldLog": "Nutmeg patrols the meadows, ensuring that each moment of joy and sorrow is recorded truthfully. Her presence brings a sense of order to the whimsical landscape.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "Olympus",
+    "Meadow",
+    "Keeper"
+  ],
+  "tokenId": 366,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 366,
+    "name": "Nutmeg",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6ab71eeab7ceb7f2d5a425373d99c9ffa1280cab9b7db6a87f62587614078ddf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:43.153Z"
+}

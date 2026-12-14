@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Odd-Eyed Poodle",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Ziggy, a rare ginger poodle with odd eyes, was found wandering near the ancient marble steps of a temple. His curious nature and knack for discovery led him to uncover hidden paths and secrets within the temple's walls.",
+  "fieldLog": "Discovered a secret passage behind the marble altar, leading to a hidden chamber filled with ancient maps and artifacts. Ziggy’s keen eyesight and inquisitive spirit are key to unlocking new mysteries.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "curious",
+    "ancient",
+    "temple"
+  ],
+  "tokenId": 1267,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1267,
+    "name": "Ziggy",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Ginger",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "76bd59a48e321c13e4f8668cbc35ffe5c1ca9f75374984c13a2abe3b55638e6f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:20.909Z"
+}

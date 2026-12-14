@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "The Honest Watcher",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Vesper was born under the golden light of the Acropolis, where the ancient cats of Olympus keep watch over the city. Her onyx coat and amber eyes make her a striking figure among the marble steps and golden spires.",
+  "fieldLog": "Found wandering the grand halls of the Acropolis, Vesper's star charm jingles softly with her every step. Her presence is a reminder of the honesty and integrity that guides the denizens of Olympus.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "cat",
+    "tuxedo",
+    "watchful"
+  ],
+  "tokenId": 30,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 30,
+    "name": "Vesper",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Star Charm",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1125b70fb528764bb041a7279af93c9f1259ea7759dedafae4f54eb82e943bc0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:32.411Z"
+}

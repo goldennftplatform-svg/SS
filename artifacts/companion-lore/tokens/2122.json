@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Dog of Governance",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Pine, a Dalmatian of rare beauty, was born under the golden light of Olympus. His coat, as white as snow, and eyes of emerald green, set him apart as a symbol of purity and wisdom in the Golden Acropolis.",
+  "fieldLog": "Found amidst the marble steps of the Acropolis, Pine’s presence commands respect. His steadfast nature ensures that even the most chaotic quests are approached with a calm and orderly demeanor.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "dog",
+    "golden acropolis",
+    "steadfast"
+  ],
+  "tokenId": 2122,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2122,
+    "name": "Pine",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "8cc1147a2ea1f673af8745b3e795ba6a43e16ac50b4ac3d93809ac67577747fb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:55.136Z"
+}

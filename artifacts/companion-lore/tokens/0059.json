@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Liquidity Fox",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Poppy, a red fox with a lime collar and a maple coat, roams the Starry Grove, known for her quick and curious nature. Her blue eyes often twinkle with mischief as she helps lost souls find their way home.",
+  "fieldLog": "Observed Poppy guiding a lost traveler back to safety. Her playful demeanor and quick reflexes make her a valuable asset in the Starry Grove. Found a rare flower near her den, adding to her charm.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "fox",
+    "starry",
+    "mischief"
+  ],
+  "tokenId": 59,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 59,
+    "name": "Poppy",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "8024c34f54e1f471907183e1f57ce33e4e19a6876b4b552f8129d441d34109bf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:15.763Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Clover patrolled the Gardens of Olympus, ensuring every scoop of nectar was properly dispensed to the weary demigods. His golden collar shone under the sun, a symbol of his role.",
+  "fieldLog": "Clover, the steadfast Scoopmarshal, roams the Gardens, ensuring fairness in the distribution of nectar. His presence brings a sense of order to the meadow.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "gardens",
+    "scoopmarshal",
+    "order"
+  ],
+  "tokenId": 619,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 619,
+    "name": "Clover",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d46b3d3c45d39f219a67f2adbbb8fcf538e12a39ab67021b1f0ccb44e48358fb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:47.576Z"
+}

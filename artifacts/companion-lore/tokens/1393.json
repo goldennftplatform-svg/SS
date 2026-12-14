@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Silver Messenger",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Olive roamed the lush meadows of Olympus, her charcoal coat blending with the shadows. As a Maine Coon, she was known for her keen curiosity and steadfast nature.",
+  "fieldLog": "Spot Olive in the gardens, where she often plays with the nymphs. Her blue eyes and leather collar make her easy to identify among the flora and fauna.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "messenger",
+    "curious",
+    "maine coon"
+  ],
+  "tokenId": 1393,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1393,
+    "name": "Olive",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "2b1696d6f243bccf61b765967b2ed2277f0e4337392f0f52745098f4e350aae5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:29.542Z"
+}

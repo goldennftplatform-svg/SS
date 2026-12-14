@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Silver Courier",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Willow roamed the vast gardens of Olympus, delivering messages from the Pantheon with unwavering loyalty. Her golden coat shone like the morning sun, but her eyes, amber and wise, held the weight of her sacred duty.",
+  "fieldLog": "In the quiet meadows, Willow's steady presence ensures the timely delivery of divine edicts, her golden collar a symbol of her trustworthiness.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "golden",
+    "olympus"
+  ],
+  "tokenId": 425,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 425,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "f7c44694d90405f1c2b709811b6d63bad362ecee4e3d66cfde203813f5a6a501",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:10.150Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Swift Protector",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the lush meadows of Olympus, Rain was always drawn to the whispers of the wind and the secrets it carried. His sage coat and amber eyes hint at the wisdom gained from years of observing the gods and mortals alike.",
+  "fieldLog": "Found wandering near the sacred grove, Rain wears a simple scarf, hinting at the mysteries he uncovers. His presence brings a sense of calm and curiosity to those around him.",
+  "motto": "Whispers of the wind, secrets untold.",
+  "tags": [
+    "meadow",
+    "wisdom",
+    "curiosity"
+  ],
+  "tokenId": 1769,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1769,
+    "name": "Rain",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "e8818467bd5b3ab074244ee253c435441043db6bab602de2bbf722fb4061d897",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:38.488Z"
+}

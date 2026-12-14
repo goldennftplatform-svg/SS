@@ -1,0 +1,38 @@
+{
+  "title": "Pond",
+  "epithet": "Liquidity Frog",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Pond was born in the tranquil waters of the Moonlit Pond, where he learned to navigate the labyrinthine paths of Olympus. His playful nature and keen sense of direction make him a master of guiding lost souls and wagging tails.",
+  "fieldLog": "Pond is often seen leaping through the moonlit waters, ensuring that every lost wag finds its way back to safety. His presence brings a sense of calm and reassurance to even the most troubled souls.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "liquidity",
+    "navigation",
+    "calm"
+  ],
+  "tokenId": 587,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 587,
+    "name": "Sage",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "3232fb902a2873f57e9c088a6c441ed0bba43aac88ff10c370de90f6c6f9a98f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:03.032Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Sunlit Stargazer",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Miso, a rare tabby cat with a lilac coat, was found wandering the streets under a cascade sunset. Her copper eyes and lime collar hinted at a mysterious past, but she was welcomed into the kennel with open paws.",
+  "fieldLog": "Miso, a serene tabby with a flower accessory, was spotted on the Golden Acropolis, gazing at the stars with a peaceful demeanor. Her presence adds a touch of mysticism to the domain.",
+  "motto": "Proof of heart, proof of peace.",
+  "tags": [
+    "serene",
+    "starry",
+    "mystical"
+  ],
+  "tokenId": 426,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 426,
+    "name": "Miso",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "dfa3777abca9d7e8f197171212cc08994e9f021653941aaaf4089c83b927745c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:11.774Z"
+}

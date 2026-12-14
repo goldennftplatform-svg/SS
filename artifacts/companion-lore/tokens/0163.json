@@ -1,0 +1,38 @@
+{
+  "title": "Zcash",
+  "epithet": "Masked Monk",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Zcash, a shiba with green eyes, patrols the Golden Acropolis, guarding the sacred path through the marble temple. His presence is as unyielding as the stone beneath his paws.",
+  "fieldLog": "Spot Zcash, the masked monk, patrolling the Golden Acropolis with unflinching determination. His protective gaze ensures the path through the marble temple remains safe for all who tread upon it.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "dog",
+    "shiba",
+    "guardian"
+  ],
+  "tokenId": 163,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 163,
+    "name": "Sage",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "c9759cb7e55ef7e1be49975c11913c8096ec08bb6cc87c0ebbffa3a5a42b0a88",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:49.475Z"
+}

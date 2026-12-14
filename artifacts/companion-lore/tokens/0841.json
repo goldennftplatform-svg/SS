@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "The Oinker of Olympus",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born in the lush gardens of Olympus Meadow, Pine was found snoozing in a patch of cream-colored sunbeams. His odd eyes and playful nature quickly made him a favorite among the gods.",
+  "fieldLog": "Pine's keen sense of smell guides him to the heart of the Golden Acropolis, where he plays and sniffs out mischief with his characteristic grace and mischief.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Olympian",
+    "Maine Coon",
+    "Odd Eyes"
+  ],
+  "tokenId": 841,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 841,
+    "name": "Pine",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Cream",
+    "eyes": "Odd Eyes",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "10d2ea3c03881950a281782940309302eb0be4146eb761e1d9f8d96bf2ed745d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:00.716Z"
+}

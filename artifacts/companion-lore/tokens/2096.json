@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Proof of Scoop",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Maple prowls the lush meadows of Olympus, always on the lookout for new adventures. Her keen green eyes and stealthy movements make her the perfect pack scout.",
+  "fieldLog": "Maple's green gaze and black and ginger coat blend into the meadows, making her an invaluable scout for the companions.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "scout",
+    "curious",
+    "meadow"
+  ],
+  "tokenId": 2096,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2096,
+    "name": "Maple",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "0791a16320437f4809d03e8cb6521191ccda0bed4ba3b57029c6fa16c69736ee",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:18.774Z"
+}

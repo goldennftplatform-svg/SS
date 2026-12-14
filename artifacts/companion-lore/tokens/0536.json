@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Starry Messenger",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Rain, a playful pug with a snow-white coat, was born under the watchful gaze of the stars in the mystical gardens of Olympus. Her eyes, green as the forest, sparkle with mischief and curiosity.",
+  "fieldLog": "Spot Rain frolicking in the starlight, her scarf fluttering like a comet tail. She’s a charming sight, always ready to sprinkle joy with her playful antics.",
+  "motto": "Stars guide, play leads the way",
+  "tags": [
+    "playful",
+    "starry",
+    "curious"
+  ],
+  "tokenId": 536,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 536,
+    "name": "Rain",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "26dfd0106e65bc0916856a44f0657a4cac5f61e001298a51470136ea6cca26d1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:49.131Z"
+}

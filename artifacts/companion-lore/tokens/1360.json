@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Silent Courier",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Moss was born under the marble steps of the Temple of Athena, where he diligently watched over the sacred messages, ensuring they were delivered with precision and grace.",
+  "fieldLog": "Moss patrols the marble steps, ensuring every message reaches its destination on time, his star charm glinting in the morning light.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "cat",
+    "silver courier",
+    "marble steps"
+  ],
+  "tokenId": 1360,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1360,
+    "name": "Moss",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "dc102dff0e391549d76b6c742db54436dad7a825a3b3d90024ea1d51da9ed939",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:40.184Z"
+}

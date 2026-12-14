@@ -1,0 +1,38 @@
+{
+  "title": "Nori the Block-keeper",
+  "epithet": "Proof of Heart",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Nori patrols the fields of Olympus Meadow, ensuring every scoop of ice cream is measured with truth and honesty. Her role is to uphold the integrity of the treats, a responsibility she takes very seriously.",
+  "fieldLog": "Nori's keen eyesight and steadfast nature have made her the block-by-block keeper of Olympus Meadow, where she ensures every scoop is genuine and heartwarming.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "honesty",
+    "keeper",
+    "ice cream"
+  ],
+  "tokenId": 1411,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1411,
+    "name": "Nori",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "1118f0f825f543a0d849b2a4ed14e6fc2d73278662e7683cebc5c4ad655dc222",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:56.311Z"
+}

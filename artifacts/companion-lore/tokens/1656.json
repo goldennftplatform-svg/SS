@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Scout Shib",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Born under the watchful gaze of the marble steps, Pepper's keen eyes and ears aid the pack in their quests. Her amber eyes, like the sun, guide her through the shadows of Olympus.",
+  "fieldLog": "Found in the shadow of the marble steps, Pepper's presence is marked by her curiosity and the scarf that keeps her warm. A true pack scout, her barks echo through the halls of Olympus.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "scout",
+    "curious",
+    "pack"
+  ],
+  "tokenId": 1656,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1656,
+    "name": "Pepper",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "44ca51ac97f77e576160cf29c18547681a6a70ecc9950eecde340f823555d0c2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:56.520Z"
+}

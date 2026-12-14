@@ -1,0 +1,38 @@
+{
+  "title": "Uma the Tabby",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Uma patrols the meadows of Olympus, ensuring that every scoop of ice cream is measured and served fairly. Her keen eyes and sharp ears keep the balance of sweetness in check.",
+  "fieldLog": "Uma’s green eyes and golden collar make her a familiar sight in the meadows. Her presence ensures that every scoop is honest and every customer happy.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "ice cream",
+    "meadow",
+    "keeper"
+  ],
+  "tokenId": 1345,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1345,
+    "name": "Uma",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "6d8e7dbf6db506d12d33051318a8288f158c4718c7e9871bc55e00859c7cf0d2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:17.982Z"
+}

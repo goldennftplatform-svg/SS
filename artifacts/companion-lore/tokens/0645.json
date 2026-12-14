@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Silver Messenger",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Ginger was born in the heart of Olympus Meadow, where the morning dew sparkles like silver. From a young age, she was chosen to deliver messages across the fields, a role she takes with unwavering dedication.",
+  "fieldLog": "Ginger, the pug with the snow-white coat, has successfully delivered countless messages, ensuring the timely exchange of important information throughout the meadow. Her green eyes remain ever-vigilant, watching over the landscape.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "messager",
+    "olympus",
+    "pug"
+  ],
+  "tokenId": 645,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 645,
+    "name": "Ginger",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1b9e7a468bd91be2a6852845a318d53ae1e92e632e3a7db636a44bd27b16b1c1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:24.625Z"
+}

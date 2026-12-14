@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Masked Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Wren was found under the cascade of a sunset, his golden coat shining like the acropolis's marble. With his blue eyes and curious nature, he was destined to protect the sacred path through the grass.",
+  "fieldLog": "Wren's goggles hint at his guardianship over the private path, ensuring only the pure of heart can traverse the sacred garden. His presence is a steadfast reminder of the acropolis's watchfulness.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "guardian",
+    "acropolis",
+    "sunset"
+  ],
+  "tokenId": 1670,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1670,
+    "name": "Wren",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "f2bf234e99d7daabe1c799e0399be80f08e64c44d7ddf3aef6bcc3c1c5c8db59",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:16.842Z"
+}

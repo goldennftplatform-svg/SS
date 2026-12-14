@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Oracle of Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Sage was born under the cascade of sunset light, where the wisdom of the ancients whispered secrets through the twilight. Her copper eyes, like the warm glow of the setting sun, reflect the profound knowledge she carries.",
+  "fieldLog": "Sage patrols the Golden Acropolis, her presence a beacon of serenity amidst the bustling gardens, dispensing wisdom to those who seek it.",
+  "motto": "Wisdom guides the twilight.",
+  "tags": [
+    "wisdom",
+    "serenity",
+    "twilight"
+  ],
+  "tokenId": 723,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 723,
+    "name": "Sage",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "a020bf4e58454b4c4ca5ec7976e4fc3436ee41215a057b7e5ba3a1eab89fb88d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:16.175Z"
+}

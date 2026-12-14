@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Pond's Purr-fect Companion",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Biscuit roamed the serene shores of the Moonlit Pond, where his onyx coat and green eyes made him an enigma to the gods and mortals alike. His curiosity often led him to the waters, where he would dip his paws in, leaving a trail of ripples.",
+  "fieldLog": "Biscuit's playful nature often sees him exploring the shallows of the Moonlit Pond, leaving a trail of ripples that guide lost souls back to safety. His bandana and lime collar make him easily recognizable to those in need of his guidance.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "feline",
+    "onix",
+    "pond"
+  ],
+  "tokenId": 1445,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1445,
+    "name": "Biscuit",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "e396ef3639018e66bee72f21a8cdce51d19e9fed9c3bb90f2e8ed7771a57a8fe",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:48.467Z"
+}

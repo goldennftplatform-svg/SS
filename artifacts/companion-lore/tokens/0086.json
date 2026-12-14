@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "The Green Watcher",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Thyme was a humble gardener tending to the sacred herbs of Olympus. One day, a mischievous god left a scarf at his doorstep, transforming him into a corgi with a noble purpose: to watch over the meadow and protect the sacred paths.",
+  "fieldLog": "Thyme, with his green eyes and golden coat, patrols the meadows of Olympus, ensuring the private paths remain safe from intruders and mischief.",
+  "motto": "Guardian of the Green Path",
+  "tags": [
+    "gardener",
+    "watchful",
+    "scarf"
+  ],
+  "tokenId": 86,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 86,
+    "name": "Thyme",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "4b7e99b4ead7ae0574a51058f74086a90554987abc8d0a0bd2e7a2828655ae48",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:56.791Z"
+}

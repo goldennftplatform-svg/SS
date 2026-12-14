@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Pepe the Purr",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Pebble, a ginger cat with onyx fur and copper eyes, was found wandering the grand marble steps of Olympus. His playful demeanor and mischievous nature quickly endeared him to the gods, who adopted him as a mascot and jokester.",
+  "fieldLog": "Pebble, the playful cat, was spotted napping on a marble step. His onyx fur and copper eyes catch the light, making him a sight to behold. A constant companion to the gods, he's known for his antics and cheerful presence.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "cat",
+    "marble steps",
+    "playful"
+  ],
+  "tokenId": 100,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 100,
+    "name": "Pebble",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "77fa831c2a3144f39070a465ac180d26aaf189b1b126673d1c83819a9b14211c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:18.979Z"
+}

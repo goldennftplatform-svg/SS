@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Green Signal Guardian",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Nurtured in the lush gardens of Olympus, Juniper was gifted with a playful spirit and a keen sense of humor, often leading the other companions in joyful games and laughter.",
+  "fieldLog": "Spotted bounding through the meadows, Juniper’s star charm glints in the sunlight, a symbol of her playful nature and the joy she brings to the companions.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "playful",
+    "humor",
+    "companion"
+  ],
+  "tokenId": 199,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 199,
+    "name": "Juniper",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "5e1a62c09cc9c971a4180983bfdfeb56edad193f5f020d95d0591bb71035ef9a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:41.147Z"
+}

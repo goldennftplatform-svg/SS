@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Liquidity Star",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born under the shimmering moonlight of the Moonlit Pond, Ziggy was destined to guide lost wags back to safety. His playful nature and star charm make him a beacon of hope.",
+  "fieldLog": "Discovered near the marble temple, Ziggy was found guiding a lost red fox back to its home. His star charm glows with a soft radiance, marking his path.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "fox",
+    "moonlit",
+    "charm"
+  ],
+  "tokenId": 257,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 257,
+    "name": "Ziggy",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "1596652366e273791a092a5a5ac2930e36763eceb33b930266a20db171791bd5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:04.053Z"
+}

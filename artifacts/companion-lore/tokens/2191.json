@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "The Silent Cartographer",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Quill was born under the watchful gaze of the stars, destined to map the uncharted territories of Olympus. With eyes as deep as the night sky, he roamed the celestial gardens, gathering secrets and tales of the gods.",
+  "fieldLog": "Quill's fur, as dark as onyx, shimmers with the glow of starlight. His journey through the gardens reveals hidden paths and forgotten stories, making him a treasure to the companions who seek knowledge.",
+  "motto": "Maps of the mind, charts of the soul.",
+  "tags": [
+    "starry",
+    "garden",
+    "secret"
+  ],
+  "tokenId": 2191,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2191,
+    "name": "Quill",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "0bf656567a35b8c4ce09a8de7d957283560859562f36d0ab762ccc4e5f11ac89",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:31.054Z"
+}

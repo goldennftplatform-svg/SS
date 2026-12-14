@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Sniffer of Olympus",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Wisp was born in the idyllic Olympus Meadow, where he spent his days running and playing. His keen sense of smell quickly made him the protector of the meadow, always on the lookout for trouble.",
+  "fieldLog": "Wisp's bandana marks him as a trusted guardian of the Golden Acropolis, where he sniffs out any mischief that might threaten the peace.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "shiba",
+    "creamy"
+  ],
+  "tokenId": 1083,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1083,
+    "name": "Wisp",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "75739e8ce497b03919948ce4bb89e098c0b4214045081d3035475e97a7bcfb2c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:48.529Z"
+}

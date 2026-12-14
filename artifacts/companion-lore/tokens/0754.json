@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Pack Scout Shib",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Hazel was born in the heart of Olympus Meadow, where the grass whispers secrets and the wind carries tales of distant lands. Her green eyes, like polished emeralds, see beyond the visible, guiding the pack to hidden treasures and new adventures.",
+  "fieldLog": "In the fields of Olympus, Hazel’s keen sense of smell and quick thinking have led her to discover forgotten trails and hidden caches, earning her the title of Pack Scout Shib among the meadow creatures.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "meadow",
+    "adventure",
+    "pack"
+  ],
+  "tokenId": 754,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 754,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "418f42882905a5c84700fa370a6e96d2265b4a56bfcbd56fab4f487572cd1581",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:59.510Z"
+}

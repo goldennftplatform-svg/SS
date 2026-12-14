@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Masked Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Vesper was born from the golden sands of the Acropolis, where legends whisper of a masked guardian who ensures the safety of those who tread the sacred path. His amber eyes and cream coat blend seamlessly into the cascade sunset, making him both a protector and a silent sentinel.",
+  "fieldLog": "Vesper's leather collar and scarf are not mere accessories; they are imbued with the essence of the Acropolis, granting him the strength to defend the paths of the gods and mortals alike.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "guardian",
+    "golden",
+    "sunset"
+  ],
+  "tokenId": 724,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 724,
+    "name": "Vesper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "9d59ae42da3a5c60ddbec7f399285e6116a44afd3b993ac56293ee22d8e78e63",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:17.680Z"
+}

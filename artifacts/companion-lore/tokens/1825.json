@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Biscuit was found as a stray in the heart of Olympus Meadow, his coat a striking lilac that seemed to shimmer under the sun. He quickly became a favorite among the gods, earning the role of the good-boy governor.",
+  "fieldLog": "Biscuit is often seen patrolling the meadows with a serene demeanor, ensuring all is in order. His presence brings a sense of peace to the area.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "meadow",
+    "lilac",
+    "serene"
+  ],
+  "tokenId": 1825,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1825,
+    "name": "Biscuit",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "335d1decb57d40714430be3c1fe36c6acda0ff4c4a1c2ce3eb40a874146681b0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:59.991Z"
+}

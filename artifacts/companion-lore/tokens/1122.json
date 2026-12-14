@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Fern roamed the lush gardens of Olympus, delivering the latest news with her playful antics and mischievous spirit.",
+  "fieldLog": "Fern's playful nature makes her a key messenger in the gardens, often seen scampering through the meadows with a flower in her hand.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playfulness",
+    "messenger",
+    "news"
+  ],
+  "tokenId": 1122,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1122,
+    "name": "Fern",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "875f7b5ebc62c39daf8c2dd5d46e00f304219e107618af235077d573b6739c2b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:45.847Z"
+}

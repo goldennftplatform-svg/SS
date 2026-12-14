@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "regal",
+  "origin": "Opal was found by the grand marble fountains of the Golden Acropolis, her lilac coat shimmering under the golden light. She carries the wisdom and grace of the ancient stones.",
+  "fieldLog": "Opal patrols the Golden Acropolis, ensuring the cleanliness and order of the marble steps. Her amber eyes never miss a detail.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "cat",
+    "maine coon",
+    "order"
+  ],
+  "tokenId": 465,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 465,
+    "name": "Opal",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "69fa773b9cceb29f3aebf3ee7ca8fc816704256271a8097b201dab0ab3673a04",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:08.735Z"
+}

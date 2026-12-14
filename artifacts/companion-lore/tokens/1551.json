@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Scoopmaster",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born beneath the shadow of the Marble Temple, Acorn is destined to run the rivers and deliver the most vital information before the morning bell. His copper eyes gleam with the promise of a scoop.",
+  "fieldLog": "Acorn, the Golden dog with a lime collar, races through the rivers of the Golden Acropolis, ensuring the timely delivery of critical news and rumors.",
+  "motto": "First to know, first to tell.",
+  "tags": [
+    "River",
+    "Scoop",
+    "Messenger"
+  ],
+  "tokenId": 1551,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1551,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6aebaecf706ddf221a1b631c6ac6708f9efee7fef1095cd4c04381997bd2e806",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:26.680Z"
+}

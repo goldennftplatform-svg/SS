@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Masked Guardian",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Poppy was born in the heart of Olympus Meadow, where the grass whispers secrets of the gods. She is the silent protector of the sacred path, ensuring only the pure of heart may tread upon it.",
+  "fieldLog": "Poppy, the steadfast guardian of the private path, was spotted patrolling the meadow at dawn, her amber eyes scanning the horizon for any sign of intrusion. Her presence is as comforting as it is reassuring.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "guardian",
+    "amber"
+  ],
+  "tokenId": 603,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 603,
+    "name": "Poppy",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "4737dea5ab5e9a97ed7e191033bf56a06f71c9e422b6145b844788821c860471",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:25.236Z"
+}

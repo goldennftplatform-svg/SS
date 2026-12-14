@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Scoopmarshal",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Waffles was found as a kitten under a streetlight, his coat a mottled map of stars. The gods of the Starry Grove took him in, seeing his potential as a vigilant guardian of the night.",
+  "fieldLog": "Waffles patrols the Starry Grove with a bandana tied tightly around his neck, ensuring every scoop of ice cream is served honestly and with a clean conscience.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "cat",
+    "siamese",
+    "guardian"
+  ],
+  "tokenId": 1675,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1675,
+    "name": "Waffles",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "58b04153cc30e9994d2cc75a425ce866570b3fef78e6e0008b41b14acf65f9db",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:23.397Z"
+}

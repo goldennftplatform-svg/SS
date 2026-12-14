@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Whispering Cartographer",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Ginger roamed the Starry Grove, where the night sky whispered secrets to her ears. She learned to map the constellations, hiding her maps within the shadows of the trees.",
+  "fieldLog": "Ginger's keen eye and stealthy nature make her a valuable companion for navigating the hidden paths of the Starry Grove. Her knowledge of the night sky is unparalleled.",
+  "motto": "Maps in the shadows.",
+  "tags": [
+    "navigation",
+    "constellations",
+    "shadows"
+  ],
+  "tokenId": 1212,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1212,
+    "name": "Ginger",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "3c5415b073fb8c19b18821259d7fa533ea8a09a871e6a13c618e496ef27e04fb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:00.381Z"
+}

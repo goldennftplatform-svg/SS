@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Moss was born under the watchful eyes of the marble temples, where he learned to navigate the bustling city with the agility of a playful dog.",
+  "fieldLog": "Moss can often be found running through the streets of Olympus, delivering important messages and keeping the citizens informed with his characteristic enthusiasm.",
+  "motto": "River runner, loud paws.",
+  "tags": [
+    "delivery",
+    "dog",
+    "messengery"
+  ],
+  "tokenId": 1650,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1650,
+    "name": "Moss",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "5dec3396188cee8bc2d3fbfd9dba71a4d156a9d36d820968d3362ead7e8b14d1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:48.171Z"
+}

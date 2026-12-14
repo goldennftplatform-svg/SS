@@ -1,0 +1,330 @@
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import PetPortrait from './PetPortrait.jsx'
+import { oracleReply, oracleSuggestions } from '../game/fieldLogOracle.js'
+import './companionFieldLog.css'
+
+const BASE = import.meta.env.BASE_URL
+const LIVE_BASE = String(import.meta.env.VITE_LORE_API_URL || `${BASE}api/lore`).replace(/\/+$/, '')
+const tokenUrl = id => `${BASE}data/companion-lore/shards/${String(Math.floor((id - 1) / 100) + 1).padStart(2, '0')}.json`
+const manifestUrl = `${BASE}data/companion-lore/manifest.json`
+
+function shortHash(hash) {
+  if (!hash) return ''
+  return `${hash.slice(0, 10)}…${hash.slice(-6)}`
+}
+
+export default function CompanionFieldLog({ pet, onClose }) {
+  const [canon, setCanon] = useState(null)
+  const [canonState, setCanonState] = useState('loading')
+  const [sealed, setSealed] = useState('')
+  const [messages, setMessages] = useState([])
+  const [draft, setDraft] = useState('')
+  const [sending, setSending] = useState(false)
+  const [uplink, setUplink] = useState('checking')
+  const [notice, setNotice] = useState(null)
+  const [copied, setCopied] = useState(false)
+
+  const streamRef = useRef(null)
+  const revealRef = useRef(null)
+  const logRef = useRef(null)
+  const closeRef = useRef(null)
+  const mountedRef = useRef(true)
+  const canonRef = useRef(null)
+
+  // Canon is a static file, so the log always renders with no model running.
+  useEffect(() => {
+    let active = true
+    canonRef.current = null
+    setCanon(null)
+    setCanonState('loading')
+    setMessages([])
+    setDraft('')
+    setNotice(null)
+    setSending(false)
+
+    fetch(tokenUrl(pet.id), { cache: 'no-store' })
+      .then(response => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`)
+        return response.json()
+      })
+      .then(list => {
+        const data = Array.isArray(list) ? list.find(entry => entry.tokenId === pet.id) : list
+        if (!data) throw new Error('missing token')
+        if (!active) return
+        canonRef.current = data
+        setCanon(data)
+        setCanonState('ready')
+      })
+      .catch(() => {
+        if (active) setCanonState('unavailable')
+      })
+
+    fetch(manifestUrl, { cache: 'no-store' })
+      .then(response => (response.ok ? response.json() : null))
+      .then(data => { if (active && data?.manifestHash) setSealed(data.manifestHash) })
+      .catch(() => {})
+
+    return () => { active = false }
+  }, [pet.id])
+
+  // A live uplink is optional. Without one the Field Log answers locally from
+  // the sealed canon, so the feature still works on a static host.
+  useEffect(() => {
+    let active = true
+    setUplink('checking')
+    const timer = window.setTimeout(() => { if (active) setUplink('oracle') }, 2500)
+    fetch(`${LIVE_BASE}/health`, { cache: 'no-store' })
+      .then(response => (response.ok ? response.json() : null))
+      .then(data => {
+        if (!active) return
+        window.clearTimeout(timer)
+        setUplink(data?.ok && data?.ollama !== false ? 'live' : 'oracle')
+      })
+      .catch(() => {
+        if (!active) return
+        window.clearTimeout(timer)
+        setUplink('oracle')
+      })
+    return () => { active = false; window.clearTimeout(timer) }
+  }, [pet.id])
+
+  useEffect(() => {
+    const onKey = event => {
+      if (event.key === 'Escape') onClose?.()
+    }
+    window.addEventListener('keydown', onKey)
+    closeRef.current?.focus()
+    return () => window.removeEventListener('keydown', onKey)
+  }, [onClose])
+
+  useEffect(() => {
+    mountedRef.current = true
+    return () => {
+      mountedRef.current = false
+      streamRef.current?.abort()
+      if (revealRef.current) window.clearInterval(revealRef.current)
+    }
+  }, [])
+
+  useEffect(() => {
+    if (logRef.current) logRef.current.scrollTop = logRef.current.scrollHeight
+  }, [messages])
+
+  const suggestions = useMemo(() => oracleSuggestions(canon), [canon])
+  const uploadLabel = uplink === 'live' ? 'Live uplink' : uplink === 'checking' ? 'Checking uplink' : 'Canon oracle'
+
+  const appendOracle = useCallback((answer, delay = 260) => {
+    if (revealRef.current) window.clearInterval(revealRef.current)
+    setSending(true)
+    setMessages(current => [...current, { role: 'assistant', content: '' }])
+    const words = answer.split(' ')
+    let shown = 0
+    const start = () => {
+      revealRef.current = window.setInterval(() => {
+        shown = Math.min(words.length, shown + 3)
+        const partial = words.slice(0, shown).join(' ')
+        if (!mountedRef.current) {
+          window.clearInterval(revealRef.current)
+          return
+        }
+        setMessages(current => {
+          const next = current.slice()
+          next[next.length - 1] = { role: 'assistant', content: partial }
+          return next
+        })
+        if (shown >= words.length) {
+          window.clearInterval(revealRef.current)
+          revealRef.current = null
+          setSending(false)
+        }
+      }, 55)
+    }
+    window.setTimeout(() => { if (mountedRef.current) start() }, delay)
+  }, [])
+
+  const send = useCallback(async text => {
+    const question = text.trim()
+    if (!question || sending) return
+    const activeCanon = canonRef.current
+    if (!activeCanon) return
+
+    const history = [...messages, { role: 'user', content: question }]
+    setMessages(history)
+    setDraft('')
+    setNotice(null)
+    const turn = Math.floor(history.length / 2)
+
+    if (uplink !== 'live') {
+      appendOracle(oracleReply(activeCanon, question, turn))
+      return
+    }
+
+    // Live path: stream from the optional model uplink, then degrade to the
+    // local oracle if it fails mid-answer instead of leaving a dead bubble.
+    setSending(true)
+    setMessages([...history, { role: 'assistant', content: '' }])
+    const controller = new AbortController()
+    streamRef.current = controller
+    let answer = ''
+    let failed = false
+
+    const applyDelta = delta => {
+      answer += delta
+      setMessages(current => {
+        const next = current.slice()
+        next[next.length - 1] = { role: 'assistant', content: answer }
+        return next
+      })
+    }
+
+    try {
+      const response = await fetch(`${LIVE_BASE}/${pet.id}/chat`, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ messages: history }),
+        signal: controller.signal,
+      })
+      if (!response.ok || !response.body) throw new Error(`uplink ${response.status}`)
+      const reader = response.body.getReader()
+      const decoder = new TextDecoder()
+      let buffer = ''
+      for (;;) {
+        const { done, value } = await reader.read()
+        if (done) break
+        buffer += decoder.decode(value, { stream: true })
+        let newline
+        while ((newline = buffer.indexOf('\n')) >= 0) {
+          const line = buffer.slice(0, newline).trim()
+          buffer = buffer.slice(newline + 1)
+          if (!line) continue
+          let packet
+          try { packet = JSON.parse(line) } catch { continue }
+          if (packet.delta) applyDelta(packet.delta)
+          if (packet.error) throw new Error(packet.error)
+        }
+      }
+      if (!answer.trim()) failed = true
+    } catch (caught) {
+      if (caught.name !== 'AbortError') failed = true
+    } finally {
+      streamRef.current = null
+    }
+
+    if (failed) {
+      setUplink('oracle')
+      setNotice('The live uplink dropped, so this answer came from the sealed canon on your device.')
+      setMessages(history)
+      appendOracle(oracleReply(activeCanon, question, turn), 120)
+    } else {
+      setSending(false)
+    }
+  }, [appendOracle, messages, pet.id, sending, uplink])
+
+  const copyCanon = async () => {
+    if (!canon) return
+    const text = [
+      `${pet.name} — ${canon.title}${canon.epithet ? `, ${canon.epithet}` : ''} · #${String(canon.tokenId).padStart(4, '0')}`,
+      `Domain: ${canon.domain}`,
+      `Temperament: ${canon.temperament}`,
+      '',
+      canon.origin,
+      '',
+      canon.fieldLog,
+      '',
+      `Motto: ${canon.motto}`,
+      sealed ? `Canon seal: ${sealed}` : '',
+    ].filter(Boolean).join('\n')
+    try {
+      await navigator.clipboard.writeText(text)
+      setCopied(true)
+      window.setTimeout(() => setCopied(false), 1600)
+    } catch {
+      setNotice('Copying is blocked in this browser. Select the text instead.')
+    }
+  }
+
+  return <div className="fieldlog-backdrop" role="presentation" onMouseDown={event => { if (event.target === event.currentTarget) onClose?.() }}>
+    <section className="fieldlog" role="dialog" aria-modal="true" aria-labelledby="fieldlog-title">
+      <header className="fieldlog-head">
+        <div>
+          <div className="fieldlog-eyebrow">FIELD LOG · #{String(pet.id).padStart(4, '0')}</div>
+          <h3 id="fieldlog-title">{pet.name}</h3>
+          {canon && <p className="fieldlog-epithet">{canon.title}{canon.epithet ? ` · ${canon.epithet}` : ''}</p>}
+        </div>
+        <div className="fieldlog-head-actions">
+          <span className={`fieldlog-uplink ${uplink}`} title={uplink === 'live' ? 'Connected to a live model uplink' : 'Answers composed from the sealed canon on this device'}>
+            <i aria-hidden="true" />
+            {uploadLabel}
+          </span>
+          <button className="ghost-btn" onClick={onClose} ref={closeRef}>Close</button>
+        </div>
+      </header>
+
+      <div className="fieldlog-body">
+        <div className="fieldlog-canon">
+          <PetPortrait pet={pet} className="fieldlog-art" />
+
+          {canonState === 'loading' && <p className="fieldlog-note">Opening the sealed canon…</p>}
+          {canonState === 'unavailable' && <p className="fieldlog-note">
+            This bundle does not include the sealed canon yet. Run <code>npm run lore:export</code>, then reload.
+          </p>}
+
+          {canon && <>
+            <dl className="fieldlog-facts">
+              <div><dt>Domain</dt><dd>{canon.domain}</dd></div>
+              <div><dt>Temperament</dt><dd>{canon.temperament}</dd></div>
+              <div><dt>Traits</dt><dd>{[canon.traits?.species, canon.traits?.breed, canon.traits?.coat].filter(Boolean).join(' · ')}</dd></div>
+            </dl>
+            <blockquote className="fieldlog-quote">{canon.origin}</blockquote>
+            <p className="fieldlog-entry">{canon.fieldLog}</p>
+            <p className="fieldlog-motto">“{canon.motto}”</p>
+            {!!canon.tags?.length && <ul className="fieldlog-tags">
+              {canon.tags.map(tag => <li key={tag}>{tag}</li>)}
+            </ul>}
+            <div className="fieldlog-provenance">
+              <span>Canon seal</span>
+              <code title={sealed || 'manifest unavailable'}>{sealed ? shortHash(sealed) : 'unavailable'}</code>
+            </div>
+            <button className="ghost-btn fieldlog-copy" onClick={copyCanon}>{copied ? 'Copied ✓' : 'Copy canon'}</button>
+          </>}
+        </div>
+
+        <div className="fieldlog-chat">
+          <div className="fieldlog-chat-head">
+            <span className="fieldlog-eyebrow">ASK YOUR COMPANION</span>
+            <small>{uplink === 'live' ? 'Sealed canon + live model.' : 'Composed from the sealed canon.'}</small>
+          </div>
+
+          <div className="fieldlog-log" ref={logRef} role="log" aria-live="polite">
+            {!messages.length && <div className="fieldlog-empty">
+              <p>{canon ? `${pet.name} is listening at the trailhead.` : 'The trailhead is quiet.'}</p>
+              <p className="fieldlog-note">Try one of these:</p>
+              <div className="fieldlog-prompts">
+                {suggestions.map(prompt => <button key={prompt} className="fieldlog-prompt" onClick={() => send(prompt)} disabled={sending}>{prompt}</button>)}
+              </div>
+            </div>}
+            {messages.map((message, index) => <div key={index} className={`fieldlog-msg ${message.role}`}>
+              <span>{message.role === 'user' ? 'You' : pet.name}</span>
+              <p>{message.content || ''}</p>
+            </div>)}
+          </div>
+
+          {notice && <div className="fieldlog-notice" role="status">{notice}</div>}
+
+          <form className="fieldlog-compose" onSubmit={event => { event.preventDefault(); send(draft) }}>
+            <label htmlFor="fieldlog-input">Your question</label>
+            <div>
+              <input id="fieldlog-input" value={draft} maxLength={300}
+                placeholder="Ask about the trail…"
+                onChange={event => setDraft(event.target.value)} disabled={sending || canonState !== 'ready'} />
+              <button className="primary-btn" disabled={sending || !draft.trim() || canonState !== 'ready'}>{sending ? 'Reading…' : 'Send'}</button>
+            </div>
+          </form>
+          <p className="fieldlog-note fieldlog-disclaimer">
+            Composed from verified traits and the sealed canon. It cannot change rarity, traits, prices, or ownership.
+          </p>
+        </div>
+      </div>
+    </section>
+  </div>
+}

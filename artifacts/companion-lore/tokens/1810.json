@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Shib",
+  "domain": "Marble Steps",
+  "temperament": "mischievous",
+  "origin": "Born within the grand halls of the Marble Steps, Indigo, or Shib, honed his stealth and speed to become the pack's scout. His green eyes and cream coat make him blend into the ancient marble shadows.",
+  "fieldLog": "Indigo, the Marble Steps' pack scout, leaves his mark by turning a single bark into a thousand headlights, alerting the companions to unseen dangers.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "scout",
+    "Marble Steps",
+    "Maine Coon"
+  ],
+  "tokenId": 1810,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1810,
+    "name": "Indigo",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "5598e4ad317cc1e3dcaf65be40965be5b777efd3d019cc604824bbb083caab3f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:38.466Z"
+}

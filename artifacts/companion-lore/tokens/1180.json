@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Pepper, a steadfast corgi with charcoal fur and blue eyes, roams the Olympus Meadow, ensuring every scoop is honest and fair.",
+  "fieldLog": "Pepper, the leather-collar-wearing corgi, patrols the meadows, always ready to ensure fairness with his playful but watchful demeanor.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "dog",
+    "corgi",
+    "moot"
+  ],
+  "tokenId": 1180,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1180,
+    "name": "Pepper",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "4f373ebd1864d3124e5f2756cda6f46166823d27411c3f5e367866029c504f1f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:13.341Z"
+}

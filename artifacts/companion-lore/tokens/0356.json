@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Liquidity Lander",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born under the shimmering light of the Moonlit Pond, Yarrow was destined to be a guardian of wag, ensuring no tail is left to trail behind in the waters of misfortune.",
+  "fieldLog": "Yarrow, the playful guardian of the Moonlit Pond, ensures that every lost wag finds its way back home. His presence is a beacon of comfort in the night.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "cat",
+    "ginger",
+    "green eyes"
+  ],
+  "tokenId": 356,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 356,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "e3fae429079963329efd6558bcc2a7f2f3c414370ef621c5244c1db79460b7a1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:27.629Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Biscuit was born in the heart of Olympus Meadow, where the grass is always greener and the scoops are always sweet. His green eyes and lilac coat make him a sight to behold, but it's his role as the block-by-block keeper that truly sets him apart.",
+  "fieldLog": "Biscuit patrols the meadows, ensuring every scoop of ice cream is measured and honest. His vigilant presence keeps the balance of the sweet treats in check.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "ice cream",
+    "keeper",
+    "olympus"
+  ],
+  "tokenId": 1796,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1796,
+    "name": "Biscuit",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "23425cc75bfea8790afe548cdba3389c7f7daf87d732ddfd3aee0b6f12b7e41d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:18.867Z"
+}

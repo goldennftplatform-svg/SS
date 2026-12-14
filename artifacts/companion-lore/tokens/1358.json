@@ -1,0 +1,38 @@
+{
+  "title": "Wren the Witty",
+  "epithet": "Goggle-Eyed Sniffer",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Wren, a golden pug with copper eyes, was born in the verdant fields of Olympus Meadow. Known for her sharp sense of smell, she roams the meadows, sniffing out the faintest odors to uncover hidden truths.",
+  "fieldLog": "Wren’s keen sense of smell often leads her to the heart of mischief, where she uncovers the true nature of events. Her golden coat gleams under the sun as she sniffs the air for any signs of deception or mischievous activity.",
+  "motto": "Sniffing out the truth",
+  "tags": [
+    "sniffer",
+    "pug",
+    "olympus"
+  ],
+  "tokenId": 1358,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1358,
+    "name": "Wren",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Golden",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "a60937cd73be4ecb626fefbc2c4332fd0c54cfe510037fff5dd5b5b0990ff781",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:37.411Z"
+}

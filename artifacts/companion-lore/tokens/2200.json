@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "River Runner",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Moss was born under the silver light of the Moonlit Pond, where he learned to navigate the waters with ease. His playful nature and agility make him the perfect messenger of the pond.",
+  "fieldLog": "Moss can be found paddling through the moonlit waters, delivering vital information to the denizens of the pond. His playful spirit keeps the water spirits entertained and informed.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "river",
+    "messenger",
+    "playfulness"
+  ],
+  "tokenId": 2200,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2200,
+    "name": "Moss",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "ac3952a18cff7eae37ab8d35cb242bbc1afc9f53bde4ef71d17a188afec2b212",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:43.773Z"
+}

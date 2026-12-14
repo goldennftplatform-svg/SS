@@ -1,0 +1,38 @@
+{
+  "title": "Kite",
+  "epithet": "Honest Pug",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Kite, a serene pug with a coat as colorful as a maple leaf, was born under the watchful gaze of the stars in the peaceful Stary Grove. His calm demeanor and keen sense of fairness earned him a reputation as the honest guardian of the kennel.",
+  "fieldLog": "Kite, the pug with a starry essence, often wanders the grove at night, ensuring the safety and integrity of the other denizens. His presence is a reminder of the constancy and clarity found in the night sky.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "starry",
+    "integrity",
+    "pug"
+  ],
+  "tokenId": 393,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 393,
+    "name": "Kite",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "1f2a3590e9ea682d37d0e9f124e84d2f56c55be41254dcd0f9414175de00eeaf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:23.281Z"
+}

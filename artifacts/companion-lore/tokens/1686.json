@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Maple, a rare husky with a crown, was born in the Cascade Sunset, a place where every scoop of ice cream is a treasure. Her duty is to ensure that every scoop is honest and true.",
+  "fieldLog": "Maple patrols the Golden Acropolis, her amber eyes scanning the streets for any misstep in the ice cream trade. Her presence is a reminder of the importance of honesty and integrity.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "ice",
+    "honesty",
+    "keeper"
+  ],
+  "tokenId": 1686,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1686,
+    "name": "Maple",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "e98b515367af78fe9ee80783521f8cec921257ab738099e6fe5ad7a640fc6027",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:38.926Z"
+}

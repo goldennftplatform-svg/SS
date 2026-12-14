@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Liquidity Lior",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Vesper, a black cat with a mapled coat, was born under the cascade of the moonlit pond. Her eyes, as blue as the night sky, guide lost souls back to safety.",
+  "fieldLog": "Wanders the pond's edge, using her playful nature to guide lost cats home. Her lime collar glows in the night, a beacon of hope.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "moonlit",
+    "guidance"
+  ],
+  "tokenId": 1357,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1357,
+    "name": "Vesper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "1cd2ea53d1c54344e3325b1fd519f9f962ccb54ecd51a12918eb7358f2426088",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:35.705Z"
+}

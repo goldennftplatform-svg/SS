@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born under the golden light of Olympus, Waffles roamed the sacred grounds, his eyes always on the lookout for new adventures and mysteries.",
+  "fieldLog": "Waffles, the curious pack scout, leaves a trail of sparkling footprints across the Golden Acropolis, each step revealing hidden treasures.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "adventure",
+    "curiosity",
+    "Olympian"
+  ],
+  "tokenId": 765,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 765,
+    "name": "Waffles",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "8f3fcaa6ccb0687c8902783b262ccc675aee378cc16297422c4e1827456c7344",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:14.484Z"
+}

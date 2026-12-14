@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Proof of Scoop",
+  "domain": "Marble Steps",
+  "temperament": "serene",
+  "origin": "Dune was born under the watchful gaze of the Marble Steps, where the ancient stones whispered tales of serenity and honesty.",
+  "fieldLog": "Dune’s cream coat and green eyes reflect the marble temple’s light, making him a beacon of clarity in the shadowed alleys of Olympus.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "serenity",
+    "honesty",
+    "watchful"
+  ],
+  "tokenId": 1801,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1801,
+    "name": "Dune",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9d70fb77936f3df11313cc0ed1a2517ffe2cd1f27b46646a674e7a8dfacdd8af",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:25.169Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Masked Paws",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Yuzu roamed the marble steps of Olympus, where he was known for his playful antics and sharp intellect. His curiosity often led him to uncover hidden paths through the temple's grassy terraces.",
+  "fieldLog": "Yuzu's playful nature and agility make him a valuable companion for exploring the marble steps, often leading to unexpected discoveries and hidden treasures.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Marble Steps",
+    "Curious",
+    "Playful"
+  ],
+  "tokenId": 460,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 460,
+    "name": "Yuzu",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "c9b3e86f877cdf444e2cccddc37109fc82568833b40969e82086bd21f638034b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:00.928Z"
+}

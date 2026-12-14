@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Pack Scout Shib",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Waffles roamed the fields of Olympus Meadow, learning the whispers of the wind and the secrets of the forest. His amber eyes saw more than most could imagine, and his sage coat carried the scent of adventure.",
+  "fieldLog": "Waffles, the pack scout, scents the air for tales of old and new. His bandana marks his territory, a symbol of his vigilant watchfulness.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "shiba",
+    "scout"
+  ],
+  "tokenId": 1733,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1733,
+    "name": "Waffles",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "ecd0ed47d3eea1fbf12224a2199c689e737616eca19ba63556d2da96a45c0ef0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:45.351Z"
+}

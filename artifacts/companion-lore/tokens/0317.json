@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "River Otter Guardian",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Olive was born in the sparkling rivers of the Starry Grove, known for her mischievous nature and playful spirit. Her role is to protect the private path through the grass, ensuring that only those worthy can traverse its secrets.",
+  "fieldLog": "Spot Olive frolicking in the river, her ginger coat shimmering under the moonlight. Her playful nature makes her a delightful companion for those seeking the hidden paths of the Starry Grove.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "playful",
+    "protective",
+    "River"
+  ],
+  "tokenId": 317,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 317,
+    "name": "Olive",
+    "tier": "Legendary",
+    "points": 21,
+    "species": "Otter",
+    "breed": "River",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "26ebd647eb19a6f636ecd6e642a3798ed415e7e7e2ac287c1e4f928942d114cc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:29.668Z"
+}

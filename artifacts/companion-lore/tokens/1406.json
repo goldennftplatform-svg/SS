@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Masked Monk",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Waffles, a Shiba with a crown, roams the meadows of Olympus, protecting the sacred path known only to the chosen few.",
+  "fieldLog": "Waffles, the Shiba with a crown, patrols the meadows, ensuring the private path remains hidden from the unworthy.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "shiba",
+    "olympus",
+    "mystic"
+  ],
+  "tokenId": 1406,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1406,
+    "name": "Waffles",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "57186728bb6c3bcb2f92020a3f07237fb9db456c6dd11b761eb1e17f80a08e97",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:48.722Z"
+}

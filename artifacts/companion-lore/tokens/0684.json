@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Map Carrier",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Pebble roamed the meadows of Olympus, following the ancient paths that led to the heart of the gods. Legends say he once carried a map that revealed hidden treasures.",
+  "fieldLog": "Pebble's fur bears the map of Olympus, a relic from the past. His eyes hold secrets of the olden ways, guiding adventurers through the meadows.",
+  "motto": "Map in paws, journey begins.",
+  "tags": [
+    "map",
+    "meadow",
+    "treasure"
+  ],
+  "tokenId": 684,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 684,
+    "name": "Pebble",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "93b1e509a1c126f00f805f2b2bcf455605b8df8879801b1cec1416ba4d7ef9c2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:19.531Z"
+}

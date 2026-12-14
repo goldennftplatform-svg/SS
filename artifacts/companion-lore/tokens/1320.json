@@ -1,0 +1,38 @@
+{
+  "title": "River Runner",
+  "epithet": "XRP the Swift",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Pebble, a Maine Coon with a green gaze, was born beneath the grand marble steps of Olympus. Always curious, he roamed the ancient stones, delivering news before the gods could even ring their bells.",
+  "fieldLog": "Pebble, the cat of the Marble Steps, often dashes across the temple grounds, bringing tales of the gods’ mischief to the waiting ears of the heroes. His green eyes gleam with the thrill of a good scoop.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "news",
+    "swift",
+    "curious"
+  ],
+  "tokenId": 1320,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1320,
+    "name": "Pebble",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "92cfccfbe9b7adb6cd25d61b5fa6046c5455c50a75e90562e1a2704f2c6ddfda",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:40.173Z"
+}

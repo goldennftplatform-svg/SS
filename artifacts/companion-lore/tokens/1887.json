@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Willow, a rare Shiba with a charcoal coat and copper eyes, was born under the golden light of Olympus. Her keen curiosity and knack for turning a simple bark into a trail of headlights made her the perfect pack scout.",
+  "fieldLog": "In the Golden Acropolis, Willow's presence can be seen in the form of cascading sunlight, where her barks light the path for the companions. Her playful energy is a beacon, guiding all with her curiosity and mischievous spirit.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "curious",
+    "mischievous",
+    "beacon"
+  ],
+  "tokenId": 1887,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1887,
+    "name": "Willow",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "4917716cea4c1690fe11204887d7416defd85eec00f0a700ed5587cdaf4790b8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:28.904Z"
+}

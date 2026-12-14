@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Green Signal Guardian",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Thyme was a pug with a ginger coat who roamed the meadows of Olympus, teaching the gods to find joy in simple pleasures.",
+  "fieldLog": "Thyme, the playful pug, roamed the meadows, spreading laughter and playfulness among the Olympians with his green-eyed charm.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "dog",
+    "pug",
+    "meadow"
+  ],
+  "tokenId": 188,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 188,
+    "name": "Thyme",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "38377d201892dd03e83abf389a61fdbfd8575d01504de25e3fe2d6add8ea4b8c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:25.249Z"
+}

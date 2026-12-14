@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "The Honest Hound",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Wren, a serene Shiba with a maple coat, was found under the starlit sky, her eyes glowing with the wisdom of the cosmos. She roams the Starry Grove, keeping the balance and ensuring that truth prevails.",
+  "fieldLog": "Wren, with her amber eyes and lime collar, often leads the way through the Starry Grove, her presence calming and her guidance clear. Her bandana is a symbol of her unwavering integrity.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "serene",
+    "starry",
+    "honest"
+  ],
+  "tokenId": 1647,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1647,
+    "name": "Wren",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "2154dc3f99167cda6cc58a4ab64be6964a51df9d34748d8138db924898b58fa4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:44.444Z"
+}

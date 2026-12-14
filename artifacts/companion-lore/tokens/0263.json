@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Good-Boy Governor",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Pepper was found as a pup under the starlit oak in the midst of a grand festival celebrating the gods. Calm and collected, he quickly earned the trust of the local heroes, becoming the de facto leader of the pack.",
+  "fieldLog": "Witnessed in the heart of the Starry Grove, Pepper is a serene presence, often seen pacing beneath the ancient oak, offering silent approval to all who cross his path.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "husky",
+    "onyx"
+  ],
+  "tokenId": 263,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 263,
+    "name": "Pepper",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "0a35e5e9ce0d1aa9621498559810b1377898e4afd784dbfc7944aa89077d25da",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:12.604Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Nori the Nibbler",
+  "epithet": "Whiskered Watcher",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Nori was found wandering the sacred grounds of the Golden Acropolis, her tuxedo and ginger coat a stark contrast to the marble elegance around her. The priests, noticing her keen sense of detection, took her in, training her to sniff out trouble with her copper eyes and sharp senses.",
+  "fieldLog": "Nori’s keen nose leads her to the heart of the Golden Acropolis, where ancient secrets and new threats are uncovered. Her presence is a reminder that even the most elegant places have their shadows.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "cat",
+    "tuxedo",
+    "marble"
+  ],
+  "tokenId": 1721,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1721,
+    "name": "Nori",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "bf6068e0ec6fc660d04584a69cbdb465fad0f10de11917dc9defd09798949d4e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:28.487Z"
+}

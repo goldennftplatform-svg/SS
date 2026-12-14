@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Liquidity Terrier",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Jasper, a terrier of onyx coat and copper eyes, was born under the watchful gaze of the stars. His playful nature and keen sense of direction make him a natural guide for the lost and wandering.",
+  "fieldLog": "Jasper, the playful terrier of the Starry Grove, is often seen leading lost souls back to their homes with a scarf tied around his neck. His motto is simple: 'meme first, mess last.'",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "terrier",
+    "scarf"
+  ],
+  "tokenId": 697,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 697,
+    "name": "Jasper",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "50ac6ee96c62a04acb141cd06169538a7ac5fd85cd2eb43b0ccd43a5f849a717",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:38.822Z"
+}

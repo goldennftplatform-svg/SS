@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Silver Messenger",
+  "domain": "Mythic Aura",
+  "temperament": "steadfast",
+  "origin": "Born in the sacred halls of Olympus, Cinder is a steadfast guardian of the Mythic Aura, ensuring that important messages are delivered with unwavering precision.",
+  "fieldLog": "Cinder's green eyes gleam with determination as she patrols the hallowed grounds, always ready to deliver messages that require the utmost secrecy and speed.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "guardian",
+    "messanger",
+    "precise"
+  ],
+  "tokenId": 2086,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2086,
+    "name": "Cinder",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "4abfe86809a296ed51ad284b89b71bae24e33a8aa93edb0d95f18886de9f2b23",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:05.292Z"
+}

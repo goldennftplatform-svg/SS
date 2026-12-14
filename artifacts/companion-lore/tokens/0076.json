@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Maple-Eyed Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Honey was found as a kitten on the steps of the Golden Acropolis, his amber eyes gleaming with a sense of duty. The priests of Athena took him in, recognizing the strength of character that would one day make him a guardian of Olympus.",
+  "fieldLog": "Honey, the steadfast cat of the Golden Acropolis, often patrols the marble halls, ensuring that every visitor is greeted with a sense of warmth and security. His presence is a beacon of trust and reliability.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "guardian",
+    "duty",
+    "reliability"
+  ],
+  "tokenId": 76,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 76,
+    "name": "Honey",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "170c7f82587b6be2051cf8621c3b244b0182a3b524e893f74cfcfa76b903e49e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:41.838Z"
+}

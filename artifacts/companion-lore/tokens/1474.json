@@ -1,0 +1,38 @@
+{
+  "title": "River Runner",
+  "epithet": "Swift Current",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Hazel was born under the golden light of Olympus, where the rivers of fate flow freely. She roamed the slopes of Mount Olympus, always in pursuit of the latest news, delivering it with unmatched speed.",
+  "fieldLog": "Witness the swift movements of Hazel, the husky with onyx fur, as she dashes through the mythic landscape, her green eyes shining with mischief and determination.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "speed",
+    "news",
+    "hound"
+  ],
+  "tokenId": 1474,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1474,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "c9e4d66df7b94d78997271741064aa6655f6777cc5b7fbc28584791b9c670f46",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:33.990Z"
+}

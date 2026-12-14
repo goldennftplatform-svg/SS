@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "River Runner",
+  "domain": "Mythic Aura",
+  "temperament": "playful",
+  "origin": "Born under the watchful gaze of the gods, Thyme roams the Mythic Aura, always on the hunt for the next big scoop. With a keen sense of timing, she ensures the latest myths are spread far and wide.",
+  "fieldLog": "Captured Thyme mid-leap, her playful nature and agility making her a master of the Mythic Aura's winding paths. Her blue eyes gleam with mischief as she dashes from one mystery to the next.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playful",
+    "mystic",
+    "scoops"
+  ],
+  "tokenId": 352,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 352,
+    "name": "Thyme",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "292b50387cac3a11386aee429fab851038ebe70d4b107edad223bd0a6abc3084",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:21.624Z"
+}

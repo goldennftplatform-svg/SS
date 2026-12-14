@@ -1,0 +1,38 @@
+{
+  "title": "Rune",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Rune was born under the golden rays of the Acropolis, where he learned to navigate the city’s hidden waterways with ease. His playful nature and keen sense of timing make him the perfect messenger.",
+  "fieldLog": "Rune’s quick movements through the Acropolis’s water channels ensure timely delivery of important news. His playful demeanor brings a smile to the faces of those he encounters.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Golden Acropolis",
+    "Messenger",
+    "River"
+  ],
+  "tokenId": 1925,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1925,
+    "name": "Rune",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "cc8c3d484843de451ada8910c0b1b7d2b120f9da87bb8d168393a9a661fbd220",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:21.595Z"
+}

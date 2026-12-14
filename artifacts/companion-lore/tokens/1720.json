@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Liquidity Hound",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born beneath the cool light of the moon, Juniper roams the ancient temple's marble floors, guiding lost souls and wagging tails in the pond's tranquil waters.",
+  "fieldLog": "Wanders the temple’s halls, often spotted by those seeking guidance or a playful companion. Juniper's presence ensures every lost wag finds its way back home.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "mythic",
+    "hound",
+    "pond"
+  ],
+  "tokenId": 1720,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1720,
+    "name": "Juniper",
+    "tier": "Mythic",
+    "points": 34,
+    "species": "Mythic",
+    "breed": "Golden Hound",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "a1d64146a48b1d1803adbc156e6678aefa047d9bd6a11d26bae46862b803d05b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:26.827Z"
+}

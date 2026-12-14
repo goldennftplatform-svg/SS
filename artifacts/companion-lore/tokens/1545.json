@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "the Oinker",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Poppy roams the lush fields of Olympus Meadow, where her keen sense of smell helps her uncover the truth behind every transaction. Her blue eyes and cream coat make her a striking sight in the meadow's vibrant landscape.",
+  "fieldLog": "Poppy's keen senses have led her to the heart of the meadow, where she discovered a hidden spring that purifies the air and water. Her presence ensures that the meadow remains a sacred and pure place.",
+  "motto": "Pork knows: clean hands, loud paws.",
+  "tags": [
+    "meadow",
+    "sniffer",
+    "Siamese"
+  ],
+  "tokenId": 1545,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1545,
+    "name": "Poppy",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "2aeb548b25a8cadeb43d939e7b543124c06b900ad8e377670c1267f3befb4092",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:18.273Z"
+}

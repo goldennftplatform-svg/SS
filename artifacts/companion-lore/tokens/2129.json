@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Meadow Messenger",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Fern roamed the meadows of Olympus, her black coat a mapled shadow. Her copper eyes, sharp and watchful, allowed her to see the unseen, making her the ideal pack scout.",
+  "fieldLog": "Fern’s leather collar and bandana blend in the meadow, yet her presence is unmistakable. Her curiosity and keen senses make her the fastest messenger across the fields.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "messenger",
+    "meadow",
+    "scout"
+  ],
+  "tokenId": 2129,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2129,
+    "name": "Fern",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "34c7f23821035c1f567c1c6fc182f67c549f72e8655c06578454c53f43a70689",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:04.830Z"
+}

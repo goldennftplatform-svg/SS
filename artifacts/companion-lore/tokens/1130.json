@@ -1,0 +1,38 @@
+{
+  "title": "Uma the Honest",
+  "epithet": "The Orange Sun",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Born within the grand marble walls of the Golden Acropolis, Uma was found sleeping beneath a statue of a lion. Her eyes, like the sky on a clear day, were a striking shade of blue, and her calico coat, a blend of charcoal and cream, was adorned with a golden collar and a red bandana, a gift from the goddess Athena herself.",
+  "fieldLog": "Spot Uma lounging gracefully on the steps of the Golden Acropolis. Her presence is both calming and regal, often witnessed by those seeking counsel or a moment of peace in the bustling domain.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "calm",
+    "lion",
+    "oracle"
+  ],
+  "tokenId": 1130,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1130,
+    "name": "Uma",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "47f9c18a854f9490180c89c5dccc919b5ec3ae13719a5a114bf6da5a7cd51e6d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:58.812Z"
+}

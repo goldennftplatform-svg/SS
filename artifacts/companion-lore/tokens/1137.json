@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Liquidity Pup",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Poppy roams the peaceful meadows of Olympus, ensuring that every wag in need finds its way back home. Her golden coat and amber eyes reflect her cheerful and playful nature.",
+  "fieldLog": "Spot Poppy frolicking by the Moonlit Pond; her bandana flutters as she greets weary travelers, guiding them back to safety with a wag and a warm welcome.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "dog",
+    "golden",
+    "cream"
+  ],
+  "tokenId": 1137,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1137,
+    "name": "Poppy",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "2fd472e2e3bdf1479cd4298c3058a9cc63b77319776141896c47c26f01c06644",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:08.873Z"
+}

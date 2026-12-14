@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Scoop of Heart",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Truffle was found by the tranquil shores of the Moonlit Pond, his black fur and creamy patches blending with the night. He was named for his gentle nature, as serene as the calm pond he often lounges upon.",
+  "fieldLog": "Truffle, the Black Cat with a golden collar and cream markings, is often seen patrolling the Moonlit Pond. His presence brings a sense of peace to the area, and his bandana adds a playful touch to his serious demeanor.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "serene",
+    "cream",
+    "golden"
+  ],
+  "tokenId": 2006,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2006,
+    "name": "Truffle",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "45bc672ee3d4e3f3b6261226955394b274af50de5426d7869475221cc12e4706",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:14.387Z"
+}

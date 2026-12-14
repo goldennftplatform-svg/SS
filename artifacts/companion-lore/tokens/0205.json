@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Silver Messenger",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Willow roamed the lush Gardens of Olympus, her keen curiosity leading her to deliver sacred messages between the deities. Her ginger coat and copper eyes reflect the fiery spirit of her role.",
+  "fieldLog": "In the verdant meadows, Willow’s nimble paws and sharp senses make her an invaluable courier, ensuring no message is ever delayed or lost.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "messenger",
+    "curiosity",
+    "Olympian"
+  ],
+  "tokenId": 205,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 205,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "5f91f712f6f968b4185ed71d8c5f5d84e8e3a99e0a18969a872ec1996388c957",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:50.355Z"
+}

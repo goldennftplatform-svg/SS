@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Honest Paws",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Maple roamed the Starry Grove, a serene guardian of the night, ensuring the safety and order of the mythical creatures under the watchful gaze of the stars.",
+  "fieldLog": "Maple, with a gold collar, patrols the Starry Grove, ensuring the harmony of the denizens and maintaining the balance of the night's tranquility.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "serene",
+    "guardian",
+    "night"
+  ],
+  "tokenId": 404,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 404,
+    "name": "Maple",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "dfbd669c15d94bb74da4889a6b57550662aba2d9d13633731caef7317112c708",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:39.202Z"
+}

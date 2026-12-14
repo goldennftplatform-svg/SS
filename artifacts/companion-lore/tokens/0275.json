@@ -1,0 +1,38 @@
+{
+  "title": "River Runner",
+  "epithet": "XRP",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Yuzu, the Maine Coon with a maplemark, was born in the bustling streets of the Golden Acropolis. Her curious nature and agile form make her the perfect messenger, darting through the marble pathways with ease.",
+  "fieldLog": "Witness Yuzu, the playful river runner, zipping through the corridors of the Golden Acropolis with her blue eyes aglow. Her presence brings the latest news and gossip, making her a favorite among the denizens.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "messenger",
+    "playful",
+    "acropolis"
+  ],
+  "tokenId": 275,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 275,
+    "name": "Yuzu",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "a4b76c6d90e13a34524304768350f62a5b340acce46f311f2b31c9912720e96c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:29.680Z"
+}

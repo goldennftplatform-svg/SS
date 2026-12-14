@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Basil roamed the meadows of Olympus, ensuring that every scoop of ice cream was distributed fairly and honestly. His dedication to maintaining order earned him the title of Scoopmarshal.",
+  "fieldLog": "Basil, the steadfast Scoopmarshal, ensures that the ice cream in Olympus Meadow is always scooped and shared with integrity and fairness.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "ice cream",
+    "order",
+    "fairness"
+  ],
+  "tokenId": 2192,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2192,
+    "name": "Basil",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "fb1cd6b833718b23f5694884692858c8d62fb315521218846200c70700df9266",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:32.321Z"
+}

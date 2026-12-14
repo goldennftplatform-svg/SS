@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "The Golden Sniffer",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Cedar was found wandering the golden streets of Olympus, his coat as bright as the dawn. His curious nature and keen nose quickly made him a favorite among the gods and mortals alike.",
+  "fieldLog": "Cedar's sparkling golden fur and piercing blue eyes make him a beacon in the Golden Acropolis. His playful demeanor and sharp sense of smell ensure he never misses a scent or opportunity.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "golden",
+    "curious"
+  ],
+  "tokenId": 1798,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1798,
+    "name": "Cedar",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "105ab72cef57a16713848bf0a1c551938d8942b67c3ddc7b050fc5bd4d20208c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:21.589Z"
+}

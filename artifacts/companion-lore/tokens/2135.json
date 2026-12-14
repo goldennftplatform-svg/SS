@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Pepe's Pawsome Companion",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Mochi, a black cat with golden fur, was adopted from the Marble Steps. Once a mere meme, Mochi's playful nature and mischievous antics transformed him into a beloved companion of Pepe, the green signal keeper.",
+  "fieldLog": "Mochi's playful leaps and curious naps make him a delightful addition to any expedition. His golden fur glimmers in the marble temple's light, catching the eye of all who enter.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "playful",
+    "curious",
+    "mischievous"
+  ],
+  "tokenId": 2135,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2135,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Golden",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "9e4898eac4992b2aef4dde16a59cdb3520e7d8581c0dbaf39f2ad147cb3ccce9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:13.109Z"
+}

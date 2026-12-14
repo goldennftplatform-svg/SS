@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Ginger was a Shiba Inu found wandering the meadows of Olympus, where he quickly earned the trust and affection of the gods. Known for his onyx coat and copper eyes, he became the governor of the meadow, ensuring that all quests were approved with a wag of his tail.",
+  "fieldLog": "Ginger, the Shiba Inu with onyx fur and copper eyes, roams the meadows of Olympus, approving every quest with his characteristic teal collar and scarf. His presence brings a curious and playful energy to the fields.",
+  "motto": "Doge knows: meme first, mess last.",
+  "tags": [
+    "dog",
+    "myth",
+    "Olympian"
+  ],
+  "tokenId": 142,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 142,
+    "name": "Ginger",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Teal",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "407d6f64ef1ca98046bb58769696324cdd4724c06c13f811056a7ef45c485d8b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:18.944Z"
+}

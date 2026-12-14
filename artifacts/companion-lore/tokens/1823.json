@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Sage Canine",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Moss roamed the starry groves, a golden retriever whose sage coat shimmered under the moonlight. His calm demeanor and piercing blue eyes made him a trusted guardian of the celestial woods.",
+  "fieldLog": "Moss, the serene golden retriever, was discovered patrolling the edges of the starry groves, his scarf fluttering in the gentle breeze. His presence brings a sense of tranquility and wisdom to the mythic aura.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "wisdom",
+    "serenity",
+    "guardian"
+  ],
+  "tokenId": 1823,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1823,
+    "name": "Moss",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "db87687c765851aa5db3bcc124e3dfd0cb8a67ba05e0294bcf72b70dd4a708cf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:57.247Z"
+}

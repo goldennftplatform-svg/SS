@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Pepe's Pup",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Cinder, a rare Corgi with golden fur and odd eyes, was born under a cascade sunset in Olympus. Bred by the enigmatic Pepe, Cinder was trained to keep the green signal and bring laughter to Olympus.",
+  "fieldLog": "Cinder, the playful Corgi, was spotted running across the Golden Acropolis with a mischievous twinkle in his eye. His odd eyes seem to hold the secrets of the gods themselves.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "corgi",
+    "odd eyes"
+  ],
+  "tokenId": 1739,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1739,
+    "name": "Cinder",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Golden",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "3ed31840b07992a548751f825f6cc652e7ab9518cdbff5b760564dec2aa93cf9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:54.371Z"
+}

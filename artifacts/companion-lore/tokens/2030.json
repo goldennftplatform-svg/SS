@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "River Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Basil was born under the cascade of a river, where the golden light of Olympus plays across the water. His playful nature and sharp wit make him the ideal pack scout.",
+  "fieldLog": "Basil’s fur, a rich maple, glows under the golden Acropolis sun. His scarf ties loosely, a reminder of his carefree spirit in the realm of the gods.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "Otter",
+    "River",
+    "Scout"
+  ],
+  "tokenId": 2030,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2030,
+    "name": "Basil",
+    "tier": "Epic",
+    "points": 20,
+    "species": "Otter",
+    "breed": "River",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "6e24d1a1af20059f27960ebbead62f1b6ecd3e11f1f9959a63a129d97a3e7e4f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:47.598Z"
+}

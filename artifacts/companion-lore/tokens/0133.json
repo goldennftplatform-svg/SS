@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Pepe the Jester",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "In the heart of the Golden Acropolis, Bloom, known as Pepe, was born amidst the golden fields and laughter of the gods. His odd eyes and playful demeanor brought joy and laughter to even the most solemn of Olympians.",
+  "fieldLog": "Bloom, or Pepe, is often spotted frolicking in the golden meadows, his presence lightening the mood of all who encounter him. His playful spirit is a beacon of joy in the bustling Golden Acropolis.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "laughter",
+    "joy",
+    "playfulness"
+  ],
+  "tokenId": 133,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 133,
+    "name": "Bloom",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Golden",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "55e0a95dedcc12b3622e6ac938eb0ba9b79c47e4251ca39e8c4c03c4fecc0320",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:05.499Z"
+}

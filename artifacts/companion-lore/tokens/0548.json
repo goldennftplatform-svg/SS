@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Glider of the Fields",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Dune was born in the tranquil Gardens of Olympus, where the grass whispers secrets of the world. His copper eyes and cream coat blend seamlessly into the meadows, making him a master of the subtle.",
+  "fieldLog": "Found in the meadows of Olympus, Dune often glides through the grass, his gold collar catching the light. A curious fox, he reveals the hidden paths of the Gardens.",
+  "motto": "In the fields, secrets are whispered.",
+  "tags": [
+    "fox",
+    "meadow",
+    "curiosity"
+  ],
+  "tokenId": 548,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 548,
+    "name": "Dune",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "c23247e5a3259a386a15fcf667b239321a71e0b2f44c99cc415ff6a344017388",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:05.749Z"
+}

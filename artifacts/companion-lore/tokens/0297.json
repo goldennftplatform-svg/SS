@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Born in the lush fields of Olympus Meadow, Zinnia, a curious Corgi with a maplemark coat, roams the meadows with a bandana tied around her neck. She is known for her playful spirit and her keen sense of timing.",
+  "fieldLog": "Zinnia, the playful Corgi, is often seen sprinting across the meadows with a bandana in tow, delivering important news and gossip to the Olympians before the sun sets. Her quickness and reliability make her a favorite among the gods and mortals alike.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "corgi",
+    "meadow",
+    "gossip"
+  ],
+  "tokenId": 297,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 297,
+    "name": "Zinnia",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "ea46907cbdcbf7e0423342776496f504818e6552bb97e2d6911472877f2832fa",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:01.555Z"
+}

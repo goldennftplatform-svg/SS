@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Cedar was born under the golden rays of the Acropolis, where he was tasked with delivering sacred messages to the gods. His unyielding loyalty ensures no missives are ever delayed.",
+  "fieldLog": "Wanders the Golden Acropolis, delivering scrolls and secrets with unwavering precision. Known for his amber eyes and a coat as intricate as a maple leaf.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Messenger",
+    "Amber",
+    "Maine Coon"
+  ],
+  "tokenId": 1690,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1690,
+    "name": "Cedar",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "ec7a1f84f3d03b293ec2201605dae5e711bde989089f1e5c27c76b220a0315fd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:44.594Z"
+}

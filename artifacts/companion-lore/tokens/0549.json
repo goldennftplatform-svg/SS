@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Frostwhisker",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Hazel, an Arctic Fox with onyx fur and amber eyes, was born under the marble temple of Olympus. Her quick wit and playful spirit have always drawn her to the bustling Golden Acropolis, where she roams the marble steps and gardens with a keen sense of curiosity.",
+  "fieldLog": "Spotting Hazel in the gardens, she is often seen chasing after fluttering flowers, her onyx fur blending seamlessly with the frosty marble paths. A true companion of the curious mind, she leaves a trail of mischief and wonder in her wake.",
+  "motto": "Frostwhisker: fast paws, final settlement.",
+  "tags": [
+    "curious",
+    "mischief",
+    "arctic"
+  ],
+  "tokenId": 549,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 549,
+    "name": "Hazel",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "9f759a421686f484ca05f974ce3d1760f01413b674e67bdfff9fc5af7ced0745",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:07.451Z"
+}

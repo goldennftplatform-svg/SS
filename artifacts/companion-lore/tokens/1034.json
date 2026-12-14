@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born under the shimmering sun of the Golden Acropolis, Ginger is a rare breed of cat known for her agile movements and sharp senses. Her onyx coat and amber eyes make her a sight to behold, and her lime collar is a beacon of her unique status among the companions.",
+  "fieldLog": "Ginger's playful nature and keen senses make her an invaluable companion for those who need information delivered with speed and precision. Her presence is as welcome as a sudden breeze on a warm day.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "senses",
+    "agility",
+    "information"
+  ],
+  "tokenId": 1034,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1034,
+    "name": "Ginger",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "2f1156179e861d869f768c7b2710d34b934c0177bb79eac9606eefefa80feb2d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:37.716Z"
+}

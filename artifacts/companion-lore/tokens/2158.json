@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Mapmaker of the Meadows",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Basil roamed the vast fields of Olympus Meadow, gathering whispers of the land's secrets. His keen eyes and agile paws uncovered hidden paths and landmarks, leading him to become the quiet cartographer of the meadow.",
+  "fieldLog": "Basil's scarves and maps have guided adventurers through the meadow's hidden groves and over its rolling hills, making him indispensable among the meadow's denizens.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "meadow",
+    "cartographer",
+    "fox"
+  ],
+  "tokenId": 2158,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2158,
+    "name": "Basil",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "eeaf6bc22e6e5fe5adbc62425b02104717052501ef0ef0fecec213a3188a286c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:45.346Z"
+}

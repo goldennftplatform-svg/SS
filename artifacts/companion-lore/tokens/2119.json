@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Maple Crown",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born under the golden rays of dawn in the lush meadows of Olympus, Indigo roams with an insatiable curiosity, always seeking the next adventure.",
+  "fieldLog": "Indigo, the tabby with a maple coat, patrols the meadows, often leading the way on quests for the gods, known for her keen senses and unyielding spirit.",
+  "motto": "Curious paws, sacred mission.",
+  "tags": [
+    "curious",
+    "tabby",
+    "maple"
+  ],
+  "tokenId": 2119,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2119,
+    "name": "Indigo",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "6581060fae301173d7c89557ac12c2067020ff0e68229f42cfc1063a7ca35970",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:50.643Z"
+}

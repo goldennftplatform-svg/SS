@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Routes of Reason",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Bloom was born amidst the golden fields of Olympus Meadow, where the sun-kissed pugs frolic and the laughter of the gods echoes. Known for her calm demeanor, she ensures every wag finds its way back home.",
+  "fieldLog": "Bloom, the serene pug with a snow-white coat, was spotted in the Golden Acropolis, her eyes glowing amber as she navigated the pathways with ease, ensuring no wag is left behind.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "pug",
+    "serene",
+    "route"
+  ],
+  "tokenId": 906,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 906,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "ca20e7a0b50b359d4552276b672ad57e2f236b4bdb9f0001148306a9e01f1d40",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:34.325Z"
+}

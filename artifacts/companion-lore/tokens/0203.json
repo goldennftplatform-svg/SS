@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "The Sniffer",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Born under the watchful gaze of the marble temples, Juniper roamed the sacred grounds, her keen sense of smell aiding her in uncovering secrets and treasures hidden within the ancient stones.",
+  "fieldLog": "Juniper's sharp nose has led her to uncover the secrets of the Marble Steps, revealing hidden artifacts and guiding adventurers to their goals with her unwavering curiosity.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "shiba",
+    "sniffer"
+  ],
+  "tokenId": 203,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 203,
+    "name": "Juniper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "635311400036d9d37de85c2211c957516a46ef9e86f8671bc8bd692a9349f5ca",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:47.496Z"
+}

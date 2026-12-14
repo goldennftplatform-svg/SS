@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Green Signal Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born under the golden light of the Acropolis, Opal was chosen to be the guardian of the green signal, teaching Olympus to find humor in life's simple moments.",
+  "fieldLog": "Opal was spotted near the Marble Temple, playfully wagging its tail and wearing a lime-green collar, with a golden husky coat and copper eyes, holding a flower accessory.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "husky",
+    "playful"
+  ],
+  "tokenId": 353,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 353,
+    "name": "Opal",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Golden",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "2e2384ed903f479eca2e013f2bd1dff1297fd93b257045ef50fcc1d9cc44b64c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:23.131Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Pepe, the Green Signal Keeper",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Wisp, a Shiba with onyx fur and amber eyes, roamed the Gardens of Olympus, teaching the gods to find joy in simple moments and laughter in life’s challenges.",
+  "fieldLog": "Wisp, the playful Guardian of the Gardens, often leads adventurers through the maze-like paths, ensuring they find the green signal of new beginnings.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "playfulness",
+    "guidance",
+    "joy"
+  ],
+  "tokenId": 474,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 474,
+    "name": "Wisp",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "223e441a616bf5f5011ac1d94a17baa8c51fc4777caf321f4583ff9034011ef3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:21.250Z"
+}

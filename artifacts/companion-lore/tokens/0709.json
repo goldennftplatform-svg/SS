@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "The Sniffer",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Nutmeg roamed the Starry Grove, her onyx coat shimmering under the moonlight. Her blue eyes sparkled with a mischievous curiosity, always eager to sniff out the next adventure.",
+  "fieldLog": "Nutmeg, the corgi with the golden collar, often leads the way in the Starry Grove, her keen sense of smell guiding her through the night. Her bandana waves as she dashes after the faintest of scents.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "corgi",
+    "starry"
+  ],
+  "tokenId": 709,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 709,
+    "name": "Nutmeg",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "7ba5fe5d48c6a48e531354e7280eb88dd9cc0ee7dca07d645e2109ee0e152b1b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:55.868Z"
+}

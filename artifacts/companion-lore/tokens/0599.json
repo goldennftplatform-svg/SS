@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Born within the sacred confines of the Marble Steps, Pepper was found by the priests who believed his golden coat and amber eyes were signs of divine favor. He was destined to patrol the temple’s inner sanctums, ensuring the purity of the offerings and the integrity of the rituals.",
+  "fieldLog": "Pepper’s keen sense of smell often leads him to the hidden nooks of the temple, uncovering secrets and ensuring that no corruption goes unreported. His loyalty and curiosity are unmatched.",
+  "motto": "Noses know, paws be sure.",
+  "tags": [
+    "dog",
+    "curious",
+    "priestly"
+  ],
+  "tokenId": 599,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 599,
+    "name": "Pepper",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "b2bf4aea8f231f64768fed6b6da0bf67f67b2a2622000faee08b47e15e397728",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:19.705Z"
+}

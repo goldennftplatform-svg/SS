@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Basil, a curious Husky with onyx fur and amber eyes, roams the bustling Olympus Meadow. Known for his swift movements and keen nose, he often dashes through the gardens, seeking the next thrilling adventure.",
+  "fieldLog": "Basil, the onyx-furred Husky, frequently dashes through the Golden Acropolis, chasing whispers of new tales and treasures. His agility and keen senses make him a valuable companion for adventurers seeking fresh insights.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "curious",
+    "swift",
+    "adventurer"
+  ],
+  "tokenId": 924,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 924,
+    "name": "Basil",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "504813bfd710a3c5875a0d123323ab4859a0a58932cf35e52b12e99445088132",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:00.258Z"
+}

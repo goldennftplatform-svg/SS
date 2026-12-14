@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Green Guardian",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Born under the stars, Clover learned to laugh and play in the gardens of Olympus, teaching the gods the joy of simple pleasures.",
+  "fieldLog": "Discovered playing with the stars, this playful Golden dog with snow-white fur and green goggles has a knack for finding hidden laughter in even the most serious of places.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "Starry",
+    "Grove",
+    "Playful"
+  ],
+  "tokenId": 518,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 518,
+    "name": "Clover",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "57f1222da6082a09ab5ca816ed8b0024c2947687b675ad13156b4c16e54cd202",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:23.652Z"
+}

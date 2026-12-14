@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "Liquidity Pug",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Echo, a rare golden pug with odd eyes, was found wandering near the marble temple of the Moonlit Pond. His playful nature and sharp instincts quickly made him a guardian of the lost wags.",
+  "fieldLog": "Echo’s odd eyes and playful demeanor help him navigate the Moonlit Pond, ensuring every wag finds its way back home. His presence is a beacon of hope and a reminder of the joy of returning lost items.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "pug",
+    "odd eyes"
+  ],
+  "tokenId": 1390,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1390,
+    "name": "Echo",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Golden",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "86d731d15dcc9be76e745fdb176510d40c6642a3214a221907575438f15ce5bd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:25.335Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Liquidity Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Olive was found as a kitten by the shimmering waters of Olympus Meadow. Her tuxedo coat and copper eyes made her stand out, and she quickly became known as the liquidity frog's helper, guiding lost wags back to their owners.",
+  "fieldLog": "Olive's keen senses and playful nature help her navigate the wet corners of the Moonlit Pond, ensuring every wag finds its way home. Her bandana is a familiar sight to all who seek her guidance.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "water",
+    "guidance",
+    "feline"
+  ],
+  "tokenId": 1951,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1951,
+    "name": "Olive",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "4a2662f6d0677454b8b2e1b26b9d84a898bb0e93439603d94b5a4514155feb56",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:57.869Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Guardian of the Path",
+  "domain": "Starry Grove",
+  "temperament": "watchful",
+  "origin": "Lark was born under the watchful gaze of the stars in the hallowed grounds of the Starry Grove, tasked with ensuring the path remains untainted by the whims of the uninitiated.",
+  "fieldLog": "Lark's vigilant presence keeps the path clear of dangers, both seen and unseen, allowing travelers to navigate safely through the night.",
+  "motto": "No rug pulls in the Starry Grove.",
+  "tags": [
+    "night",
+    "guardian",
+    "starry"
+  ],
+  "tokenId": 1593,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1593,
+    "name": "Lark",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "b90aeff270c2baaa74ae688a8877bdd161ed58e5d92ecda12303413b1238b4f5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:27.948Z"
+}

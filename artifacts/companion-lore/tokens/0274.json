@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Olive, a ginger-husked dog with a lime collar, was found wandering the meadows of Olympus. He quickly earned the trust of the gods, becoming their steadfast guardian and approving every quest with his approving paws.",
+  "fieldLog": "Witness Olive's presence in the meadows; his amber eyes and steady gaze inspire confidence among the companions on their quests.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "husky",
+    "amber"
+  ],
+  "tokenId": 274,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 274,
+    "name": "Olive",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "01b89bb9f0aaba4a5145a640ae5812576cd4d33f641c79f1f323af50ce860a04",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:28.215Z"
+}

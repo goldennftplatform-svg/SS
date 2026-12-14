@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Sunset Stroll",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Willow, a calico cat with snow-white fur and amber eyes, was found snoozing in the warm afterglow of a cascade sunset. Her calm demeanor and wise gaze quickly earned her the title of the good-boy governor, overseeing the daily affairs of the Golden Acropolis with a serene grace.",
+  "fieldLog": "Witness Willow's tranquil presence in the Golden Acropolis, where her serene gaze and wisdom guide the citizens through the golden light of dusk. A sight to behold in the twilight of the day.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "cat",
+    "calico",
+    "serene"
+  ],
+  "tokenId": 648,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 648,
+    "name": "Willow",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "bfcefc4e42184781d8b63b63ba3913766bd6fb7b9ff42913475abbdd908094b0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:29.357Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "River Runner",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Moss roamed the ancient marble steps of Olympus, seeking the latest gossip among the gods. His keen sense of smell and agility allowed him to catch the first whispers of news before anyone else.",
+  "fieldLog": "Moss's keen nose led him to the heart of a secret meeting between the gods, delivering the scoop before any divine gossip could spread.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "gossip",
+    "agility",
+    "curious"
+  ],
+  "tokenId": 187,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 187,
+    "name": "Moss",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "37e1fc2b16bee08e59e483c2422bc6ad8ce32b868c7f164e92a5b4fedd80f8f3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:23.975Z"
+}

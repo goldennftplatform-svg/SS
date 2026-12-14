@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "The Starlit Wisp",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Wisp was born under the shimmering stars of the Starry Grove, where the night air is filled with whispers of ancient myths and the glow of celestial bodies. Her calico coat, adorned with ginger hues and white patches, reflects the starlight, making her a beacon of playfulness and wonder.",
+  "fieldLog": "Wisp’s playful nature makes her a master of the night, guiding lost souls and spirits back to their rightful paths. Her bandana, a gift from the moon, enhances her magical abilities, ensuring her safety and comfort in the starlit realms.",
+  "motto": "Guiding stars to safety",
+  "tags": [
+    "starlight",
+    "playfulness",
+    "guidance"
+  ],
+  "tokenId": 1588,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1588,
+    "name": "Wisp",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "fb192c0d164bca2a5b899623ad8b0f66a890728f4fd2a77bbe2bb125fccf80e8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:20.995Z"
+}

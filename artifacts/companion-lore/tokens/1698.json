@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Liquidity Luminous",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Poppy patrols the banks of the Moonlit Pond, guiding lost otters back to safety with her shimmering golden coat.",
+  "fieldLog": "Sighted near the Marble Temple, Poppy's presence is a beacon of comfort to weary travelers seeking a safe haven.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "otter",
+    "river",
+    "legendary"
+  ],
+  "tokenId": 1698,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1698,
+    "name": "Poppy",
+    "tier": "Legendary",
+    "points": 24,
+    "species": "Otter",
+    "breed": "River",
+    "coat": "Golden",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "079a9ce95b776ae699a2e6b550b72a518647c38a127a54da2f464df77ab3e347",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:55.349Z"
+}

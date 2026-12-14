@@ -1,0 +1,38 @@
+{
+  "title": "Uma the Pious",
+  "epithet": "Pork the Pious",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Uma, a serene Siamese cat with a maple coat, was found lounging in the shadows of the Golden Acropolis. Her amber eyes reflect a calm and wise presence, as if she has witnessed the rise and fall of empires from her vantage point.",
+  "fieldLog": "Uma, with her pious demeanor, is often seen meditating under the marble temple’s ancient columns, her presence a soothing balm to those seeking guidance or solace. Her keen senses allow her to detect the subtlest shifts in the air, often predicting the arrival of visitors.",
+  "motto": "In peace, wisdom finds its voice.",
+  "tags": [
+    "wisdom",
+    "serenity",
+    "presence"
+  ],
+  "tokenId": 1072,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1072,
+    "name": "Uma",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "5cb5a42f3db566287c77616a958a54297190e39971b5f189a721d48629f2e4a2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:32.168Z"
+}

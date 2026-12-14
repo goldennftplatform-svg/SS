@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Clean Hands, Loud Paws",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Sorrel was found as a kitten under the starlit sky, his onyx coat glistening like the night itself. The serenity of the Starry Grove calmed his mischievous nature, turning him into a wise and gentle leader.",
+  "fieldLog": "Sorrel, the serene guardian of the Starry Grove, often wanders through the starlit pathways, his blue eyes searching for harmony among the mythic flora and fauna. His presence brings tranquility to the grove, making it a peaceful haven.",
+  "motto": "Harmony under the stars.",
+  "tags": [
+    "starry",
+    "serene",
+    "leader"
+  ],
+  "tokenId": 1935,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1935,
+    "name": "Sorrel",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "0b08edcf507f5e62f8fd2cad1f4759a28ebed17690ece517acd231498abf3d63",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:35.523Z"
+}

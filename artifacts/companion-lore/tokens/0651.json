@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Silent Seeker",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Hazel roamed the Golden Acropolis, her onyx coat blending with the shadows. Her copper eyes held the secrets of the ancient stones, and she was known to slip unnoticed through the marble steps, seeking knowledge and adventure.",
+  "fieldLog": "Hazel, the tabby cat with an onyx coat, was found crouched beneath the grand stairway of the Golden Acropolis, her curious gaze fixed on the mystical runes inscribed on the walls.",
+  "motto": "Silent seeker of truth",
+  "tags": [
+    "curious",
+    "adventure",
+    "knowledge"
+  ],
+  "tokenId": 651,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 651,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "c5ff0a8ec4b653ee3a3523143db36a17f0b897f09b45e910f896600676b015c3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:33.461Z"
+}

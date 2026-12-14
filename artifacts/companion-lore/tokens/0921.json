@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Honest Hound",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Born in the verdant meadows of Olympus, Ziggy was found by Hermes, who recognized his serene nature and gentle demeanor. He now serves as a guardian and advisor to the denizens of the meadow.",
+  "fieldLog": "Ziggy often patrols the meadows, ensuring all is well and honest among the residents. His presence brings calm and reassurance to those in need.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "serene",
+    "guardian",
+    "messenger"
+  ],
+  "tokenId": 921,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 921,
+    "name": "Ziggy",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "e996eaed08b23758dd3651e414cd9f571c645cb7bbb70d57d15d75d25debca09",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:56.018Z"
+}

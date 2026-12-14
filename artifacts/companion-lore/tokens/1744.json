@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Swift Messenger",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Quill roamed the lush gardens of Olympus, learning to turn a single bark into a chorus of lights, guiding the pack through the night.",
+  "fieldLog": "In the heart of the Gardens, Quill's keen eyes and quick paws uncover hidden pathways, ensuring the safety of all travelers.",
+  "motto": "One bark, a thousand lights.",
+  "tags": [
+    "raccoon",
+    "epic",
+    "messenger"
+  ],
+  "tokenId": 1744,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1744,
+    "name": "Quill",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "2342c79f6f43cf1471c808dcb3f9ebe1fbe07277ad5c90d5d54549533f31a5e8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:01.626Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Nori the Navigator",
+  "epithet": "Paws of the Moon",
+  "domain": "Moonlit Pond",
+  "temperament": "watchful",
+  "origin": "Nori, a rare black cat with a lilac coat, was born under the gentle glow of the moon. Her eyes, a striking blue, have always drawn her towards the mysteries of the night, guiding her to map out the hidden paths and secrets of the pond.",
+  "fieldLog": "Nori's agile paws reveal the secrets of the Moonlit Pond, marking trails that shimmer beneath the lunar light. Her presence is as elusive as the shadows she dances through.",
+  "motto": "Navigate the night, map the moon.",
+  "tags": [
+    "navigator",
+    "moonlit",
+    "mysteries"
+  ],
+  "tokenId": 1630,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1630,
+    "name": "Nori",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "24e50d73dfbb1c1eec7123185543aae29806428495010195feeb9bdd91670869",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:19.485Z"
+}

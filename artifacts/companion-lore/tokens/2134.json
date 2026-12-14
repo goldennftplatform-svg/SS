@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Quill roams the bustling streets of Olympus, delivering news and gossip with his swift paws. His keen sense of smell and cunning nature make him the fastest messenger in all of Olympus.",
+  "fieldLog": "Observed Quill zipping through the city with a flower in his hand, delivering urgent messages to the Oracle at the Oracle’s Grove. His speed and reliability are unmatched.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "messenger",
+    "raccoon",
+    "swift"
+  ],
+  "tokenId": 2134,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2134,
+    "name": "Quill",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "ea9558ca0eeae0613aa8246b642e575af7bc5b6496ef0b32dae69a77e19053a9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:11.607Z"
+}

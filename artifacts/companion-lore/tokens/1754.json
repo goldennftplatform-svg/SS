@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy the Axolotl",
+  "epithet": "Axolotl of the Marble Temple",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Ziggy hails from the grand Marble Steps of Olympus, where he keeps a keen eye on transactions, ensuring none slip through the cracks.",
+  "fieldLog": "Ziggy the Pink Axolotl with Golden Coat and Green Eyes has been spotted near the Marble Steps, vigilant and ready to sniff out any irregularities in the mempool.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "axolotl",
+    "marble steps",
+    "watchful"
+  ],
+  "tokenId": 1754,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1754,
+    "name": "Ziggy",
+    "tier": "Epic",
+    "points": 20,
+    "species": "Axolotl",
+    "breed": "Pink",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "a85568f3e95cfc8e421b4b51814f1f3dcd304d662f3e218a1bd10ef0f3d1a5bf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:16.295Z"
+}

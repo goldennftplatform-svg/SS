@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Liquidity Hound",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born under the shimmering light of the moon, Zinnia was found as a tiny dachshund pup, her cream coat and blue eyes a stark contrast to the dark waters of the pond. She was quickly adopted by the pond's guardians, who recognized her playful nature and her uncanny ability to always find her way home.",
+  "fieldLog": "Wanders the moonlit pond, Zinnia's playful energy is a beacon for lost souls and wayward canines. Her gold collar gleams in the night, a symbol of her role as the liquidity hound, guiding all back to safety.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "dachshund",
+    "pond"
+  ],
+  "tokenId": 202,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 202,
+    "name": "Zinnia",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "7cbf656171de112e0b8096b2968228180e74d06267aa2f02433f3fff0ec9cd33",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:46.123Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Proof of Scoop",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Sorrel was found by the shores of the Moonlit Pond, meowing softly under the light of the full moon. Legend has it, she was once a guardian of the pond, ensuring that every lost wag found its way back to its home.",
+  "fieldLog": "Witnessed a Siamese cat, Sorrel, navigating through the labyrinthine paths of the Moonlit Pond, her copper eyes glowing in the night, guiding lost travelers back to safety.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "cat",
+    "Siamese",
+    "guardian"
+  ],
+  "tokenId": 81,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 81,
+    "name": "Sorrel",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "0cb78b9a00a76b0bcca33ab1792901a2318924e89f87ad478ad976c2488ca853",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:49.130Z"
+}

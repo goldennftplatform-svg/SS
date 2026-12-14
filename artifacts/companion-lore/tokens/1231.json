@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Good-Boy Governor",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Ziggy was born under the watchful gaze of the stars, destined to be a governor of his domain with a serene demeanor and a heart full of proof.",
+  "fieldLog": "Ziggy, the Corgi with a serene demeanor, was found approving quests with a gentle nod, proving his heart and wisdom in the Starry Grove.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "dog",
+    "corgi",
+    "starry"
+  ],
+  "tokenId": 1231,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1231,
+    "name": "Ziggy",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "c5331b1eb4aeb9f6f05ca4ea25da6e90461a74039168b0a22695d1b5338bd155",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:27.161Z"
+}

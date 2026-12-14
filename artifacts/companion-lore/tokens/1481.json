@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Silver Messenger",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Rain, a corgi with a charcoal coat, was born in the lush gardens of Olympus Meadow. Known for her unwavering dedication, she ferries messages between the gods and mortals, ensuring no dispatch is ever missed.",
+  "fieldLog": "Witnessed the morning dew on the meadow, Rain, the steadfast corgi, completed her daily courier run with her lime collar glinting under the sun. Her flower accessory caught the breeze, a symbol of her gentle nature.",
+  "motto": "Silver courier, faithful to the core.",
+  "tags": [
+    "Olympus",
+    "Courier",
+    "Gardens"
+  ],
+  "tokenId": 1481,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1481,
+    "name": "Rain",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "8e9619109dd7a8a7c15fdf43ebea6e2873a0227d00f15576aa218115e796fe36",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:45.144Z"
+}

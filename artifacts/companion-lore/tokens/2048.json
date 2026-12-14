@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Mapmaker of Mists",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Saffron, a golden axolotl with a maple coat, was born in the golden light of the Acropolis. Her green eyes, always calm and wise, reflect the serene nature of the ancient city where she was found.",
+  "fieldLog": "Saffron, the mapmaker of mists, navigates the labyrinthine streets of the Acropolis with ease, leaving behind whispers of her presence in the form of cryptic maps and symbols.",
+  "motto": "Whispers in the shadows guide the way.",
+  "tags": [
+    "maps",
+    "axolotl",
+    "serenity"
+  ],
+  "tokenId": 2048,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2048,
+    "name": "Saffron",
+    "tier": "Epic",
+    "points": 20,
+    "species": "Axolotl",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "712421d14a96f59089a9618af1ae7a76dda29dffe325cc6cce65a554d0fa6cd5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:12.800Z"
+}

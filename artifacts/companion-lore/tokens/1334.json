@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Mochi patrols the Golden Acropolis, ensuring every scoop of ice cream is served with integrity and precision. His amber eyes never miss a detail.",
+  "fieldLog": "Mochi's keen senses and steadfast nature make him the perfect guardian of the Golden Acropolis, ensuring all visitors receive their rightful scoop.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "cat",
+    "guardian",
+    "ice cream"
+  ],
+  "tokenId": 1334,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1334,
+    "name": "Mochi",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Crown",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "f70d2770b85f2468551f1a355d5ece36b7042ba32a251013a474f60dada516e6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:01.144Z"
+}

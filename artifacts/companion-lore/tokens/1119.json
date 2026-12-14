@@ -1,0 +1,38 @@
+{
+  "title": "Miso the Crowned",
+  "epithet": "Cheetah of the Meows",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Miso roamed the lush gardens of Olympus Meadow, his tuxedo coat and amber eyes making him a sight to behold. His wanderlust and curious nature led him to the throne, where he donned a crown, becoming the meowsterial ruler of his domain.",
+  "fieldLog": "Miso, the crowned cat, is often seen patrolling the Gardens, his paws quick and curious. He ensures the balance of the meadow with his keen observations and playful interventions.",
+  "motto": "Balance with a purr",
+  "tags": [
+    "garden",
+    "curiosity",
+    "crown"
+  ],
+  "tokenId": 1119,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1119,
+    "name": "Miso",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "6808cea85ed566b02df6eae9df2fe30781fa7e47657c74c33392d083cf172a40",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:41.665Z"
+}

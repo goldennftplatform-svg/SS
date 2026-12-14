@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Cartographer's Pup",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Poppy was born in the shadow of the Marble Temple, her green eyes reflecting the curious nature of her human, Nakamoto, the quiet cartographer who hid the first map inside a block.",
+  "fieldLog": "Found in the ancient ruins of the Golden Acropolis, Poppy's presence hints at the mysteries of the past and the enduring spirit of discovery.",
+  "motto": "Every map has a story.",
+  "tags": [
+    "curious",
+    "mysteries",
+    "discovery"
+  ],
+  "tokenId": 926,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 926,
+    "name": "Poppy",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "efefbeb492e62dda9556da7bdef0b9ea13f6cc7facf118f5836f9acf6a91ccff",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:03.155Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Scoopmarshal",
+  "domain": "Starry Grove",
+  "temperament": "steadfast",
+  "origin": "Vesper patrols the night skies, ensuring the integrity of every scoop in the celestial ice cream parlor. Her blue eyes never stray from the task at hand, keeping the stars and their stories in perfect order.",
+  "fieldLog": "Found Vesper in the heavens, her dachshund form a beacon of constellations. Her presence is both comforting and formidable, a guardian of the cosmos and its secrets.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "dachshund",
+    "guardian"
+  ],
+  "tokenId": 2159,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2159,
+    "name": "Vesper",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "ec68a6b49701ba6ada5143be14662faf801c5fedff1803c4f6c777f60aa78559",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:46.732Z"
+}

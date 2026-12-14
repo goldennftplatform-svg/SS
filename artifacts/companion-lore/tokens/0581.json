@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "The Marble Sentinel",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Echo guards the sacred marble steps leading to the Starry Grove, ensuring only the pure of heart may ascend.",
+  "fieldLog": "Found patrolling the marble temple's shadow, its onyx coat gleaming in the moonlight. A steadfast guardian of the spiritual path.",
+  "motto": "Guardian of the sacred steps.",
+  "tags": [
+    "marble",
+    "sentinel",
+    "guardian"
+  ],
+  "tokenId": 581,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 581,
+    "name": "Echo",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "bdab225e4564669fd48c35086fb0c8451afa10f2a0ba86e3e65d59387f6045db",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:54.202Z"
+}

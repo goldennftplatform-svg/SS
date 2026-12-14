@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Routes of Home",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Acorn was found as a tiny, lost kitten in the meadows of Olympus. The Olympians, recognizing his persistent nature, adopted him to ensure every wag found its way home.",
+  "fieldLog": "In the Golden Acropolis, Acorn ensures the safe passage of all wagging tails, maintaining the harmony of the meadows and the safety of the gods' domains.",
+  "motto": "Routes of home, wagging heart",
+  "tags": [
+    "Olympian",
+    "Harmony",
+    "Meadow"
+  ],
+  "tokenId": 1181,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1181,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6b5e6e2256016f9484859b0b4344702f1d4111cccff25c146113e67bcfbc648a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:14.732Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Juniper, a rare tuxedo cat with charcoal coat and copper eyes, was found meowing from the ruins of a marble temple. Since then, she has taken up the role of the block-by-block keeper, ensuring every scoop is honest.",
+  "fieldLog": "Spotter of missteps and enforcer of honesty, Juniper patrols the Golden Acropolis, her teal collar and flower accessory a testament to her role.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "cat",
+    "keeper",
+    "honesty"
+  ],
+  "tokenId": 1378,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1378,
+    "name": "Juniper",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Teal",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "f3afb3d01ea64d4d0d94b993d510adb18d165b823d96e22c6fdce0988bdfd772",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:07.501Z"
+}

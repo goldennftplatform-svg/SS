@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu the Navigator",
+  "epithet": "Mapmaster of Olympus Meadow",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Yuzu roamed the vast fields of Olympus Meadow, gathering wisdom and stories from the gods. Her keen sense of direction and endless curiosity made her the perfect navigator among the companions.",
+  "fieldLog": "In the heart of Olympus Meadow, Yuzu's star charm guides adventurers through hidden paths, ensuring they find their way to the golden acropolis. Her presence is a beacon of curiosity and steadfastness.",
+  "motto": "Chart your course, let Yuzu guide your steps.",
+  "tags": [
+    "navigator",
+    "curious",
+    "wisdom"
+  ],
+  "tokenId": 431,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 431,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "7d18a22fcc2e14abb94dd320600ff08873639e0d7ba89f1e83751dad8f50a9bd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:19.014Z"
+}

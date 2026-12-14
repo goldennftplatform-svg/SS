@@ -1,0 +1,38 @@
+{
+  "title": "Hazel the Sniffer",
+  "epithet": "The Oinker of the Mempool",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Hazel roamed the ancient marble temples, her keen nose detecting anomalies in the sacred transactions of Olympus. Her presence ensures the purity of the mempool's integrity.",
+  "fieldLog": "Hazel's sharp senses sniff out fraudulent transactions, safeguarding the Golden Acropolis with her unwavering vigilance.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "sniffer",
+    "tabby",
+    "marble"
+  ],
+  "tokenId": 555,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 555,
+    "name": "Hazel",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "96ba5847e9df3a8cac3597d900dcc49e7a960004e06f15acc22817f228e4cf8f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:15.893Z"
+}

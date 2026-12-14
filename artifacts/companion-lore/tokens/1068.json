@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Green Signal Guardian",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Cedar, a golden lop rabbit with green eyes, was born in the lush Olympus Meadow. As a young rabbit, he taught Olympus the joy of laughter, particularly with the green signal keeper's antics.",
+  "fieldLog": "Cedar, the playful rabbit, roams the Gardens, keeping the green signal keeper's spirit alive. His golden coat and curious nature make him a beloved figure in the meadows.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "laughter",
+    "playfulness",
+    "Gardens"
+  ],
+  "tokenId": 1068,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1068,
+    "name": "Cedar",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "34011cd505c356d0935eb88567381502a0ed3c5f0847dccde3c8ae6bff405e3e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:25.962Z"
+}

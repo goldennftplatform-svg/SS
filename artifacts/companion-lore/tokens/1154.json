@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Onyx Amethyst",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Wren was found as a pup beneath the luminous stars of the night sky, his coat a deep onyx, eyes glowing like amber. Brought to the Starry Grove, he quickly became known for his wise and calm demeanor, earning the title of the good-boy governor.",
+  "fieldLog": "Wren, the onyx husky, is a serene guardian of the Starry Grove. His presence brings peace and wisdom to the denizens, ensuring that every quest is approached with calm and purpose.",
+  "motto": "Peaceful paws, final settlement.",
+  "tags": [
+    "dog",
+    "husky",
+    "onix"
+  ],
+  "tokenId": 1154,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1154,
+    "name": "Wren",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "86ff5d80b6bab68bce3f03f8c5d13fa1f87f09912992896874dfa6e83705b346",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:34.434Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Sunlit Fox",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Born under the golden rays of the Acropolis, Mochi was named for the warmth and light that guide the denizens of the city. His blue eyes reflect the clear skies and his fennec fox coat, a rich maple hue, symbolizes the abundance of the land.",
+  "fieldLog": "Wanders the Golden Acropolis, seeking the perfect vantage point to observe the day's events. His presence brings a sense of calm and prosperity to the area.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "fox",
+    "sun",
+    "golden"
+  ],
+  "tokenId": 1306,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1306,
+    "name": "Mochi",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Fox",
+    "breed": "Fennec",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "e5367df63e119ef4b70737b6ac8f1dfb3ae41a290e94ecc029cba3d55b13419c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:19.515Z"
+}

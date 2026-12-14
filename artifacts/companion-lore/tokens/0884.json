@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Pond's Companion",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Moss was found wandering the Starry Grove, his charcoal coat blending with the night. A curious feline with copper eyes, he soon became the faithful companion of Pond, the liquidity frog.",
+  "fieldLog": "Moss's playful nature ensures that every lost wag finds its way back to its owner, making him a valuable ally in the Starry Grove.",
+  "motto": "Together, we find your wag.",
+  "tags": [
+    "companion",
+    "feline",
+    "night"
+  ],
+  "tokenId": 884,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 884,
+    "name": "Moss",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "90408caf66960a382c9ad23a1c5b38be0964a36f99435b685c018f74b4a723af",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:01.825Z"
+}

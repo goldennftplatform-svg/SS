@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Maple Tail",
+  "domain": "Moonlit Pond",
+  "temperament": "steadfast",
+  "origin": "Wren, a Corgi with a maple-colored coat, emerged from the shimmering reflections of the Moonlit Pond. Known for her unwavering loyalty, she has been guiding lost souls back to safety since time immemorial.",
+  "fieldLog": "Wren, the steadfast Corgi of the Moonlit Pond, is often spotted by the water's edge, her green eyes scanning the horizon for those in need. Her presence is a comforting beacon, ensuring that no wag is left behind.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "loyalty",
+    "guidance",
+    "safety"
+  ],
+  "tokenId": 1841,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1841,
+    "name": "Wren",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "93bdbd446a50a108bc79650dd6c184f348c3093b0c0d55252aeaf783c0358df3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:23.062Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Nori the Masked Monk",
+  "epithet": "Guardian of the Hidden Path",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Nori, a tuxedo cat, roamed the meadows of Olympus, protecting the private path from prying eyes. His green eyes and charcoal coat made him a familiar sight, though his true nature was a secret.",
+  "fieldLog": "Nori's steady presence ensures the safety of the hidden path through the meadows, a rare sight for travelers seeking a secluded route.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "cat",
+    "meadow",
+    "guardian"
+  ],
+  "tokenId": 438,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 438,
+    "name": "Nori",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "139a92acb72a23d26e2e79040a7292b0f8dbafabc4b9824f9b3f92b4a67f02fa",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:29.430Z"
+}

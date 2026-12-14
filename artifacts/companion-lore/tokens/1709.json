@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Pond's Pup",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Acorn, a Husky with a snow-white coat and copper eyes, was born under the cascade of a sunset. Found by Pond, the liquidity frog, Acorn now serves as a beacon of hope, guiding lost souls back to safety.",
+  "fieldLog": "Acorn, with his playful nature, often leads lost adventurers back to the safety of the Moonlit Pond. His bandana waves like a white flag in the breeze, marking his path.",
+  "motto": "Wag home, always.",
+  "tags": [
+    "dog",
+    "hound",
+    "guiding"
+  ],
+  "tokenId": 1709,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1709,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "058a5545ea53ec684a1d5d9c1c9ef29941a422090acf4f5335342e46a04d76ca",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:11.144Z"
+}

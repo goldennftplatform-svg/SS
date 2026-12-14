@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Mapmaker of the Meadows",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born under the green-eyes of the gods, Pepper roamed the meadows of Olympus, collecting and mapping every path and secret nook, hidden from the prying eyes of the immortals.",
+  "fieldLog": "Pepper's keen nose and curious spirit led to the discovery of a laurel hidden beneath a rare cream-colored pug, marking the first of many trails in the mystic gardens.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "mystic",
+    "map",
+    "meadow"
+  ],
+  "tokenId": 1982,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1982,
+    "name": "Pepper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "67a2c1a810107ea3f54b106385c4bb282ce5861c48af9dc77ee973aaf85ef948",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:41.452Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Whiskered Watcher",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Born amidst the golden fields of Olympus Meadow, Sorrel's eyes are as amber as the sun, keeping a watchful eye over the hidden paths of the Acropolis.",
+  "fieldLog": "Sorrel, the watchful tabby, patrols the Golden Acropolis, ensuring no intruder goes undiscovered in the sacred grounds.",
+  "motto": "Eyes on the prize, every step counts.",
+  "tags": [
+    "watchful",
+    "amber eyes",
+    "golden fields"
+  ],
+  "tokenId": 2059,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2059,
+    "name": "Sorrel",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d112ea35c8f25ae64f98d3f7b99b3bb6b596e293d0f83eb23cef020ef96d91c2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:28.054Z"
+}

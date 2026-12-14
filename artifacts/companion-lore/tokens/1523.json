@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Sniffer of Schemes",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Mochi roamed the Starry Grove, his tuxedo coat a beacon in the night. His amber eyes, sharp as a cat’s, could pierce through the shadows, revealing the truth of hidden transactions.",
+  "fieldLog": "Mochi, the cat with the maple coat, uses his keen senses to uncover fraudulent dealings in the night. His laurel collar symbolizes his role in maintaining the integrity of the mempool.",
+  "motto": "No rug pulls in the night.",
+  "tags": [
+    "cat",
+    "starry",
+    "goddess"
+  ],
+  "tokenId": 1523,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1523,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Laurel",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "be18976e0f1635aefd2e932939d56b8aa4694f587b29af7868d9c7f8543c9643",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:47.125Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Bark-lluminator",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Nutmeg, a Zen-capybara, was born under the watchful gaze of the gods, destined to illuminate the mythic realm with her single, resonant bark.",
+  "fieldLog": "Witness Nutmeg’s ability to transform a simple bark into a symphony of light, guiding lost souls through the enigmatic paths of the Mythic Aura.",
+  "motto": "One bark, a thousand lights.",
+  "tags": [
+    "bark",
+    "light",
+    "guidance"
+  ],
+  "tokenId": 1403,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1403,
+    "name": "Nutmeg",
+    "tier": "Mythic",
+    "points": 31,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Crown",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "3de60e3e3ce96dadde2fde0c171181daab9907d3cbb57002364d0e2b2475c28b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:44.570Z"
+}

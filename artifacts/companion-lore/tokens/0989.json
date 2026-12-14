@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Honey, a calm and composed calico cat, was found sunbathing atop the ancient ruins of the Golden Acropolis. His serene presence and wise gaze quickly earned him the role of the good-boy governor, overseeing the affairs of the mythic city with a steady hand.",
+  "fieldLog": "Witness Honey’s serene presence as he lounges on the grand steps of the Golden Acropolis, offering guidance and wisdom to those in need. His amber eyes hold a deep, unspoken knowledge of the world.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "calico",
+    "cat",
+    "wisdom"
+  ],
+  "tokenId": 989,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 989,
+    "name": "Honey",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "a16b1a733d6141557d792d9000f65f91ddcc8d957725135cc708c025973530d1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:34.303Z"
+}

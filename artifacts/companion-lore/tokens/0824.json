@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Pug of the Laurel",
+  "domain": "Golden Acropolis",
+  "temperament": "regal",
+  "origin": "Jasper, a charcoal-coated pug, was found lounging in the shadow of the Acropolis during a cascade sunset. His regal demeanor and wisdom earned him the title of governor, a role he approaches with fast paws and final settlements.",
+  "fieldLog": "Spotter Jasper, the pug of the Laurel, often seen lounging in the Golden Acropolis during cascade sunsets. His presence is a testament to the wisdom and grace of the city’s noblest citizens.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "pug",
+    "acropolis",
+    "regal"
+  ],
+  "tokenId": 824,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 824,
+    "name": "Jasper",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "294a24f8950fd8005683b027ebd59dc9673cc2eca172ce147af664dd6b780289",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:37.423Z"
+}

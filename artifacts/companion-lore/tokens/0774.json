@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Liquidity Husky",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Pebble roamed the shores of the Moonlit Pond, where he would playfully guide lost wags back to their owners, ensuring every wag found its way home.",
+  "fieldLog": "Spotter Pebble in the Moonlit Pond, where he joyfully retrieves lost wags and ensures their safe return, embodying the spirit of liquidity and playfulness.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    " liquidity",
+    "dog",
+    "hymn"
+  ],
+  "tokenId": 774,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 774,
+    "name": "Pebble",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "53a591ca53127871eb488b14dd683bcac60c7c3210fbea8405d77a3fe30e15fe",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:27.340Z"
+}

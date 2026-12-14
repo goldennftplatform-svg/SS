@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Mapmaker of the Meanders",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Indigo was born in the tranquil Gardens of Olympus, where he learned the art of cartography from the gods themselves. His serene nature allows him to navigate the winding paths with ease, mapping the mystical landscapes with precision.",
+  "fieldLog": "Found in the heart of the Gardens, Indigo carries a golden collar and a flower in his paw, marking his role as a guardian of the sacred maps. His presence is a reminder of the ancient knowledge that lies hidden within the meadows.",
+  "motto": "Silent paths, vast maps.",
+  "tags": [
+    "maps",
+    "gardens",
+    "serenity"
+  ],
+  "tokenId": 2015,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2015,
+    "name": "Indigo",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "ef30e4771d72996cc528351a24380a5ce196b0cf026698d97b4232627a5063b9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:27.388Z"
+}

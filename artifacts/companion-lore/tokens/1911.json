@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Scoopy Sun",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Saffron, a curious Siamese cat with a cream coat and green eyes, was found wandering the fields of the Starry Grove. She quickly became the mascot of the kennel, known for her playful nature and bright, cheery demeanor.",
+  "fieldLog": "Saffron, the playful Siamese cat, is often seen scampering through the Starry Grove, her cream coat glistening in the moonlight. Her bandana adds a touch of whimsy to her adventurous spirit.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "starry",
+    "kennel",
+    "scoopy"
+  ],
+  "tokenId": 1911,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1911,
+    "name": "Saffron",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "22b69166395a218f1e8cd681bced54abc60f964dcf33175830b773bf622b2d1c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:02.441Z"
+}

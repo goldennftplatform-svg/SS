@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "The Laughing Sentinel",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Vesper was found under the stars, his cream coat and copper eyes shining like a guiding light. He was adopted by the gods to watch over the Starry Grove and bring joy to the mythic realm.",
+  "fieldLog": "Found Vesper patrolling the Starry Grove, his playful demeanor ensuring that even the gods smile. His presence is a reminder that laughter is the key to bridging the gap between Olympus and the mortal world.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "playful",
+    "joy",
+    "guide"
+  ],
+  "tokenId": 166,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 166,
+    "name": "Vesper",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "847a8b9b3c63c044543430e73f573c14b8d4c762c34a4d8cf018fbdc1d792e08",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:53.699Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Morning Messenger",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Thyme, a ginger Corgi, was born in the heart of Olympus Meadow. Known for its unwavering loyalty and speed, Thyme ensures that messages and parcels are delivered in the early morning light, no matter the challenge.",
+  "fieldLog": "Spotted racing across the meadows, Thyme leaves a trail of fresh thyme and always arrives with its message intact. A steadfast guardian of the morning dispatches.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "corgi",
+    "messager"
+  ],
+  "tokenId": 623,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 623,
+    "name": "Thyme",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "f72e132c9bff0228f45d6aecc5f7357125f43d7c0ebf8fc32a5f16e1299c0416",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:53.354Z"
+}

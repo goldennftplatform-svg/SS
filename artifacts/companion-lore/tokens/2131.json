@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Meadow Messenger",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Willow roamed the green fields of Olympus Meadow, barking up ideas and sniffing out the curious tales that passed between the gods and mortals.",
+  "fieldLog": "Willow's keen nose leads her to a hidden glade where a lost golden acorn lies, a rare find in the meadow's soil.",
+  "motto": "Tales in every trail",
+  "tags": [
+    "messenger",
+    "curiosity",
+    "garden"
+  ],
+  "tokenId": 2131,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2131,
+    "name": "Willow",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "aa2581a74e16a6eaaaa135d8bd1b75f69d34c03907f21c28837722e362290c21",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:07.474Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Silent Cartographer",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Vesper roamed the serene Gardens of Olympus, mapping the paths and hidden treasures with a keen eye, often leaving only lilac footprints in her wake.",
+  "fieldLog": "Her lilac coat and amber eyes make Vesper a master of stealth in the Gardens, where she seeks out the most elusive secrets of the meadow.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "map",
+    "mystery",
+    "lilac"
+  ],
+  "tokenId": 1575,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1575,
+    "name": "Vesper",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "6b4dc6a7d00c64dd73e070eba78b25d947c97a052ec9e1470f9c9abea7cf2b0c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:02.099Z"
+}

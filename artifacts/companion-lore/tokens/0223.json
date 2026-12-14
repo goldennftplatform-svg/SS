@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Moss, a golden retriever with cream coat and blue eyes, patrols the Olympus Meadow, ensuring every scoop is properly contained.",
+  "fieldLog": "Moss, the steadfast Scoopmarshal, has been seen guiding mischievous dogs to the nearest scoop station, maintaining order in the meadow.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "dog",
+    "scoop",
+    "order"
+  ],
+  "tokenId": 223,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 223,
+    "name": "Moss",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "5670b0088853ddf3ad08c32415dfd21313f5dda34b792b435f1db2e0869de933",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:17.274Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Liquidity Hound",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Olive, a corgi with a snow-white coat and blue eyes, was found at the foot of the Golden Acropolis. She was adopted by the gods themselves, who were impressed by her calm demeanor and her natural ability to guide lost souls and wagging tails alike.",
+  "fieldLog": "Olive is often spotted at the Marble Temple, where she helps guide lost pilgrims and their pets to their destination. Her serene presence is a comfort to all who seek her guidance.",
+  "motto": "Guiding with grace, wagging with wisdom.",
+  "tags": [
+    "dog",
+    "corgi",
+    "acropolis"
+  ],
+  "tokenId": 147,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 147,
+    "name": "Olive",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "24d89bcb13771cb78255f48d434b4077d19662df688c07b6b94b827bf2751c1c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:26.582Z"
+}

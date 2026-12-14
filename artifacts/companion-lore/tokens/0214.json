@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Acorn roamed the lush Gardens of Olympus, using his odd eyes to uncover hidden secrets and mischief. His keen sense of smell led him to the heart of the meadow, where he often found the mischievous deeds of the gods and mortals alike.",
+  "fieldLog": "Acorn's odd eyes and curious nature often led him to the edge of the Gardens, where he would sniff out the subtle scents of impending trouble, alerting the Olympians to potential dangers.",
+  "motto": "Odd eyes, curious mind.",
+  "tags": [
+    "curious",
+    "sniffer",
+    "Gardens"
+  ],
+  "tokenId": 214,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 214,
+    "name": "Acorn",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "7667adbb347108e5fa3a350f83638198c4e870211a15e68d258cbd216f49414f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:04.023Z"
+}

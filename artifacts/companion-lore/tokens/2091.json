@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Green Signal Guardian",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Mochi roamed the Marble Steps, learning from the ancient stones and the playful children. His blue eyes sparkled with mischief, and he mastered the art of keeping the green signal, teaching Olympus to find joy in laughter.",
+  "fieldLog": "Mochi's presence in the Marble Steps is marked by the laughter of children and the vibrant green signal he guards. A playful spirit, his collarless form is a testament to his carefree nature.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Marble Steps",
+    "playful",
+    "signal keeper"
+  ],
+  "tokenId": 2091,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2091,
+    "name": "Mochi",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "0a3c10e2f36c593a748e072c9e95f15234712d2d36baadaa0905eb2e5415fd93",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:12.256Z"
+}

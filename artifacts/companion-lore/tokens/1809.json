@@ -1,0 +1,38 @@
+{
+  "title": "Wren the Melder",
+  "epithet": "The Swift Sniffer",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Wren, a Shiba with a golden collar, roams the tranquil waters of the Moonlit Pond. Known for her keen nose, she detects the slightest hint of deceit in the air, ensuring fairness in the transactions that pass through the pond’s mystical waters.",
+  "fieldLog": "Wren’s playful demeanor belies her sharp senses; she often dashes from the pond’s edge, sniffing out dishonesty in the air with her amber eyes aglow. Her swift paws are always ready to settle disputes with her unwavering dedication.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "shiba",
+    "detective"
+  ],
+  "tokenId": 1809,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1809,
+    "name": "Wren",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "2a09821c35e4747e129a99ba352edad0270ca606eada9554010cf477fcc305e8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:37.063Z"
+}

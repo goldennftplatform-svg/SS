@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "The Oinker of the Meadow",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Ziggy was born in the lush Olympus Meadow, where he quickly gained a reputation for his keen sense of smell and his curious nature. Rumor has it, he can sniff out even the smallest foul play in the heart of the meadow.",
+  "fieldLog": "Ziggy's sharp green eyes and onyx coat help him spot mischief in the Gardens. His lime collar and bandana make him easily recognizable as a guardian of purity and honesty.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "garden",
+    "rabbit",
+    "sniffer"
+  ],
+  "tokenId": 1930,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1930,
+    "name": "Ziggy",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "95d49ba77c5e3b99c6974faf16118056758bfac9d4a76a2d6b0df1c12c98afb4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:28.511Z"
+}

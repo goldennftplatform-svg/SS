@@ -1,0 +1,38 @@
+{
+  "title": "Basil the Scoopmarshal",
+  "epithet": "Block-by-Block Guardian",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Basil was born in the heart of Olympus Meadow, where he quickly earned the title of Scoopmarshal by ensuring every visitor left without leaving a mess behind.",
+  "fieldLog": "Basil patrols the meadows with his golden collar and goggles, ensuring cleanliness and order in the sacred grounds of Olympus.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "clean",
+    "orderly",
+    "guardian"
+  ],
+  "tokenId": 1763,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1763,
+    "name": "Basil",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "4908a6c5aa7b4c0dc1e322d0d2132eb66127f10e8535dfec9b2dafde1d085281",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:29.643Z"
+}

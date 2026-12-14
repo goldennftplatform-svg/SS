@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Meadow Minder",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Truffle was born under the sprawling meadows of Olympus, where he patrolled the lush gardens, ensuring no wag went astray. His green eyes, sharp as the dew on morning grass, kept a wary eye on the comings and goings of the Olympian gods and mortals alike.",
+  "fieldLog": "Truffle, the Terrier with a charcoal coat and lime collar, roams the Gardens, his keen senses alert for any lost wag. His steadfast presence has made him a trusted guardian of the meadows, ensuring the safety of all who enter.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "gardens",
+    "dog",
+    "watchful"
+  ],
+  "tokenId": 2138,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2138,
+    "name": "Truffle",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "1e018e1a77ca8417f8ccf29fd88aa32e9d33d9dd299c1e809de12898ab069fcd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:17.473Z"
+}

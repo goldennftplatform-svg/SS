@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Laughter’s Whisker",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Fig, a calico cat with a cream coat and copper eyes, roamed the meadows of Olympus, where he would playfully chase the gods and keep them laughing. His collar of gold symbolizes his importance as the green signal keeper, teaching Olympus to find humor in the mundane.",
+  "fieldLog": "Spotted Fig napping in the golden sunlight, his playful spirit evident in the way he gently pawed at the flowers. A true master of mischief, he ensures that laughter remains a constant in the divine realm.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "calico",
+    "mischief"
+  ],
+  "tokenId": 1497,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1497,
+    "name": "Fig",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "5503188af5a3e5e4c43d73fee6437abd92fd57a2f9082027010d02c934cedfce",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:08.733Z"
+}

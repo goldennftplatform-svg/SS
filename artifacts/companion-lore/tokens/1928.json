@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Yuzu patrols the sacred grounds of Olympus Meadow, ensuring that all are honest in their dealings, especially when it comes to scoops of divine ambrosia.",
+  "fieldLog": "Yuzu marks the boundaries of Olympus Meadow with unyielding loyalty, ensuring no mischievous deity or mortal defiles the purity of the sacred ambrosia.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "loyalty",
+    "ambrosia",
+    "patrol"
+  ],
+  "tokenId": 1928,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1928,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "3df86de4ed70aa2127e57bca78f58070cedb6410fa624bcb30d83dc106c0fd5a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:25.712Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Mapmaker's Pup",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Wisp was born beneath the ancient marble steps, where the echoes of forgotten maps and lost treasures linger. His eyes, a warm copper, reflect both the mysteries of the past and the light of the present.",
+  "fieldLog": "Wisp often lingers near the steps, his nose to the ground, searching for clues that only he can sense. His steadfast nature ensures he never misses a detail, no matter how small.",
+  "motto": "Where there's a map, there's a way.",
+  "tags": [
+    "map",
+    "treasure",
+    "history"
+  ],
+  "tokenId": 1300,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1300,
+    "name": "Wisp",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Golden",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "8187227cc6aae77103be0f85fead67aebaea6ce01105edb736f00512905aebb7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:09.970Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Zen Oinker",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Bloom, a Zen capybara, roamed the tranquil gardens of Olympus, known for her gentle nature and keen sense of tranquility. She was often sought after for her calming presence and ability to soothe troubled spirits.",
+  "fieldLog": "Discovered in the heart of the Gardens, Bloom's serene demeanor and Zen-like approach make her a valuable companion for those seeking peace and tranquility.",
+  "motto": "No chaos in my domain.",
+  "tags": [
+    "tranquility",
+    "garden",
+    "serenity"
+  ],
+  "tokenId": 1193,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1193,
+    "name": "Bloom",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "db5ea5d755dbc20ff1d402aa7810173b180f53e0f231b89ffa73a724c20c3e61",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:33.600Z"
+}

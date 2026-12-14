@@ -1,0 +1,38 @@
+{
+  "title": "Argos Eternal",
+  "epithet": "Golden Sentinel",
+  "domain": "Golden Acropolis",
+  "temperament": "regal",
+  "origin": "Guarding the sacred gardens of the Golden Acropolis, Argos Eternal's golden coat and odd eyes hint at his mythic nature. His steadfast presence ensures the purity of the sacred grounds.",
+  "fieldLog": "Found within the Golden Acropolis, Argos Eternal's odd eyes and golden fur make him a rare sight. His guardianship is a testament to the enduring strength of the mythic realm.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "mythic",
+    "golden",
+    "guardian"
+  ],
+  "tokenId": 2222,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2222,
+    "name": "Argos Eternal",
+    "tier": "Mythic",
+    "points": 4,
+    "species": "Mythic",
+    "breed": "Golden Hound",
+    "coat": "Golden",
+    "eyes": "Odd Eyes",
+    "collar": "Gold",
+    "accessory": "Halo",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun whose final hound keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the final block still needs a clean yard. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "fa3b4435cf9a2e2017fe39af4aeda1183bfdcff6394beab37e292a71ffcdb764",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:40:14.845Z"
+}

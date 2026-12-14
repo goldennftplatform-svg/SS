@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Oinker of the Mempool",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Yuzu roamed the Golden Acropolis, where the Shiba Inu spirit dwelt, sniffing out the best transactions and ensuring the mempool remained free from deceit.",
+  "fieldLog": "Witnessed Yuzu's keen nose in the Golden Acropolis, guiding the gods and mortals alike towards honest dealings and fair trades.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "shiba",
+    "mempool"
+  ],
+  "tokenId": 423,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 423,
+    "name": "Yuzu",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Star Charm",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "8ba912d5da7d6f8272f26b25329fc8c72188b985d462430ce869a40d612671d7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:07.384Z"
+}

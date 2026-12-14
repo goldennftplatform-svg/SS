@@ -1,0 +1,38 @@
+{
+  "title": "Nori",
+  "epithet": "Bitcoin's Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born under the cascade of sunset light, Nori's fur is as white as snow against his black cat breed, symbolizing the stark contrast between night and day, chaos and order.",
+  "fieldLog": "Nori's green eyes observe the world with a keen curiosity, much like the vigilant gaze of the orange sun over the kennel, ensuring honesty and integrity.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "bitcoin",
+    "cat",
+    "sunset"
+  ],
+  "tokenId": 2109,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2109,
+    "name": "Nori",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "8d804cecd43728f1d88194a40a62938c6857f33515973ba74614d48f4e9f02d1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:36.619Z"
+}

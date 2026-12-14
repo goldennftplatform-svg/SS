@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Truffle, a tuxedo cat with ginger fur and green eyes, roamed the Golden Acropolis, seeking the quickest paths and the freshest news.",
+  "fieldLog": "Truffle, the cat with the leather collar, was found scurrying through the bustling markets of Olympus, delivering urgent messages with his swiftest paws.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "cat",
+    "tuxedo",
+    "Golden Acropolis"
+  ],
+  "tokenId": 1749,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1749,
+    "name": "Truffle",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "906c5c1b93542fbb20d24898e322b97d3d30e013ee1a852900e5dd6ca6d4f5ea",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:08.981Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Pepe the Cat",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Fern was born in the shadow of a grand marble temple, where she learned to playfully chase after the gods as they gathered for their daily meetings.",
+  "fieldLog": "Witnessed by many, Fern was seen frolicking near the Temple of Zeus, her lilac coat standing out against the white marble. Her blue eyes sparkled with mischief, making her a beloved figure among the Olympus Companions.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "playful",
+    "mischief",
+    "marble"
+  ],
+  "tokenId": 903,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 903,
+    "name": "Fern",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "c4b3258019857f07080185669848e854f1601d2c4aa9ecc8f49358e617c98f63",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:29.967Z"
+}

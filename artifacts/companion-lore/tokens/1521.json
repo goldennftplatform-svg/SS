@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Scoopmarshal",
+  "domain": "Starry Grove",
+  "temperament": "watchful",
+  "origin": "Sorrel, a golden-coated husky with blue eyes, patrolled the Starry Grove, ensuring that every scoop of ice cream was genuine and heartfelt. Her lime collar and goggles were her badges of honor, marking her as the block-by-block keeper of honest scoops.",
+  "fieldLog": "Wanders the starlit paths of the Starry Grove, monitoring the integrity of every ice cream scoop, a vigilant guardian of heart and honesty.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "ice cream",
+    "honesty",
+    "guardian"
+  ],
+  "tokenId": 1521,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1521,
+    "name": "Sorrel",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Golden",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "81493a5065defdc94cf641d2fade7c3b4a164d09aca229fc0852a2f1596d1f95",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:44.039Z"
+}

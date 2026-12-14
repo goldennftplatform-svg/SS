@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Poppy, a serene husky with onyx fur and amber eyes, was chosen by the gods to watch over the peaceful meadows of Olympus, ensuring that all was well in their domain.",
+  "fieldLog": "Poppy, the good-boy governor, patrols the meadows with a gentle yet watchful eye, ensuring that all visitors and denizens of Olympus Meadow maintain their clean hands and loud paws.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "meadow",
+    "watchful",
+    "serene"
+  ],
+  "tokenId": 1770,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1770,
+    "name": "Poppy",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "42b672df4129bd87298104ef51f4d78afb131a6cfbedf34f1ee766483dc06be4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:39.956Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Masked Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Pepper was found as a young rabbit amidst the golden ruins of Olympus, where he was destined to protect the sacred path through the grass from those who would uncover its secrets.",
+  "fieldLog": "Pepper's charcoal coat and copper eyes make him a master of the shadows, a silent guardian of the Golden Acropolis’s hidden treasures.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "rabbit",
+    "epic",
+    "guardian"
+  ],
+  "tokenId": 955,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 955,
+    "name": "Pepper",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "e55febdfbad827ef9a96953bfeb941afba7db7ec74d7b45a70c2961062e1a9dc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:45.314Z"
+}

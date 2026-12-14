@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Gold Crowned Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "regal",
+  "origin": "Dune was born under the golden sun of Olympus, a rare Corgi with a crown and a golden collar. Known for his wisdom and approval of quests, he governs with a steady hand.",
+  "fieldLog": "Dune's presence is marked by the cascade sunset, and his amber eyes command respect. He leads with grace and authority, ensuring every quest is seen to its conclusion.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "corgi",
+    "regal"
+  ],
+  "tokenId": 1374,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1374,
+    "name": "Dune",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Crown",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "ba654b171c50fd1aecd889d2fa48034262a80f8d44adebf311089f0b8c312546",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:01.564Z"
+}

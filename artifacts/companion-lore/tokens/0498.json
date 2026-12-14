@@ -1,0 +1,38 @@
+{
+  "title": "Scoopmarshal Zinnia",
+  "epithet": "Honest Husky",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Zinnia roams the meadows of Olympus, ensuring that every scoop of dog poop is properly disposed of. Her role is to maintain the cleanliness and harmony of the sacred grounds.",
+  "fieldLog": "Found in the heart of Olympus Meadow, where Zinnia patrols tirelessly, her presence a testament to her steadfast commitment to the cleanliness of the domain.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "Olympus",
+    "Clean",
+    "Meadow"
+  ],
+  "tokenId": 498,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 498,
+    "name": "Zinnia",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "76793126d6404dc2cef371d7b9158abcddcfeae67ccea8689b1651bf28b052e7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:54.830Z"
+}

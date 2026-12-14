@@ -1,0 +1,38 @@
+{
+  "title": "Lark of Onyx",
+  "epithet": "Mapmaker's Pup",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born within the shadow of a marble temple, Lark's onyx coat and green eyes hint at an ancient lineage. Her curiosity often leads her to uncover hidden paths and secrets.",
+  "fieldLog": "Lark's lime collar and onyx scarf make her a striking sight. She often lingers around the golden steps, eager to explore the mysteries of the Acropolis.",
+  "motto": "Maps and secrets are for the curious.",
+  "tags": [
+    "curious",
+    "explorer",
+    "ancient"
+  ],
+  "tokenId": 1707,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1707,
+    "name": "Lark",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "baf0dec191d8b9214519dcd2a916ca9da734599bc8c80cb5175378ddf1a052d4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:08.233Z"
+}

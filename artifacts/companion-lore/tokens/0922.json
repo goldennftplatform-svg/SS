@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Masked Monk",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Dune, born with a shiba breed's loyalty, roams the meadows of Olympus, guarding the sacred path with unwavering dedication.",
+  "fieldLog": "Spot Dune near the grassy meadows, where he protects a hidden trail known only to the most trusted. His presence is a testament to steadfastness and vigilance.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "loyalty",
+    "guardian",
+    "mystique"
+  ],
+  "tokenId": 922,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 922,
+    "name": "Dune",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "d50bf06a3aede6bb08e53ae7a59fca1c095f993eb81fd62e4c30a6a7ee1935e9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:57.363Z"
+}

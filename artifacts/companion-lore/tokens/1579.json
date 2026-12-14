@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Pack Scout",
+  "domain": "Mythic Aura",
+  "temperament": "bold",
+  "origin": "Miso roamed the ancient city's hallowed grounds, his charcoal coat blending with the shadows. A rare Golden breed, his green eyes observed the mysteries of the divine with unyielding curiosity.",
+  "fieldLog": "Miso's bold presence and sharp instincts have led the companions to untold treasures hidden in the Mythic Aura. His courage and quick thinking are invaluable in the realm's most perilous quests.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "pack",
+    "curiosity",
+    "myth"
+  ],
+  "tokenId": 1579,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1579,
+    "name": "Miso",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "e039de2bb5c7827b102b3dabb8e9196defce5e4181c250e967829570f26b1b88",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:07.647Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Scoopmarshal",
+  "epithet": "Block-by-Block Guardian",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Jasper, known as Scoopmarshal, patrols the meadows of Olympus ensuring that every scoop of dog waste is properly disposed of, maintaining the pristine beauty of his domain.",
+  "fieldLog": "Scoopmarshal is often seen in the heart of Olympus Meadow, his green eyes vigilant as he ensures the grounds remain clean and tidy, a steadfast protector of his turf.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "cleanliness",
+    "patrol"
+  ],
+  "tokenId": 2093,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2093,
+    "name": "Jasper",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "7b1adbf3b862e4b86643167719c0afa0ebf21f733608c203589b05f7bca74426",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:14.745Z"
+}

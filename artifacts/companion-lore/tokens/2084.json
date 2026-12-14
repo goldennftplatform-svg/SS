@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Oinker of the Mempool",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born amidst the golden light of Olympus, Quill was found by the gods themselves, playing amidst the marble steps. His odd eyes, one golden and one silver, were believed to discern truth and falsehood, much like his role in the mempool.",
+  "fieldLog": "Quill's odd eyes can detect the authenticity of transactions, ensuring the safety and integrity of digital exchanges within the Golden Acropolis.",
+  "motto": "Truth in every transaction.",
+  "tags": [
+    "odd eyes",
+    "golden",
+    "playful"
+  ],
+  "tokenId": 2084,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2084,
+    "name": "Quill",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Golden",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "fe90deace082afd2c3b7451cdbc8d11064f7c708b92cd65d40a7816d39a2e02d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:02.651Z"
+}

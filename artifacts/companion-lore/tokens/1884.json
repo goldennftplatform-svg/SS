@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Scoopmarshal",
+  "domain": "Starry Grove",
+  "temperament": "watchful",
+  "origin": "Born under the shimmering stars of the Milky Way, Thyme is a rare Poodle with a halo, destined to ensure every scoop of ice cream is perfectly measured.",
+  "fieldLog": "Witnessed countless nights in the Starry Grove, Thyme’s watchful presence guarantees fairness in the distribution of ice cream scoops.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "ice cream",
+    "starry night",
+    "keeper"
+  ],
+  "tokenId": 1884,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1884,
+    "name": "Thyme",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Halo",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "0a5186e96e673540b4ce6227635e0e9377947e04d7b789877de1fe7aed7014e5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:24.377Z"
+}

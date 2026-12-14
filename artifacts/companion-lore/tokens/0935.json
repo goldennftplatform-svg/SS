@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the lush Olympus Meadow, Clover was destined to explore the gardens. With a keen nose for the freshest news, she darts through the flower beds, delivering the scoop before the bell rings.",
+  "fieldLog": "Often spotted sniffing around the gardens, Clover leaves a trail of fresh gossip. Her quick feet and curious nature ensure she always knows what’s happening first.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "gossip",
+    "curious",
+    "delivery"
+  ],
+  "tokenId": 935,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 935,
+    "name": "Clover",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1f48af798f48cb9b42ac3a2ab6ca04dab09f04c0558e979a513ecce8325f2bf7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:16.355Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Proof of Scoop",
+  "domain": "Moonlit Pond",
+  "temperament": "watchful",
+  "origin": "Maple, a dachshund with a coat of warm amber, was found wandering the moonlit ponds, her eyes always watching for secrets hidden in the shadows.",
+  "fieldLog": "Discovered near the moonlit waters, Maple’s keen eyesight and watchful nature have made her a valuable companion in uncovering hidden truths.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "watchful",
+    "amber",
+    "dachshund"
+  ],
+  "tokenId": 321,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 321,
+    "name": "Maple",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "09706a7234d092859640b9574762422009189a192f3dff9b4c26cf933294e9fb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:35.345Z"
+}

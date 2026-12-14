@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Sunny Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Born under a cascade sunset, Vesper inherited the governance of a tranquil acropolis. His golden coat and blue eyes reflect his peaceful nature, much like the calm before an Olympus sunrise.",
+  "fieldLog": "Found lounging on a golden Acropolis hill, Vesper's presence brings a sense of serenity, making him a perfect guide for quests requiring a calm and collected demeanor.",
+  "motto": "No rug pulls in my domain.",
+  "tags": [
+    "peace",
+    "tranquility",
+    "guidance"
+  ],
+  "tokenId": 1528,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1528,
+    "name": "Vesper",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Golden",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "45b622c6d4c1775c2ebbb6906eceb48ae93e826c074732d0a001b18edf2e548f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:54.182Z"
+}

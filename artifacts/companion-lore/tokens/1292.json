@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Oinker of Olympus",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Fig, a capybara of Zen breed, was found snooping around the sacred marble temples of Olympus, where her keen sense of smell guided her to the heart of the mempool's mysteries.",
+  "fieldLog": "Found Fig in the Golden Acropolis, where she inspects the marble temples with her green eyes, ensuring that no bad transactions slip through her vigilant sniffing.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "curious",
+    "snoopy",
+    "oinker"
+  ],
+  "tokenId": 1292,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1292,
+    "name": "Fig",
+    "tier": "Epic",
+    "points": 19,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "e9dbde3b0fe8e9138e9d5aa405f02186aa5b4064147bdd0c668c3be4cf5624b3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:57.902Z"
+}

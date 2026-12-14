@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Pack Scout Shib",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Biscuit, a clever Calico cat with a snow-white coat and piercing blue eyes, was born under the watchful gaze of the marble temples of Olympus. His sharp senses and playful nature quickly earned him the title of pack scout among the divine felines.",
+  "fieldLog": "Biscuit's curious nature and keen eyesight make him invaluable in uncovering hidden treasures in the Golden Acropolis. His presence often illuminates forgotten paths with a single glance, turning darkness into light.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "scout",
+    "marble"
+  ],
+  "tokenId": 1964,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1964,
+    "name": "Biscuit",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "18617fbc9dce1840df3c49020490ece788fb814c6dff4bcb2daaf77f02ff574a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:16.524Z"
+}

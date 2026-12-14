@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Barklight",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born under the cascade of a sunset, Pine's unique ability to transform a simple bark into a thousand headlights guided the pack through the darkest nights of Olympus.",
+  "fieldLog": "Pine's playful nature and the mystical glow from his teal collar and bandana make him a beacon of light, ensuring the pack never wanders into shadow.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "pack",
+    "bark",
+    "glow"
+  ],
+  "tokenId": 1260,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1260,
+    "name": "Pine",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "36be6b2be57535a649c137721ef20c2aff84bc8c74ad5c534a41f7b594194827",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:10.442Z"
+}

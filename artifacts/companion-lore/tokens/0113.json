@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Scoopmaster of the Marble Steps",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Indigo, a tuxedo cat with maple coat and amber eyes, was born in the grand marble temple. He was destined to ensure that every scoop of truth is kept honest in the eternal watch of the Marble Steps.",
+  "fieldLog": "Indigo patrols the marble temple grounds, ensuring the truth is always measured with precision and fairness. His presence is as immutable as the stone steps he guards.",
+  "motto": "No rug pulls in the marble temple.",
+  "tags": [
+    "truth",
+    "guardian",
+    "precision"
+  ],
+  "tokenId": 113,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 113,
+    "name": "Indigo",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "8aa3274ac438420d32e9d555dd0da3615bc7cf7400fa32cdce07aea4638f8793",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:37.179Z"
+}

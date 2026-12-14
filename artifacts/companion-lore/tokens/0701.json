@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Proof of Scoop",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Sage, a rare lilac Corgi, was found basking in the golden light of the Acropolis. His serene presence and wise demeanor quickly earned him a place in the council of the gods.",
+  "fieldLog": "Sage, with his gold collar and lilac coat, is often seen pacing the marble steps of the Acropolis. His presence is said to bring clarity and wisdom to any situation.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "wisdom",
+    "clarity",
+    "serenity"
+  ],
+  "tokenId": 701,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 701,
+    "name": "Sage",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "94f38f2c83b50150ebd0e2330c9da55b5ccf5092fb047fd92a946980788abd63",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:44.621Z"
+}

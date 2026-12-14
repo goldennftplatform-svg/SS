@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Scoopmaster of Olympus",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Indigo, a rare Golden dog with a charcoal coat and amber eyes, was born in the heart of Olympus Meadow. Known for his quick wit and keen sense of adventure, he roamed the sacred grounds, turning every bark into a beacon of hope and guidance.",
+  "fieldLog": "Indigo, the pack scout, was spotted bounding across the Golden Acropolis, his teal collar glinting in the sunlight. His presence was felt even in the most tranquil corners of the domain, turning a simple bark into a chorus of approval.",
+  "motto": "One bark, a thousand headlights.",
+  "tags": [
+    "scout",
+    "light",
+    "guidance"
+  ],
+  "tokenId": 336,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 336,
+    "name": "Indigo",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "75e7267d2ef9173d3f2913eb367deb7090fec20ffd6121d3c5ca55372c8ffed1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:57.680Z"
+}

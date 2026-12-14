@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Mapmaker",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Thyme was found wandering the Golden Acropolis, his onyx coat glistening under the sun's golden rays. He carries the weight of a thousand secrets, each encoded in the patterns of his fur.",
+  "fieldLog": "Thyme's keen eyes often spot hidden paths and forgotten corners of the Acropolis, making him an invaluable companion for those seeking ancient knowledge.",
+  "motto": "Whiskers on a quest, heart in the map.",
+  "tags": [
+    "map",
+    "dog",
+    "legend"
+  ],
+  "tokenId": 607,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 607,
+    "name": "Thyme",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "56252025eb9ae5c2c5e89926c032d1511e7451a22c41d80e84b347ec078d77a9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:30.542Z"
+}

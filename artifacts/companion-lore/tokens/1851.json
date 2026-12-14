@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Born amidst the vibrant blooms of the Olympus Meadow, Clover has guarded the sacred ice cream scoops, ensuring that every flavor is pure and true.",
+  "fieldLog": "In the heart of the meadow, Clover maintains order, ensuring that every scoop of ice cream is a reflection of the divine. Watchful and unyielding, the block-by-block keeper of truth.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Olympus",
+    "Ice Cream",
+    "Guardian"
+  ],
+  "tokenId": 1851,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1851,
+    "name": "Clover",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "2e052b31092196c142c77444fc097b82be32f70e581ab45c4f63eca16ac99943",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:36.927Z"
+}

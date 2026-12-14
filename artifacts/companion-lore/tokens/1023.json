@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "River Runner",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Moss roamed the ancient marble steps of Olympus, where he would playfully dart between the statues, delivering gossip and tidbits of information to the gods and mortals alike.",
+  "fieldLog": "Spotting Moss on the marble steps is a rare treat; he often leaves a trail of whispered secrets for those who listen closely.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "cat",
+    "ginger",
+    "creamy"
+  ],
+  "tokenId": 1023,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1023,
+    "name": "Moss",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "ea7827d650fdc00e75e82f548301cc0f71e8a33a3c9594642468b14d039c9c4a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:22.175Z"
+}

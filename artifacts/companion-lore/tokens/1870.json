@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "River Runner",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Indigo was born under the watchful eyes of the marble steps, where ancient tales whisper of his quick wit and agile paws. His fiery ginger coat and amber eyes reflect his keen curiosity and unyielding spirit.",
+  "fieldLog": "Indigo's playful nature and agile movements make him an invaluable companion on the winding paths of Olympus, often delivering crucial information with unmatched speed and grace.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "dog",
+    "dalmatian",
+    "goggles"
+  ],
+  "tokenId": 1870,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1870,
+    "name": "Indigo",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1e29499ba2792e1d3151a32bd4240109267bb545bc287be1ac8addc5048ba066",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:04.247Z"
+}

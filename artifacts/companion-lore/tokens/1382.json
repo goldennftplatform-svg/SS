@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Morning Dispatch",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Basil was born in the heart of Olympus Meadow, where he grew up running through the fields with the gods. His loyalty and unwavering commitment to his duties earned him a place in the Golden Acropolis, where he ensures the timely delivery of messages to the gods.",
+  "fieldLog": "Basil has been seen running through the meadows with a satchel full of messages, never missing a dispatch. His blue eyes gleam with determination as he carries the weight of divine communication.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "corgi",
+    "loyal"
+  ],
+  "tokenId": 1382,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1382,
+    "name": "Basil",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "0d1a3f03f9d1b8b09f29fdd485f69d13eea72991bc8bdb16ff2ee77b02f21cfa",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:13.346Z"
+}

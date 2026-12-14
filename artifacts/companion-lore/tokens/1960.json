@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Mapmaker's Whisper",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Wren was found wandering the halls of Olympus, his onyx coat and amber eyes hinting at ancient lore. He soon became a familiar figure, often seen with a gold collar adorned with a bandana, hinting at his role in uncovering hidden truths.",
+  "fieldLog": "Wren's keen eyes and inquisitive nature have led him to discover secret passages and hidden treasures in the Mythic Aura. His bandana, a gift from the gods, marks him as a trusted companion in the quest for knowledge.",
+  "motto": "Maps lead to mysteries.",
+  "tags": [
+    "mapmaker",
+    "curiosity",
+    "legends"
+  ],
+  "tokenId": 1960,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1960,
+    "name": "Wren",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "5ae30c679886b0325a622ea8c0202f925a638534847e309fe1cbcaecee30fa1b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:10.804Z"
+}

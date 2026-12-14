@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Scoop of Shadows",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Indigo, a corgi with a charcoal coat and amber eyes, was born under the cascade of a sunset in the Golden Acropolis. His keen curiosity and mischievous spirit have made him a natural scout, turning a single bark into a chorus of headlights.",
+  "fieldLog": "Indigo, the pack scout, has been seen running through the Golden Acropolis at dusk, his scarf fluttering in the breeze, and his eyes aglow with the promise of adventure.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "scout",
+    "curious",
+    "sunset"
+  ],
+  "tokenId": 556,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 556,
+    "name": "Indigo",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "66b4b3947a4caedd84788a9e140e10651762e8dca653c8be4a129be17783f3ba",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:17.414Z"
+}

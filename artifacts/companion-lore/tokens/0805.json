@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Cartographer's Whisper",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born under the golden light of Olympus, Juniper roamed the Acropolis, mapping its secrets with a keen eye. Her fur a soft cream, her eyes a piercing blue, she navigates the city with the stealth of a fox.",
+  "fieldLog": "Discovered an ancient map hidden beneath a statue, leading to a previously unknown path in the Golden Acropolis. Juniper’s keen eye reveals more than meets the eye.",
+  "motto": "Maps are but shadows of the truth.",
+  "tags": [
+    "fox",
+    "map",
+    "myth"
+  ],
+  "tokenId": 805,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 805,
+    "name": "Juniper",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "fbd5f0af611788d84a86eaad64b7f409e2db35fdb5ca88608043607cdfbf1897",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:10.174Z"
+}

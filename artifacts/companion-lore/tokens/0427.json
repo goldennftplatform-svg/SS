@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Masked Messenger",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Quill, a shiba with a charcoal coat, was found near the entrance of the Marble Steps, watching over the sacred paths. His blue eyes are said to have seen many secrets.",
+  "fieldLog": "Spot Quill near the Marble Steps, often seen pacing with a watchful eye, ensuring the paths remain clear and sacred.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "watchful",
+    "marble steps",
+    "dog"
+  ],
+  "tokenId": 427,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 427,
+    "name": "Quill",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "1eb59f3b1497b87ce2e7b01f606edda4acd9262344a52c730acfeb2453d469a6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:13.201Z"
+}

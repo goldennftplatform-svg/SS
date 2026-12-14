@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "bold",
+  "origin": "Opal, a rare Red Fox with a maple coat, was found sprinting through the Golden Acropolis, known for her quick and decisive nature. She was quickly adopted by the community as the block-by-block keeper.",
+  "fieldLog": "Opal was spotted at the city gates, her green eyes gleaming as she inspected the day's scoops. Her swift and sure movements ensured every scoop was handled with precision.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "fox",
+    "scoop",
+    "keeper"
+  ],
+  "tokenId": 14,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 14,
+    "name": "Opal",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "3feb7cde36f7e05c9c53ed0c126754b8bc7699033452f5e7411cd1cebd2b618e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:09.520Z"
+}

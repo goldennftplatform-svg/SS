@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Vesper was found wandering the meadows of Olympus, her golden coat gleaming in the sunlight. She took it upon herself to ensure that every scoop of ice cream served in the meadows was of the highest quality, becoming the block-by-block keeper known as the Scoopmarshal.",
+  "fieldLog": "Vesper patrols the Gardens, ensuring that all ice cream scoops are generous and of the finest quality. Her green eyes never miss a misstep.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "ice cream",
+    "keeper",
+    "olympian"
+  ],
+  "tokenId": 1125,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1125,
+    "name": "Vesper",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "d998929435db4a8e9973472ee6c4335af6d83d869dd7fe80b50d19592c69f737",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:50.732Z"
+}

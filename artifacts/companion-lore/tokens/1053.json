@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Sunlit Gazelle",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Thyme was a curious feline found wandering the Golden Acropolis, often seen chasing after the shadows of the marble steps. Her playful nature and sharp curiosity made her a favorite among the Olympians.",
+  "fieldLog": "Spotted Thyme perched on the edge of the Acropolis, her blue eyes gleaming with mischief as she gazed at the cascade of sunlight filtering through the marble columns. A playful spirit, she dances between the statues, leaving a trail of giggles in her wake.",
+  "motto": "Chase the shadows, find the light.",
+  "tags": [
+    "playfulness",
+    "curiosity",
+    "sunlight"
+  ],
+  "tokenId": 1053,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1053,
+    "name": "Thyme",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "b122139f823748bc4a206e184a8a66cd7e829254e6396325969de68117fffd7f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:04.945Z"
+}

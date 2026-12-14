@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Silent Scryer",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Pine roamed the serene meadows of Olympus, observing the world with a calm and curious gaze. His onyx coat and blue eyes allowed him to blend into the shadows, making him the ideal cartographer of the gods.",
+  "fieldLog": "Pine's leather collar and scarf mark him as a seasoned explorer of the Gardens. His presence is subtle yet essential in the mosaic of Olympus' beauty.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "Gardens",
+    "Tabby",
+    "Onyx"
+  ],
+  "tokenId": 662,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 662,
+    "name": "Pine",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "857eee47dac2738e28d59a6796526196ef90b46e924a185440e6bdc1d13e1784",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:49.166Z"
+}

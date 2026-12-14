@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Liquidity Bunny",
+  "domain": "Moonlit Pond",
+  "temperament": "steadfast",
+  "origin": "Born under the shimmering moonlight, Clover navigates the Moonlit Pond, guiding lost wagglers back to safety with unwavering determination.",
+  "fieldLog": "A Dutch Rabbit with sage coat and copper eyes, Clover ensures the pond's waters are always clear and flowing, aiding all who seek the safety of the shore.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "Pond",
+    "Liquidity",
+    "Bunny"
+  ],
+  "tokenId": 290,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 290,
+    "name": "Clover",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Rabbit",
+    "breed": "Dutch",
+    "coat": "Sage",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "2b2cab9303bd7dc986835197161db59443777e2fa98e3461dc59451d1b476ec2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:51.038Z"
+}

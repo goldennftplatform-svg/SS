@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "River Runner",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Mochi, a pink axolotl with maple coat and copper eyes, was born in the tranquil waters of the Moonlit Pond. Known for its mischievous nature, Mochi often plays hide-and-seek with the other creatures, using its unique gills to navigate the pond's depths.",
+  "fieldLog": "Mochi, the playful axolotl, can often be seen gliding through the Moonlit Pond, delivering important news and gossip to the inhabitants before anyone else. Its keen eyes and agile movements make it an invaluable messenger.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "messenger",
+    "axolotl",
+    "gossip"
+  ],
+  "tokenId": 1518,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1518,
+    "name": "Mochi",
+    "tier": "Legendary",
+    "points": 24,
+    "species": "Axolotl",
+    "breed": "Pink",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "50151d0ff718cf47ba8385b3b4e0c63ee0fd0ad99062b47330e5eb1a5d00ee33",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:40.028Z"
+}

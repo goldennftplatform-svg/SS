@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Sunset Wisp",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Wisp was born under the cascade of a sunset, her shiba breed coat a vibrant mapling hue, reflecting the golden light of the Acropolis. Her amber eyes, like polished amber, sparkle with curiosity and mischief.",
+  "fieldLog": "Wisp, a playful shiba with a gold collar and a scarf, roams the Golden Acropolis, her presence a cascade of sunset hues. She delights in the playful chase of the light and the whispered secrets of the ancient stones.",
+  "motto": "Chase the light, share the heart.",
+  "tags": [
+    "playful",
+    "sunset",
+    "shiba"
+  ],
+  "tokenId": 1331,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1331,
+    "name": "Wisp",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "49be825e9b1a1c90632333fe0f6b18b879dfba05ca65d087b4c7a683b99aff4c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:56.468Z"
+}

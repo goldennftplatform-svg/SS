@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Laughter's Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Maple, a Red Fox with Snow coat and Blue eyes, was once a humble messenger in the Golden Acropolis. She became the guardian of the Green Signal, teaching Olympus to find humor in life's simple moments.",
+  "fieldLog": "Maple, the playful Red Fox with Snow coat, was instrumental in spreading laughter throughout Olympus. Her journey as the Green Signal Keeper is a testament to the power of joy and camaraderie.",
+  "motto": "Laughter is the best dip",
+  "tags": [
+    "fox",
+    "laughter",
+    "messager"
+  ],
+  "tokenId": 958,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 958,
+    "name": "Maple",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "d2c2cc7a15324c3c98c4eb80e9f6425d194bc58b19339b1ac295f91d328bba1d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:49.954Z"
+}

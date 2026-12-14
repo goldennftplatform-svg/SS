@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born in the heart of Olympus Meadow, Mochi roamed the golden plains, curious about the world beyond. Her odd eyes hinted at secrets yet to be uncovered.",
+  "fieldLog": "Mochi, the rare husky with a gold collar, was sighted delivering news from the Golden Acropolis. Her cream coat and scarf made her a striking figure in the meadow.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "husky",
+    "deliverer"
+  ],
+  "tokenId": 759,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 759,
+    "name": "Mochi",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Cream",
+    "eyes": "Odd Eyes",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "8be2f8ecf15e666c9bbb0d6c9f8921f6418f09f337a9ff0860c2cf073af80f98",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:06.630Z"
+}

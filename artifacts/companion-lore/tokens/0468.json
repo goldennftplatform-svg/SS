@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Waffles, a curious Dutch rabbit with cream coat and amber eyes, roams the Golden Acropolis, seeking adventure and sharing tales of the meadows with the gods.",
+  "fieldLog": "Waffles, the pack scout, has been spotted in the sacred gardens, leaving a trail of curious observations and playful footprints in his wake.",
+  "motto": "One bark, a thousand headlights.",
+  "tags": [
+    "curious",
+    "adventurous",
+    "mystical"
+  ],
+  "tokenId": 468,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 468,
+    "name": "Waffles",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Rabbit",
+    "breed": "Dutch",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "c64ae8975373b4be57884d2b225f263ce562752460ae3b7aaa756443ddf73af7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:13.037Z"
+}

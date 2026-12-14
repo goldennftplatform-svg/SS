@@ -1,0 +1,38 @@
+{
+  "title": "Kite",
+  "epithet": "Proof of Scoop",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Kite was found as a tiny, trembling Corgi puppy beneath the ancient oak of the Starry Grove, where the stars whispered secrets of the night. Ever since, he has been a steadfast guardian of the kennel, his serene presence calming even the most ruffled souls.",
+  "fieldLog": "Kite, the serene Corgi of the Starry Grove, was spotted on a moonlit night, his ginger coat glowing like a beacon under the starry sky. He is often seen pacing the periphery of the grove, his green eyes always alert and watchful.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "serene",
+    "guardian",
+    "Corgi"
+  ],
+  "tokenId": 811,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 811,
+    "name": "Kite",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9b71e20d0694a616831dfe7773efb9255ad1095910f594a381d46acfaa833fd1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:18.580Z"
+}

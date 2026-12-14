@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Opal was found by the gods in a field of golden wheat, his fur as white as the sun's first rays. He quickly became the governor of the Golden Acropolis, known for his steady and reliable nature.",
+  "fieldLog": "Opal, the steadfast governor of the Golden Acropolis, has approved countless quests. His presence brings a sense of stability and trust to the realm.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "steadfast",
+    "reliable",
+    "governor"
+  ],
+  "tokenId": 131,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 131,
+    "name": "Opal",
+    "tier": "Legendary",
+    "points": 21,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Laurel",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "49510148169bb7fe1751c04679712be890b55db161caba1d1b5dfa8e46d4bf8c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:02.575Z"
+}

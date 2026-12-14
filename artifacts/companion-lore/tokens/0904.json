@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Map-Hider",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born among the rolling fields of Olympus Meadow, Cinder was destined to uncover hidden truths. His onyx coat and blue eyes reflect the mystery and clarity of the ancient world.",
+  "fieldLog": "Cinder, the Dalmatian of Onyx and Gold, roams the Golden Acropolis, seeking the secrets that lie beneath the surface of the sacred stones.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "map",
+    "myth",
+    "adventure"
+  ],
+  "tokenId": 904,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 904,
+    "name": "Cinder",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "0236eb84c39195535722e26a51c7030f6afce11da51826773b4a10b51ff5f409",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:31.319Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Fig the Jester",
+  "epithet": "Crown Jester",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Fig, a tuxedo cat with lilac coat and amber eyes, was found by the gods in the meadows of Olympus. Once a simple guardian of the green signal, Fig transformed into a jester, bringing laughter and joy to the divine.",
+  "fieldLog": "Witness the playful antics of Fig, the Crown Jester, as he prances through the meadows, spreading laughter and light among the gods and mortals alike.",
+  "motto": "Clean hands, loud paws, and a merry heart.",
+  "tags": [
+    "jester",
+    "cat",
+    "playfulness"
+  ],
+  "tokenId": 705,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 705,
+    "name": "Fig",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "40df0d03e9f7e80b11d3af471dc7fd2142dab1516e4289914bdc9d722376f1f5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:50.023Z"
+}

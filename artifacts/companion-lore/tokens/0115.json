@@ -1,0 +1,38 @@
+{
+  "title": "Cedar the Shiba",
+  "epithet": "Amber-Eyed Watcher",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Cedar roamed the ancient marble temples of Olympus, guarding the sacred grounds with his keen amber eyes and leather collar adorned with a cozy scarf.",
+  "fieldLog": "Spotlighted in the Marble Temple, Cedar’s presence is a testament to steadfastness and wisdom, often found near the sacred relics and shrines.",
+  "motto": "Guardian of the Golden Acropolis",
+  "tags": [
+    "guardian",
+    "watchful",
+    "ancient"
+  ],
+  "tokenId": 115,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 115,
+    "name": "Cedar",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "0b9da4637ffc0e21fff6c61852dab58645d80d0c7950b80aaa31623cb0faf8f7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:39.703Z"
+}

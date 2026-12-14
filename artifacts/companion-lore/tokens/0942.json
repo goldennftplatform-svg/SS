@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Guarded within the ancient marble temple, Juniper watches over the sacred paths of Olympus, ensuring the timely delivery of messages to the gods and heroes.",
+  "fieldLog": "Found patrolling the Golden Acropolis, Juniper’s vigilant gaze never strays from the marble pathways, ensuring no message is left unattended.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "messager",
+    "marble"
+  ],
+  "tokenId": 942,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 942,
+    "name": "Juniper",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "628b167dfad262996d8ef0381fd4b8490fa8b9fea8c8b1397952462ef5eb98a0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:26.010Z"
+}

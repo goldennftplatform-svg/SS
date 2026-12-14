@@ -1,0 +1,38 @@
+{
+  "title": "Comet",
+  "epithet": "Starry Messenger",
+  "domain": "Starry Grove",
+  "temperament": "watchful",
+  "origin": "Comet roams the skies of the Starry Grove, guided by the stars, watching over the dreams and secrets of the companions below.",
+  "fieldLog": "Witnessed a celestial event, Comet intercepted a rare cosmic phenomenon, leaving a trail of glittering stardust in its wake.",
+  "motto": "Guided by the stars, watchful always.",
+  "tags": [
+    "starry",
+    "watchful",
+    "messenger"
+  ],
+  "tokenId": 1996,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1996,
+    "name": "Comet",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Star Charm",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "ac6ca2d7c9321e1d8b8ea9103a409d3dbdc82c0496e702081c67db0683ca96c0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:00.363Z"
+}

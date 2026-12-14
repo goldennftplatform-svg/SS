@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "the Silent Stealer",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Born in the shadows of the Marble Temple, Zinnia was named for her ability to slip in and out of the grand hallways unseen, much like the ancient mosaics that seem to watch over the visitors.",
+  "fieldLog": "Sighting Zinnia near the hidden alcoves of the Marble Steps, her green eyes gleaming with curiosity, she often leads adventurers to forgotten treasures, blending into the very stones of the temple.",
+  "motto": "Shadows guide the silent paws.",
+  "tags": [
+    "stealth",
+    "temple",
+    "cat"
+  ],
+  "tokenId": 849,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 849,
+    "name": "Zinnia",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "0cce90c55089134d8d09a9dd6a7d210e5f976ecdcf8abbe6239622294028076b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:11.788Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Maple-Eyed Watcher",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Pebble, a calico cat with a mapley coat, was found on the golden steps of Olympus, where she began to observe the comings and goings of the gods and heroes. Her blue eyes, like the dawn, watch over the domain with a serene and steady gaze.",
+  "fieldLog": "Pebble, the maple-coated cat with vigilant blue eyes, is often seen perched atop the marble steps, keeping a watchful eye on the acropolis below. Her presence is a reminder of the unyielding watchfulness required to protect the sacred grounds of Olympus.",
+  "motto": "Eyes on the horizon, heart in the now.",
+  "tags": [
+    "watchful",
+    "calico",
+    "maple"
+  ],
+  "tokenId": 1768,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1768,
+    "name": "Pebble",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "923d2723c25d2d79d825c42b4d86dee6a96fc71c1a3f2e96f32b908c30175bdc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:37.007Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Miso was found as a stray on the banks of the River Styx, where he quickly learned to navigate the currents, delivering news and gossip to the gods before the morning bell rings.",
+  "fieldLog": "Miso has been spotted sprinting through the marble streets, his lilac coat shimmering in the golden light, always on the lookout for the latest divine gossip.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "dachshund",
+    "lilac"
+  ],
+  "tokenId": 132,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 132,
+    "name": "Miso",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "c1738269d52cebb3689d7095abf8bc82bbba473d7a4248f6f0bc11800f05aaca",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:03.941Z"
+}

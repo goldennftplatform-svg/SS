@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "The Stellar Scoop",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Mochi was born under the watchful gaze of the stars, with a keen sense of curiosity and a heart for adventure. His charcoal coat and amber eyes reflect the mysteries of the night sky, guiding him on his quests.",
+  "fieldLog": "Mochi prowls the skies of the Starry Grove, seeking the latest celestial news. His keen eyes and agile form make him the perfect messenger of the stars.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Starry",
+    "Grove",
+    "Scoop"
+  ],
+  "tokenId": 2156,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2156,
+    "name": "Mochi",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "ebf7cca0adf357ae290081c55d03c6f75d96ac64f380d7b8b07b0611807b6901",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:42.693Z"
+}

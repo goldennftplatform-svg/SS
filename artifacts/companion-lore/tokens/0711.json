@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Morning Messenger",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Acorn, a red fox with a charcoal coat and amber eyes, serves as the silver courier at the Marble Steps. Known for never missing the morning dispatch, she ensures that messages are delivered with precision and speed.",
+  "fieldLog": "Acorn, the steadfast fox, has been seen delivering critical messages across the Marble Steps. Her reliability is unmatched, making her an essential part of the Olympus Companions' network.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Courier",
+    "Reliability",
+    "Morning"
+  ],
+  "tokenId": 711,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 711,
+    "name": "Acorn",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "dcd2379608f155abfe2ceff5c465d726bc58094ce7804d47a1bd492ab2f7337e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:58.697Z"
+}

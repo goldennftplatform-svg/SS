@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Clean Hands, Loud Paws",
+  "domain": "Mythic Aura",
+  "temperament": "serene",
+  "origin": "Born under the watchful gaze of the gods, Ziggy's serenity and cleanliness have earned him the respect and approval of the Olympus Companions.",
+  "fieldLog": "Spotless and composed, Ziggy is often seen pacing the halls of the Golden Acropolis with a regal bearing, his presence a testament to the harmony between the mortal and divine realms.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Serene",
+    "Regal",
+    "Companion"
+  ],
+  "tokenId": 945,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 945,
+    "name": "Ziggy",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "ccdd4f54e6999538268ca8e68eb5d28a0e93731a7a5918626d560089e8393a80",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:30.316Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Pack Scout Shib",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Maple, a Shiba with a coat of vibrant red, was born in the lush meadows of Olympus. His keen sense of curiosity and the ability to turn a simple bark into a cacophony of headlights quickly made him the pack's scout extraordinaire.",
+  "fieldLog": "Maple’s keen eyes and ears often lead the pack to hidden treasures in the meadows. His bandana and leather collar are his trusty companions on any adventure.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "curious",
+    "pack scout",
+    "Olympian"
+  ],
+  "tokenId": 457,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 457,
+    "name": "Maple",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "a44b0f8fc8c4f3da47ebf8dccc4fc2ac4d37603dab90f4fc39eb7e08d393816a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:56.573Z"
+}

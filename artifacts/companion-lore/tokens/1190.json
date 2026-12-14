@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Mapmaker",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Saffron, a Bandit Raccoon with Snow coat and Blue eyes, was found in the heart of Olympus Meadow. Known for its keen eye and inquisitive nature, it was destined to uncover the mysteries of the world.",
+  "fieldLog": "Saffron, the Mapmaker, was seen scurrying through the Golden Acropolis, leaving a trail of cryptic symbols and whispers of ancient maps.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Cartography",
+    "Exploration",
+    "Mysteries"
+  ],
+  "tokenId": 1190,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1190,
+    "name": "Saffron",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "4e5bcd98bef151e99cf7375d141ea4379748caf8ea57327d2646c0d11eaf417f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:28.746Z"
+}

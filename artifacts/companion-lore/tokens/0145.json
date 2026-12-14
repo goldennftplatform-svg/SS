@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Cartographer's Pup",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Waffles was born in the shadow of the Marble Temple, where his quiet and observant nature allowed him to map the hidden paths and secrets of Olympus. His blue eyes and lilac coat are as unique as his map-making talent.",
+  "fieldLog": "Found Waffles exploring the labyrinthine corridors of the Marble Steps, his flower accessory marking his passage. Curious and steadfast, he leads with his paws.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "map",
+    "labyrinth",
+    "terrier"
+  ],
+  "tokenId": 145,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 145,
+    "name": "Waffles",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "4252df14e1ef2a89880e3f8bc5a1e8e5a2803d817f88f633c9dfed8404cc4ecc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:23.502Z"
+}

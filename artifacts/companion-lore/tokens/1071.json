@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Liquidity Tabby",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Sorrel was found as a small, onyx-furred kitten in the depths of the Moonlit Pond. With a pair of warm amber eyes, she quickly became the guardian of the lost souls, ensuring they found their way home.",
+  "fieldLog": "Sorrel's star charm adorns the collar of the liquidity frog, symbolizing her role in guiding lost spirits back to safety. Her playful nature ensures the pond remains a place of comfort and ease.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "cat",
+    "frog",
+    "guide"
+  ],
+  "tokenId": 1071,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1071,
+    "name": "Sorrel",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "54ae6327634d89ce9a0a5eddc64316cae918102b16c68fad6d9452d7fff48d8c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:30.411Z"
+}

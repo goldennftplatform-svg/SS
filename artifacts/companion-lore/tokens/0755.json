@@ -1,0 +1,38 @@
+{
+  "title": "Nori the Siamese",
+  "epithet": "Silver Messenger",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Nori, a sleek Siamese with onyx fur and piercing blue eyes, was born in the lush meadows of Olympus. As a kitten, she was adopted by the Olympian messengers, who found her keen curiosity and agility to be perfect for delivering messages across the divine lands.",
+  "fieldLog": "Nori, the onyx Siamese, often patrols the meadows, ensuring no message is lost or delayed. Her quick reflexes and keen senses make her an invaluable member of the Olympian courier network.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "messenger",
+    "curious",
+    "siamese"
+  ],
+  "tokenId": 755,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 755,
+    "name": "Nori",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1f2e6a6f19ea0178b2c2994645ecd73ba37affef488e444842e878121127068d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:01.137Z"
+}

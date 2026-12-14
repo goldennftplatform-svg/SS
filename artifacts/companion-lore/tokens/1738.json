@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Cinder was born in the heart of Olympus Meadow, where the golden grasses sway under the watchful eyes of the gods. Known for her nimble movements and keen sense of timing, she often dashes across the meadow, delivering messages and tidbits of news.",
+  "fieldLog": "Cinder's playful spirit and quick feet make her a valuable messenger, sprinting across the Golden Acropolis with news and gossip in tow. Her cream coat and blue eyes blend into the landscape, allowing her to deliver her scoop without being noticed.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "messenger",
+    "playful",
+    "swift"
+  ],
+  "tokenId": 1738,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1738,
+    "name": "Cinder",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "e87089633ae757586a69c1e8b5d4e97cc823530c30db03795d233025c322c169",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:52.780Z"
+}

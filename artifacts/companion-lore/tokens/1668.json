@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Morning Dispatch",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Maple, a curious tabby with a cream coat and amber eyes, was born in the lush gardens of Olympus Meadow. She was destined to become the silver courier, ensuring no message or package was ever left behind.",
+  "fieldLog": "In the early mornings, Maple patrols the Gardens, delivering vital messages and packages with precision and grace. Her gold collar and scarf are her signature, symbolizing her reliability and elegance.",
+  "motto": "No rug pulls in the Gardens.",
+  "tags": [
+    "courier",
+    "gardens",
+    "reliable"
+  ],
+  "tokenId": 1668,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1668,
+    "name": "Maple",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "907fcfb9e0587d89e7bb64e2f14f07af54b10d98e12c719d1f1822cd921524b6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:14.027Z"
+}

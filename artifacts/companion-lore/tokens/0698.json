@@ -1,0 +1,38 @@
+{
+  "title": "Wren the Wily",
+  "epithet": "Sniffer of Truth",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Wren, a rare Sage Corgi, was born in the idyllic meadows of Olympus, where the grass whispers secrets of the divine. She was known for her keen sense of smell, often leading her companions to hidden treasures and forgotten lore.",
+  "fieldLog": "Wren's odd eyes and playful nature help her discover hidden paths and magical artifacts in the meadows, making her a valuable guide for those seeking the truth behind the myths.",
+  "motto": "Sniffing out the divine truth.",
+  "tags": [
+    "mystic",
+    "mythical",
+    "detective"
+  ],
+  "tokenId": 698,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 698,
+    "name": "Wren",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Sage",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "2a425b32a3a1db568598631662949c6b02457a04d6b55a6e80ff3f552df91398",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:40.346Z"
+}

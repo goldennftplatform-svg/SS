@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "The Honest Paws",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Yarrow was found under the starlit sky, his maplemark coat and amber eyes shining like a distant constellation. He roamed the gardens, seeking the truth behind every shadow.",
+  "fieldLog": "Yarrow's keen curiosity often leads him to the far corners of the Starry Grove, where he discovers hidden treasures and secret paths. His bandana is a beacon of his wanderlust.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "curious",
+    "starry",
+    "Siamese"
+  ],
+  "tokenId": 1009,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1009,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "5924515b3a0ae0d9eb6ae0ad0e27e2dfa23d616f6aee88b11f939f6a62b67e94",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:02.816Z"
+}

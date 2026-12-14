@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Mapfinder",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Wren roamed the Starry Grove, always seeking hidden paths and forgotten maps. Her blue eyes sparkled with the thrill of discovery.",
+  "fieldLog": "Wren’s bandana marks her as a treasure hunter, often leading companions to lost artifacts hidden beneath the stars.",
+  "motto": "Maps lead the way.",
+  "tags": [
+    "explorer",
+    "discovery",
+    "stargazer"
+  ],
+  "tokenId": 1674,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1674,
+    "name": "Wren",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "b2e2786a14253960eca50dbbc8b5aaa9704b823d8dab79d6075d4b47c1059923",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:21.993Z"
+}

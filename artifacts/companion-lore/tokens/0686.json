@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Liquidity Laurel",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Born under the shimmering moon in the serene Olympus Meadow, Jasper's coat of maple hues reflects the night's glow, guiding him in his role as the liquidity fox.",
+  "fieldLog": "Jasper, the Laurel-collared fox, patrols the Moonlit Pond, ensuring every lost wag finds its way home, a serene guardian of the meadow’s heart.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "fox",
+    "moonlit",
+    "serene"
+  ],
+  "tokenId": 686,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 686,
+    "name": "Jasper",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9062ecf1c176852bf155460ec7df20792fee9c6754d73b7c6e7e1bbe3b67aa52",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:22.435Z"
+}

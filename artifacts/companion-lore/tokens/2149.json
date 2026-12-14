@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Liquidity Lizard",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Jasper roamed the marble pathways of the ancient temple, his tuxedo coat a symbol of elegance. In the heart of the Moonlit Pond, he discovered his role as the liquidity frog, ensuring every lost wag found its way home.",
+  "fieldLog": "Found in the tranquil waters of the Moonlit Pond, Jasper's playful nature and steadfast spirit guide lost cats back to safety. A true guardian of the feline underworld.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "tuxedo",
+    "moonlit"
+  ],
+  "tokenId": 2149,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2149,
+    "name": "Jasper",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "db5c9076b10864c9cd1a78b78d06f61a9064e6f7936eaa5ba887d7df39716191",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:33.212Z"
+}

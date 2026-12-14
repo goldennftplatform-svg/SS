@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Laughing Sentry",
+  "domain": "Mythic Aura",
+  "temperament": "playful",
+  "origin": "Basil, a rare husky with a maple coat and amber eyes, roamed the mythic realms, often bringing joy and laughter to the gods through his playful antics.",
+  "fieldLog": "Basil, the playful sentinel, delights in chasing shadows and playing fetch in the shimmering Mythic Aura. His presence lightens the spirits of even the most solemn deities.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "play",
+    "sentinel",
+    "laughter"
+  ],
+  "tokenId": 1024,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1024,
+    "name": "Basil",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "b1b9afdbefdedb081b69806fa46eb1336ed6263e09910d0f5a2ba4f303bfde03",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:23.501Z"
+}

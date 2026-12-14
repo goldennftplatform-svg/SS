@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Bandit of Amber Eyes",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Wisp, a raccoon of the Bandit breed, roams the shadowy corners of the Marble Steps, known for its mischievous nature and playful spirit. It often leaves a trail of riddles and laughter in its wake.",
+  "fieldLog": "Wisp, the playful raccoon, is spotted near the Marble Steps, leaving a trail of shiny acorns and playful whispers. Its presence is both curious and delightful, making it a favorite among the mythic inhabitants.",
+  "motto": "Riddles and laughter fill the steps.",
+  "tags": [
+    "playful",
+    "raccoon",
+    "Marble Steps"
+  ],
+  "tokenId": 1263,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1263,
+    "name": "Wisp",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "d81067fcd8d2e65a250b385b60245325657038851346f23d3665170188d372bc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:14.989Z"
+}

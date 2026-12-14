@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Proof of Scoop",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Cedar was found wandering near the grand Marble Steps, where he quickly earned the trust of the citizens. His unwavering loyalty and keen judgment made him a natural leader.",
+  "fieldLog": "Cedar was spotted running errands around the Marble Steps, his green eyes always alert and his leather collar gleaming in the sunlight. A true guardian of the city’s heart.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "loyalty",
+    "judgment",
+    "citizen"
+  ],
+  "tokenId": 1616,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1616,
+    "name": "Cedar",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "143a1a1e614a02d83a875e2175a163f1f7db3b978726fe6d4789fecf6c687cde",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:59.616Z"
+}

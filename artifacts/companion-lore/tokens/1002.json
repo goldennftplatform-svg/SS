@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Green Signal Keeper",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Bloom, a playful Corgi with a maple coat, was tasked by the gods to keep the golden signals glowing. His mischievous nature and quick wit turned a simple duty into a source of joy and laughter for all in Olympus.",
+  "fieldLog": "Bloom's playful demeanor and golden signals have brightened the Golden Acropolis, making it a favorite spot for all to gather and laugh. His maple coat and green eyes stand out among the marble steps and starry groves.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playfulness",
+    "laughter",
+    "signals"
+  ],
+  "tokenId": 1002,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1002,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "b7b81cc366d9a557bba30ac3286d1620a72d628f51c857c25d19152b42c189e9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:52.727Z"
+}

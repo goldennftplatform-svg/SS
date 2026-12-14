@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Meadow Guardian",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Pine, a Dalmatian with a maple coat, roams the serene Olympus Meadow. His eyes, a warm copper, reflect his watchful nature as he keeps watch over the sacred grounds.",
+  "fieldLog": "Spotter of the curious, Pine's keen eyes and playful demeanor make him a valuable companion in the Gardens. His bandana and leather collar are symbols of his role in the meadow’s guardianship.",
+  "motto": "Watchful eyes, curious heart.",
+  "tags": [
+    "guardian",
+    "meadow",
+    "curious"
+  ],
+  "tokenId": 471,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 471,
+    "name": "Pine",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "e780735f4db72e2cb475832fe030d148787c7dcee76e5c52ff1394e4d1207837",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:17.233Z"
+}

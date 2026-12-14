@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Cedar was found as a kitten in a cascade of golden sunset light, his black coat shimmering like maple leaves. He soon became the block-by-block keeper, ensuring every scoop of ice cream was honest and pure.",
+  "fieldLog": "Cedar, the star charm around his neck glinting, patrols the Golden Acropolis, ensuring that every scoop of ice cream is measured and true. His presence brings a sense of trust and reliability.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "ice cream",
+    "keeper",
+    "honesty"
+  ],
+  "tokenId": 201,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 201,
+    "name": "Cedar",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6d38c3e3c9f5d926da7ff32d7d3bcd4ce1bc40ce9669543478bc84b4bcd0afd0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:44.313Z"
+}

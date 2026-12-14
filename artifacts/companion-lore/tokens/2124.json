@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Laughing Paws",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Basil, a tuxedo cat with snow-white fur and copper eyes, was born in the lush meadows of Olympus. His playful nature and mischievous antics brought laughter to the gods and mortals alike.",
+  "fieldLog": "Basil's playful demeanor and mischievous nature make him a beloved mascot of the meadows, often seen chasing butterflies and playing hide-and-seek with the gods.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "meadow",
+    "cat",
+    "playful"
+  ],
+  "tokenId": 2124,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2124,
+    "name": "Basil",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "8338c4886e6a0d5b649c97c4b05242c258d2742afa87ef8135664e639951202e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:57.879Z"
+}

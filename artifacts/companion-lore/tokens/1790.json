@@ -1,0 +1,38 @@
+{
+  "title": "Kite",
+  "epithet": "Sunlit Hare",
+  "domain": "Golden Acropolis",
+  "temperament": "bold",
+  "origin": "Kite, a Dutch rabbit with a sage coat, was born under the cascade of a sunset, his fur a blend of gold and green, mirroring the golden acropolis of Olympus. His eyes, sharp and green, often catch the light, giving him a bold and watchful demeanor.",
+  "fieldLog": "Kite, the sunlit hare, was found frolicking near the ruins of the Golden Acropolis, his fur shimmering like the sun's rays. His presence is bold and commanding, as if he were born to lead or protect the sacred grounds.",
+  "motto": "Lead with light, guide with grace.",
+  "tags": [
+    "rabbit",
+    "epic",
+    "sage"
+  ],
+  "tokenId": 1790,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1790,
+    "name": "Kite",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Rabbit",
+    "breed": "Dutch",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "57864e920159ff423cabcc44ff86c07e7cdd7cd0087dba87f88581c4f991db56",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:09.524Z"
+}

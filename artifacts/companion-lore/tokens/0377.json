@@ -1,0 +1,38 @@
+{
+  "title": "Wren the Pug",
+  "epithet": "Scoopmarshal",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Wren hails from the grand Marble Steps, where he ensures that every scoop of mythic wisdom is gathered and shared with utmost honesty and integrity.",
+  "fieldLog": "Wren, the watchful Pug from the Marble Steps, is known for his keen eye and unwavering commitment to maintaining the purity of mythic lore.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "pug",
+    "marble steps",
+    "keeper"
+  ],
+  "tokenId": 377,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 377,
+    "name": "Wren",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "755b267afb56de5e1d322fd0de7849875aa5ce5ba1c10b14eb5c014ce602256c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:58.890Z"
+}

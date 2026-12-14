@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Liquidity Pup",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Fig was born under the cascade of a moonlit sunset, embodying the calm and serenity of the pond. His role is to ensure every wag finds its way home, making him the heart of the community.",
+  "fieldLog": "Found by the moonlit pond, Fig's presence is a beacon of serenity, guiding lost souls back to safety. A true guardian of the pond's mysteries.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "serene",
+    "pond",
+    "dog"
+  ],
+  "tokenId": 1676,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1676,
+    "name": "Fig",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Sage",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "80fc3847765540373542e49c50d0bde02079e29a83cf762eeea5116261f8a98c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:24.771Z"
+}

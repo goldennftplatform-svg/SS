@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Whiskered Watcher",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Nutmeg patrols the grassy meadows of Olympus, keeping a keen eye on the paths and the creatures that traverse them. Her presence ensures that the private trails remain secret and secure.",
+  "fieldLog": "Spotter of clandestine travelers, Nutmeg marks the passage of those who venture through the hidden meadows. Her gaze is unyielding, ensuring the sanctity of the paths she guards.",
+  "motto": "Whiskers on watch, paths secure.",
+  "tags": [
+    "guardian",
+    "meadow",
+    "whiskers"
+  ],
+  "tokenId": 1021,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1021,
+    "name": "Nutmeg",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "3f1a02c1452ad6ad65ce95a0dda41c90eb7f7dd88e8aeb44eb99daac200ea70d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:19.483Z"
+}

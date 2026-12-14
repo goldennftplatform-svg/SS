@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Pack Scout Shib",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Moss, a tuxedo cat with ginger coat and blue eyes, roams the lush meadows of Olympus, always on the lookout for new adventures and mysteries.",
+  "fieldLog": "Moss, the pack scout, leaves a trail of light wherever he goes, turning a single bark into a thousand headlights. His presence is felt by all, a beacon of curiosity and heart in the vast meadows.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curiosity",
+    "adventure",
+    "light"
+  ],
+  "tokenId": 1326,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1326,
+    "name": "Moss",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "97c07d615ea328b798c7af2e3c27a936082c515933e178905e09827cf9513285",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:49.309Z"
+}

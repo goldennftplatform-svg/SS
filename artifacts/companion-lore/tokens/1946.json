@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Maple, a shiba with onyx coat and amber eyes, was found lounging in the golden fields of Olympus. His serene demeanor and unwavering approval of quests have made him a beloved figure.",
+  "fieldLog": "Sighted in the Golden Acropolis, Maple, the good-boy governor, was found resting under the golden olive trees. His presence brings a sense of calm and approval to all who seek his blessing.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "dog",
+    "shiba",
+    "golden"
+  ],
+  "tokenId": 1946,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1946,
+    "name": "Maple",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "df0c2ed6dc7a58dc43ab5720d3af97a3cb131d716f9c0714e236328595277aed",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:50.919Z"
+}

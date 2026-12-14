@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Masked Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Juniper roamed the Golden Acropolis, where ancient stone and golden light whispered tales of valor and privacy. As a terrier with a maple coat, he became the masked guardian of the private path, ensuring only the pure of heart could traverse its grassy expanse.",
+  "fieldLog": "Found in the heart of the Golden Acropolis, Juniper's star charm shines brightly, marking the path for those with clean intentions. His steadfast presence ensures the privacy of the sacred route.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "Golden Acropolis",
+    "Guardian",
+    "Privacy"
+  ],
+  "tokenId": 130,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 130,
+    "name": "Juniper",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "2a9efcc2cbe5acd1ee48150b491a3c04b3980caefdbb0987b2ce7bcdea72e072",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:01.157Z"
+}

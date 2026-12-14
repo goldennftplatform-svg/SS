@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Bitcoin's Guardian",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Born in the shadow of the ancient Marble Steps, Waffles has always been attuned to the balance of the cosmos. His green eyes, like emeralds, reflect the wisdom of the ancients.",
+  "fieldLog": "Waffles patrols the marble pathways, ensuring the order of the kennel is maintained. His presence is as steady as the steps themselves.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Marble Steps",
+    "Watchful",
+    "Guardian"
+  ],
+  "tokenId": 580,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 580,
+    "name": "Waffles",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "598c86e313fc32b9d3ab641e62ffb4ece1090ce1e1c50a06deb9f65b52c06668",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:53.063Z"
+}

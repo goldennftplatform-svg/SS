@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Sage of the Shiba",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Born within the sacred walls of a marble temple, Fern is a Shiba with a coat of sage green, reflecting the wisdom of the ancient stones.",
+  "fieldLog": "Fern, with her tranquil demeanor, is often seen pacing the marble pathways, her laurel collar a symbol of her wisdom and the respect she commands.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "wisdom",
+    "serenity",
+    "shiba"
+  ],
+  "tokenId": 481,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 481,
+    "name": "Fern",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "983a7173200611866553f7aecf42d4c4b653fdb869a5d9c2ac82d2d7bdd523d3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:30.978Z"
+}

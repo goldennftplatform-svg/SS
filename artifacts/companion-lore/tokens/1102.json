@@ -1,0 +1,38 @@
+{
+  "title": "Rune the Shiba",
+  "epithet": "Cartographer’s Pup",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Rune, a Shiba with a snow-white coat and copper eyes, roamed the lush Gardens of Olympus. Known for his keen curiosity and a knack for finding hidden paths, he often accompanied the gods on their journeys, leaving behind maps etched in the very fabric of the meadows.",
+  "fieldLog": "Rune, the Shiba with a snow-white coat, was discovered wandering the Gardens of Olympus, his copper eyes gleaming with the promise of adventure. He is said to leave behind maps that guide through the most secluded corners of the sacred grounds.",
+  "motto": "Maps lead the way",
+  "tags": [
+    "map",
+    "curiosity",
+    "garden"
+  ],
+  "tokenId": 1102,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1102,
+    "name": "Rune",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "bf6094278d93bbc7c97d77911bb5d104771a70a2da9d2ac3ac765316595fd01d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:16.387Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Mapmaker's Purr",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Mochi, a sphynx cat with snow-white fur and amber eyes, was born in the lush gardens of Olympus Meadow. Driven by an insatiable curiosity, he explored the meadows, hidden nooks, and secret paths, often disappearing for days at a time.",
+  "fieldLog": "Mochi, the mapmaker's purr, roams the Gardens, leaving behind trails of paw prints and tales of forgotten pathways. His scarfed form is a sight to behold as he navigates the winding paths of the meadows.",
+  "motto": "Paws on paths, maps in mind",
+  "tags": [
+    "curious",
+    "cat",
+    "explorer"
+  ],
+  "tokenId": 1905,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1905,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "29ca0a4c1e79ea1897d394b832ae5e8988ed5b2ff2dc65124202dab1a0eea5f5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:53.709Z"
+}

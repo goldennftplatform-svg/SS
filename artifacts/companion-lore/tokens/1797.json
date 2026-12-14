@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Wag-Warden of Olympus",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born under the shimmering moonlight in the idyllic Olympus Meadow, Rain was destined to be the guardian of all wagging tails, ensuring no joyful moment was left unattended.",
+  "fieldLog": "Spotlights the path of stray tails, guiding them back to their owners in the serene meadow. Rain’s playful demeanor makes every reunion a joyful one.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "dog",
+    "guardian",
+    "reunion"
+  ],
+  "tokenId": 1797,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1797,
+    "name": "Rain",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Halo",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "5209cd82905646ec626f0615dadff178547173c1fb263bd813470f5b80fcd28d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:20.217Z"
+}

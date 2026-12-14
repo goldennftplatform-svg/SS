@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Pepe's Pup",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Ginger was born under the watchful eye of Pepe, the green signal keeper. She inherited his joy and laughter, spreading happiness across the meadows.",
+  "fieldLog": "Spot Ginger frolicking in the sunlight, her cream coat gleaming. A flower adorns her collar, adding a touch of whimsy to her playful nature.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "play",
+    "laughter",
+    "meadow"
+  ],
+  "tokenId": 2025,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2025,
+    "name": "Ginger",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "deaa91620ac944e6ca997d5e0ad9af92eb3f3b680260dec07267854037164583",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:41.015Z"
+}

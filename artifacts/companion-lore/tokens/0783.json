@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Map Hider",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Biscuit was born in the tranquil gardens of Olympus, where he learned to navigate the meadows with the grace of a corgi. His calm demeanor and sharp eyesight made him the perfect cartographer.",
+  "fieldLog": "Discovered in the meadows of Olympus, Biscuit’s collar bears a bright lime green, matching his serene demeanor. His lilac coat and blue eyes hint at his rare and calm nature.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "Olympian",
+    "Corgi",
+    "Map"
+  ],
+  "tokenId": 783,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 783,
+    "name": "Biscuit",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "93cb66a909d51bedaf18904492d7e650a62eba4fa058fe7a1d2915b0dd5ff6b2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:39.891Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "The Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Born under the cascade of a sunset, Clover was found as a pup with odd, mismatched eyes. Found by the Olympians, his calm demeanor and wisdom quickly earned him a role as the guardian of the Golden Acropolis.",
+  "fieldLog": "Witnessed the sun setting over the Golden Acropolis, Clover’s odd eyes shine with a serene wisdom, guiding travelers with unwavering grace.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "serene",
+    "wisdom",
+    "guardian"
+  ],
+  "tokenId": 868,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 868,
+    "name": "Clover",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Cream",
+    "eyes": "Odd Eyes",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "df66887464f165cd875dcb216c23e57e9eb1b2ec70047daae8c67c704f88e693",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:38.929Z"
+}

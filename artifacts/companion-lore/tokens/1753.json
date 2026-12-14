@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Liquidity Bandit",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "In the shimmering waters of Olympus Meadow, Jasper the Bandit Raccoon was known for his cunning and agility. He would dart between the trees, often leaving a trail of mischief and treasures in his wake.",
+  "fieldLog": "Jasper, the playful liquidity Bandit, can be found navigating the Moonlit Pond's winding paths. His sharp eyes and quick paws ensure he always finds the next adventure or hidden trinket.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "bandit",
+    "raccoon",
+    "liquidity"
+  ],
+  "tokenId": 1753,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1753,
+    "name": "Jasper",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "79b1beeecbb08ceca06214b93368558c27ae68ba2c231e0de3d8f0200c9ccc75",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:14.824Z"
+}

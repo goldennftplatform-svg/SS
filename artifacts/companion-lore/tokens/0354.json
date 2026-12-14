@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Maple Paws",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Honey, a tuxedo cat with a coat as unique as a maple leaf, was found wandering under the starry skies of the Starry Grove. Her eyes, a warm copper hue, hinted at a calm and collected nature.",
+  "fieldLog": "Discovered by the ancient cartographer of the Starry Grove, Honey's serene presence and map-like paws suggest she may hold the secrets to navigating the grove’s mystical terrain.",
+  "motto": "Paws of peace, paths of wisdom.",
+  "tags": [
+    "map",
+    "starry",
+    "serenity"
+  ],
+  "tokenId": 354,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 354,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "9d18521f42c9ebc5a5555b1159119a686f9f8fb81c5adc5242acdf2be1131f9e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:24.699Z"
+}

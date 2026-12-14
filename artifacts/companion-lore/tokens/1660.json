@@ -1,0 +1,38 @@
+{
+  "title": "Comet",
+  "epithet": "Governor's Pup",
+  "domain": "Golden Acropolis",
+  "temperament": "regal",
+  "origin": "Born in the sun-drenched meadows of Olympus, Comet was found as a pup by the esteemed King Zeus himself, who took him to the Golden Acropolis, where he serves as the good-boy governor, approving every quest with a knowing nod.",
+  "fieldLog": "Spotter the celestial husky, Comet patrols the Golden Acropolis, his lime collar glinting under the sun. His bandana adds a playful touch to his regal demeanor, making him a favorite among adventurers seeking approval for their quests.",
+  "motto": "Doge knows: approval is granted.",
+  "tags": [
+    "dog",
+    "husky",
+    "royal"
+  ],
+  "tokenId": 1660,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1660,
+    "name": "Comet",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "df82a824d1cb603d7607e9e450cda5dd019a1d38724d8e116ce5fd33e08056e6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:02.338Z"
+}

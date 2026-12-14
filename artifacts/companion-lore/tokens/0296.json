@@ -1,0 +1,38 @@
+{
+  "title": "Uma the Good-Boy",
+  "epithet": "Proof of Scoop",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Uma, a Dutch rabbit with a charcoal coat and blue eyes, was born into the heart of Olympus Meadow. Her gentle nature and keen curiosity often led her to assist the gods in their daily tasks, earning her a place as a trusted advisor.",
+  "fieldLog": "Uma, the curious Dutch rabbit with a charcoal coat, is a frequent sight in the meadows, often found with a laurel wreath, hinting at her role in celebrating victories and festivals.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curious",
+    "faithful",
+    "adviser"
+  ],
+  "tokenId": 296,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 296,
+    "name": "Uma",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Rabbit",
+    "breed": "Dutch",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "4649f9c3bb60313de0b4d8b3b1448fb06d54315494d3c48911cb4642d0b66bb6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:59.900Z"
+}

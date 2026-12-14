@@ -1,0 +1,38 @@
+{
+  "title": "Morning Messenger",
+  "epithet": "Silver Swift",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Hazel, an Arctic Fox with a lilac coat and piercing blue eyes, was tasked by Zeus himself to ensure that messages were delivered swiftly across Olympus. Her silver collar signifies her role as the morning courier, a position she has held with unwavering dedication.",
+  "fieldLog": "Found in the bustling gardens of Olympus, Hazel, the Silver Swift, is known for her reliability and speed. Her presence ensures that no message is ever delayed in the early morning hours.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "swift",
+    "reliable",
+    "messager"
+  ],
+  "tokenId": 2141,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2141,
+    "name": "Hazel",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "d5981055572973ef7170cacbeaa00f0176d99fccc5d15ec0ff5308fac13861d2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:21.797Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Good-Boy Governor",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Truffle, a Zen capybara, was found in the tranquil waters of the Starry Grove, where he quickly gained the trust of the local Olympians, earning his role as a governor and advisor.",
+  "fieldLog": "Truffle, the serene Zen capybara, was discovered in the calm lakes of the Starry Grove. His wisdom and gentle demeanor make him a trusted advisor in the council.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "wisdom",
+    "trust",
+    "adviser"
+  ],
+  "tokenId": 2166,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2166,
+    "name": "Truffle",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9190bf6b31d40a5786decc30450e036b7e7a58ff653d48820ad5ed93688dadbd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:56.017Z"
+}

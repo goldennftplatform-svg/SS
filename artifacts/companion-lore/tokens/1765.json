@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Whiskered Warden",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Willow roams the lush meadows of Olympus, ever vigilant for those who would desecrate the sacred spaces with ill-intentioned deeds.",
+  "fieldLog": "Willow patrols the meadows, ensuring that only pure-hearted souls may tread upon the sacred grounds. Her keen senses detect even the subtlest transgressions.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "garden",
+    "watchful",
+    "tabby"
+  ],
+  "tokenId": 1765,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1765,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "c5181d3169c16a6bb39f76c3f2424a7a45a8fa08ed2a0bb49a52cae96983aaba",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:32.378Z"
+}

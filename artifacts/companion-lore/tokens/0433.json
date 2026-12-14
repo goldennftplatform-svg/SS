@@ -1,0 +1,38 @@
+{
+  "title": "Rune",
+  "epithet": "Wag of Wisdom",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Rune patrols the serene shores of the Moonlit Pond, guiding lost dogs back to safety with his gentle wisdom.",
+  "fieldLog": "Rune's calm presence and keen senses ensure that no wag goes astray in the serene environs of the Moonlit Pond.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "wisdom",
+    "guidance"
+  ],
+  "tokenId": 433,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 433,
+    "name": "Rune",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "cf4b9e16bcbd9d7fc584ddc518f40a78944afa0deec363a7568b273a6fe675f6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:21.847Z"
+}

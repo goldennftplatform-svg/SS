@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy the Watchful",
+  "epithet": "Pack Scout Extraordinaire",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Born amidst the grand marble temples of Olympus, Ziggy has honed his senses to detect the slightest change in the air. His role as a pack scout is to alert the companions to any approaching danger or opportunity.",
+  "fieldLog": "Ziggy’s sharp eyes and ears have saved the companions countless times, turning a single bark into a chorus of headlights, illuminating the path ahead. His vigilance is unwavering.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "watchful",
+    "alert",
+    "pack scout"
+  ],
+  "tokenId": 710,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 710,
+    "name": "Ziggy",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "c37dfd200dfb0eadeb48695825f12987d33d7c785a439288e2285d83a31983f8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:57.322Z"
+}

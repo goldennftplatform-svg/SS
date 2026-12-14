@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Block-by-Block Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Rain, a tabby cat with a mapley coat, was born under the golden acropolis where the streets are paved with stories. Her role as the Block-by-Block Guardian ensures every scoop of truth is served justly.",
+  "fieldLog": "Witnessed the resolution of a long-standing myth dispute, ensuring the legend of the Golden Acropolis remained untarnished.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "myth",
+    "justice",
+    "guardian"
+  ],
+  "tokenId": 344,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 344,
+    "name": "Rain",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "912e4079f1a0bacc5e432793b0f3ada9d4511cfab3f9343415ef0879157c5b64",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:09.879Z"
+}

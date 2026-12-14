@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Sun's Loyal Hound",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Basil was born under the watchful eye of Apollo, the sun god, in the vast, sunlit fields of Olympus. His serene nature and unwavering loyalty make him a trusted companion to the gods and mortals alike.",
+  "fieldLog": "Found frolicking in the golden meadows, Basil's white coat and copper eyes are a sight to behold. He is a peaceful guardian, often seen sleeping under the watch of the sun god's gaze.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "loyalty",
+    "sun",
+    "meadow"
+  ],
+  "tokenId": 2043,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2043,
+    "name": "Basil",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "50c4875fed32ff460a7fec74468f1321c00cd00389221f3bde9eb12b7ee91a0e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:05.606Z"
+}

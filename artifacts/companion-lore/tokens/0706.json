@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Silent Cartographer",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Born under the marble steps of Olympus, Lark was named after the first map hidden by Nakamoto, the quiet cartographer of legend. Lark carries on the tradition of discovery and secrecy.",
+  "fieldLog": "Discovered a hidden passage beneath the marble steps, leading to a new area filled with ancient artifacts and puzzles. Lark's keen sense of curiosity ensures every corner is explored.",
+  "motto": "Whispers of the past, paths yet to be found.",
+  "tags": [
+    "marble",
+    "map",
+    "puzzle"
+  ],
+  "tokenId": 706,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 706,
+    "name": "Lark",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "b2a04677ba2f9bfe58ea7628a4f9476a8376f39d22b38bab0c96bef44a2345e9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:51.401Z"
+}

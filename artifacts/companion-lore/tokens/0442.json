@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Mapmaster",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Cedar was born in the lush gardens of Olympus Meadow, where the ancient trees whispered secrets to him. His eyes, sharp as a wolf’s, saw beyond the obvious, mapping out hidden paths and forgotten treasures.",
+  "fieldLog": "Cedar’s green gaze and charcoal coat make him a master of the gardens, uncovering hidden paths and ancient maps. His lime collar and goggles hint at his meticulous and curious nature.",
+  "motto": "Where others see chaos, I find maps.",
+  "tags": [
+    "mapper",
+    "gardens",
+    "whisper"
+  ],
+  "tokenId": 442,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 442,
+    "name": "Cedar",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "a593f361a7b8d3cd0ee5a5b12ebd0dd772d1492a867e8d23d1606f37a68b8e48",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:35.130Z"
+}

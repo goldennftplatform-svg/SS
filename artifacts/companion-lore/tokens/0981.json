@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Mapmaker of the Quiet",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Nutmeg, a lop rabbit with charcoal coat and blue eyes, emerged from the shadows of the Cascade Sunset to become the silent guardian of ancient maps in the Golden Acropolis, where legends whisper of her wisdom and quiet resolve.",
+  "fieldLog": "Nutmeg, the serene cartographer, guards the oldest maps in the Golden Acropolis, her presence known only by the subtle patterns of her scarf in the breeze.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "map",
+    "legend",
+    "rabbit"
+  ],
+  "tokenId": 981,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 981,
+    "name": "Nutmeg",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "39da84687d3d1ed3ab4e1770372eca7e150f347024d01eb09da75e4a241911b2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:23.187Z"
+}

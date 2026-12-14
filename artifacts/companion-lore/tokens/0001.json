@@ -1,0 +1,38 @@
+{
+  "title": "Lunar Scout",
+  "epithet": "Moonlit Sentinel",
+  "domain": "Moonlit Pond",
+  "temperament": "watchful",
+  "origin": "Once a stray, now a guardian of the ancient lunar grove, this dog watches over the secrets of the Moonlit Pond with keen, watchful eyes.",
+  "fieldLog": "This watchful dog from the ancient lunar grove searches for clues that hint at the mysteries of the cosmos, always ready to share tales of the night sky.",
+  "motto": "Guardian of the Moon",
+  "tags": [
+    "watchful",
+    "moonlit",
+    "guardian"
+  ],
+  "tokenId": 1,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1,
+    "name": "Maple",
+    "tier": "Legendary",
+    "points": 17,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "d1c1f0f4900ed07d9a8536ca2436685ec6d9bcb79ffbbf14f02564f5d0c169ff",
+  "model": "qwen2.5:3b-instruct",
+  "generatedAt": "2026-12-14T02:46:33.783Z"
+}

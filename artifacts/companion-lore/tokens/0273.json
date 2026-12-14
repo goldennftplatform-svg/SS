@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Ginger Guard",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Born in the lush fields of Olympus Meadow, Thyme was raised by the gods to guard the sacred path. With a keen sense of duty, he ensures the safety of all who tread upon the grass.",
+  "fieldLog": "Found wandering near the sacred meadow, Thyme displays a natural affinity for guarding and protecting. His star charm glimmers with an otherworldly light, hinting at his divine lineage.",
+  "motto": "No rug pulls in the meadow.",
+  "tags": [
+    "guardian",
+    "dog",
+    "Olympus"
+  ],
+  "tokenId": 273,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 273,
+    "name": "Thyme",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "62d987723c1df3ebc6cadcd080198dba9752c4434cf13efa17f801c4bdc4fede",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:26.903Z"
+}

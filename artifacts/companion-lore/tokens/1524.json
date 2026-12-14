@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Whiskered Watcher",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Saffron roamed the golden halls of Olympus, her onyx fur a beacon in the marble steps. She was a pack scout, mastering the art of turning a single bark into a chorus of stars.",
+  "fieldLog": "Saffron's keen eyesight and swift paws allow her to navigate the Golden Acropolis with ease, spotting hidden dangers and guiding companions through the labyrinthine paths.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "watchful",
+    "swift",
+    "guardian"
+  ],
+  "tokenId": 1524,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1524,
+    "name": "Saffron",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "5e1124c52400d76850aa7207c1cd84917b7deddeab0076d2924ab3ea64256c61",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:48.520Z"
+}

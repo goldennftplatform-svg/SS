@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Frostfall Whisker",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Wren, a Maine Coon with a coat as deep as charcoal and eyes as warm as amber, was found wandering near the cascading waterfalls. Adopted by the pond's guardian, she now ensures no wag is left unreturned to its owner.",
+  "fieldLog": "Wren’s presence is often marked by a scattering of leaves and a slight chill in the air, as she navigates the Moonlit Pond’s edges, always on the lookout for lost tails and wagging tales.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "maine coon",
+    "scarf"
+  ],
+  "tokenId": 1632,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1632,
+    "name": "Wren",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "81ae12946a2393199d701fe94505f7e128ed342d7a8ffac93fbf5c6a1c32edcd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:22.742Z"
+}

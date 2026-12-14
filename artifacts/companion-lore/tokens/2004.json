@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Odd-Eyed Cartographer",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Nakamoto, in the soft glow of a cascade sunset, crafted a Siamese cat named Sage with odd eyes. Sage was to become the keeper of ancient maps and knowledge, hidden within the golden temples of Olympus.",
+  "fieldLog": "Sage, with its cream coat and lime collar, was found in the Golden Acropolis, where it guards the secrets of the past and the paths to the future.",
+  "motto": "Guard the map, keep the peace.",
+  "tags": [
+    "serene",
+    "keeper",
+    "ancient"
+  ],
+  "tokenId": 2004,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2004,
+    "name": "Sage",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Cream",
+    "eyes": "Odd Eyes",
+    "collar": "Lime",
+    "accessory": "Star Charm",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "bbb2685637dbd957ec4b1d714ebe7877f1b5f331bac866e98ceef8e4349a015a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:11.510Z"
+}

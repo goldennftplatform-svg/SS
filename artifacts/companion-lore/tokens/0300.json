@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "regal",
+  "origin": "Sorrel, a dachshund of creamy hue, roamed the streets of Olympus, ensuring every scoop of divine nectar was measured justly. His keen nose and watchful eyes made him the perfect block-by-block keeper.",
+  "fieldLog": "Sorrel's keen nose has sniffed out countless discrepancies, ensuring the purity and balance of the Golden Acropolis's sweetest elixirs.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "keeper",
+    "balance",
+    "scoop"
+  ],
+  "tokenId": 300,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 300,
+    "name": "Sorrel",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "9dda6e0b162426eead4b42042bfd8b0e8db23be020b4d1b07c91fa8860d48b2f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:05.843Z"
+}

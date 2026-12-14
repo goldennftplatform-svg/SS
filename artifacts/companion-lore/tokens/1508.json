@@ -1,0 +1,38 @@
+{
+  "title": "Rune",
+  "epithet": "Amber Gaze",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Rune was born under the shimmering stars of the Starry Grove, where the night's stories come to life. Her playful nature and curious eyes have made her a beloved companion to the denizens of Olympus, often seen leading impromptu games of chase through the grove's winding paths.",
+  "fieldLog": "Rune’s lilac coat glistens with an otherworldly glow in the starlight. Her amber eyes sparkle with mischief as she dances among the trees, leaving a trail of giggles and starry footprints in her wake.",
+  "motto": "Stars align for fun",
+  "tags": [
+    "fox",
+    "playful",
+    "starry"
+  ],
+  "tokenId": 1508,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1508,
+    "name": "Rune",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "9395477ec53a2b74b8aedfc4f73e97d2521c483ffdc57cafcdd38278f1b231db",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:25.585Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "The Quiet Cartographer",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Moss was found wandering the golden streets of Olympus, his onyx coat glistening under the sun. Once a humble cartographer, he now serves as a silent guardian of ancient maps and secrets.",
+  "fieldLog": "Moss, with his amber eyes and lime collar, has been spotted near the Cascade Sunset gardens, often seen pacing along the marble steps, guarding the hidden paths of Olympus.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "guardian",
+    "map",
+    "serenity"
+  ],
+  "tokenId": 288,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 288,
+    "name": "Moss",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "770246554abd2aac5f76f884c0796cb09ffbc97e8a941fe5cda5bfb9a9d60a5a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:48.457Z"
+}

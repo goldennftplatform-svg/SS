@@ -1,0 +1,38 @@
+{
+  "title": "Nori the Scoopmarshal",
+  "epithet": "Block-by-Block Guardian",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Nori was born in the heart of the Marble Steps, destined to protect the sacred marble blocks from mischievous spirits. Her green eyes, sharp as the marble, and her lilac coat, like the dawn, were fated to keep the balance of the city.",
+  "fieldLog": "Nori patrols the Marble Steps, ensuring every marble block is in its rightful place. Her keen senses and unwavering dedication make her an indispensable guardian of the sacred temple grounds.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "marble",
+    "guardian",
+    "scoops"
+  ],
+  "tokenId": 751,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 751,
+    "name": "Nori",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "2f40b6044a18af79123fbd6409d18b79bf247a143fa7fe406eceaa7486a67e9f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:55.068Z"
+}

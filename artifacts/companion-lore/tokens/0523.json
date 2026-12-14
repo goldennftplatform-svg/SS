@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Pack Scout",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Pebble roamed the ancient marble steps of Olympus, learning to turn a single bark into a chorus of lights. His blue eyes sparkled with mischief and wonder, always seeking the next adventure.",
+  "fieldLog": "Pebble's keen sense of smell led him to the hidden chambers beneath the marble steps, where he discovered artifacts of old. His playful nature made him the perfect companion for any quest.",
+  "motto": "One bark, a thousand lights.",
+  "tags": [
+    "Olympus",
+    "Marble Steps",
+    "Adventure"
+  ],
+  "tokenId": 523,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 523,
+    "name": "Pebble",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "02efcfc53807e8813516d1dcb7f0eec9aa7295d00fde50e62180b211fbacf7d9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:30.639Z"
+}

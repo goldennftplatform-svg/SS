@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Copper-Eyed Husky",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Honey, a lilac-coated husky, was born under the watchful gaze of the marble temple on the Golden Acropolis. Her playful nature and keen sense of mischief have made her a beloved companion to the gods, often seen running freely in the gardens below.",
+  "fieldLog": "Spotted frolicking in the Golden Acropolis gardens, Honey’s playful demeanor and lilac coat make her a common sight among the marble steps. Her copper eyes gleam with curiosity and joy.",
+  "motto": "Fun is always in season",
+  "tags": [
+    "play",
+    "curious",
+    "acropolis"
+  ],
+  "tokenId": 878,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 878,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "153e56a6a5378af526bd30290e5acab9557ed53ca8aafe6fe2576ea17b0da1cd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:53.325Z"
+}

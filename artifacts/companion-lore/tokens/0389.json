@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Pond",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born in the shadows of a marble temple, Indigo learned the art of guiding lost souls back to their homes.",
+  "fieldLog": "Indigo's star charm glows faintly, helping lost cats find their way home through the moonlit pond. A true liquidity frog.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "cat",
+    "siamese",
+    "marble temple"
+  ],
+  "tokenId": 389,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 389,
+    "name": "Indigo",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "81eec882c93c98d8d22d54b25f8da1d7b3f0c36d79063920ed323dcf501d79a3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:17.111Z"
+}

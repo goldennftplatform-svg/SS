@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Silver Messenger",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Jasper, a rare black cat with sage coat and blue eyes, was born under the starry night of the Starry Grove. His agility and keen senses make him the perfect messenger for the gods.",
+  "fieldLog": "Witnessed by many as the swift and silent courier of the Starry Grove, Jasper ensures the timely delivery of messages between the gods and mortals.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "messenger",
+    "starry",
+    "curious"
+  ],
+  "tokenId": 931,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 931,
+    "name": "Jasper",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Teal",
+    "accessory": "Goggles",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "59874c79230e9abbb1c9ee7a2ecca0b4887a279046d7dcb0e39832357af8c2ca",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:10.602Z"
+}

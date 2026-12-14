@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Mimic of the Meadow",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Sorrel roamed the lush meadows of Olympus, blending seamlessly into the greenery. Her sage coat and piercing blue eyes allowed her to observe the gods and mortals without being noticed.",
+  "fieldLog": "Sorrel's keen senses can detect the faintest of whispers in the wind, making her a valuable ally for those seeking hidden truths in the meadows.",
+  "motto": "Mimic the meadow, whisper the truth.",
+  "tags": [
+    "mimic",
+    "curious",
+    "meadow"
+  ],
+  "tokenId": 1842,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1842,
+    "name": "Sorrel",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "34c0b850605fcd280baa7caf0d909d9038167b980bcfa8744ab55c6e65593c50",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:24.468Z"
+}

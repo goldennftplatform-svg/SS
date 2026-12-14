@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Pepper was found as a kitten under the marble steps of the Acropolis, where he has since grown into a wise and reliable guardian of the sacred ice cream scoops.",
+  "fieldLog": "Pepper ensures each scoop is perfectly portioned, maintaining the integrity of the divine dessert. His star charm glows brightly, a symbol of his role.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "cat",
+    "guardian",
+    "ice cream"
+  ],
+  "tokenId": 762,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 762,
+    "name": "Pepper",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "b308101efe80e1634c0393cc3b8ae4d44660152835dd39e171c052cc79e70ee0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:10.764Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Scooper of Hearts",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Vesper was born in the heart of the Golden Acropolis, where the sun's golden rays dance upon the marble steps. Her playful nature and sharp instincts make her a beloved guardian of the meadow.",
+  "fieldLog": "Spotter of golden meadows and keeper of the kennel's secrets, Vesper's keen eyes and golden fur make her a treasure of the Acropolis.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "playful",
+    "golden",
+    "guardian"
+  ],
+  "tokenId": 1746,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1746,
+    "name": "Vesper",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "a712d4510f9943208d4b3553653bc5d53b6ab624ec9edfaccf6725ce253f833c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:04.523Z"
+}

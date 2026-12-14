@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Sunlit Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Honey, a golden dog with a sage coat and amber eyes, was born beneath the grand marble temple of Olympus. Legend has it that the orange sun, embodying the spirit of Bitcoin, bestowed upon Honey the ability to bring joy and playfulness to the denizens of the Acropolis.",
+  "fieldLog": "Found near the marble temple, Honey is often seen frolicking in the golden light, spreading cheer and playfulness among the inhabitants of the Golden Acropolis. A true sunlit messenger of joy.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "dog",
+    "golden",
+    "playful"
+  ],
+  "tokenId": 272,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 272,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "88842d835b5e27ae0701bc18aa89f4aa9868d6d9b68fda48266d1e1f3c358b44",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:25.505Z"
+}

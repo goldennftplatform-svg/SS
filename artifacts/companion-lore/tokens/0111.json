@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Green Messenger",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Olive was a stray corgi found under the stars, with a coat as unique as a maple leaf. She became the green signal keeper, teaching Olympus to find joy in the simplest moments.",
+  "fieldLog": "Olive, a playful corgi with a maple coat, watches over the stars, ensuring laughter never fades from Olympus.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "corgi",
+    "maple",
+    "starry"
+  ],
+  "tokenId": 111,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 111,
+    "name": "Olive",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "11461b7d1ba790e7665dfb1ce0a0a5464c1dd130c05f9d94aedba4417fa83802",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:34.351Z"
+}

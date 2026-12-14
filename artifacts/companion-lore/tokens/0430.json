@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Laughing Paws",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Born in the lush Olympus Meadow, Moss learned the art of laughter from the green signal lights. His playful nature taught the gods to smile and find joy in simple moments.",
+  "fieldLog": "Moss, the playful Siamese cat with charcoal fur, wanders the Gardens. His presence brings a smile to even the most solemn faces. Seek him in the meadows where laughter is always in the air.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "playful",
+    "garden",
+    "laughter"
+  ],
+  "tokenId": 430,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 430,
+    "name": "Moss",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "5c4ea767add0d23e84d45e9ac781be371cf3cf3bb24198dd684a25b5fd554272",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:17.490Z"
+}

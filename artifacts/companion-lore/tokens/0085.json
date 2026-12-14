@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "The Honest Hound",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Cedar, a golden retriever of sage coat and blue eyes, was found wandering the Golden Acropolis. His collar, a vibrant lime green, and goggles hint at his curious nature and his role as a guardian of the truth.",
+  "fieldLog": "Cedar, the steadfast guardian of the Golden Acropolis, has been spotted patrolling the cascade sunset backdrop, ensuring the integrity of the domain's honor.",
+  "motto": "Honesty in every step",
+  "tags": [
+    "hound",
+    "guardian",
+    "truth"
+  ],
+  "tokenId": 85,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 85,
+    "name": "Cedar",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "b9d07af5210f7be6393877b29b7a88ba4ad12950102967cc12b8127dbdd0b7a8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:55.196Z"
+}

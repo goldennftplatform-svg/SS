@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Laughter's Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born at sunset in a cascade of ginger hues, Clover was destined to spread joy. In the heart of Olympus, his laughter taught the gods to find humor in even the most mundane tasks.",
+  "fieldLog": "Witnessed by gods and mortals alike, Clover's playful antics bring light-hearted moments to the stony paths of Olympus. His presence is a reminder that joy can be found in the simple things.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "laughter",
+    "playfulness",
+    "joy"
+  ],
+  "tokenId": 595,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 595,
+    "name": "Clover",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "192e4971376f83846e8e4a73371725eaf23deedcad6780b6d19eace0fc93b571",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:13.849Z"
+}

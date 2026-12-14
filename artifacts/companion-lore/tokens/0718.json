@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Mochi was born in the heart of Olympus Meadow, where the fields are lush and the dogs gather. As a dachshund with a keen sense of responsibility, he became the natural leader of the pack, ensuring that every scoop of dog poop is properly disposed of.",
+  "fieldLog": "Mochi patrols the meadows, his green eyes scanning the area for any uncollected waste. His presence instills a sense of order and cleanliness among the local canines.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "responsibility",
+    "cleanliness",
+    "leadership"
+  ],
+  "tokenId": 718,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 718,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "b93635b92a4ddf8e1ee14f323325971fa14549bb59fa599f5b7f36764bbe313c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:08.713Z"
+}

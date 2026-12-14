@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Flower-Adorned Husky",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Dune was born under the watchful gaze of the gods, roaming the sacred grounds of Olympus with an air of mystery. His ginger coat and blue eyes make him a sight to behold, often leading him to discover hidden treasures and secrets.",
+  "fieldLog": "Dune has been spotted multiple times in the sacred gardens, leaving behind a trail of flowers and a curious air that cannot be ignored. His presence is both enigmatic and captivating.",
+  "motto": "Curiouser and curiouser",
+  "tags": [
+    "curious",
+    "mythic",
+    "husky"
+  ],
+  "tokenId": 1215,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1215,
+    "name": "Dune",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "bdd0010e707e474fece1afd9312243f3e615bec077bab3a02fbe43e8fb9cb7dc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:04.797Z"
+}

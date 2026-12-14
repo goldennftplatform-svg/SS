@@ -1,0 +1,38 @@
+{
+  "title": "Nori",
+  "epithet": "Scout of the Marble Steps",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Nori, a Sage Terrier, was born in the grand halls of the Marble Steps, where the echoes of ancient stories mingle with the whispers of the present. His green eyes, sharp as the marble floors, were destined to uncover the mysteries that lay hidden in the shadows.",
+  "fieldLog": "In the grand halls of the Marble Steps, Nori, the curious scout, leaves a trail of intrigue with his sharp bark, revealing hidden paths and forgotten tales.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Marble Steps",
+    "Terrier",
+    "Scout"
+  ],
+  "tokenId": 1755,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1755,
+    "name": "Nori",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "9877d95cbec757e5c4b59a89ef881f3c8e1cca52a8cfd7b9b0d02ebc660f3de7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:17.861Z"
+}

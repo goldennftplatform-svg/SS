@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Mapmaster",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Indigo roamed the ancient ruins of Olympus, seeking maps and tales. His golden coat and lilac fur blend into the shadows, making him a master of the unseen.",
+  "fieldLog": "Indigo's golden collar glimmers under the moonlight, marking his presence in the Mythic Aura. His amber eyes hold secrets of forgotten paths and hidden treasures.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "mythic",
+    "cartography",
+    "enigma"
+  ],
+  "tokenId": 1740,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1740,
+    "name": "Indigo",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "85f847c2ceac96b7b92a4f8480ef9af620d4113b763a65640087d5b3c49a801b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:55.752Z"
+}

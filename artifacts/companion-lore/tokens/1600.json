@@ -1,0 +1,38 @@
+{
+  "title": "Willow the Sniffer",
+  "epithet": "Pork the Sniffer",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Willow was born in the realm of the gods, where she developed an uncanny sense of smell, honed by her role in sniffing out deceit and corruption.",
+  "fieldLog": "Willow's golden goggles and gold collar gleam as she sniffs the air for signs of mischief, her amber eyes alert and curious.",
+  "motto": "Pork knows: clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "corgi",
+    "sniffer"
+  ],
+  "tokenId": 1600,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1600,
+    "name": "Willow",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "17393ad4d3eb10f63b9b737acd6a49a9c66862f9435b9a98598b5144f2920bea",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:37.701Z"
+}

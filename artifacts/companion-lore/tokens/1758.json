@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Maple-Eyed Cat",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Truffle roamed the meadows of Olympus, exploring every nook and cranny, often leading the other companions on whimsical adventures.",
+  "fieldLog": "Truffle, with a maple coat and green eyes, was found sunbathing in the heart of the meadow, ready to embark on any new discovery.",
+  "motto": "Always sniffing out the next adventure.",
+  "tags": [
+    "meadow",
+    "curious",
+    "tabby"
+  ],
+  "tokenId": 1758,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1758,
+    "name": "Truffle",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "63304090079a8d221d49f06a9f05c3fff41f8169d90a64eadff40627d7781663",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:22.232Z"
+}

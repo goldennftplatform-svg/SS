@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Vesper was found as a tiny, shivering pug on the steps of the Acropolis. With a coat as white as the marble and eyes as warm as copper, he quickly became the governor of the Golden Acropolis, where he oversees all with a calm and steady gaze.",
+  "fieldLog": "In the heart of the Golden Acropolis, Vesper patrols the marble steps with a serene demeanor, ensuring that all is well in the city. His presence brings a sense of peace to the bustling domain.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "pug",
+    "acropolis"
+  ],
+  "tokenId": 758,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 758,
+    "name": "Vesper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "e102dc02db657875af0cf36052b45de1e82a8abf9d0a672322d77f502fb51cb9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:05.308Z"
+}

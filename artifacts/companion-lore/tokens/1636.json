@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Proof of Scoop",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Saffron, a rare pug with snow-white fur and green eyes, was found wandering the streets of a moonlit pond. She carries the mantle of the orange sun, keeping the kennel honest and hearted.",
+  "fieldLog": "Saffron, the serene pug of the Moonlit Pond, is often seen pacing the banks of the pond, her lime collar glinting under the moonlight. She is a guardian of truth and loyalty.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "pug",
+    "serene",
+    "guardian"
+  ],
+  "tokenId": 1636,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1636,
+    "name": "Saffron",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "3673a7ac9663fc123040c798e734cdf9f0bb618790f231cae510c08ca3d5da26",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:28.349Z"
+}

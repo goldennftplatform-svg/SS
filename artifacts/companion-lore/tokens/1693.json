@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Moss, the serene otter, was born in the lush gardens of Olympus Meadow. His calm demeanor and unwavering approval of every quest have made him a beloved leader among the companions.",
+  "fieldLog": "Moss, the otter with maple coat and odd eyes, is found lounging in the tranquil Gardens of Olympus Meadow, where his presence brings peace and serenity to all who visit.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "serene",
+    "leader",
+    "governor"
+  ],
+  "tokenId": 1693,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1693,
+    "name": "Moss",
+    "tier": "Legendary",
+    "points": 26,
+    "species": "Otter",
+    "breed": "River",
+    "coat": "Maple",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "b88ec8df2d351176601f0ae0505d209a76523ba92b1ce1d912c6e68ecf60103d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:48.669Z"
+}

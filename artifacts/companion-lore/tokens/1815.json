@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Truffle, a tabby cat with onyx fur and green eyes, was born in the heart of the Golden Acropolis. Legend has it that his ancestors were chosen by the gods to be the first to deliver news of the world’s events.",
+  "fieldLog": "Truffle’s keen senses and agility allow him to navigate the bustling streets of Olympus, delivering important news to the Pantheon before anyone else.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "news",
+    "delivery",
+    "tabby"
+  ],
+  "tokenId": 1815,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1815,
+    "name": "Truffle",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "17f5176fc5090a89039433ce410acff436d65a7ed8faad96e1a48a804cc077db",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:45.495Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Crowned Oracle",
+  "domain": "Marble Steps",
+  "temperament": "serene",
+  "origin": "Born in the shadow of a grand marble temple, Yuzu was found meowing softly among the ancient stones, her cream coat glistening under the starlight. The elders believed she was chosen by the gods to watch over the sacred site.",
+  "fieldLog": "Sighting of Yuzu in the grand corridors of the Marble Steps, her presence brings a sense of tranquility and wisdom to the visitors. She often sits atop the highest stone, her blue eyes reflecting the eternal light of the temple.",
+  "motto": "Wisdom from the shadows.",
+  "tags": [
+    "serene",
+    "ancient",
+    "oracle"
+  ],
+  "tokenId": 1977,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1977,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "44159aef3b7438f77a6009af31a58304763ba6aad85612c6ff4fba152b602b35",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:34.831Z"
+}

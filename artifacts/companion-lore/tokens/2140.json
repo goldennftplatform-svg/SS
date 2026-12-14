@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Pack Scout Shib",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Ziggy roamed the meadows of Olympus, mastering the art of turning a simple meow into a cacophony of attention. His amber eyes, gleaming under the golden acropolis, made him a favorite among the gods and mortals alike.",
+  "fieldLog": "Ziggy's cream coat with a lime collar and bandana is a beacon in the meadows, often leading adventurers to hidden treasures. His presence is a reminder that even the smallest creature can make a big impact.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "meadow",
+    "curiosity",
+    "bark"
+  ],
+  "tokenId": 2140,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2140,
+    "name": "Ziggy",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "a19a3d458e16a9c3bdea1c7efeb957a2b61414ae3374c73088d00f6a72317162",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:20.337Z"
+}

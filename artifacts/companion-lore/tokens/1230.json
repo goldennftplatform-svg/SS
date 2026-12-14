@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Sunset Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Lark, a black cat with a ginger coat, was born under the cascade of a sunset. Her eyes, a striking blue, reflect the wisdom of the ancient tombs. She roams the Golden Acropolis, curious about the secrets it holds.",
+  "fieldLog": "Lark was spotted near the Temple of Apollo, observing the priests with a keen eye. Her presence is often a sign of impending change or discovery.",
+  "motto": "Curiosity guides the path.",
+  "tags": [
+    "cat",
+    "sunset",
+    "guardian"
+  ],
+  "tokenId": 1230,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1230,
+    "name": "Lark",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "3ecfdddf4b089016a2abff2d7ff349c519d88058a0936d389586b0cd14fd3c1c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:25.734Z"
+}

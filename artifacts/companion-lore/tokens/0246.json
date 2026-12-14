@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Liquidity Cat",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Jasper, the onyx tabby with a lime collar, was born in the serene meadows of Olympus. He was destined to guide lost souls back to their homes, a role he took with utmost serenity.",
+  "fieldLog": "Found by the tranquil waters of the Moonlit Pond, Jasper is a gentle guardian who ensures every wag finds its way home. His presence is a comforting reminder of home and safety.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "cat",
+    "onix",
+    "serene"
+  ],
+  "tokenId": 246,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 246,
+    "name": "Jasper",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9a79e3c801548c339f85e0587930876412d7ec63ec798638f44b04b4e0a6208f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:49.099Z"
+}

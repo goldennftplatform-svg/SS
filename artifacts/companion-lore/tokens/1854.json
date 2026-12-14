@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Swift Paws",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Maple roams the lush meadows of Olympus, using her sharp instincts and quick reflexes to navigate the ever-changing landscape. Her curious nature and agility make her a valuable companion to the gods and heroes alike.",
+  "fieldLog": "Maple's keen senses and lightning-fast movements make her a reliable scout. Her presence ensures that any danger is swiftly identified and addressed.",
+  "motto": "Swift paws, final settlement.",
+  "tags": [
+    "scout",
+    "curiosity",
+    "agility"
+  ],
+  "tokenId": 1854,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1854,
+    "name": "Maple",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Teal",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "92d1b153e1d58f8c7b066cbc4ae2a5dba75486d2f12bfeb0010a59b42e97c28d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:41.094Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Quill the Tabby",
+  "epithet": "Whiskered Watchman",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Born in the shadow of the Marble Temple, Quill patrols the sacred grounds, ensuring the privacy and sanctity of the paths.",
+  "fieldLog": "Quill, the vigilant tabby, has observed and recorded the comings and goings of visitors to the Marble Steps.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "watchful",
+    "whiskered",
+    "temple"
+  ],
+  "tokenId": 2165,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2165,
+    "name": "Quill",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "c4fbd48c7e2b97a49c8697e026e86807c6bd651d8563a26c376fe943e4d181e6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:54.626Z"
+}

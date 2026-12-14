@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Basil was found as a kitten beneath the steps of a grand marble temple, his ginger coat and amber eyes catching the light of the sun. Ever since, he has been the governor of the Golden Acropolis, ensuring every quest is approved and every task is completed with diligence.",
+  "fieldLog": "Basil's presence is felt in the marble halls of the Golden Acropolis. His steadfast nature ensures that every mission is met with a sense of duty and honor. A true symbol of the city’s strength.",
+  "motto": "Doge knows: steadfast duty.",
+  "tags": [
+    "cat",
+    "marble",
+    "governor"
+  ],
+  "tokenId": 230,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 230,
+    "name": "Basil",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "3d2fcfcfff2ecfa013cc99c377df10550891c020f771af9bbc7b86f474f1919e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:27.036Z"
+}

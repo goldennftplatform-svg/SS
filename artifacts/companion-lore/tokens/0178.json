@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "Mapmaker's Husky",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Echo roamed the vast meadows of Olympus, often seen with a map tucked into its lilac coat, meticulously charting the landscape. Its odd eyes held secrets of the terrain, guiding adventurers through the maze-like gardens.",
+  "fieldLog": "Discovered Echo at the northern edge of the garden, its odd eyes gleaming with knowledge as it led a group of travelers to hidden paths. Its presence is both enigmatic and reassuring.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "Map",
+    "Meadow",
+    "Explorer"
+  ],
+  "tokenId": 178,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 178,
+    "name": "Echo",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Lilac",
+    "eyes": "Odd Eyes",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "8f14ceb8df16da58fdf7fd3cece287cec739d460e1168850d486628eb3a51d1b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:11.201Z"
+}

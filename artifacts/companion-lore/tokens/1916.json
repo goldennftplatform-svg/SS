@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Map-Meister",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Born under the watchful gaze of the gods, Waffles was destined to uncover ancient secrets. Curious by nature, this black cat with a creamy coat embarked on countless quests to map the realms of Olympus.",
+  "fieldLog": "Waffles, the cat with the leather collar and scarf, has charted the hidden paths of the Mythic Aura, leaving maps behind for future adventurers to follow.",
+  "motto": "Map the unknown, know the map.",
+  "tags": [
+    "mythic",
+    "curious",
+    "adventurer"
+  ],
+  "tokenId": 1916,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1916,
+    "name": "Waffles",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "4c2a732416dc59c42879e609ff995691364eb8730d5d4ceefd66f3d3c7d0bab6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:09.132Z"
+}

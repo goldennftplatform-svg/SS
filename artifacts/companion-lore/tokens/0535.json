@@ -1,0 +1,38 @@
+{
+  "title": "Comet",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Comet was born in the golden light of dawn, destined to carry messages swiftly across Olympus. With a heart as pure as its coat, it never falters in its duties.",
+  "fieldLog": "Comet, with its goggles and snow-white coat, is a sight to behold in the cascade of sunset. Its speed and reliability make it a trusted courier for the gods.",
+  "motto": "Swift and True",
+  "tags": [
+    "Courier",
+    "Speed",
+    "Reliability"
+  ],
+  "tokenId": 535,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 535,
+    "name": "Comet",
+    "tier": "Legendary",
+    "points": 21,
+    "species": "Parrot",
+    "breed": "Macaw",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "3694cc4d58fda7c7b9114a1e6d3882ad5768a401e95797a3d4564db353bc9d7a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:47.743Z"
+}

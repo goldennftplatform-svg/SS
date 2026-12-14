@@ -1,0 +1,38 @@
+{
+  "title": "Lark the Fennec",
+  "epithet": "Mapmaker of the Meadows",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Lark, a fennec fox with sage fur and blue eyes, roamed the vast meadows of Olympus, always seeking new paths and hidden treasures. Her keen curiosity led her to create detailed maps, which she hid within the very fabric of the meadow's landscape.",
+  "fieldLog": "Her scarf, a gift from the gods, helps Lark navigate the winding paths of the meadows, revealing secret spots and ancient landmarks. Each map she creates is a precious artifact, guiding adventurers through the labyrinth of fields and flowers.",
+  "motto": "Nakamoto knows: the quiet cartographer who hid the first map inside a block.",
+  "tags": [
+    "fox",
+    "map",
+    "meadow"
+  ],
+  "tokenId": 1828,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1828,
+    "name": "Lark",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Fox",
+    "breed": "Fennec",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "5ad712c54208b84fc6ea3cb1c2d5cfdb1fbe440220e4bb0bef765f48fed5ae28",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:04.278Z"
+}

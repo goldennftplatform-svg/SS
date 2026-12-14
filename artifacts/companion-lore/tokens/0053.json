@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Sphynx of the Green Gaze",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Wren, a Sphynx cat with a green gaze, roamed the lush gardens of Olympus Meadow. Her curiosity often led her to uncover hidden paths and secrets among the flora.",
+  "fieldLog": "Wren, the enigmatic cat, was spotted navigating the intricate pathways of the gardens, her green eyes gleaming with a mischievous curiosity.",
+  "motto": "No rug pulls in the gardens.",
+  "tags": [
+    "curious",
+    "garden",
+    "sphynx"
+  ],
+  "tokenId": 53,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 53,
+    "name": "Wren",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "338d1fb1a56e6c48d0b17b5fd284505b463adfa8f748c24d3711ed55d6e9b372",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:06.383Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "River Runner",
+  "epithet": "Swiftcurrent",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Yarrow, an epic axolotl, was born in the lush gardens of Olympus Meadow, where the rivers flow with stories waiting to be told. Her pink and creamy coat, adorned with copper eyes, make her a sight to behold as she swims through the verdant landscape.",
+  "fieldLog": "Yarrow, the river runner, has been spotted in the winding streams of the Gardens, delivering the latest scoop before the bell rings. Her playful nature and keen eyesight make her a valuable companion for those seeking the truth.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "river",
+    "scoop",
+    "truth"
+  ],
+  "tokenId": 418,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 418,
+    "name": "Yarrow",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Axolotl",
+    "breed": "Pink",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "72804fb252a4b8fe7643b87024ba3d130b8293f44c21f2b112c63e8dccc68841",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:59.776Z"
+}

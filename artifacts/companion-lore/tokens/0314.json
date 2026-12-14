@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Basil was born under the golden glow of the Acropolis, where he learned the art of turning a simple bark into a beacon of light, guiding the pack through the darkness of the labyrinthine city.",
+  "fieldLog": "Found in the shadowed corners of the Golden Acropolis, Basil's star charm glows with a faint light, illuminating the path for adventurers in need of a faithful companion.",
+  "motto": "One bark, thousand lights.",
+  "tags": [
+    "dog",
+    "dalmatian",
+    "mythic"
+  ],
+  "tokenId": 314,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 314,
+    "name": "Basil",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "438469cc149ea2586bc27f902e6af0f981a1f0e32114456d6af4f3e61f258a8e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:25.168Z"
+}

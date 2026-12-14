@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Pack Scout",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Nutmeg roamed the verdant meadows of Olympus, using her keen senses to guide the companions. Her golden coat and green eyes shone like the dawn, making her a beacon in the light.",
+  "fieldLog": "Found among the wildflowers, Nutmeg’s tuxedo pattern and curious gaze mark her as a rare and agile scout. Her presence ensures the safety and direction of any party.",
+  "motto": "No rug pulls in the meadow.",
+  "tags": [
+    "curious",
+    "agile",
+    "beacon"
+  ],
+  "tokenId": 138,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 138,
+    "name": "Nutmeg",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "f27723a2a7926a2cb5e301932a6826b9496564964c6e2a0d07c4157975a51149",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:12.819Z"
+}

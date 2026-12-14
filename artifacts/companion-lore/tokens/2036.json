@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Starlit Watcher",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Ginger roamed the Starry Grove, where the stars whispered secrets to the night. A Shiba with onyx coat and amber eyes, he learned the joy of laughter under the watchful gaze of the cosmos.",
+  "fieldLog": "Discovered near the celestial river, Ginger’s presence is marked by the golden collar and star charm, signifying his role as a guardian of laughter and light.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "laughter",
+    "guardian",
+    "star"
+  ],
+  "tokenId": 2036,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2036,
+    "name": "Ginger",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "206518d76f65b1d70116b05cc2642d275d951fdde472d20f815f2af29d3cb797",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:56.201Z"
+}

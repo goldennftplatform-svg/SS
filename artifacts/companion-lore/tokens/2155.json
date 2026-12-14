@@ -1,0 +1,38 @@
+{
+  "title": "Starry Governor",
+  "epithet": "Clean Hands, Loud Paws",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Uma, a serene Maine Coon with ginger coat and green eyes, was found in the shadows of the Starry Grove. Known for her wise and composed demeanor, she soon became the governor of the region, overseeing the stars and guiding the spirits of the night.",
+  "fieldLog": "Uma, the serene governor, watches over the celestial pathways, ensuring that the stars align for all who seek guidance in the night. Her presence is a beacon of peace and wisdom in the Starry Grove.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "serene",
+    "governor",
+    "starry"
+  ],
+  "tokenId": 2155,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2155,
+    "name": "Uma",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "39496722f6bc2960142a0bc2c4a6c6fac99216ee6b4b415c583a73dc8eda230d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:41.273Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Comet",
+  "epithet": "Governing Star",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Comet was found by the Astronomer of the Starry Grove, who saw in its gaze a calm and steady presence. The cat quickly became a trusted advisor, guiding the grove with a serene wisdom.",
+  "fieldLog": "Comet’s presence in the grove is a sign of harmony and balance, often seen pacing the paths under the starlight. Its sage wisdom is sought after by travelers and locals alike.",
+  "motto": "Harmony in the stars guides us.",
+  "tags": [
+    "serene",
+    "astronomy",
+    "wisdom"
+  ],
+  "tokenId": 318,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 318,
+    "name": "Comet",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "6903ef8d6675d7a2b38f3914e453c76a07a25892f902ab42b97c982dfb9229bf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:31.264Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Scented Hare",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born under the golden rays of the Acropolis, Bloom’s keen sense of smell guides her through the gardens, where she finds the rarest blooms and most elusive scents.",
+  "fieldLog": "Bloom’s nose leads her to the rarest flowers, making her a master of the Golden Acropolis’s hidden treasures. Her curiosity knows no bounds, always seeking the next fragrant adventure.",
+  "motto": "Nose to the ground, heart to the sky.",
+  "tags": [
+    "scent",
+    "curiosity",
+    "flower"
+  ],
+  "tokenId": 1391,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1391,
+    "name": "Bloom",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "fa9e12d8a9d247b607afcd7caa071110b7e1ac2a1b71288652b61ceedffb5a7d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:26.785Z"
+}

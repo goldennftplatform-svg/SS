@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Sable Star",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Dune was found wandering the fields of Olympus Meadow, his ginger coat and copper eyes hinting at a mysterious past. His presence brought a sense of curiosity and playfulness to the meadow, as if the sun itself had taken feline form to observe the world below.",
+  "fieldLog": "Dune's presence in the Golden Acropolis is marked by his inquisitive nature and the way he often disappears, leaving only a trail of curious paw prints and a scarf adorned with the symbols of the meadow.",
+  "motto": "Curiosity paws everything",
+  "tags": [
+    "curious",
+    "playful",
+    "mystical"
+  ],
+  "tokenId": 2087,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2087,
+    "name": "Dune",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "4a5d444fa907ac06662ad0f6d29b7f0408b90c8d43b9f92063844dc1a7aba259",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:06.835Z"
+}

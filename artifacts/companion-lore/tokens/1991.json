@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born under the marble temples of Olympus, Maple was found meowing by the sacred river. The gods, amused by her Siamese curiosity, granted her the ability to run swiftly and deliver news with unparalleled speed.",
+  "fieldLog": "Maple's Siamese agility and green eyes allow her to navigate the Golden Acropolis with ease, often seen racing through the marble pathways with a flower in tow, carrying important news.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "river",
+    "news",
+    "speed"
+  ],
+  "tokenId": 1991,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1991,
+    "name": "Maple",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "67bf0767e67d7d557ef30595a8de4e463912583ce7e68d85cb235ac59bed9bdf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:53.880Z"
+}

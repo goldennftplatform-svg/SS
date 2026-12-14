@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Meadow Messenger",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Truffle, a tuxedo cat with a cream coat and blue eyes, roams the meadows of Olympus, delivering messages and tidbits of information with unparalleled speed and precision.",
+  "fieldLog": "Truffle, the meadow messenger, is often seen dashing through the fields, bandana in tow, delivering critical news and gossip to the gods before they have time to react.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "meadow",
+    "messenger",
+    "speed"
+  ],
+  "tokenId": 1199,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1199,
+    "name": "Truffle",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "70f2100ccfb9488b8ebcd434bf46b348c4302424f79205e654abe40c02c044a9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:41.905Z"
+}

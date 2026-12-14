@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Honest Guard",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Truffle was born under the marble steps of the ancient temple, where he guarded the sacred stones that kept the balance of the city. His amber eyes, like amber coins, watched over the wealth and secrets of the temple.",
+  "fieldLog": "Truffle roams the marble steps, ensuring the safety of the sacred stones. His presence is a reminder of the honesty and integrity that must be upheld in the city.",
+  "motto": "Guarding with honest paws.",
+  "tags": [
+    "honesty",
+    "guardian",
+    "temple"
+  ],
+  "tokenId": 954,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 954,
+    "name": "Truffle",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "cc000c82c3fa37f03bc3a129a4054a14b8e1faaebc4221fbf0d0b3111e0c5d13",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:43.943Z"
+}

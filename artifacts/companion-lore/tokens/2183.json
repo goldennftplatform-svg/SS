@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Pork",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Juniper, an epic axolotl of the Pink breed, was discovered in the cool waters of Olympus Meadow. Her lilac coat and amber eyes make her a unique and vigilant guardian of the meadow's tranquility.",
+  "fieldLog": "Juniper, the Pink axolotl, is often spotted in the Gardens of Olympus, where her keen senses help her identify and prevent any disturbances or threats to the meadow’s serenity.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "guardian",
+    "watchful",
+    "axolotl"
+  ],
+  "tokenId": 2183,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2183,
+    "name": "Juniper",
+    "tier": "Epic",
+    "points": 18,
+    "species": "Axolotl",
+    "breed": "Pink",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "b869dd12a9bf219428a0fff53b478f2f0096673de5e19b37142a06b387820d71",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:19.792Z"
+}

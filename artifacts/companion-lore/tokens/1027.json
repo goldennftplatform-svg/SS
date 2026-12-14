@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Liquidity Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Fig, a playful Maine Coon with cream fur and blue eyes, was born under the shimmering light of the Moonlit Pond. His coat, thick and soft, is a beacon of warmth in the night.",
+  "fieldLog": "Spot Fig's playful nature and mischievous antics as he patrols the Moonlit Pond, ensuring every lost wag finds its way back home. His keen senses and quick reflexes make him a valuable guardian of the pond's mysteries.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "maine coon",
+    "moonlit"
+  ],
+  "tokenId": 1027,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1027,
+    "name": "Fig",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "7fa5bad3926a5948fe06c05e02c7b10a6f904a7f8a23a112c91f5f6a3636239f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:27.706Z"
+}

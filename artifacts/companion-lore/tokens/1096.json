@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Vesper is a rare Lop rabbit with a maple coat, known for her unwavering dedication to the morning dispatch. Her green eyes gleam with a steadfast resolve, ensuring her messages are delivered with precision and speed.",
+  "fieldLog": "Vesper, the silver messenger, carries the weight of Olympus's trust, delivering messages swiftly and without fail. Her cascade sunset background marks the path of her daily missions.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "courier",
+    "rabbit",
+    "morning"
+  ],
+  "tokenId": 1096,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1096,
+    "name": "Vesper",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "847b8d88b68339bb33a76c613fadf95f7baec0f3f427253128ddb969203d17ff",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:07.122Z"
+}

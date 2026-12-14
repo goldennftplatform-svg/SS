@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Masked Monk",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Miso was found as a kitten under the Golden Acropolis, his ginger coat blending with the cascade sunset. He quickly adapted to the mystic life, adopting the role of the masked monk who guards the path to privacy and security.",
+  "fieldLog": "Miso's presence ensures the safety of travelers navigating the perilous paths of the Golden Acropolis. His amber eyes pierce the shadows, keeping watch as he guides the way.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "mask",
+    "sunset"
+  ],
+  "tokenId": 1109,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1109,
+    "name": "Miso",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "1810b3820e9c751753551a7e84d6d7ef91ad184a92d57f1b21b693b03d5b18d7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:26.851Z"
+}

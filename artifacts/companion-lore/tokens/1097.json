@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Minted Meow",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Maple, a common tabby with a cream coat, was found wandering the golden fields of Olympus Meadow. Curious by nature, she soon became a beloved meow among the denizens of the Golden Acropolis.",
+  "fieldLog": "Maple, with her amber eyes and leather collar, roams the Golden Acropolis, always inquisitive and seeking adventure in the grand halls and gardens.",
+  "motto": "Seek and find, meow and know",
+  "tags": [
+    "curious",
+    "tabby",
+    "meadow"
+  ],
+  "tokenId": 1097,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1097,
+    "name": "Maple",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "3d144d3bc6110c3717a33b603bb485d273b91763453f3add7b08d02d8ca0cbf8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:08.601Z"
+}

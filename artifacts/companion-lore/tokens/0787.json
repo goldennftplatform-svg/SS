@@ -1,0 +1,38 @@
+{
+  "title": "Wren the Watchful",
+  "epithet": "the Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Wren, a ginger lop rabbit with a copper gaze, was found scavenging the ancient ruins of the Golden Acropolis. Her keen eyes and nimble ears quickly earned her a place as the pack scout, turning a single bark into a chorus of warnings and alerts.",
+  "fieldLog": "Wren's bandana often bears the imprint of the marble temple's steps, marking her as the watchful one who ensures the safety of the pack and the secrets of the Acropolis remain safeguarded.",
+  "motto": "One bark, a thousand lights.",
+  "tags": [
+    "watchful",
+    "scout",
+    "rabbit"
+  ],
+  "tokenId": 787,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 787,
+    "name": "Wren",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "1319a28ecb17bd154c9da039fbdb398a71c0e9563d154f05ead3ab9b35c6e3aa",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:45.539Z"
+}

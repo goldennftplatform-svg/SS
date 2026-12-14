@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Silver Messenger",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Mochi roams the Gardens of Olympus, delivering messages and treasures with unwavering loyalty. His amber eyes gleam with the promise of a job well done.",
+  "fieldLog": "In the dawn's early light, Mochi dashes through the Gardens, his lilac coat shimmering. His steady gait ensures no message is ever delayed.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "messenger",
+    "loyalty",
+    "dawn"
+  ],
+  "tokenId": 1866,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1866,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "051eee86eeabf8796d7a2849ae56b3a8fa0eab16b9b383a9489df80e9f8e98a6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:58.503Z"
+}

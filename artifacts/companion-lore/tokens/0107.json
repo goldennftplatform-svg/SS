@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Oracle's Pup",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Pebble was found near the ancient marble temple, his eyes blue as the sky and coat sage as the sacred groves. The priests of Athena took him in, believing he was a messenger of the gods.",
+  "fieldLog": "Pebble is often seen pacing near the marble steps, his presence a calm amidst the bustling activity. His sage coat and blue eyes make him a striking figure in the Golden Acropolis.",
+  "motto": "Silent wisdom guides.",
+  "tags": [
+    "serene",
+    "oracle",
+    "dog"
+  ],
+  "tokenId": 107,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 107,
+    "name": "Pebble",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "89fb017bb011d17bdb9ea8540878a70c879f6ee7f8af271a032510b68613d9c6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:28.830Z"
+}

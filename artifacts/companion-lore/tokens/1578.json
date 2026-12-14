@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Maple-Coated Sniffer",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born amidst the rolling green meadows of Olympus, Yarrow the Tabby cat roams the fields with a keen sense of curiosity and a nose for adventure.",
+  "fieldLog": "In the heart of the meadows, Yarrow the Maple-Coated Sniffer marks his territory with playful pounces and curious sniffs, ensuring no scent goes unexplored.",
+  "motto": "No scent in the meadows goes unexplored.",
+  "tags": [
+    "curious",
+    "sniffer",
+    "meadow"
+  ],
+  "tokenId": 1578,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1578,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "1304baaccad29d743373ae0fbfb4b4dd1f492fc6ad6ca277690e972313d8ebb6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:06.216Z"
+}

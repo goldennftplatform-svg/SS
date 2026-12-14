@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Maple Whisper",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Lark was born in the heart of Olympus Meadow, where the green and gold fields stretch as far as the eye can see. Her shiba breed is known for its sharp senses and loyalty, traits that Lark carries with her as she explores the meadow.",
+  "fieldLog": "Lark's keen green eyes and map-like coat make her a natural guide in the vast meadows. Her presence is often heralded by the soft rustle of leaves as she scampers about, seeking new trails and hidden treasures.",
+  "motto": "Maple paths lead to new places.",
+  "tags": [
+    "meadow",
+    "shiba",
+    "explorer"
+  ],
+  "tokenId": 387,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 387,
+    "name": "Lark",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "11fec510ecb72705b013f8a449f963adf6e4c0af0882b6184b80a716892e0023",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:14.716Z"
+}

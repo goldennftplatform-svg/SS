@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Pack Scout Shib",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Poppy was found scavenging near the grand marble temple, her charcoal coat and green eyes hinting at a wild past. She quickly proved her worth as the pack scout, turning a single bark into a chorus of barks that echoed through the halls of Olympus.",
+  "fieldLog": "Witnessed Poppy's transformation of a single bark into a chorus, resonating through the Golden Acropolis. Her curious nature and steadfast loyalty make her an invaluable ally.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "pack",
+    "scout",
+    "poodle"
+  ],
+  "tokenId": 160,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 160,
+    "name": "Poppy",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "3015febdb42283ac18a21fc46134383bb29f854c7cbfaca97053157cbbca6a2d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:45.107Z"
+}

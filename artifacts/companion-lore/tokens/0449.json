@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Whiskered Watcher",
+  "domain": "Moonlit Pond",
+  "temperament": "watchful",
+  "origin": "Hazel, a rare tabby cat with charcoal fur and amber eyes, prowls the shadows of the Moonlit Pond. She was born to protect the private path through the grass, a secret passage known only to those who seek it.",
+  "fieldLog": "Hazel has been sighted near the Moonlit Pond, her quick movements and keen eyesight making her a formidable guardian of the hidden path. Her presence is a warning to intruders, a silent sentinel in the night.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "shadow",
+    "guardian",
+    "night"
+  ],
+  "tokenId": 449,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 449,
+    "name": "Hazel",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "9f901e341c21f8198ee35c73bf36a83219b3941051f4e360a7eab94984de6dbc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:44.765Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the lush fields of Olympus Meadow, Clover was found by the gods themselves, tasked with ensuring the integrity of every scoop of ambrosia. As the block-by-block keeper, Clover ensures every portion is genuine and heartfelt.",
+  "fieldLog": "Found in the heart of Olympus Meadow, Clover’s presence is a testament to the gods' trust in its role as the block-by-block keeper. Its keen eyesight and meticulous nature ensure the purity of every ambrosia serving.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "gods",
+    "ambrosia",
+    "keeper"
+  ],
+  "tokenId": 1466,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1466,
+    "name": "Clover",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "a12c5e29de1a2b7ac3b87f14ffee5aaae174dffeda2b5bcdf40cd60e7b83ec0e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:22.069Z"
+}

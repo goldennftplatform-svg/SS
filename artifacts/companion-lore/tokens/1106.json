@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Proof of Scoop",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Willow was born in the heart of Olympus Meadow, where the fields of green are as vast as the sky above. Her onyx coat and piercing green eyes make her a beacon in the meadow's twilight.",
+  "fieldLog": "Willow, the pack scout, has been seen turning a single bark into a chorus of headlights, illuminating the path for her companions.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "dog",
+    "pug",
+    "myth"
+  ],
+  "tokenId": 1106,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1106,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "8f90e400c6999512aea74362ff7207ea136474cdcd5d755822c0bb68e373d7d8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:22.555Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Honest Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Acorn, a golden dog of the Golden breed, was born under the watchful eye of the gods on the Golden Acropolis. His charcoal coat and blue eyes reflect his steadfast nature and connection to the realm of wealth and honor.",
+  "fieldLog": "In the shadow of the Acropolis, Acorn patrols the golden fields, his presence a reminder of the immutable truth and the value of honest effort. His serene demeanor and keen senses make him a trusted guardian and advisor.",
+  "motto": "Honesty is the best coin.",
+  "tags": [
+    "dog",
+    "golden",
+    "watchful"
+  ],
+  "tokenId": 294,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 294,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "157b156e4ef0e0f34a78c2613448ae17dab8fc041d0b71c2c4e7db0f82429318",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:57.046Z"
+}

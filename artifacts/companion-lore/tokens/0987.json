@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Golden Onyx",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Mochi, a Golden axolotl with onyx coat, hails from the mystical Starry Grove, where the stars whisper ancient secrets and the night is alive with wonder.",
+  "fieldLog": "Mochi, with its green eyes aglow, was discovered in the shimmering waters of the Starry Grove, where it plays among the starlight and the dreams of the night sky.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "axolotl",
+    "onyx",
+    "starry"
+  ],
+  "tokenId": 987,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 987,
+    "name": "Mochi",
+    "tier": "Epic",
+    "points": 18,
+    "species": "Axolotl",
+    "breed": "Golden",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "dba2d970ae474cd62002416924f58385e20349aff9385c75944a2f879a01c1f6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:31.413Z"
+}

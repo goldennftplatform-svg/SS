@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Sage Poodle",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Sorrel was born under the golden rays of Olympus, her pearly white coat tinged with sage, as if the sun had kissed her. Her eyes, a warm copper, reflect her keen curiosity and unwavering loyalty.",
+  "fieldLog": "Sorrel, the pack scout, navigates the Golden Acropolis with a sage wisdom, turning a single bark into a chorus of headlights, guiding adventurers with her steadfast presence.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curious",
+    "loyal",
+    "guide"
+  ],
+  "tokenId": 1271,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1271,
+    "name": "Sorrel",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Sage",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "c5a040e2e1b1a5230f860db468b0c4a3cc8cd76d4e394f4d98fb7e5966d5570d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:26.979Z"
+}

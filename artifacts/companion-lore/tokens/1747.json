@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Mascot of the Marble Steps",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Opal, a golden dog with a green gaze, was found wandering near the ancient marble temple. Since then, he has been a steadfast guardian of the private path, always eager to explore and protect.",
+  "fieldLog": "Spotter for the Marble Steps, Opal often leads adventurers through the hidden paths, keeping a watchful eye out for danger and sharing his knowledge of the temple’s secrets.",
+  "motto": "Curiosity leads the way.",
+  "tags": [
+    "guardian",
+    "explorer",
+    "temple"
+  ],
+  "tokenId": 1747,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1747,
+    "name": "Opal",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "9296099f07a96b60c28be07e6817af577903f7a1c1bbbe87bb236cc24b04ab6c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:06.047Z"
+}

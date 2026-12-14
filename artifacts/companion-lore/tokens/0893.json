@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Mapmaker",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Acorn was born under the golden light of Olympus Meadow, where the mapmaker gods left a legacy of precision and detail. She learned to navigate the mystical landscapes from a young age, her calico fur a canvas of the meadows and mountains.",
+  "fieldLog": "Acorn's green eyes gleam with the wisdom of ages, her mapmaker's goggles guiding her through the most intricate of landscapes. She marks the path for heroes with the precision of the gods themselves.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "map",
+    "navigation",
+    "wisdom"
+  ],
+  "tokenId": 893,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 893,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "09762cd7128512539f54747afef9639f6b1790760754f9c65d1652a0355e9b1e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:15.277Z"
+}

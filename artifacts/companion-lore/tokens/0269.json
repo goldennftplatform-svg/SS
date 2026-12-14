@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "The Oinker of Olympus",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Dune, a rare terrier with onyx coat and copper eyes, was born in the lush gardens of Olympus Meadow. With a mischievous nature, Dune roamed the fields, always on the lookout for trouble or mischief to stir.",
+  "fieldLog": "Dune, the playful terrier of the Golden Acropolis, was spotted sniffing around the sacred olive groves, his onyx coat gleaming under the golden sun. His copper eyes sparkled with curiosity as he played with the nymphs of the meadow.",
+  "motto": "Sniffing out trouble, fast paws, final settlement.",
+  "tags": [
+    "terrier",
+    "mythical",
+    "mischievous"
+  ],
+  "tokenId": 269,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 269,
+    "name": "Dune",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "c628d85d0b57cc6b596968456967ef8e98c32ac71f75d83716a467aa47ab12a7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:21.314Z"
+}

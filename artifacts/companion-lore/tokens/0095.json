@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Silver Messenger",
+  "domain": "Mythic Aura",
+  "temperament": "steadfast",
+  "origin": "Jasper, a tuxedo cat with striking blue eyes, roamed the Mythic Aura, delivering messages with unwavering precision. Known for his cleanliness and punctuality, he was a favored courier in the Olympian courts.",
+  "fieldLog": "Jasper, the Mythic Aura’s steady messenger, was last seen scurrying through the golden acropolis, his gait silent yet purposeful. His blue eyes glinted under the watchful gaze of the gods, ensuring no message was ever delayed.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "courier",
+    "precision",
+    "stability"
+  ],
+  "tokenId": 95,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 95,
+    "name": "Jasper",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "5ccaeb7d3d7ccc8dadcee47acc8a17823e60881850ba97f2d2dc21ddfc93a9e5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:10.880Z"
+}

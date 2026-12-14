@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Proof of Scoop",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Born under the watchful gaze of the stars, Pebble, a Dalmatian with onyx coat, was destined to be the pack scout, turning one bark into a thousand headlights.",
+  "fieldLog": "Pebble, the pack scout, has been spotted in the shadows of the Starry Grove, barking signals that light up the night like a thousand headlights.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "bark",
+    "light",
+    "scout"
+  ],
+  "tokenId": 226,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 226,
+    "name": "Pebble",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "a70d55890cefe43158ee9fa1789f2ef1b950604742f69022b47a1784b09413d6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:21.215Z"
+}

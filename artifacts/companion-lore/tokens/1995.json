@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Liquidity Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born in the calm waters of the Moonlit Pond, Opal has always been a guide for lost souls and wagging tails, ensuring every journey returns to its rightful destination.",
+  "fieldLog": "Opal's playful nature and keen eyesight make her a reliable guide in the misty waters, often seen leading wayward spirits back to safety.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "guidance",
+    "water",
+    "mysticism"
+  ],
+  "tokenId": 1995,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1995,
+    "name": "Opal",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "7754d55bc08cda68008d867454a3156f5c93f8f7a50407edb838928616c41f80",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:59.147Z"
+}

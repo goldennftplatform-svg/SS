@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Good-Boy Governor",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Lark, a pug of the Maple coat, was found in the shadows of the Marble Temple. Rescued and trained, he now guards the steps with unwavering loyalty.",
+  "fieldLog": "Lark, the steadfast guardian of the Marble Steps, has been seen patrolling the area with his keen eyes and steady step. His presence is a reassuring constant for all who pass.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "pug",
+    "guardian"
+  ],
+  "tokenId": 1495,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1495,
+    "name": "Lark",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "3b0b508c2f643cea12bdb65c78c908979a5e19ea2e045f9495d438da22d4d1e5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:05.742Z"
+}

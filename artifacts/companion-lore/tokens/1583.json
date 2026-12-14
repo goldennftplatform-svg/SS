@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "The Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Acorn was born in the heart of Olympus Meadow, where he quickly earned the title of 'the good-boy governor' for his unwavering approval of all quests, no matter how absurd.",
+  "fieldLog": "Acorn, the serene husky, is often seen patrolling the meadow, his presence a reassuring balm to adventurers. His approval is sought after for any quest, as he ensures every mission is worth pursuing.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "serene",
+    "approval",
+    "meadow"
+  ],
+  "tokenId": 1583,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1583,
+    "name": "Acorn",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "3ce97e14fe92a27443cd3aa15c74bd82507c27e0a4faf2db064a5725db542589",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:13.595Z"
+}

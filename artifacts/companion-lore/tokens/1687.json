@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Liquidity Lily",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Fern is an axolotl with a pink breed and lilac coat, known for her cascade sunset background. Her odd eyes hint at a mischievous nature.",
+  "fieldLog": "Fern, the legendary liquidity frog, navigates the Moonlit Pond, ensuring every lost wag finds its way back home. Her playful demeanor keeps the waters lively and harmonious.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "pond",
+    "axolotl",
+    "liquid"
+  ],
+  "tokenId": 1687,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1687,
+    "name": "Fern",
+    "tier": "Legendary",
+    "points": 25,
+    "species": "Axolotl",
+    "breed": "Pink",
+    "coat": "Lilac",
+    "eyes": "Odd Eyes",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "91a7efede235bd0cfad1f8b605d53bdbc8766cd959681a2a639593a51be87d5d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:40.256Z"
+}

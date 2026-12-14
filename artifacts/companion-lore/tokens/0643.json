@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Amber Sniffer",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Born under the cascade of a sunset, Thyme's golden coat shimmers like the Acropolis at twilight. Her amber eyes, sharp and watchful, are said to pierce through the shadows of deceit.",
+  "fieldLog": "Thyme's keen senses help the companions navigate the shimmering Acropolis, ensuring no misstep is taken in the realm of shadows and light.",
+  "motto": "Amber eyes see through the night.",
+  "tags": [
+    "watchful",
+    "shimmering",
+    "senses"
+  ],
+  "tokenId": 643,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 643,
+    "name": "Thyme",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "e1678ced528137da6b766c0bb186ef9742be9770be28639b4df3b69eaf2b7d9c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:21.612Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Map-Master",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Sage, a rabbit of the Lop breed with snow-white fur and amber eyes, was born in the tranquil Gardens of Olympus. She roamed the meadows, mapping the terrain with an unerring eye and a gentle heart.",
+  "fieldLog": "Sage’s star charm glows faintly in the night, guiding lost souls through the Gardens. Her presence brings peace and clarity to those in need of direction.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "mystic",
+    "navigator",
+    "peace"
+  ],
+  "tokenId": 1058,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1058,
+    "name": "Sage",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "6549bdd8d7c00195a1067a9e8065205035178b1c72912cdca0598a8b61da879e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:11.846Z"
+}

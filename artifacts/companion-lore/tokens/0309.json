@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Whisker-Witt",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Born in the lush gardens of Olympus Meadow, Juniper was a mischievous kitten with a penchant for playing tricks on the gods and mortals alike. Her playful nature helped ease tensions and bring laughter to the often stern pantheon.",
+  "fieldLog": "Spot Juniper patrolling the garden paths, her onyx coat gleaming under the golden acropolis light. She often wears a leather collar adorned with a star charm, a symbol of her star-crossed adventures.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "playful",
+    "mischievous",
+    "cat"
+  ],
+  "tokenId": 309,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 309,
+    "name": "Juniper",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "97e477a26a9dc435651162152adb20776315aca77de8ddc456b7acbc8c7b6e55",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:18.131Z"
+}

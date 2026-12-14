@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Mapmaker's Whisker",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Born amidst the echoes of ancient marble, Zinnia roamed the steps of a temple, mapping the hidden paths and secrets of Olympus. Her keen curiosity led her to discover the first map, etched within the very stone of the temple.",
+  "fieldLog": "Found in the shadowed alcove of the Marble Steps, Zinnia's golden coat and green eyes shimmer in the flickering light. Her bandana, a nod to her role, hints at the mysteries she uncovers.",
+  "motto": "Maps are for those who seek the unseen.",
+  "tags": [
+    "map",
+    "fox",
+    "curiosity"
+  ],
+  "tokenId": 915,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 915,
+    "name": "Zinnia",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "d6850d9c6c851ccf83b16a0d999b1b3135475649ff9ae5211ef2f697eeffd2d1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:47.445Z"
+}

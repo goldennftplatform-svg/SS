@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "The Silent Scribe",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Mochi, a golden dog with a lilac coat, was born in the heart of the Golden Acropolis. Its eyes, a warm copper hue, reflect its calm and observant nature.",
+  "fieldLog": "Mochi was seen patrolling the marble temple's periphery, its serene presence marking the boundaries of the sacred grounds. Its steady gaze never wavers, ensuring the sanctity of the domain.",
+  "motto": "In stillness, the truth is found.",
+  "tags": [
+    "serene",
+    "observant",
+    "golden"
+  ],
+  "tokenId": 1432,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1432,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "011f975963fe896760d5a1bf2eea67cbdae47bcc1e2d74781ef717bacd7cfd47",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:27.996Z"
+}

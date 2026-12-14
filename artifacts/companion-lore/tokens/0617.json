@@ -1,0 +1,38 @@
+{
+  "title": "Wren the Jester",
+  "epithet": "Green Signal Guardian",
+  "domain": "Mythic Aura",
+  "temperament": "playful",
+  "origin": "Wren, a corgi with a charcoal coat, was born under the Mythic Aura. Known for her mischievous spirit, she taught Olympus to embrace laughter and find humor in even the most chaotic situations.",
+  "fieldLog": "Wren, the playful corgi, roams the Mythic Aura, often seen in a bandana, leaving a trail of giggles and smiles. Her charm and jest have made her a beloved figure in Olympus.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "corgi",
+    "playful",
+    "jester"
+  ],
+  "tokenId": 617,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 617,
+    "name": "Wren",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "c78bf216792d84ff609cee4978a6a603abc1de6a94b8c5f214ff3fdb9d99dffa",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:44.842Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Proof of Scoop",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Sorrel was born under the watchful gaze of the marble temple, where he learned the importance of loyalty and truth.",
+  "fieldLog": "Sorrel, a shiba with a lime collar, is often seen patrolling the marble steps with a steady gaze, ensuring the integrity of the kennel.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "loyalty",
+    "honesty",
+    "watchfulness"
+  ],
+  "tokenId": 151,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 151,
+    "name": "Sorrel",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "0cab55a0fe86e9013db5d265e6f36e9b8ac0050b4402518ce5ba2bedfa28d341",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:32.199Z"
+}

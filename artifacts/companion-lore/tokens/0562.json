@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Green Signal Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Jasper, a playful husky with a teal collar and a green eye, was born under the golden light of Olympus. His unique coat, a blend of warm reds and oranges, mirrors the cascade sunset that bathes the Acropolis in its golden glow.",
+  "fieldLog": "Jasper, the Green Signal Guardian, roams the Golden Acropolis, his playful nature keeping the pathways safe and the spirits light. His bandana and cascade sunset background make him a vibrant sight in the realm.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "playfulness",
+    "sunset",
+    "guardian"
+  ],
+  "tokenId": 562,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 562,
+    "name": "Jasper",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "107195c8212047f7e72ce1074a10b211d59c7a8b99ead95c3d2e43282a58128e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:26.519Z"
+}

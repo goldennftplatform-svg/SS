@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "Pack Scout",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Echo roamed the meadows of Olympus, learning the secrets of the gods and the whispers of the wind. Her keen senses and playful nature make her the perfect scout for the Companions.",
+  "fieldLog": "Echo's curious nature allows her to spot hidden paths and gather information swiftly, making her invaluable to the team on their quest through the realms.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "scout",
+    "curious",
+    "playful"
+  ],
+  "tokenId": 1458,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1458,
+    "name": "Echo",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "1768763ac9c175240f09cc3c22a8b0a399cd875cd326c74ab82cc7334e0e2c23",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:09.770Z"
+}

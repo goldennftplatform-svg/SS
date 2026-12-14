@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "The Sniffer",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born in the opulent halls of the Golden Acropolis, Pepper was a curious cat, drawn to the golden treasures and mysteries that surrounded her.",
+  "fieldLog": "Pepper patrols the Golden Acropolis, her ginger fur catching the light as she investigates every nook and cranny for hidden secrets and treasures.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "curious",
+    "golden",
+    "mysteries"
+  ],
+  "tokenId": 951,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 951,
+    "name": "Pepper",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "494b28395ede635a376222d61abb99a30c429be0324d6b6c3026802f30c31713",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:39.212Z"
+}

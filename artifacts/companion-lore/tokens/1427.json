@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Sunlit Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Pine was found under a cascade of golden sunlight, his sleek onyx fur a stark contrast to the warm setting. He is often seen napping in the warmth of the acropolis, watching over the denizens with a steady gaze.",
+  "fieldLog": "Pine, with his tuxedo coat and leather collar, is frequently spotted basking in the golden light of the acropolis. His presence is as calming as it is vigilant.",
+  "motto": "Sunlight and silence bring wisdom.",
+  "tags": [
+    "cat",
+    "tuxedo",
+    "serene"
+  ],
+  "tokenId": 1427,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1427,
+    "name": "Pine",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "a96e4250cb7c846b6fa3270f37155ec9a03af139cd52e76af1a4638ea29924d4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:20.350Z"
+}

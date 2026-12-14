@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Mapmaker's Mutt",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Saffron, a shiba with lilac coat and copper eyes, was born in the Golden Acropolis. She is the quiet cartographer, her steady gaze and paws hidden the first map inside a block.",
+  "fieldLog": "In the Golden Acropolis, Saffron, the steady cartographer, has left her mark. Her lilac coat and copper eyes reflect the golden light, guiding adventurers to their final settlement.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "mapmaker",
+    "shiba"
+  ],
+  "tokenId": 244,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 244,
+    "name": "Saffron",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d087f03bd53eda5c6392f12b9fc49d1e8c983ebebc48881b1dea4e3473c5f6b3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:46.404Z"
+}

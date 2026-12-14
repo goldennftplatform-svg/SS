@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Liquidity Paws",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Maple, a rare Shiba with golden fur and amber eyes, was born under the shimmering stars of the Starry Grove. Known for her mischievous nature, she often plays hide and seek with the forest creatures, but her true calling is to guide lost souls back to safety.",
+  "fieldLog": "Maple’s playful energy and sharp senses make her a valuable ally in the Starry Grove. Her golden coat glimmers in the moonlight, and her flower accessory adds a touch of whimsy to her adventurous spirit.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "starry",
+    "shiba",
+    "paw"
+  ],
+  "tokenId": 1500,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1500,
+    "name": "Maple",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "5fc3ea77ba69c71d1550942cb81f436414654e117dffc572a315fab035465a45",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:13.377Z"
+}

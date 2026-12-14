@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Onyx Guardian",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Vesper was born beneath the marble temple, where shadows danced and whispers echoed. His keen eyes and steady spirit made him the perfect protector of the temple's sacred grounds.",
+  "fieldLog": "Vesper patrols the marble steps with unwavering vigilance, ensuring no intruders disrupt the temple's peace. His presence is both a comfort and a warning to those who seek to enter the hallowed grounds.",
+  "motto": "Guardian of the Marble Steps",
+  "tags": [
+    "guardian",
+    "shiba",
+    "protect"
+  ],
+  "tokenId": 1538,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1538,
+    "name": "Vesper",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "91482b56edf149be74c422c38ae6465b22923d62ba47987fa7d15ae53945de1d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:08.048Z"
+}

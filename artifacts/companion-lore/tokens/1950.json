@@ -1,0 +1,38 @@
+{
+  "title": "Pine the Terrier",
+  "epithet": "Pine the Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Pine was born under the golden light of Olympus, destined to uphold the purity of the sacred grounds. His lineage traces back to the very dogs who have guarded the Acropolis for ages.",
+  "fieldLog": "Pine patrols the Golden Acropolis, ensuring that no impurities or unclean elements taint the sanctity of the domain. His presence is a reassuring beacon of order and cleanliness.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "terrier",
+    "scoopmarshal"
+  ],
+  "tokenId": 1950,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1950,
+    "name": "Pine",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "2b861306d33b8cce2b4ec786079acae9f25f14984f3b13ba0025dc2cd5e314e8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:56.357Z"
+}

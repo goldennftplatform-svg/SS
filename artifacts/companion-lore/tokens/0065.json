@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Sunset Sphynx",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Fern, a rare sphynx with a coat of creamy gold, was born under the cascade of a sunset. Her serene demeanor and sharp intellect have made her a trusted advisor to the gods, often approving quests with a purr of approval.",
+  "fieldLog": "Spot Fern lounging on a golden column at dusk, her green eyes gleaming with wisdom. Approaching her with respect reveals her unique charm and the subtle power she wields over the heavens.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Serene",
+    "Sphynx",
+    "Sunset"
+  ],
+  "tokenId": 65,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 65,
+    "name": "Fern",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "2ede5522958ff020c2e4ac2e20a918670c5ce5a7d6e77b50e5c68a6f71ff6474",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:24.892Z"
+}

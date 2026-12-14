@@ -1,0 +1,38 @@
+{
+  "title": "Kite the Honest",
+  "epithet": "Honest Canine",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Born in the shadow of the Marble Temple, Kite the Honest was raised among the golden ruins, learning the value of trust and integrity from the oldest stones.",
+  "fieldLog": "Kite the Honest, a ginger Dachshund, is often seen patrolling the Golden Acropolis, his laurel accessory a symbol of his role in maintaining the truth and honesty of Olympus Companions.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "integrity",
+    "honesty",
+    "stone"
+  ],
+  "tokenId": 2098,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2098,
+    "name": "Kite",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "b5c5f6d8becc91bae58bc3be01fe7fbaa6c17049f9da54c8de62514615300088",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:21.406Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Rune the Watchful",
+  "epithet": "Silent Sentinel",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Rune patrolled the Golden Acropolis, ensuring the safety of the marble steps and the sacred grounds. His amber eyes, sharp as the morning sun, never missed a shadow or a whisper.",
+  "fieldLog": "Rune's Siamese breed and snow coat make him blend seamlessly into the marble steps of the Golden Acropolis. His leather collar and goggles add a touch of mystery to his vigilant presence.",
+  "motto": "No rug pulls in the Acropolis.",
+  "tags": [
+    "watchful",
+    "marble",
+    "protective"
+  ],
+  "tokenId": 1813,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1813,
+    "name": "Rune",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "41abbb6d8e4534c6454dab9e1b72f4705f14944bc0ad79138ff93acdbb5b70dc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:42.632Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Flower Sniffer",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Bloom roamed the starry groves of Olympus, nosing through the night air to find the sweetest blossoms and the freshest dew. Her keen sense of smell and inquisitive nature made her a guardian of the grove’s floral treasures.",
+  "fieldLog": "Bloom's keen sense of smell helps her discover hidden treasures and protect the delicate flora of the Starry Grove. Her playful nature ensures the grove remains a vibrant and joyful place.",
+  "motto": "Sniffing out the best.",
+  "tags": [
+    "Flower",
+    "Gardens",
+    "Nose"
+  ],
+  "tokenId": 159,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 159,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "ff3d783b7846692bb7b1c44574843b45a3ea7263e287a874e179bc34057e1bd3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:43.596Z"
+}

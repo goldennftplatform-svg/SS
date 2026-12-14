@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the lush gardens of Olympus, Pine's green eyes sparkle with a thirst for adventure and a knack for uncovering hidden stories.",
+  "fieldLog": "Pine dashes through the meadows, sniffing out the latest gossip before delivering it to the hearth of Olympus. A golden cat with a ginger coat, Pine is the first to know and the last to clean up the mess.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "Garden",
+    "Curious",
+    "Gossip"
+  ],
+  "tokenId": 792,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 792,
+    "name": "Pine",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "8c931fe92c23659a2dded8aabb7630683e6ecb4e1ceaef279bb9a90e8d524013",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:52.225Z"
+}

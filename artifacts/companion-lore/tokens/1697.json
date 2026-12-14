@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Scoopmarshal",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Fig, a Shiba with a golden collar, was appointed by the gods to ensure the purity of the marble steps, blocking any attempts at mischief or disorder.",
+  "fieldLog": "Fig, the vigilant guardian of the Marble Steps, has thwarted countless mischievous attempts to defile the sacred stone with mere dust and grime.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "guardian",
+    "marble",
+    "scoop"
+  ],
+  "tokenId": 1697,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1697,
+    "name": "Fig",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "ba5a18e70cf433ba37721b443732f3e4b1d68a5e96aec81cfd94dfd9b5387635",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:54.188Z"
+}

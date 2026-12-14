@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Maple, a serene black cat with a ginger coat and blue eyes, was found lounging in the tranquil fields of Olympus Meadow. The gods, impressed by his wisdom and good nature, bestowed upon him the mantle of the Good-Boy Governor.",
+  "fieldLog": "Maple, the serene cat, is often seen approving quests with a knowing nod, as if he understands the chaos that lies ahead. His presence brings a calming presence to the adventurers, making them feel more at ease.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "serene",
+    "wisdom",
+    "approval"
+  ],
+  "tokenId": 1913,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1913,
+    "name": "Maple",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "900c5ddb6e243880fb75e3c7eaa51f8c08610792697a2a9703aab881ac1f3908",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:05.418Z"
+}

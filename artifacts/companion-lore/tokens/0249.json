@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Silver Courier",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Wren was born at the foot of the Golden Acropolis, where the morning sun casts a warm glow over the city. His golden coat and charcoal stripes are said to be a gift from the gods, marking him as a messenger of speed and precision.",
+  "fieldLog": "Witnessed the early morning dispatch from the Golden Acropolis, ensuring the timely delivery of sacred scrolls to the council. Wren's speed and reliability are unmatched.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "speed",
+    "precision",
+    "messengers"
+  ],
+  "tokenId": 249,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 249,
+    "name": "Wren",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "8703150d1285afd465daa0bdbb00c96309d0629545493fa0481b270dcc510b21",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:53.043Z"
+}

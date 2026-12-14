@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Scooter of Shadows",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Zinnia, a tuxedo cat with onyx coat and green eyes, was born under the golden light of Olympus. Her playful nature and keen senses make her the perfect scout for the companions.",
+  "fieldLog": "Zinnia, the cat of shadows, uses her stealth and sharp senses to gather intelligence. Her presence is as subtle as a whisper, yet her insights are as bright as the acropolis itself.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "scout",
+    "shadow",
+    "acropolis"
+  ],
+  "tokenId": 1436,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1436,
+    "name": "Zinnia",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "f8f65762c9afa17710669d008f449cb72caa3a063a4c1493166aa9752be4e5b5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:34.019Z"
+}

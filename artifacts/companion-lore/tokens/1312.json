@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Scoopmarshal",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Indigo, a steadfast dog with a ginger coat and amber eyes, was born in the grand marble temple of Olympus. His role as the block-by-block keeper ensures every scoop is honest and every step is measured.",
+  "fieldLog": "Indigo patrols the marble steps, ensuring the integrity of each block and the honesty of every scoop. His unwavering dedication is a sight to behold.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "keeper",
+    "honesty",
+    "marble"
+  ],
+  "tokenId": 1312,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1312,
+    "name": "Indigo",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "08a42c6a72a71eddea798d46f2692a46131086a57b32009761900c6609d8fb03",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:28.485Z"
+}

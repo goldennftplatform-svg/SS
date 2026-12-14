@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Maple-Eyed Navigator",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Thyme was born under the watchful gaze of the stars, her green eyes reflecting the night sky. Her quiet and methodical nature led her to become a cartographer, mapping the hidden paths of the Grove.",
+  "fieldLog": "Thyme's starry coat and green eyes make her a beacon of guidance in the twilight of the Starry Grove. Her presence is soothing, and her maps are always accurate.",
+  "motto": "Navigating by the stars",
+  "tags": [
+    "starry",
+    "navigator",
+    "hush"
+  ],
+  "tokenId": 750,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 750,
+    "name": "Thyme",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "13fef401682a1ef07caf702d7a9021e78d9c70d9d1b51b32d7653cd4181bafed",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:53.512Z"
+}

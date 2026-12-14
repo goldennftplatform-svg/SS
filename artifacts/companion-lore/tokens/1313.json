@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Furry Pond",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Truffle was born in the tranquil waters of Olympus Meadow, where the serenity of the pond and the playful nature of cats blend into a unique existence.",
+  "fieldLog": "Truffle, the serenely focused cat, is known to guide lost souls back to safety, ensuring that no wag is left behind in the chaos of Olympus.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "serene",
+    "cat",
+    "pond"
+  ],
+  "tokenId": 1313,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1313,
+    "name": "Truffle",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "1b847d221ed12188b90c2c943f872c0d3f430b34cd82c6cfd2c05adeb128ada8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:29.783Z"
+}

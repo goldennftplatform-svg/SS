@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Jasper, the playful Lop rabbit with a snow-white coat and amber eyes, roams the lush gardens of Olympus Meadow, delivering the latest gossip and rumors before the bell rings.",
+  "fieldLog": "Jasper, the River Runner, zips through the Gardens, leaving a trail of whispered secrets and forgotten messes in his wake. Always the first to bring news, he rarely leaves a clean path behind.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "rabbit",
+    "gossip",
+    "playful"
+  ],
+  "tokenId": 902,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 902,
+    "name": "Jasper",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "0b478748c0fa69c593c2dd3e645fcee3273cd50235c242ab253e30a1e1dca1f7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:28.482Z"
+}

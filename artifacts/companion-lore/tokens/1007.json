@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Bark Transformer",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Yuzu, a Lop rabbit with onyx fur, was born in the grand halls of the Marble Steps. Her playful nature and sharp wit earned her the role of pack scout, where she turns a single bark into a thousand headlights of laughter and memes.",
+  "fieldLog": "Observed Yuzu turning a simple bark into a cascade of laughter, spreading joy and memes across the halls of the Marble Steps. Her playful mischief is unmatched.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playful",
+    "meme",
+    "bark"
+  ],
+  "tokenId": 1007,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1007,
+    "name": "Yuzu",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "7a053049570f74c1352e2fb565e06e9e05534f1b3b1454a8cb4f78ca68ace1bc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:59.935Z"
+}

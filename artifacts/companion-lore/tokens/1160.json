@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Sniffer of Truth",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born amidst the lush meadows of Olympus, Opal’s keen sense of smell was honed by the gods themselves, making her the guardian of purity in the realm.",
+  "fieldLog": "In the verdant Gardens, Opal’s lime collar and cream coat make her a beacon of curiosity. Her green eyes and bandana mark her as a guardian of truth, sniffing out deception with every step.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Guardian",
+    "Meadow",
+    "Sniffer"
+  ],
+  "tokenId": 1160,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1160,
+    "name": "Opal",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1c3054f98b272fb7c853d9913f92f478e7758e02f71141b285cf4611039a7d30",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:43.891Z"
+}

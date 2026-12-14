@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Fennec Oracle",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Sorrel, a rare fennec fox with a cream coat and green eyes, was born under the golden rays of the Acropolis. Her curiosity often leads her to the heights of the Marble Steps, where she observes the workings of Olympus with a keen eye.",
+  "fieldLog": "Spot Sorrel atop the Golden Acropolis, where she watches over the city with her keen fennec senses. Her presence is marked by a laurel leaf tied to her leather collar, a symbol of her wisdom and watchfulness.",
+  "motto": "Memes first, mess last.",
+  "tags": [
+    "curious",
+    "watchful",
+    "wisdom"
+  ],
+  "tokenId": 1787,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1787,
+    "name": "Sorrel",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Fox",
+    "breed": "Fennec",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "bd0f67ba8758bd0948aecab474d1a78307a44b566a75cb27c616a92136604a46",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:04.761Z"
+}

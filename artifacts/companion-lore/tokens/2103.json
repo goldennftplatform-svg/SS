@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Whiskered Cartographer",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Olive was found as a small, meowing kitten under a cascade of golden light, her odd eyes hinting at ancient lore. She has since mastered the art of cartography, mapping the uncharted territories of Olympus with meticulous precision.",
+  "fieldLog": "Olive's fur glistens in the golden light of the Acropolis, her odd eyes tracking the winds of change as she meticulously maps the ever-evolving landscape. Her serene presence guides the companions through the most treacherous paths.",
+  "motto": "Maps never lie, but friends do.",
+  "tags": [
+    "cartography",
+    "serenity",
+    "ancient"
+  ],
+  "tokenId": 2103,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2103,
+    "name": "Olive",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Lilac",
+    "eyes": "Odd Eyes",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "8f52729e572be04398474971dd23c4ac534539d7f856d393338f0129a39c2c11",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:28.373Z"
+}

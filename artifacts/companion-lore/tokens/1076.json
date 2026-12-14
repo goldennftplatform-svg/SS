@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Masked Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Fern is an Epic Pink Axolotl with ginger coat and amber eyes, dwelling in the Golden Acropolis. Her serenity and grace protect the private path through the grass, ensuring only the purest souls can traverse.",
+  "fieldLog": "Fern, the serene guardian of the Golden Acropolis, watches over the grassy path. Her presence ensures the purity of those who pass, maintaining the sanctity of the ancient trail.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "axolotl",
+    "serene",
+    "guardian"
+  ],
+  "tokenId": 1076,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1076,
+    "name": "Fern",
+    "tier": "Epic",
+    "points": 20,
+    "species": "Axolotl",
+    "breed": "Pink",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "d1ad12b39f5de1d41e5b99fa40002585a6068da1d666d39730138569c69568dd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:37.524Z"
+}

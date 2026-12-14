@@ -1,0 +1,38 @@
+{
+  "title": "Nori",
+  "epithet": "Mapmaker",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Nori, a serene Dalmatian with a cream coat, was born under the golden light of the Acropolis. Legend has it that Nakamoto, the quiet cartographer, imbued her with the spirit of mapping and exploration.",
+  "fieldLog": "Nori, the Mapmaker, was found near the ancient ruins, her green eyes gleaming with the spirit of discovery. Her presence is a reminder of the hidden treasures waiting to be uncovered.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "explorer",
+    "legend",
+    "map"
+  ],
+  "tokenId": 123,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 123,
+    "name": "Nori",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "44cd586afd6bf4c978fd3a0cd8e5cf9baee28db208c15d3f05e033d2eaada77d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:51.123Z"
+}

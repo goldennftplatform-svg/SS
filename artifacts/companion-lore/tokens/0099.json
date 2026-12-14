@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Swift Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Acorn roams the Golden Acropolis, seeking hidden treasures and untold stories. Her sharp copper eyes catch every detail, from the marble steps to the whispering columns.",
+  "fieldLog": "Acorn’s scarf shimmers as she paws through the ruins, uncovering secrets and artifacts left by the gods. Her presence is both curious and steadfast, always on the lookout for the next adventure.",
+  "motto": "Curiosity paws the truth.",
+  "tags": [
+    "cat",
+    "marble",
+    "treasure"
+  ],
+  "tokenId": 99,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 99,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "e454514e6a055b66ce9542f60a8823bac07485e73ce7e7bf2bd1760c04519363",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:17.295Z"
+}

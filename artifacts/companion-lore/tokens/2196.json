@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born within the sacred walls of a marble temple, Clover was destined to carry the silver messages of the gods. His green eyes and tuxedo coat symbolize his unwavering dedication and elegance.",
+  "fieldLog": "Spotted near the golden gates of the Acropolis, Clover was delivering an urgent message from the Pantheon. His presence is a testament to the swift and loyal service of the Olympian couriers.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "silver",
+    "messanger",
+    "dedication"
+  ],
+  "tokenId": 2196,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2196,
+    "name": "Clover",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "feb204520bd2285dfbd8a589588fed2abc25eba568ff3290e9e1acd33f3b2bbf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:38.010Z"
+}

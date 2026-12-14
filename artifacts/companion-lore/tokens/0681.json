@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Willow, a serene golden dog with a maple coat, was found by the Olympian council after a cascade of golden sunsets. They deemed him worthy of guiding the good citizens of Olympus with his wise approval.",
+  "fieldLog": "Willow, the golden dog with a maple coat, was spotted approving quests under the golden light of sunset. His presence brings peace and clarity to even the most chaotic of missions.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "serene",
+    "golden",
+    "dog"
+  ],
+  "tokenId": 681,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 681,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9d5c8a3aed3eeabc15a6b6e20f11ea0b9d64088418bb69bf371af47a6b7edf30",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:15.521Z"
+}

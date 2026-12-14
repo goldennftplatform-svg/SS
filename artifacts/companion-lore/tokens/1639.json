@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born amidst the blooming fields of Olympus Meadow, Indigo is a Corgi whose onyx coat and piercing blue eyes make him a sight to behold. His quick wit and keen sense of timing earned him the nickname 'the river runner,' tasked with delivering important news before it's too late.",
+  "fieldLog": "Indigo dashes through the gardens with the speed of a sprinting deer, ensuring that all important messages reach their recipients in time. His scarf fluttering behind him is a testament to his diligent nature.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "delivery",
+    "swift",
+    "messenger"
+  ],
+  "tokenId": 1639,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1639,
+    "name": "Indigo",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "4f26924a25a68791e634a9b9067fd5fead2d88633edfc8fef69997b4f9373a95",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:32.821Z"
+}

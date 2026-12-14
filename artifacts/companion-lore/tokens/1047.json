@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Maple-Eyed Cartographer",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Zinnia, a terrier with a green gaze, roamed the meadows of Olympus, mapping out hidden paths and secret spots. Her serene nature allowed her to remain unnoticed, yet she was the quiet cartographer who hid the first map inside a block.",
+  "fieldLog": "Zinnia, the serene terrier, was discovered near the maples in Olympus Meadow, her bandana fluttering in the breeze. Her knowledge of the meadow’s hidden paths is invaluable.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "map",
+    "dog",
+    "meadow"
+  ],
+  "tokenId": 1047,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1047,
+    "name": "Zinnia",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "3f6ccb7314b6144e1203fafbf191f8da2ca1ea17b145c8458fca62b9c1128109",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:56.360Z"
+}

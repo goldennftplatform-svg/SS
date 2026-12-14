@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "The Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Pine was found at the foot of the Golden Acropolis, his coat a striking shade of maple. The elders of Olympus deemed him worthy of leading their quest for the lost Amethyst of Wisdom, ensuring every task was undertaken with the utmost diligence.",
+  "fieldLog": "Pine's presence is as steadfast as the marble steps, guiding adventurers through the challenges with unwavering determination and a keen eye for detail.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "dog",
+    "shiba",
+    "amethyst"
+  ],
+  "tokenId": 1297,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1297,
+    "name": "Pine",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "793f07544a6d8bedd66407ab83be9163f1c535011a3fb5a19852885165886e34",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:05.390Z"
+}

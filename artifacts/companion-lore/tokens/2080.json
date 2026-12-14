@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Green Signal Keeper",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born amidst the cascade sunset of Olympus, Mochi was a phoenix cat with a unique cream coat and green eyes. From the ashes of laughter, Mochi rose to become the guardian of the green signal, teaching Olympus to find humor in even the darkest moments.",
+  "fieldLog": "Wanders the Golden Acropolis, often seen with a flower in hand, spreading laughter and joy. Known to light up the area with playful antics and cheerful songs.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "playfulness",
+    "laughter",
+    "guardian"
+  ],
+  "tokenId": 2080,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2080,
+    "name": "Mochi",
+    "tier": "Mythic",
+    "points": 33,
+    "species": "Mythic",
+    "breed": "Phoenix Cat",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "e2298ad51af35b4807cd2b68e211662a72f94a2fb53e838b2953b409bc815299",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:57.050Z"
+}

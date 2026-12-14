@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the lush meadows of Olympus, Lark quickly became known for his inquisitive nature and unwavering loyalty. His role as the good-boy governor ensures every quest is approved, no matter how ridiculous.",
+  "fieldLog": "Lark, the pug with a bandana, roams the meadows with a curious gaze, ready to approve any quest with his famous 'meme first, mess last' attitude.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "pug",
+    "meadow"
+  ],
+  "tokenId": 637,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 637,
+    "name": "Lark",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "8077790d91ee45f329b59b4e5b61b67aedd6c4018d96c7d582414a203cf71934",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:12.983Z"
+}

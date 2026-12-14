@@ -1,0 +1,38 @@
+{
+  "title": "Wagtail",
+  "epithet": "Pond's Pup",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Hazel, a ginger corgi with a playful spirit, was found near the ancient marble temple of the Moonlit Pond. Her presence brings joy and laughter to all who cross her path.",
+  "fieldLog": "Spotter notes Hazel's gleeful wag and distinctive bandana. She appears to be a loyal companion, often seen near the temple, her green eyes sparkling with mischief.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "corgi",
+    "playful"
+  ],
+  "tokenId": 675,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 675,
+    "name": "Hazel",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "7b97dfd9a390d32e1b1657bb0ffbadb8d2ad5b0de1e9f8e89bda6f999d649f8f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:07.483Z"
+}

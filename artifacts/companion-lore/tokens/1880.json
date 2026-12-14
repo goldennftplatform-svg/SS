@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Clean Hands, Loud Paws",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Jasper, a pug with a sage coat and copper eyes, was found wandering in the lush gardens of Olympus Meadow. Known for his calm demeanor and unwavering approval of any quest, he has since become the governor of the gardens.",
+  "fieldLog": "Observed Jasper in the Gardens, calmly overseeing the meadows. His presence brings peace and approval to all who seek his blessing for their quests.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "pug",
+    "governor",
+    "gardens"
+  ],
+  "tokenId": 1880,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1880,
+    "name": "Jasper",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Sage",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "66947469ef926891d2b2205b4e7887be169174789f229cef6f085b63056d663a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:19.110Z"
+}

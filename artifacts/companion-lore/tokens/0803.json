@@ -1,0 +1,38 @@
+{
+  "title": "Nori",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Nori was born under the cascade of a mythical river, where the water’s flow is said to carry the whispers of the gods. She was discovered by the Olympians during a festival, her playful nature and keen sense of timing quickly earning her a place among their ranks.",
+  "fieldLog": "Nori’s keen sense of timing allows her to deliver messages and items swiftly, often before they are needed. Her playful demeanor makes her a favorite among the young gods and goddesses.",
+  "motto": "Timing is everything.",
+  "tags": [
+    "swift",
+    "playful",
+    "river"
+  ],
+  "tokenId": 803,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 803,
+    "name": "Nori",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "b82b817c3a1d6857d4f375c8b75ac07dddd54979b9173aeed8a1d86917c193ba",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:07.238Z"
+}

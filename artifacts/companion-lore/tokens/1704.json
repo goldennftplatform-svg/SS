@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Snowy Governor",
+  "domain": "Moonlit Pond",
+  "temperament": "steadfast",
+  "origin": "Fern, a Golden breed with a coat as white as snow, emerged from the serene waters of the Moonlit Pond. Known for his unyielding resolve, he roamed the pond's edges, ensuring the safety and tranquility of the area.",
+  "fieldLog": "Witnessed the nightly rituals of the Moonlit Pond's guardians. Fern's steadfast presence is a testament to his unwavering commitment to his domain.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "moonlit",
+    "serene",
+    "guardian"
+  ],
+  "tokenId": 1704,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1704,
+    "name": "Fern",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d54725b918d8b67e595f6156576ff74f798e84d90f6f0fc0b107eb265f0eccc9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:03.995Z"
+}

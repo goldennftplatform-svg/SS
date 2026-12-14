@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Ginger Lop",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the lush meadows of Olympus, Truffle was found scurrying among the flowers, his green eyes full of wonder and curiosity.",
+  "fieldLog": "Truffle, with his ginger coat and curious demeanor, was sighted in the meadows, bounding through the wildflowers and occasionally stopping to sniff the air for new scents.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "rabbit",
+    "epic",
+    "curious"
+  ],
+  "tokenId": 206,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 206,
+    "name": "Truffle",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "568651ae9bb91d2a948adb1a76ac5d4bfa2ebca4fea1f91925e7f4a8d098d71c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:51.723Z"
+}

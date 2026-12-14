@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Golden Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "regal",
+  "origin": "Basil, a Shiba with a golden collar, was born under the watchful eyes of the Acropolis. His noble demeanor and unwavering approval of quests have earned him the title of the good-boy governor.",
+  "fieldLog": "Basil, the regal Shiba, is often seen pacing the golden pathways of the Acropolis. His presence is a reassurance of stability and approval for any adventure.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "shiba",
+    "acropolis"
+  ],
+  "tokenId": 659,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 659,
+    "name": "Basil",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "b14f5a95fdb2a34cd7f26e3a5257e5da2f0ccf43999aed46dd07e40361f130f4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:44.860Z"
+}

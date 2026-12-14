@@ -1,0 +1,38 @@
+{
+  "title": "Nori the Scoopmarshal",
+  "epithet": "Block-by-Block Guardian",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Nori roams the bustling streets of Olympus, ensuring every scoop of divine ice cream is served with integrity and a sprinkle of magic. Her keen eyes and agile paws make her the perfect guardian of the sweetest secrets.",
+  "fieldLog": "Nori's keen gaze and gold collar make her a sight to behold in the Mythic Aura. Her presence ensures that every scoop is not just delicious but also imbued with a touch of magic.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "ice",
+    "guardian",
+    "magic"
+  ],
+  "tokenId": 2071,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2071,
+    "name": "Nori",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "809751db59028be6bf17a748a06f83c85105ad7a80ed562ab60820da07f39c2f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:44.503Z"
+}

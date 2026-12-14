@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "The Green Signal Keeper",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Bloom was born under the watchful gaze of the gods in the lush gardens of Olympus, where he learned the secrets of laughter and play. His tuxedo coat and ginger fur blend seamlessly into the vibrant meadow, making him both a guardian and a companion.",
+  "fieldLog": "Bloom patrols the gardens, spreading joy and laughter. His playful nature ensures that even the most serious of tasks are met with a smile. A laurel wreath adorns his head, a symbol of his role as a keeper of the green.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "laughter",
+    "play",
+    "guardian"
+  ],
+  "tokenId": 1420,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1420,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "8182763e65a58dd8e7c59c6a8fefc5de17131b3b90bfe75fe01e41ec836b5a21",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:09.616Z"
+}

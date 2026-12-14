@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Onyx Amber",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Mochi, a Lop rabbit with onyx fur and amber eyes, was born under the cascade sunset of Mount Olympus. Known for his regal demeanor, he oversees the gardens with a watchful eye, ensuring all is in order.",
+  "fieldLog": "Mochi, the serene guardian of the Golden Acropolis, has been spotted tending to the rarest flowers in the gardens, ensuring their beauty remains undiminished.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "serene",
+    "regal",
+    "gardens"
+  ],
+  "tokenId": 1143,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1143,
+    "name": "Mochi",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "6c10c57bcffa1cb82538f909e86c20716b8ab60cc1f0fc79f799068202de1e4b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:18.042Z"
+}

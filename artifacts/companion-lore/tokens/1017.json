@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Sniffer of Sausages",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the lush green meadows of Olympus, Clover's keen nose was a gift from the gods, allowing her to detect the faintest of scents.",
+  "fieldLog": "In the verdant fields, Clover uses her sharp green eyes and golden fur to track down the elusive pork spirit, ensuring the purity of the meadow's air.",
+  "motto": "Sniffer of sausages, first and foremost.",
+  "tags": [
+    "meadow",
+    "hound",
+    "nose"
+  ],
+  "tokenId": 1017,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1017,
+    "name": "Clover",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "a9302f70664ea3324a61127ee33d353f23a4a4087603c788655470a2e77c3698",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:13.944Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Oracle of Onyx",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Waffles, a rare Husky with onyx fur, was found by the gods themselves, wandering the fields of Olympus Meadow. They recognized his wisdom and appointed him as the oracle of the kennel, ensuring the harmony of the gods' plans.",
+  "fieldLog": "Waffles, the Oracle of Onyx, is often seen in the Golden Acropolis, dispensing cryptic wisdom and guidance to those who seek it. His presence is a calming presence, yet his answers are always shrouded in mystery.",
+  "motto": "Harmony through wisdom.",
+  "tags": [
+    "oracle",
+    "wisdom",
+    "serenity"
+  ],
+  "tokenId": 822,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 822,
+    "name": "Waffles",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "d87434b9373d4097a3c55e87b54bbaee7d1be2394cd76970664b4ddd76eab5bb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:34.468Z"
+}

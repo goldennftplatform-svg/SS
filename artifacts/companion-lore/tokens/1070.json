@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Scoopmarshal's Feline",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Rain, a Sphynx with lilac coat and amber eyes, was found wandering the streets during a golden sunset. She joined the block-by-block keeper, known as Scoopmarshal, to ensure every scoop is honest.",
+  "fieldLog": "A curious Sphynx with a scarf, Rain is often spotted patrolling the Golden Acropolis, her presence felt by the clean hands and loud paws she enforces.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "block-keeper",
+    "sphynx",
+    "curious"
+  ],
+  "tokenId": 1070,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1070,
+    "name": "Rain",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "02c46fa750e6d2da8b3d021750565977becc02d82e0606a6b2a0254d65cbbebc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:28.900Z"
+}

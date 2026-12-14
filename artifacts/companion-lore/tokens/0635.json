@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Meadow Guardian",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Born in the lush gardens of Olympus, where the flowers whisper secrets and the sun casts a warm embrace, Clover watches over the meadows with a calm and steady gaze.",
+  "fieldLog": "Collected in the serene Gardens of Olympus, where Clover’s presence brings a sense of tranquility and protection to the meadows. A rare sight, this Maine Coon cat with a lilac coat and copper eyes, often seen patrolling the fields under a golden sun.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "garden",
+    "meadow",
+    "guardian"
+  ],
+  "tokenId": 635,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 635,
+    "name": "Clover",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "61ce9c16de331e0cf93f50d12e70035bbb161910fb109e4dc8eb04a753732051",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:10.107Z"
+}

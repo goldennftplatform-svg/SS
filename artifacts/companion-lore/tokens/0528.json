@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born under the watchful eyes of the gods, Thyme roams the Golden Acropolis, fetching messages and treasures with unwavering playfulness and loyalty.",
+  "fieldLog": "In the bustling heart of the Golden Acropolis, Thyme can be seen scampering through the marble pathways, always ready to deliver news and items with a mischievous grin.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "corgi",
+    "golden"
+  ],
+  "tokenId": 528,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 528,
+    "name": "Thyme",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "fd40f5f9bb59f274076b5afae5c1da5abdee38f32b329732b8c7e4f0e682a0ce",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:37.939Z"
+}

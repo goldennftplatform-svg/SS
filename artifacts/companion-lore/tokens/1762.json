@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Mapmaker of Moonlit Pond",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Ginger roamed the tranquil shores of Moonlit Pond, her cream coat blending with the gentle cascade sunset. Her blue eyes held the map to the hidden treasures of the mythic realm, a legacy from her first encounter with Nakamoto, the quiet cartographer.",
+  "fieldLog": "Ginger's star charm glows under the moon, guiding adventurers to uncharted territories in the shimmering waters of Moonlit Pond. Her presence reveals hidden paths and forgotten secrets.",
+  "motto": "Map to mystery, guide to glory.",
+  "tags": [
+    "map",
+    "moonlit",
+    "shiba"
+  ],
+  "tokenId": 1762,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1762,
+    "name": "Ginger",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "29e2375980f303d90980ce5468ac6d03ff4d7eec3d02f9aace4ea1e7a8d2d41e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:28.365Z"
+}

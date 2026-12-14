@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Maple Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Born under the cascade of a golden sunset, Rain is a rare Red Fox with a coat as vibrant as maple leaves. Her gentle demeanor and wise eyes make her a trusted envoy across Olympus.",
+  "fieldLog": "Often seen sprinting through the Golden Acropolis, Rain carries messages of peace and diplomacy. Her serene presence is a balm to troubled souls.",
+  "motto": "Peaceful paws pave the way.",
+  "tags": [
+    "fox",
+    "serene",
+    "messenger"
+  ],
+  "tokenId": 538,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 538,
+    "name": "Rain",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "2b12b2e38ce0b0da4f78701680a2f6793856398a0b61ba168f5bfabb4c29b02b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:51.786Z"
+}

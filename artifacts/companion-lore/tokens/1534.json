@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Pebble roamed the gardens of Olympus, always seeking the next mystery. His keen amber eyes and tuxedo coat made him the perfect companion for the gods and mortals alike, sniffing out both joy and danger.",
+  "fieldLog": "Pebble, the curious cat, has been known to discover hidden paths and secrets within the Gardens, often leading adventurers to unexpected treasures or warnings.",
+  "motto": "Curiosity leads to discovery.",
+  "tags": [
+    "garden",
+    "cat",
+    "mystery"
+  ],
+  "tokenId": 1534,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1534,
+    "name": "Pebble",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "0f67bddb774b04280841c6ef283210e17e5d801f69a1601c89e088ffa23f7543",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:02.280Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Green Signal Keeper",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Born under the marble steps of Olympus, Pebble was found as a curious tabby cat with a snow-white coat and green eyes. Known for his playful nature, he became the guardian of the green signal, teaching Olympus to laugh and find joy in simple moments.",
+  "fieldLog": "Pebble, the playful guardian of the green signal, often frolics among the marble steps, ensuring the path is clear for all to laugh and play. His presence lightens the spirits of even the most solemn.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "play",
+    "marble",
+    "guardian"
+  ],
+  "tokenId": 2003,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2003,
+    "name": "Pebble",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "bdbc217c4c98f7bde917842f823653b2b025c26d5a7b0ad20140b699dcd6f881",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:10.115Z"
+}

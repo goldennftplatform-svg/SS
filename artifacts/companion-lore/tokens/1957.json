@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Pebble was a pug who, despite his diminutive size, managed to earn the trust and respect of the gods. His serene demeanor and unwavering loyalty made him the perfect governor, tasked with approving every quest that came his way.",
+  "fieldLog": "Pebble, the Sage-coated pug, is often seen lounging in the Golden Acropolis, his green eyes always alert for the next task. Known for his calm and composed nature, he ensures that every quest is approved with a gentle nod.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "dog",
+    "pug",
+    "serene"
+  ],
+  "tokenId": 1957,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1957,
+    "name": "Pebble",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "3b1f4276854b0557ab600e9262c09724ba75565a9664638422a269c6ce7c673b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:06.412Z"
+}

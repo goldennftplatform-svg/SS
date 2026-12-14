@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Scoopmarshal",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Thyme was born within the ancient walls of the Marble Steps, where the block-by-block keeper duties are passed down through generations. Her role is to ensure every scoop of ice cream is measured fairly and honestly.",
+  "fieldLog": "Observed Thyme patrolling the Marble Steps, her amber eyes scanning for any discrepancies in ice cream scoops. Her gold collar gleams in the sunlight, a symbol of her responsibilities.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "Marble Steps",
+    "ice cream",
+    "keeper"
+  ],
+  "tokenId": 564,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 564,
+    "name": "Thyme",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "4e86c137af8f1f675ff2414e887a572f4dffd727afcce13995ec9b236c7d884e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:29.583Z"
+}

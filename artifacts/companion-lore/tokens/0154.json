@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Wren was born in the lush gardens of Olympus Meadow, where the dewy grass sparkles like the morning dew. Known for her sharp sense of smell and quick paws, she often brings news from the mountains to the city.",
+  "fieldLog": "Wren's keen nose uncovers secrets hidden in the marble steps of Olympus. She's the first to alert the companions of any unusual activity in the sacred grounds.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "swift",
+    "scent",
+    "news"
+  ],
+  "tokenId": 154,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 154,
+    "name": "Wren",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "ad63b5b80467eb67df8a7761d864bf404f7cd9559cb93a8c389e47c054a83463",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:36.402Z"
+}

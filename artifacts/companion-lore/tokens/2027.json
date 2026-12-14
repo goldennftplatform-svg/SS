@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Scoopmarshal",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Jasper patrols the ancient Marble Steps, ensuring that every scoop of ice cream is shared fairly among the gods and mortals. His vigilant gaze ensures that no one leaves without a sweet reward.",
+  "fieldLog": "Jasper’s bandana and teal collar make him easily recognizable as the block-by-block keeper. His presence is a reminder to all to respect the order of the ice cream scoops.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "tabby",
+    "ice cream"
+  ],
+  "tokenId": 2027,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2027,
+    "name": "Jasper",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Teal",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "0b1176adde84f183c8c72c3c90bc4ffc34827eee603458a3dadd50afc8e19f08",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:43.539Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Green Signal Keeper",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Fig was a fennec fox who found the Marble Steps' green signal lights and began to play, teaching Olympus to find joy and laughter in unexpected places.",
+  "fieldLog": "Found in the flickering glow of the Marble Steps, Fig's playful nature and green eyes make it a rare sight among the mythic creatures of Olympus.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "fox",
+    "playful",
+    "Marble Steps"
+  ],
+  "tokenId": 485,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 485,
+    "name": "Fig",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Fox",
+    "breed": "Fennec",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "0cbc552e66788cb0f538d72539422e95a1b90a2e65da3b6d787c8008742f52ee",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:36.423Z"
+}

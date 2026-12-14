@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Honest Pug",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Mochi, a pug with onyx fur, was found wandering near the ancient marble steps of the Temple of Athena. Believed to be a guardian of truth, he ensures the integrity of the kennel’s honor.",
+  "fieldLog": "Mochi, the steadfast pug, is often seen sniffing around the marble steps, ensuring that all transactions and agreements within the kennel are fair and honest.",
+  "motto": "Honesty barks true.",
+  "tags": [
+    "dog",
+    "pug",
+    "marble steps"
+  ],
+  "tokenId": 1944,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1944,
+    "name": "Mochi",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "e2e7c3691d0687e464b106cdf96ac1ef4e931fce95d8c970a40016677b5635cc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:48.258Z"
+}

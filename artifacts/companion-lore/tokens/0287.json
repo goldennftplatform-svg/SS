@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Pepe the Laughter",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Bloom, a Sphynx cat with charcoal fur and amber eyes, was found wandering the ancient marble steps of Olympus. Once adopted, she transformed the solemn halls into a place of laughter, teaching the gods to appreciate the humor in their lives.",
+  "fieldLog": "Bloom’s playful demeanor and iconic scarf have made her a beloved figure among the gods, often seen lounging on the steps of the Marble Temple, surrounded by a cloud of playful energy.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "marble steps",
+    "playful",
+    "cat"
+  ],
+  "tokenId": 287,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 287,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "fe417b5033c18b72303ce4235558e94b613483dc36251de697c1b3d5cdf8c407",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:47.097Z"
+}

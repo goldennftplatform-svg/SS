@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Born under the cascade of a sunset, Vesper's charcoal coat and blue eyes serve as a beacon in the twilight gardens. Her keen senses allow her to detect the faint whispers of mischief and deceit.",
+  "fieldLog": "In the gardens, Vesper's presence is felt through the air, her watchful gaze and nimble ears always on alert for the slightest disturbance. Her role as the sniffer of shadows is both a blessing and a curse, as she uncovers truths hidden in the dark.",
+  "motto": "In the shadows, the truth is found.",
+  "tags": [
+    "senses",
+    "twilight",
+    "mischief"
+  ],
+  "tokenId": 2161,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2161,
+    "name": "Vesper",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Rabbit",
+    "breed": "Dutch",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "7a28d4ba2007b5c6eca930f018e87790918f48f70f335e4d24b610310c5f4abd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:49.503Z"
+}

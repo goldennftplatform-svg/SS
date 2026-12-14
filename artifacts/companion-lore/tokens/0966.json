@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Snowy Guardian",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Nestled in the heart of Olympus Meadow, Zinnia, a noble husky with a snow-white coat, serves as the guardian of the sacred path through the meadow. Her vigilant eyes and steady presence ensure that only those deemed pure of heart may tread upon the private path.",
+  "fieldLog": "A watchful guardian of Olympus Meadow, Zinnia, with a snow-white coat and copper eyes, protects the sacred path. Her presence is a silent testament to the purity of the souls who traverse her domain.",
+  "motto": "Proof of heart, proof of passage.",
+  "tags": [
+    "guardian",
+    "meadow",
+    "pure"
+  ],
+  "tokenId": 966,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 966,
+    "name": "Zinnia",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6616c6de998e62e2a60db3f14ac663a543999eb2ff92a5aaf888f953203e417f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:02.279Z"
+}

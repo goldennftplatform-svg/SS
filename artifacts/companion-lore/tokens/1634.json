@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Barklighter",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Rain, a Corgi with a maple coat and amber eyes, was born under the watchful gaze of the stars. His unique ability to amplify a simple bark into a shower of starlight earned him the title of pack scout.",
+  "fieldLog": "Rain's playful nature and starlight-enhancing bark are a sight to behold, often guiding lost travelers through the mystical gardens of the night.",
+  "motto": "One bark, a thousand stars.",
+  "tags": [
+    "starlight",
+    "bark",
+    "pack scout"
+  ],
+  "tokenId": 1634,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1634,
+    "name": "Rain",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "2b04b41bcc800fc5511c4167a7e45cfce9acd694374dc42ca880fae3cf540dbd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:25.481Z"
+}

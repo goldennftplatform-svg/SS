@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Good-Boy Governor",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Wren, a Maine Coon with a charcoal coat and green eyes, was found under the starlight, with a gold collar and a bandana. Believed to be a humble guardian of the night, Wren was tasked with overseeing the stars and ensuring their guidance over the realm.",
+  "fieldLog": "Wren, the good-boy governor, often strolls through the Starry Grove, his curiosity leading him to uncover hidden treasures under the watchful eyes of the stars.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "starry",
+    "curious",
+    "cat"
+  ],
+  "tokenId": 362,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 362,
+    "name": "Wren",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "b03a81f5929e6a500214a28689e1a16315c76f71c7af81c39219b20bd45ad9f1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:37.407Z"
+}

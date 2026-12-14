@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Proof of Heart",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Mochi, a curious tabby with a maple coat, roams the shadows of the Starry Grove. His amber eyes are always on the lookout for new adventures and hidden truths.",
+  "fieldLog": "Mochi's presence in the grove is marked by the sudden appearance of countless fireflies, attracted by his mysterious aura. His keen sense of curiosity ensures he never misses a chance to explore.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curious",
+    "starry",
+    "adventure"
+  ],
+  "tokenId": 776,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 776,
+    "name": "Mochi",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "a509cde320e270fc5d302be1c68782bf309f36873ceefa9b80626780932aa7ce",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:30.288Z"
+}

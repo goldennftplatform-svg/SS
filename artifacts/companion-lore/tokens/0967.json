@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Good-Boy Governor",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Rain was found as a tiny, lost kitten beneath the ancient oak in the Starry Grove. Calm and collected, he quickly became the center of the Grove’s attention.",
+  "fieldLog": "Witnessed the celestial dance of stars, often seen napping peacefully under the ancient oak, his serene presence a beacon of calm in the Grove’s bustling life.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "serene",
+    "cat",
+    "starry"
+  ],
+  "tokenId": 967,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 967,
+    "name": "Rain",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "8bb8341420f4172a01e3886e614080260fcfd35e237caefc8fbb481f3a3f5a82",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:03.562Z"
+}

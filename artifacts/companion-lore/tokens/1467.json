@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Liquidity Pup",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Jasper roamed the wetlands of Olympus Meadow, where he learned to navigate the waters and dry paws were a rarity. His playful spirit and sharp instincts made him the perfect guide for lost souls.",
+  "fieldLog": "Jasper, the playful liquidity pup, is often seen paddling through the Moonlit Pond, ensuring that every wag finds its way back home. His presence brings a splash of joy and a dash of mischief to the serene waters.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "shiba",
+    "water"
+  ],
+  "tokenId": 1467,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1467,
+    "name": "Jasper",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "d002a4c61b1ec00411302386b8b3afa16f207928abfc74f39e5ac3e90bf51353",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:23.570Z"
+}

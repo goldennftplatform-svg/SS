@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Masked Monk",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Miso, a Snow Cockatiel with a penchant for mischief, was found perched on the edge of Olympus Meadow. Driven by a curious nature, it soon became known as the masked monk, protecting the private path through the grass.",
+  "fieldLog": "Miso, the Snow Cockatiel, is often seen fluttering around the meadow, its blue eyes gleaming with curiosity. It is said to protect the secret path with unwavering vigilance, ensuring only the worthy can find it.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "mystique",
+    "mischief",
+    "guardian"
+  ],
+  "tokenId": 1307,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1307,
+    "name": "Miso",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Parrot",
+    "breed": "Cockatiel",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "1aea941bf794692e17559f47f16a009bba3045b2ffac4974f37e5a767a863fc9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:21.277Z"
+}

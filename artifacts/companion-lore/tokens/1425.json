@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Truffle was born in the lush fields of Olympus Meadow, destined to be the pack scout of the divine dogs of Mount Olympus. His playful nature and sharp instincts quickly earned him the trust of the gods.",
+  "fieldLog": "Truffle's bright halo and lime-green collar make him a beacon in the golden light of the Acropolis. His playful antics and sharp senses are invaluable in the ever-watching eyes of the gods.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "dog",
+    "corgi",
+    "mythical"
+  ],
+  "tokenId": 1425,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1425,
+    "name": "Truffle",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Halo",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "d4161407cfda2dd1bd8d7b0f95665528093f86ff0d8a3ac340c9d875d7878385",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:17.085Z"
+}

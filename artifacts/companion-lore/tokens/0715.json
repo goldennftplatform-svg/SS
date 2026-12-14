@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born under the golden light of the Acropolis, Yuzu was destined to be the herald of news, running through the marble steps with a golden collar that sparkles like the Aegean sun.",
+  "fieldLog": "Witness Yuzu dashing through the golden pathways, delivering urgent news with a playful wag of her ginger tail. Her laurel accessory marks her as a champion of the news.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "news",
+    "poodle",
+    "runner"
+  ],
+  "tokenId": 715,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 715,
+    "name": "Yuzu",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "32f92bf6eb521606b1f81f9757c1d3788b67d5a14aebf851bfbc3274469fa23f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:04.296Z"
+}

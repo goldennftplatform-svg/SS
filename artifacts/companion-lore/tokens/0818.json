@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Liquidity Corgi",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Mochi, a Onyx-coated Corgi, was found by the tranquil shores of Moonlit Pond. Known for his calm demeanor, he ensures every lost wag finds its way back home.",
+  "fieldLog": "Mochi, the serene Corgi with a star charm, roams the Moonlit Pond, ensuring that all lost wags find their way back. His presence brings peace and comfort to the meadow.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "corgi",
+    "pond"
+  ],
+  "tokenId": 818,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 818,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "ac81f8ed3b0222f47bff6160d872e2a6dfc1bc38c63edd843236a629c5e26e64",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:28.596Z"
+}

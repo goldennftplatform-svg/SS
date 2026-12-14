@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Scoopmarshal",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Moss, a Shiba with charcoal coat and amber eyes, roamed the Starry Grove, always sniffing and exploring. His keen sense of curiosity led him to become the block-by-block keeper, ensuring every scoop of truth was honest.",
+  "fieldLog": "Moss, the faithful Scoopmarshal, patrols the night, ensuring the integrity of every scoop in the Starry Grove. His scarf marks his watchful presence, a guardian of truth.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "keeper",
+    "truth",
+    "curiosity"
+  ],
+  "tokenId": 1169,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1169,
+    "name": "Moss",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "8b41963c53dedd09068d5943b4f0d4ae68c8f765bfe90741591d8092107a1069",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:57.093Z"
+}

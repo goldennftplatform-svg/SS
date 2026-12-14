@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Governor's Feline",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Saffron was found as a kitten beneath the grand marble steps of Olympus, where the gods had left him to ensure his steadfast nature. He quickly became known as the good-boy governor, earning the trust of the divine council.",
+  "fieldLog": "Saffron, the Siamese cat, was spotted lounging atop the marble temple ruins, observing the bustling activities of the Golden Acropolis with a vigilant gaze. His cream coat and green eyes make him a striking sight among the ancient stones.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "marble steps",
+    "governor"
+  ],
+  "tokenId": 582,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 582,
+    "name": "Saffron",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "d13b94d301a994c68b88008f407b774098cd500c0284b0a5837630f52ef5676a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:55.782Z"
+}

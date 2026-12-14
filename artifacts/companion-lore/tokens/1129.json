@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Swift Messenger",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Juniper, a Corgi with a golden collar, was born to deliver messages swiftly from the gods. Her amber eyes and maple coat reflect her focus and loyalty.",
+  "fieldLog": "Witness Juniper, the steadfast messenger, traversing the Marble Steps with her scarf fluttering, ensuring messages are delivered without fail.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "marble",
+    "messenger",
+    "corgi"
+  ],
+  "tokenId": 1129,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1129,
+    "name": "Juniper",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d2e39de55b3e9070ec04f728a4f07265c6bf7088f08fbd543918c2d361e2466f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:56.954Z"
+}

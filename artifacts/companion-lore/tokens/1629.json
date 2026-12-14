@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Pepe the Pawsome",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Hazel, a calico cat with ginger fur and copper eyes, was found wandering the meadows of Olympus. She quickly became known for her mischievous playfulness and her role as the green signal keeper, teaching the gods to appreciate the simple joys of laughter.",
+  "fieldLog": "Caught Hazel napping on the meadow grass. She's a playful calico with a copper gaze, known for her role as the green signal keeper. Her quick paws and sharp wit make her a delightful companion.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "calico",
+    "playful"
+  ],
+  "tokenId": 1629,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1629,
+    "name": "Hazel",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "f0d7522f32fdbafaaef89d510bb111fe2870f002169a5ebf279191e39e7e08a0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:17.945Z"
+}

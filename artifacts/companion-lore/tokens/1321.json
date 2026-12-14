@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Scout of Laughter",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Wisp was found wandering the Golden Acropolis, his charcoal coat blending with the marble shadows. He quickly became the favorite of the gods, known for his playful antics and mischievous nature.",
+  "fieldLog": "Wisp's green scarf and lime collar make him easy to spot in the bustling Golden Acropolis. His playful demeanor and curious nature make him a valuable companion for adventurers and gods alike.",
+  "motto": "Laughter is the best medicine.",
+  "tags": [
+    "playful",
+    "mischievous",
+    "curious"
+  ],
+  "tokenId": 1321,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1321,
+    "name": "Wisp",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "171358abc632af67c2eff87c498842b11cc6aff2403cf4b75cf6ed84b479212e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:41.710Z"
+}

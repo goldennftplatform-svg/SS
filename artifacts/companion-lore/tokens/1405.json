@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "The Golden Watcher",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Juniper roamed the Golden Acropolis, its ginger coat glistening under the sun's golden rays. A fox of rare elegance, it kept the peace and guided those seeking wisdom among the marble steps.",
+  "fieldLog": "Juniper's keen eyes and steadfast nature have made it a guardian of the Golden Acropolis, often seen observing the comings and goings from afar.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "fox",
+    "orange",
+    "wisdom"
+  ],
+  "tokenId": 1405,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1405,
+    "name": "Juniper",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "3ea718d4319d9a1f21ae7ad59839c79a7e08737a44929f27e95dd07ba338ac15",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:47.438Z"
+}

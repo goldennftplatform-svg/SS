@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "River Runner",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Wren was born under the watchful gaze of the marble temples of Olympus, where she learned to navigate the winding paths of destiny with keen curiosity. Her copper eyes, like polished copper coins, hint at the stories she bears.",
+  "fieldLog": "Wren, the corgi with a star charm, often dashes through the marble steps, delivering crucial news before the gods can react. Her cream coat glistens like the morning dew, marking her as a harbinger of change.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curious",
+    "news",
+    "deliverer"
+  ],
+  "tokenId": 946,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 946,
+    "name": "Wren",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "bf58c6dde79e1a20b528d181ca898d14a67aab8a3b8bd1eca8dbc60597a73ab1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:31.895Z"
+}

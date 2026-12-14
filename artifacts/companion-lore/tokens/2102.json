@@ -1,0 +1,38 @@
+{
+  "title": "Maple the Jester",
+  "epithet": "Jester of Olympus",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Born in the lush Olympus Meadow, Maple was a playful rabbit with a knack for laughter. Known for turning even the most solemn moments into jests, Maple’s presence brightened the spirits of the gods and mortals alike.",
+  "fieldLog": "Wanders through the Gardens, spreading joy and laughter. Often seen with a mischievous glint in his odd eyes, Maple’s presence lightens the mood of even the most serious of deities.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playfulness",
+    "laughter",
+    "odd eyes"
+  ],
+  "tokenId": 2102,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2102,
+    "name": "Maple",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Rabbit",
+    "breed": "Angora",
+    "coat": "Onyx",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "81fa18f5842356fcc3ced4cf53be9766b24aa9746c4e463fc460ee77bd455b1e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:26.828Z"
+}

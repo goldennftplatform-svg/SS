@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Wagtail",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Quill roamed the Starry Grove, using his playful energy to guide lost spirits back to their rightful places in the heavens.",
+  "fieldLog": "Quill’s playful spirit ensures that even the most lost souls find their way home, making him a beacon of comfort in the night.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "starry",
+    "guidance",
+    "heavenly"
+  ],
+  "tokenId": 114,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 114,
+    "name": "Quill",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "97f7857d433bb1e0dadd986b9e1a46382fa069cc29628d67bc62c08de3555651",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:38.384Z"
+}

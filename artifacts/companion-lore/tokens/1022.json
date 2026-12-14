@@ -1,0 +1,38 @@
+{
+  "title": "Rune",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Rune was born in the peaceful Gardens of Olympus, where he learned the importance of order and approval. His green eyes and cream coat make him a sight to behold in the meadows.",
+  "fieldLog": "Rune, the dachshund with a leather collar, roams the Gardens, ensuring every quest is approved. His calm demeanor and unwavering dedication make him a beloved figure among companions.",
+  "motto": "Doge knows: order and approval reign supreme.",
+  "tags": [
+    "dog",
+    "dachshund",
+    "governor"
+  ],
+  "tokenId": 1022,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1022,
+    "name": "Rune",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "c8b893156f5ecf72affe34288b4f30867e42e9dfe0281521a8f2ae8e9ffe0a00",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:20.907Z"
+}

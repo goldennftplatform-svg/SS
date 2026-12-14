@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu the Protector",
+  "epithet": "Guardian of the Hidden Path",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Yuzu was born under the golden acorns of Olympus Meadow, where she quickly learned the importance of keeping secrets safe. Her Siamese breed and ginger coat made her a natural among the meadow’s flora and fauna, but it was her amber eyes that held the wisdom of the forest.",
+  "fieldLog": "Yuzu patrols the hidden paths of Olympus Meadow, ensuring that the private trails remain undisturbed. Her presence is a constant reminder of the importance of discretion and vigilance.",
+  "motto": "Hidden paths, silent paws.",
+  "tags": [
+    "meadow",
+    "cat",
+    "siamese"
+  ],
+  "tokenId": 1340,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1340,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "b1de1bec79e92b4e2e5ba49abd0c65cc2eb0846e9c2fb481a0ca93175cbd8c05",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:10.621Z"
+}

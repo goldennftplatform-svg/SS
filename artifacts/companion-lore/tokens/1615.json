@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Masked Guardian",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Mochi roams the meadows of Olympus, ever vigilant, ensuring the privacy and tranquility of the sacred path. His amber eyes and ginger coat blend seamlessly with the surroundings, making him a silent guardian.",
+  "fieldLog": "Mochi’s leather collar marks his territory in the meadows, a steadfast presence that ensures only the pure of heart can traverse the private path. His presence is a testament to watchful guardianship.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "guardian",
+    "meadow",
+    "amethyst"
+  ],
+  "tokenId": 1615,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1615,
+    "name": "Mochi",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "40af98d7706e26c3a448e3390b4ee996cf4e33180973fcd163b4dfd2822048bf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:58.279Z"
+}

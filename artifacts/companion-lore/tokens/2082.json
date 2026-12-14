@@ -1,0 +1,38 @@
+{
+  "title": "Wren the Scoopmarshal",
+  "epithet": "Keeper of the Scoops",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Wren roams the lush meadows of Olympus, ensuring every scoop of mythological adventure is measured with precision and humor. Legend has it, Wren was once a mischievous cat who learned the importance of order and honesty.",
+  "fieldLog": "Wren patrols the meadows, ensuring that every mythological scoop is properly collected and documented. A playful yet steadfast guardian of truth and order.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "tabby",
+    "onyx"
+  ],
+  "tokenId": 2082,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2082,
+    "name": "Wren",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Halo",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "ef8bc4c201cbf7a095682439c0bef0ac78c511c260e546f92bad64a6537b2b68",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:59.893Z"
+}

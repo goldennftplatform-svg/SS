@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Pack Scout Shib",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Poppy was born under the watchful gaze of the stars, destined to be the pack's eyes and ears, turning one bark into a thousand headlights.",
+  "fieldLog": "In the shadows of the Starry Grove, Poppy's keen eyes and swift paws uncover secrets, guiding the pack to their destiny.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "shiba",
+    "scout"
+  ],
+  "tokenId": 2019,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2019,
+    "name": "Poppy",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "731921d0287db85291ba0fb7e2b8e97dcb7275cf6d8a191927d9ef0a35b8fd62",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:32.884Z"
+}

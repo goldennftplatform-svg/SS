@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Proof of Scoop",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Born amidst the lush gardens of Olympus, Rain was found beneath a tree, his tuxedo coat as pristine as the morning dew. Known for his calm demeanor, he quickly became the governor of the meadow, ensuring all who passed through left with a heart full of joy.",
+  "fieldLog": "Wanders the meadows with a regal air, often found napping beneath a tree, his presence a reminder of the serenity that can be found in nature’s embrace.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "governor",
+    "gardens",
+    "serenity"
+  ],
+  "tokenId": 1066,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1066,
+    "name": "Rain",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Crown",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "f5f972ed36cbe3c6c680b378485651aab64c97e172a3002381d4745a89565a35",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:23.082Z"
+}

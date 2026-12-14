@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Wren was found as a kitten in the lush gardens of Olympus Meadow. His serene demeanor and wise approval of every quest have made him a beloved guardian of the meadow.",
+  "fieldLog": "Wren's sage advice and serene presence are often sought after in the gardens, ensuring that even the messiest quests are embarked upon with a clear mind.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "cat",
+    "tuxedo",
+    "green eyes"
+  ],
+  "tokenId": 857,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 857,
+    "name": "Wren",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "9903b504065c6a752b67c2e725b10fc17327325bd826c32101a4706ba7d61bd2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:23.800Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Green Signal Keeper",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Sage was born in the heart of Olympus Meadow, where laughter and wisdom flow freely. His playful nature and sharp wit taught the gods to find joy in simple moments.",
+  "fieldLog": "Sage's scarf and pug breed are common sights in the meadow, where he often leads the gods in playful games, spreading laughter and cheer.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "wisdom",
+    "laughter",
+    "playfulness"
+  ],
+  "tokenId": 628,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 628,
+    "name": "Sage",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "5c5aa7f054dde6bc5d3fa9a32a1d9ff65fbb92ad8a123f6c83e1730073050bb8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:00.264Z"
+}

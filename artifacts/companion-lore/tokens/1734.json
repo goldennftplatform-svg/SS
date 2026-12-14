@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born amidst the golden fields of Olympus Meadow, Yarrow was destined to be the fastest of all Dalmatians, tasked with delivering messages across the heavens and earth.",
+  "fieldLog": "Yarrow, the silver messenger, races through the Golden Acropolis with unmatched speed, ensuring no message is ever delayed.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "speed",
+    "deliver",
+    "Olympian"
+  ],
+  "tokenId": 1734,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1734,
+    "name": "Yarrow",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "009a9c42ce44162e425344adc2497b6bc4a494eb37fc53d87a56da94368a0fad",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:46.543Z"
+}

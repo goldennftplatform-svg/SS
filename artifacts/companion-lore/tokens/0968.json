@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "The Scoopmaster",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born amidst the golden fields of Olympus Meadow, Cinder is a mischievous pup whose keen nose always leads him to the freshest gossip among the gods. His playful spirit and sharp instincts make him the perfect messenger, delivering news before the sun sets on the Acropolis.",
+  "fieldLog": "Cinder, the golden pup with a lilac coat, is often seen sprinting through the marble pathways, his green eyes gleaming with the thrill of a new tale. A trusted companion, he ensures that every important message reaches its destination in time.",
+  "motto": "News before the bell rings",
+  "tags": [
+    "messenger",
+    "golden",
+    "curious"
+  ],
+  "tokenId": 968,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 968,
+    "name": "Cinder",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "4f7ca5e38b10c99333b5d8e135ec2e0346f9a8fa4e6251d671905f45a809238a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:05.164Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Green Signal Guardian",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Waffles was born in the verdant meadows of Olympus, where he quickly learned to appreciate the joy of play. His playful nature and sharp instincts made him the perfect guardian of the green signal.",
+  "fieldLog": "Waffles patrols the meadows with his bandana fluttering in the breeze, ensuring the green signal stands firm. His presence brings laughter and light to the Olympian landscape.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "playfulness",
+    "guardian",
+    "meadow"
+  ],
+  "tokenId": 1079,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1079,
+    "name": "Waffles",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "17a96e9c5521f8eea96e9b723128ee752cf5689667774181131bf81a48734aeb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:43.218Z"
+}

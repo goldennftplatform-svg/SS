@@ -1,0 +1,38 @@
+{
+  "title": "Nori, the Morning Messenger",
+  "epithet": "Silent Sentry of Silver",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Nori was born within the shadow of the grand Marble Steps, where the golden dogs of Olympus guard the secrets of the morning. His green eyes, like the freshest emeralds, watch over the sacred path.",
+  "fieldLog": "Nori patrols the Marble Steps, ensuring the morning dispatches are delivered without fail. His presence is a silent sentinel, his scarf a subtle mark of his duty.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "dog",
+    "morning",
+    "guardian"
+  ],
+  "tokenId": 722,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 722,
+    "name": "Nori",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "0a15f1b29b27634fd935af9e4bf91acdc8d11ebfc64dfd664cf7a546583f782c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:14.844Z"
+}

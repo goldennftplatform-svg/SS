@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "The Laughing Sentinel",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Jasper was born in the lush fields of Olympus, where he quickly earned the title of the Laughing Sentinel by sharing his joyous barks and playful antics with the gods and mortals alike.",
+  "fieldLog": "Jasper patrols the meadows with a bandana tied snugly around his neck, his copper eyes shining with mischief as he keeps the green signal glowing, ensuring laughter never fades in Olympus.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "corgi",
+    "meadow"
+  ],
+  "tokenId": 1695,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1695,
+    "name": "Jasper",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "4e48bc9e11b95927b891eea857be827b79f98463c12502c9d3235e365eb5c72c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:51.385Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Silver Swift",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Vesper, a Lop rabbit with a cream coat and green eyes, was born under the cascade of a golden sunset. Gifted with a star charm, she became the reliable courier of the Golden Acropolis, known for her unwavering dedication to her duties.",
+  "fieldLog": "Observed Vesper delivering messages at dawn. Her gold collar gleams under the first light, ensuring no missives are delayed. She is the epitome of steadfastness.",
+  "motto": "Never a miss, always first.",
+  "tags": [
+    "courier",
+    "reliability",
+    "sunrise"
+  ],
+  "tokenId": 326,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 326,
+    "name": "Vesper",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "0392aea2135bb9a535141ed09aac2db007ccd2cd669a16819a124af8224631ab",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:42.936Z"
+}

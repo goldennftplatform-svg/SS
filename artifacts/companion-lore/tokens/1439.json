@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Masked Paws",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born among the wildflowers of Olympus Meadow, Clover was found by the gods themselves, marked with a unique calico coat and sage fur. They gifted her with a bandana, symbolizing her role as a protector of the sacred path.",
+  "fieldLog": "Spotted near the meadow's edge, Clover often leads travelers to hidden treasures. Her presence ensures the path remains safe from prying eyes.",
+  "motto": "Guiding the way, hidden in plain sight.",
+  "tags": [
+    "cat",
+    "protective",
+    "wildflower"
+  ],
+  "tokenId": 1439,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1439,
+    "name": "Clover",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "1bdc9b0476416df3543b55b42da794e58b273167544b32d59da46004dfdcc8d9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:38.700Z"
+}

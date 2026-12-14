@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Indigo, a rare black cat with snow coat and odd eyes, roamed the Golden Acropolis, known for her curious nature and keen sense of justice.",
+  "fieldLog": "Indigo, the block-by-block keeper, was seen patrolling the Golden Acropolis at sunset, ensuring every scoop was honest and fair.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "justice",
+    "patrol",
+    "curiosity"
+  ],
+  "tokenId": 80,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 80,
+    "name": "Indigo",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Snow",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "4f700d7d26cb5ee6ec71f1c568d6d45627306489d8a85abbaa2b4e498a8bd098",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:47.507Z"
+}

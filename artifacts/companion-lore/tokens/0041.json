@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Proof of Scoop",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Sorrel, a Bandit raccoon with a sage coat, was found in the heart of Olympus Meadow, where the golden acropolises rise. His eyes, a warm amber, reflect his curious nature and the wisdom of the meadow.",
+  "fieldLog": "Sorrel, the raccoon of the Golden Acropolis, is known for his keen eye and quick wit. Often seen scampering through the gardens, he gathers information with the precision of a true raider.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curious",
+    "raider",
+    "wisdom"
+  ],
+  "tokenId": 41,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 41,
+    "name": "Sorrel",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "356178a010272d144fd23c2a730e4e5f75a69cedc9a869cf09e2203aeca69f4d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:48.526Z"
+}

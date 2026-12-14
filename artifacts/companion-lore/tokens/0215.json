@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "Scout of the Pack",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Echo, a Dutch rabbit with snow-white fur and amber eyes, roamed the mystical lands of Olympus, always on the lookout for hidden paths and forgotten stories. His golden collar, a gift from the gods, glimmers with an otherworldly light, marking him as a trusted scout.",
+  "fieldLog": "In the heart of Olympus, Echo's keen ears detect the faintest whispers of myth and legend. His presence often precedes great events, guiding heroes and warriors alike with his silent, vigilant watch.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "myth",
+    "scout",
+    "omniscient"
+  ],
+  "tokenId": 215,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 215,
+    "name": "Echo",
+    "tier": "Epic",
+    "points": 19,
+    "species": "Rabbit",
+    "breed": "Dutch",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "018ab2f9175bc66d70284be7eeb0a4f1d9c374ddf3ef5ae390d0c7399585daf5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:05.621Z"
+}

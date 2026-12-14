@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Masked Monk",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Nutmeg was found wandering the Golden Acropolis, her calico coat blending with the autumn leaves. She carries herself with the grace of a monk, her copper eyes always observing.",
+  "fieldLog": "Nutmeg, the masked monk, often wears a bandana to blend in with the shadows. Her presence is a mystery, but her curiosity never wanes.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "cat",
+    "calico",
+    "masked"
+  ],
+  "tokenId": 295,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 295,
+    "name": "Nutmeg",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "13ef87c8385682a402adff0f8257eb41ea0560c9961a7f2d3119a5bfdbbd9dc7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:58.348Z"
+}

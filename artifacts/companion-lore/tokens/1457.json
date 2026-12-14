@@ -1,0 +1,38 @@
+{
+  "title": "Miso the Sniffer",
+  "epithet": "Pork’s Husky Sidekick",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Miso, a rare Husky with a charcoal coat, was born under the golden light of the Acropolis, where he learned to sniff out the truth. His blue eyes, though simple, are sharp and discerning, guiding him through the bustling streets and hidden corners of Olympus.",
+  "fieldLog": "Miso, the curious Husky, roams the Golden Acropolis, his nose leading him to uncover the truth behind suspicious transactions. His presence is a reminder that even the smallest creatures can play a big part in the grand scheme of things.",
+  "motto": "Sniff out the truth",
+  "tags": [
+    "dog",
+    "husky",
+    "sniffer"
+  ],
+  "tokenId": 1457,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1457,
+    "name": "Miso",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "39a54c3f310885f30878447c0511a60faed587d3c7505adc0dba8bba007fcb8f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:08.423Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Fig roams the meadows of Olympus, delivering news and gossip to the deities before the events unfold. His green eyes and lilac coat make him a sight to behold as he zips through the fields.",
+  "fieldLog": "Witnessed a gathering of the gods discussing the latest celestial events. Fig was there with his bandana, ready to share the scoop.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "news",
+    "messenger",
+    "olympian"
+  ],
+  "tokenId": 110,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 110,
+    "name": "Fig",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "656a1a1e2a1433f0fbea75d0632f65b1aa074c7f8ef2d6d5d884aa07431f7221",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:33.040Z"
+}

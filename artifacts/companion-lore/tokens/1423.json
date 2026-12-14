@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Liquidity Pooch",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Vesper was born under the watchful eyes of the Moonlit Pond, where she learned the art of guiding lost souls back to safety.",
+  "fieldLog": "Found near the serene shores of the Moonlit Pond, Vesper's keen sense of direction ensures no wag is left behind.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "dachshund",
+    "maple"
+  ],
+  "tokenId": 1423,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1423,
+    "name": "Vesper",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "5583e7dd49c6af998b57cb839c6fc4d49627b726c5f737e2ab494140dc086fc4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:13.834Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Masked Monk",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Cinder, a tabby cat with cream coat and blue eyes, roams the Golden Acropolis. His presence is felt in the marble temple's shadows, where he guards a secret passage through the grass.",
+  "fieldLog": "Cinder, the masked monk, has been spotted patrolling the Golden Acropolis. His keen eyesight and stealth make him a formidable protector of the ancient secrets.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "guardian",
+    "shadow",
+    "secret"
+  ],
+  "tokenId": 1637,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1637,
+    "name": "Cinder",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "3956acf2799d98fa8d17fceab98f4bbc1aad65db3df55e8428da2fae1276946c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:29.740Z"
+}

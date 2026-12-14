@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Sentry of the Sweet",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Guardian of the sacred honeycomb, Honey stands watch over the Golden Acropolis, ensuring the purity of the nectar for the Olympians. His presence is as reliable as the sun's rays.",
+  "fieldLog": "Honey, a steadfast husky with a lilac coat, patrols the perimeter of the Golden Acropolis, his golden collar shining in the sunlight. His amber eyes never waver, protecting the sacred honeycomb with unwavering devotion.",
+  "motto": "Guardian of the golden nectar",
+  "tags": [
+    "Golden",
+    "Acropolis",
+    "Guardian"
+  ],
+  "tokenId": 1461,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1461,
+    "name": "Honey",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6ab3d2c76680218daa8ee2a251519de9f6141a54a04da0fb40fd50d018aefb78",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:14.445Z"
+}

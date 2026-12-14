@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Shib the Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "bold",
+  "origin": "Born under the watchful eyes of the gods in the grand marble temple, Biscuit was destined to be a pack scout, turning a single bark into a chorus of headlights.",
+  "fieldLog": "Biscuit, the pack scout, has been spotted on the Golden Acropolis, where his boldness and quick thinking often lead to unexpected discoveries.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "shiba",
+    "scout"
+  ],
+  "tokenId": 1084,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1084,
+    "name": "Biscuit",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "1c218ef7303d9a39131df7c3bad0ecf1fa6dcd90e8c0f9cebc44073767bc47ff",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:49.845Z"
+}

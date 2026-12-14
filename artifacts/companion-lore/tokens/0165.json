@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "River Runner",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Born in the shadow of a marble temple, Cinder learned to navigate the city's bustling streets and alleys, delivering the scoop before the bell rings.",
+  "fieldLog": "Often seen sprinting through the city, Cinder’s playful energy and quick feet make him a valuable scout for the Olympus Companions.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "golden",
+    "lilac"
+  ],
+  "tokenId": 165,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 165,
+    "name": "Cinder",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "f4c60f904846cbf5aa60609c5f7ab9522f84463025bfe4f74af4a4cb7c1bb135",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:52.214Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Comet",
+  "epithet": "Morning Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born under the golden light of dawn, Comet was raised to deliver messages swiftly and accurately. His green eyes gleam with unwavering determination as he traverses the grand halls of Olympus.",
+  "fieldLog": "Comet, the Shiba with a gold collar, has been seen sprinting across the Golden Acropolis with a note in his mouth. His presence ensures no message is ever delayed.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "messager",
+    "dawn",
+    "Shiba"
+  ],
+  "tokenId": 238,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 238,
+    "name": "Comet",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "f7ef543d82bb2f66201dd87771a067810d6541462bc00e9d37dc921dc9a2782e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:38.036Z"
+}

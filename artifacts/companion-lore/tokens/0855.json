@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Meadow Sprite",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Pepper was found meowing in the sun-kissed fields of Olympus Meadow, her cream coat and copper eyes making her a striking presence among the gods and goddesses.",
+  "fieldLog": "Witnessed by the gods, Pepper's playful nature and golden collar make her a charming sight in the Golden Acropolis, often seen chasing after butterflies and playing with the wind.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Olympus",
+    "Siamese",
+    "Meadow"
+  ],
+  "tokenId": 855,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 855,
+    "name": "Pepper",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "71bf9810124a8100fcc8c673b2726e140bf004fe3736c6f326634e687e49d120",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:20.683Z"
+}

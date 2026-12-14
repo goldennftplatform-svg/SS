@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Clean Paws",
+  "domain": "Marble Steps",
+  "temperament": "serene",
+  "origin": "Born within the sacred walls of a marble temple, Zinnia was raised to maintain order and cleanliness. Her green eyes watch over the domain with a calm, unflappable demeanor.",
+  "fieldLog": "Found lounging atop a marble column, Zinnia's serene presence and clean paws make her an ideal guide through the Marble Steps. Her wisdom and grace are unmatched.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "marble",
+    "temple",
+    "cat"
+  ],
+  "tokenId": 175,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 175,
+    "name": "Zinnia",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1407d36d730cbbc101023e7a3829028b976b22ab8bb54bd1a9118ceba960dc0f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:06.817Z"
+}

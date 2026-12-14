@@ -1,0 +1,38 @@
+{
+  "title": "Silent Sentinel",
+  "epithet": "The Green-Eyed Watcher",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Dune, a rare Siamese cat with a lilac coat, was born under the golden light of the Acropolis. Her green eyes, sharp and piercing, reflect a watchful nature, guiding her through the shadows of the city’s mysteries.",
+  "fieldLog": "Dune, the silent sentinel of the Golden Acropolis, often observes from afar, her green eyes never betraying her thoughts. Her keen senses help her navigate the city’s hidden secrets and protect its treasures.",
+  "motto": "In shadows, I watch.",
+  "tags": [
+    "watchful",
+    "cat",
+    "golden"
+  ],
+  "tokenId": 1875,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1875,
+    "name": "Dune",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "ba46ab7904f50d28a38fa9654fa38d3d9821344fc079bfede5ce271221b62ce5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:11.851Z"
+}

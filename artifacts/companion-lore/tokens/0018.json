@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Silver Courier",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Jasper, a Shiba with charcoal fur and green eyes, was born under the cascade of a sunset, where the light of Olympus bathes the Golden Acropolis. He is tasked with delivering vital messages across the realm, ensuring none are ever delayed.",
+  "fieldLog": "Found in the shadow of the Acropolis, Jasper is a reliable messenger, known for his unwavering loyalty and punctuality. His charcoal coat and green eyes make him a distinctive figure in the bustling city.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "messenger",
+    "loyal"
+  ],
+  "tokenId": 18,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 18,
+    "name": "Jasper",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "db24bac1b738fa39d020a2f77befb8e98b86ebbb5c3ae747adf33b89b8f275a3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:15.481Z"
+}

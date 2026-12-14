@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Minty Mutt",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Poppy was found wandering the sacred Gardens of Olympus, her lilac coat and odd eyes hinting at a mystical origin. She quickly became the dog of the gods, known for her inquisitive nature and unwavering loyalty.",
+  "fieldLog": "Observed Poppy exploring the fragrant flower beds, her pug nose leading her to hidden treasures among the flowers. Her playful demeanor brings joy to all who encounter her in the Gardens.",
+  "motto": "Nose knows, paws first!",
+  "tags": [
+    "olympian",
+    "dog",
+    "garden"
+  ],
+  "tokenId": 525,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 525,
+    "name": "Poppy",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Lilac",
+    "eyes": "Odd Eyes",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "b8d66f0b53765f8b238fe3c55fdaafeb3f989317981ef772fd69d1493c2e102e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:33.760Z"
+}

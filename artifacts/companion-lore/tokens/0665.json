@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "The Oinker",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Moss, a Corgi with snow-white fur and odd eyes, was born within the hallowed marble steps of the Temple of Athena. Known for his keen nose and mischievous spirit, he assists the goddess in maintaining the purity of her domain.",
+  "fieldLog": "Moss, with his star charm and teal collar, often explores the marble steps, alerting the gods to any intruders or impurities in their sacred space.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "corgi",
+    "odd eyes"
+  ],
+  "tokenId": 665,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 665,
+    "name": "Moss",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Snow",
+    "eyes": "Odd Eyes",
+    "collar": "Teal",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "f1026b3fa4ca718e4c4712fdd9882505d6151805e71cf4c9080e5a733c58e081",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:53.387Z"
+}

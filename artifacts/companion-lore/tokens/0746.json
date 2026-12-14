@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Masked Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Fern roamed the Golden Acropolis, a serene guardian of the private path through the grass, ensuring the sanctity of the journey.",
+  "fieldLog": "Found in the lush gardens of the Golden Acropolis, Fern is a golden dog with a cream coat, protecting the private path with unwavering serenity.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "serene",
+    "guardian",
+    "golden"
+  ],
+  "tokenId": 746,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 746,
+    "name": "Fern",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "109c52c99a6bc26aa194b4539fc1c88994909aebd1a2f6b9f1ee4b07e2914848",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:48.120Z"
+}

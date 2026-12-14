@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Scout Shib",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Thyme, a curious Dachshund with a blue gaze, roams the grand marble steps of Olympus, always on the lookout for the next adventure. Her spirit of exploration and keen senses make her the perfect pack scout.",
+  "fieldLog": "Observed Thyme navigating the marble steps with agility, her bandana fluttering in the breeze. Her presence is like a beacon, drawing the eye to the hidden paths and secret corners of Olympus.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "Olympus",
+    "Scout",
+    "Dachshund"
+  ],
+  "tokenId": 1359,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1359,
+    "name": "Thyme",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "22f6bda7dd5aebd2decf595192b91b6b8108988f7a243841ed2e9c3e0a5aaa25",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:38.926Z"
+}

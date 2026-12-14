@@ -1,0 +1,38 @@
+{
+  "title": "Whiskered Warden",
+  "epithet": "The Copper-Eyed Guardian",
+  "domain": "Mythic Aura",
+  "temperament": "watchful",
+  "origin": "Uma, a rare black cat with a cream coat and copper eyes, roams the halls of Olympus, ever vigilant and alert. Her presence is a mystery, often whispered about in hushed tones.",
+  "fieldLog": "Uma, the Whiskered Warden, is known to patrol the edges of the Mythic Aura, her keen senses ensuring the sanctity of the realm. Her watchful gaze is said to deter even the most mischievous spirits.",
+  "motto": "Senses sharp, no trick can hide.",
+  "tags": [
+    "guardian",
+    "watchful",
+    "whiskered"
+  ],
+  "tokenId": 753,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 753,
+    "name": "Uma",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "cf449ddfd12742fb1ed630f07a0b85d615231920654ded7e3a946ee2aa288f22",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:58.035Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Masked Monk",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Truffle roamed the meadows of Olympus, his curious nature leading him to discover the secret path protected by the masked monk. He soon befriended the guardian and adopted his role.",
+  "fieldLog": "Truffle, the tabby cat with a gold collar, frequently patrols the meadows, ensuring the private path remains hidden from prying eyes.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "cat",
+    "tabby",
+    "guardian"
+  ],
+  "tokenId": 1274,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1274,
+    "name": "Truffle",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "e7dce28d0388852d017cd9287544dc148c5ef98495d00c7dc6b1cc717608edf7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:31.132Z"
+}

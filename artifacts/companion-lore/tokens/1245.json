@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "the Silent Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Cedar was born under the marble beams of the Acropolis, where he observed the silent steps of the gods and learned the art of stealth and observation.",
+  "fieldLog": "Cedar, the silent cartographer, roams the Golden Acropolis, leaving behind subtle clues that only the most observant can find.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "stealth",
+    "observation",
+    "history"
+  ],
+  "tokenId": 1245,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1245,
+    "name": "Cedar",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "e3867a3761a4c838c57d0cd439c5f7ab5c240f90748098a7fa551b272f01edb5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:48.397Z"
+}

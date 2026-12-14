@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Sage of the Meadows",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Born in the tranquil Olympus Meadow, Opal roamed the lush gardens, mapping the landscape with meticulous care. Her presence brought peace and clarity to the wilds of the meadow.",
+  "fieldLog": "Opal, the serene capybara, was discovered in the heart of the Gardens, her sage coat blending with the greenery. Her map-making skills are legendary among the Olympians.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "mystic",
+    "cartographer",
+    "garden"
+  ],
+  "tokenId": 1751,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1751,
+    "name": "Opal",
+    "tier": "Epic",
+    "points": 19,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "c0cd3483a80324761c73a91a59937eb803739b9cdd42240fa6938e9b91875390",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:12.031Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu the Mocker",
+  "epithet": "Whiskered Watcher",
+  "domain": "Golden Acropolis",
+  "temperament": "mischievous",
+  "origin": "Yuzu, a rare tabby cat with odd eyes, roamed the Golden Acropolis, weaving through the marble steps with ease. Her lilac coat shimmered like dawn, a stark contrast to the golden architecture around her.",
+  "fieldLog": "Found wandering near the cascade sunset mural, Yuzu's odd eyes and mischievous grin suggest she's been observing the comings and goings of the gods and mortals alike.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "mischievous",
+    "odd eyes",
+    "tabby"
+  ],
+  "tokenId": 992,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 992,
+    "name": "Yuzu",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Lilac",
+    "eyes": "Odd Eyes",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "8a4049ff2ae9d73c0a1d0aa21248d81cf8f444a52842c95bf4a6480216f10e0b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:38.611Z"
+}

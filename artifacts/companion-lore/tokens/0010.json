@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Clean Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Lark was born under the golden rays of the Acropolis, where the cats of Olympus are said to be the most noble and wise. Her odd eyes and serene demeanor reflect the grace of the gods themselves.",
+  "fieldLog": "Lark patrols the Golden Acropolis with her gold collar and goggles, ensuring every quest is approved by the good-boy governor. Her presence brings calm and serenity to even the most chaotic situations.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "noble",
+    "wise",
+    "patrol"
+  ],
+  "tokenId": 10,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 10,
+    "name": "Lark",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Maple",
+    "eyes": "Odd Eyes",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "472c1b11fd7813d8ff4a34af561bd25b2b01f2f78506d4869bebbe7ef9ef33f0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:03.658Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Laughing Pug",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Maple, a pug with onyx fur and blue eyes, was found wandering under the starry skies of Olympus. Despite his small size, he had a heart full of laughter and a playful spirit that quickly endeared him to the gods.",
+  "fieldLog": "Maple, the playful pug, often leads adventurers through hidden paths in the Starry Grove, using his mischievous nature to uncover secrets and spread joy.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "playful",
+    "starry",
+    "pug"
+  ],
+  "tokenId": 1970,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1970,
+    "name": "Maple",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "961aee8751765a051fe7e7916881b8d85a118761177db7e315c6e0627e3380a7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:25.027Z"
+}

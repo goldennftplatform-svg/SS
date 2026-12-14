@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Pack Scout",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Willow was born under the marble steps of the ancient temple, where she learned to turn a simple bark into a pack-wide alert, making her the ultimate scout of Olympus.",
+  "fieldLog": "Willow’s keen sense of play and alertness makes her a valuable companion for any journey, ensuring her pack remains vigilant and united.",
+  "motto": "One bark, a thousand lights.",
+  "tags": [
+    "scout",
+    "alert",
+    "playful"
+  ],
+  "tokenId": 193,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 193,
+    "name": "Willow",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "86e352e6e37f94a55a507e337d410e07c0018822079f479c935e109f1320f360",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:32.296Z"
+}

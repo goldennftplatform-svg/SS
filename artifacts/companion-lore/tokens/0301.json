@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Liquidity Lynx",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Nutmeg, a black cat with snow-white markings, was found wandering the meadows of Olympus. She soon became known as the liquidity frog, guiding lost wags back to safety with her keen eyes and playful demeanor.",
+  "fieldLog": "Nutmeg, the liquidity frog, is often seen patrolling the edges of the Moonlit Pond. Her curious nature and steadfast dedication to guiding lost wags have made her a beloved guardian of the meadows.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "cat",
+    "frog",
+    "meadow"
+  ],
+  "tokenId": 301,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 301,
+    "name": "Nutmeg",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "004e60a3d1fb2021f8f848ad925c905205a7d961fad1d8cfd5cf3f9b58119dd5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:07.319Z"
+}

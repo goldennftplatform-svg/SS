@@ -1,0 +1,38 @@
+{
+  "title": "Scoopmarshal",
+  "epithet": "Block-by-Block Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Bloom, a dachshund with a golden collar, roamed the streets of the Golden Acropolis, ensuring every scoop of ice cream was served with integrity and honesty.",
+  "fieldLog": "Witnessed countless ice cream disputes, ensuring fair play and maintaining the sanctity of each scoop in the Golden Acropolis.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "ice cream",
+    "integrity",
+    "Golden Acropolis"
+  ],
+  "tokenId": 124,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 124,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "3d44c395c27e161dba6bdb2045330c01f04eb90a5de7d4d77dd790444416335a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:52.442Z"
+}

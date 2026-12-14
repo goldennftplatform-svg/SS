@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Silent Cartographer",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Hazel was born under the golden light of Olympus, where the ancient maps of the gods were said to reside. Legends claim she carries the wisdom of the past in her calm and steady gaze.",
+  "fieldLog": "Found in the shadowed corners of the Acropolis, Hazel's presence is as serene as the golden light that bathes the city. Her lilac coat and teal collar shimmer in the light, marking her as a rare and precious guide.",
+  "motto": "Silent paths lead to hidden truths.",
+  "tags": [
+    "wisdom",
+    "serenity",
+    "guidance"
+  ],
+  "tokenId": 68,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 68,
+    "name": "Hazel",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "Teal",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "a0b93edf1e8c6e402e626420c41e61b1ebab4de8cc1a80db6fd9979ced36af81",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:29.619Z"
+}

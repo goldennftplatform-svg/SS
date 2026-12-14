@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Cedar was born in the lush gardens of Olympus Meadow, where the flowers whisper secrets to the breezes. His playful nature and keen sense of smell make him the perfect messenger for the gods.",
+  "fieldLog": "Cedar, the playful river runner, dashes through the gardens, delivering news faster than the swift currents. His bandana flutters as he bounds from flower to flower, spreading tales of the Olympian deities.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "messenger",
+    "playful",
+    "garden"
+  ],
+  "tokenId": 2035,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2035,
+    "name": "Cedar",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "9b4d8a8b87d28284d76f156e6224b21aea26e32be525c2d7ae6f4bd8f5a44e75",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:54.837Z"
+}

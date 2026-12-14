@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Moss was born under the marble columns of a grand temple, where he learned the importance of loyalty and truth. His eyes, amber like the sun, witnessed countless ceremonies and sacred rituals, instilling in him a sense of duty and honor.",
+  "fieldLog": "Moss, the steadfast Scoopmarshal, guards the sacred marble temple with unwavering dedication. His presence ensures the integrity of every scoop, a testament to his unwavering commitment to truth and honor.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "loyalty",
+    "truth",
+    "temple"
+  ],
+  "tokenId": 531,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 531,
+    "name": "Moss",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "22eea26c3b5e780f57824aea35ecaad6a086823619d0ee96f3a3244a46db5c79",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:42.388Z"
+}

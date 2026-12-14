@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Snowy Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Yarrow, a majestic Husky with snow-white fur, was born under the golden rays of Olympus. His eyes, a piercing blue, reflect the clarity of the early morning sky.",
+  "fieldLog": "In the Golden Acropolis, Yarrow roams the sacred grounds, his keen curiosity leading him to uncover hidden treasures and forgotten secrets.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Husky",
+    "Snow",
+    "Blue"
+  ],
+  "tokenId": 1361,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1361,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "3ce3edf2281c511d33965e52fcce768c2d6155f616c6cc0fca64e6fefa549e14",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:41.483Z"
+}

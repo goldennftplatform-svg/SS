@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Sunkeeper",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Moss was found as a kitten on the steps of the Acropolis, his coat as dark as the night and eyes as warm as the morning sun. The people of Olympus welcomed him, recognizing his special role from the start.",
+  "fieldLog": "Moss is often seen patrolling the Acropolis grounds, his steps silent and sure. He is a guardian of peace and order, ensuring that all who enter the domain do so with a clear and tranquil mind.",
+  "motto": "Steadfast guardian of the Acropolis.",
+  "tags": [
+    "guardian",
+    "serene",
+    "Acropolis"
+  ],
+  "tokenId": 1614,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1614,
+    "name": "Moss",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d93199c2c620d558ee0dd244d9be7bf535e80d5936174682e5e083611137e0a8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:56.819Z"
+}

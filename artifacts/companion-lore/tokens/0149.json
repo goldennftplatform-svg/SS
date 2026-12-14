@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Scout of Shadows",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born in the heart of Olympus Meadow, Clover quickly earned the nickname 'Scout of Shadows' for her ability to vanish in the blink of an eye and reappear with a mischievous grin, often leading her companions on delightful yet elusive adventures.",
+  "fieldLog": "Caught sighting a rare Iris butterfly in the gardens of Olympus Meadow. Clover's playful nature and sharp senses make her an invaluable companion for exploring the mystical lands of Mount Olympus.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "tabby",
+    "onyx"
+  ],
+  "tokenId": 149,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 149,
+    "name": "Clover",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "dee147bb7099c6d2901d27ed0a7060d11601b13a90a95e99c32997db02485155",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:29.578Z"
+}

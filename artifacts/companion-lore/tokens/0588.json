@@ -1,0 +1,38 @@
+{
+  "title": "Pepper the Pious Pouncer",
+  "epithet": "Pious Pouncer",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Pepper was found meowing solemnly near the ancient marble temple, his Onyx coat and amber eyes hinting at a noble lineage. The priests adopted him, recognizing his sacred presence.",
+  "fieldLog": "Pepper's presence in the Golden Acropolis is a sight to behold, his crown glinting in the sun as he patrols the sacred grounds with a serene grace.",
+  "motto": "Sacred paws, holy purpose.",
+  "tags": [
+    "cat",
+    "siamese",
+    "mythic"
+  ],
+  "tokenId": 588,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 588,
+    "name": "Pepper",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Crown",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "3eeff1e03cfc1a85936a69a19dcd308d583f25705a8fa06d7d99b80bfbdc2088",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:04.434Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Scout of the Meadow",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born amidst the wildflowers and whispers of the Olympus Meadow, Nutmeg's keen curiosity drives her to explore every nook and cranny, often turning a simple bark into a chorus of echoes.",
+  "fieldLog": "Nutmeg's keen eyes and playful spirit have led her to uncover hidden paths through the meadow, each discovery turning a quiet moment into a lively adventure for the companions.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "curious",
+    "playful",
+    "explorer"
+  ],
+  "tokenId": 600,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 600,
+    "name": "Nutmeg",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "b850224590bc7ab2103c20884a3f5ec3e2a6db760d480c5f1a709ae65251ee05",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:21.097Z"
+}

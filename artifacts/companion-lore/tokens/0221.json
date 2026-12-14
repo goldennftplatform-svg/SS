@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Laughter's Torch",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Wisp was born under the golden rays of Olympus, where he learned to dance through the air with the playful Shiba breed. His onyx coat and amber eyes sparkle with the joy of life, making him a beacon of mirth.",
+  "fieldLog": "Wisp zips through the Golden Acropolis, his onyx coat and amber eyes catching the sun's rays, spreading laughter wherever he goes. His playful nature ensures that even the sternest of guardians cannot help but smile.",
+  "motto": "Laughter's the best medicine, indeed.",
+  "tags": [
+    "playfulness",
+    "laughter",
+    "joy"
+  ],
+  "tokenId": 221,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 221,
+    "name": "Wisp",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "0863836d77b2724975f895b74406a8c3bd31baef93765ecd99b7d6a1611cf42c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:14.640Z"
+}

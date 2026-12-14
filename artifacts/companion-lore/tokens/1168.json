@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Mapmaker's Pup",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Born under the marble steps of the ancient temple, Ziggy inherited the cartographer's spirit from Nakamoto, the quiet cartographer who hid the first map inside a block.",
+  "fieldLog": "Found near the marble steps, Ziggy carries a small, worn map in his leather collar, hinting at a long and adventurous history.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "cartography",
+    "adventure",
+    "ancient"
+  ],
+  "tokenId": 1168,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1168,
+    "name": "Ziggy",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "a62126f4e6f421c8f2fcd63e2d69984ed5f00206e59a3703203520c4f766aac6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:55.599Z"
+}

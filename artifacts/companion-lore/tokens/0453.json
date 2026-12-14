@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Whiskered Cartographer",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Sorrel roamed the ancient marble temples of Olympus, where the whispers of history and the echoes of forgotten maps intertwined in her charcoal fur.",
+  "fieldLog": "Found in the labyrinthine corridors of the Golden Acropolis, Sorrel’s presence is marked by the subtle glow of her blue eyes, a silent guide through the mysteries of the past.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "maps",
+    "whispers",
+    "history"
+  ],
+  "tokenId": 453,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 453,
+    "name": "Sorrel",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "3ca942b1c79f1ab0325503bb1f5379ecc80e0fbc74ca17230f64d311fdb4f221",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:50.670Z"
+}

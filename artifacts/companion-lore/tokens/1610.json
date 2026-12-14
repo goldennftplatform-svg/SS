@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Liquidity Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Dune roamed the lush meadows of Olympus, always curious about the meandering streams and the tales of the gods. His green eyes, like emeralds, sparkled with the promise of adventure.",
+  "fieldLog": "Dune's tuxedo coat glitters in the moonlight, making him a beacon in the ponds. His keen curiosity often leads him to uncover the secrets hidden beneath the water's surface.",
+  "motto": "Pond knows: liquidity paws.",
+  "tags": [
+    "cat",
+    "tuxedo",
+    "moonlit"
+  ],
+  "tokenId": 1610,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1610,
+    "name": "Dune",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "59afabb0c9914ea4cba971a9489ee390dee90cbea5be7cbde2ec445a5853e5d2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:51.246Z"
+}

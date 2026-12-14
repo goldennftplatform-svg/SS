@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Sage Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Moss, a rare Corgi with a sage coat, was born under the golden light of Olympus. His amber eyes and leather collar hint at his regal lineage, though his playful spirit keeps him grounded in the ways of the pack.",
+  "fieldLog": "Moss, the Golden Acropolis pack scout, leaves his mark with a single bark that echoes like a thousand headlights. His flower accessory is a whimsical nod to his curious nature.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "pack",
+    "sage",
+    "scout"
+  ],
+  "tokenId": 1216,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1216,
+    "name": "Moss",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6153a30f54082aae8636d0ad944651db4c3fc3aa32eacb7cac09ace35b3385bd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:06.255Z"
+}

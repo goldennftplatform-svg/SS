@@ -1,0 +1,38 @@
+{
+  "title": "Moonlit Whisper",
+  "epithet": "Silent Stalker",
+  "domain": "Moonlit Pond",
+  "temperament": "watchful",
+  "origin": "Juniper, a Maine Coon with cream fur and green eyes, dwells by the reflective waters of Moonlit Pond. Her presence is almost imperceptible, blending seamlessly into the night's shadows.",
+  "fieldLog": "Found in the moonlight, Juniper's serene gaze and watchful nature suggest she is always alert, ready to observe the secrets of the pond's depths.",
+  "motto": "In the shadows, truth is revealed.",
+  "tags": [
+    "moonlit",
+    "watchful",
+    "whisper"
+  ],
+  "tokenId": 541,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 541,
+    "name": "Juniper",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6580d7073c77f4ac516c9dd19f5a8a89c4233bb20e62b67959e49da8c4157442",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:56.056Z"
+}

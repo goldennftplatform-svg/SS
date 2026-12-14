@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Masked Guardian",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Nutmeg, a rare lilac Corgi with odd eyes, roamed the meadows of Olympus, watching over the sacred paths. Her steadfast nature and watchful gaze ensured no harm came to the sacred grounds.",
+  "fieldLog": "Nutmeg, the rare Corgi with odd eyes, was spotted patrolling the meadows, her lime collar and bandana marking her as a guardian of the sacred path.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "corgi",
+    "guardian"
+  ],
+  "tokenId": 262,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 262,
+    "name": "Nutmeg",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Lilac",
+    "eyes": "Odd Eyes",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "07981ef724a69567b105d2c7cc346c7c8ce96478f4390d760157c83b0e153f29",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:11.173Z"
+}

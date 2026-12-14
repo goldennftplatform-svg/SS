@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Clean-Handed Governor",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Poppy was born in the lush gardens of Olympus, where she quickly earned her title as the good-boy governor by overseeing the meadow with a steady hand and a keen eye.",
+  "fieldLog": "Witness Poppy’s steadfast nature as she patrols the Gardens, ensuring the meadows remain pristine and the flora thrives under her watchful gaze.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "gardens",
+    "steadfast",
+    "fox"
+  ],
+  "tokenId": 2100,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2100,
+    "name": "Poppy",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "d18684111f86b2e1202fb04284b0ba887f56602989d0a542e9eeb0a15a6a4305",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:23.955Z"
+}

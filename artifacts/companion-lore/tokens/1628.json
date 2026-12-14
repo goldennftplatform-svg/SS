@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born in the lush gardens of Olympus, Acorn is known for his swift and curious nature, often seen bounding through the meadows with a spring in his step.",
+  "fieldLog": "Acorn, the playful rabbit, is frequently spotted darting through the Golden Acropolis, leaving a trail of curiosity and mischief in his wake.",
+  "motto": "Racing through the gardens, always first.",
+  "tags": [
+    "rabbit",
+    "playful",
+    "curious"
+  ],
+  "tokenId": 1628,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1628,
+    "name": "Acorn",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Rabbit",
+    "breed": "Angora",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "e9ec6580913eed9f077120933e22970c3a5692552641253b13169c272c1cd6e2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:16.345Z"
+}

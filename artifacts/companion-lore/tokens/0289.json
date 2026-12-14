@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Scoopmarshal",
+  "domain": "Starry Grove",
+  "temperament": "steadfast",
+  "origin": "Pebble roamed the Starry Grove, ensuring that every scoop of myth was measured and honest. His golden coat shone under the moonlight, and his amber eyes scanned the night for any misstep.",
+  "fieldLog": "Wanders the Starry Grove, his star charm twinkling as he ensures myths are recorded accurately. A steadfast guardian of truth.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "mythic",
+    "guardian",
+    "honesty"
+  ],
+  "tokenId": 289,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 289,
+    "name": "Pebble",
+    "tier": "Mythic",
+    "points": 39,
+    "species": "Mythic",
+    "breed": "Golden Hound",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "b1d8922313c159d1ef9c09b0f5a8812c34b50df66562548465a7459d3be9c8a1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:49.778Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu the Maple",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Yuzu, a serene pug with a maple coat, was born in the tranquil meadows of Olympus, where he served as the governor, ensuring every quest was approved with a knowing, meme-worthy nod.",
+  "fieldLog": "Yuzu, the good-boy governor, is often spotted approving quests with his odd eyes, leaving a trail of memes and a clean, well-ordered meadow in his wake.",
+  "motto": "Doge knows: meme first, mess last.",
+  "tags": [
+    "dog",
+    "pug",
+    "maple"
+  ],
+  "tokenId": 1462,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1462,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "b1a61ff068cc56722a80a04e0cfe3b3fa224e5a25e3ff298fa9ecf9849842642",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:15.921Z"
+}

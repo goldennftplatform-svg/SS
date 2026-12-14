@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Scoop Runner",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Olive, a curious pug with snow-white fur and amber eyes, roams the enigmatic pathways of the Starry Grove. Her playful nature and keen curiosity make her the perfect messenger in the realm of myths and legends.",
+  "fieldLog": "Witness Olive, the pug with snow-white fur, navigating the winding paths of the Starry Grove with ease, always eager to uncover new stories and deliver them with speed and precision.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "pug",
+    "snow",
+    "amber"
+  ],
+  "tokenId": 1309,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1309,
+    "name": "Olive",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "f984af9fc96c51cac33945f3ca8d7e7876170f50acd322e1a6991e1cb10af9c0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:24.153Z"
+}

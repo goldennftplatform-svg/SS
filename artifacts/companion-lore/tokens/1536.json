@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Morning Messenger",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Lark was born in the lush Gardens of Olympus, where she learned the importance of timely delivery from her canine ancestors. Her eyes, as green as the meadow, and her cream coat, like a soft cloud, made her the perfect candidate for messenger duties.",
+  "fieldLog": "In the early hours, Lark delivers messages across the meadows with unwavering curiosity. Her teal collar and bandana are her signature, marking her as the Morning Messenger.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "messenger",
+    "curiosity",
+    "green"
+  ],
+  "tokenId": 1536,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1536,
+    "name": "Lark",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "4fa285796fbc9f13e7aa370524a2c29a4855bc083e402635bc9ff24cc5d4e244",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:05.321Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Sly Messenger",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Saffron roamed the sunny meadows of Olympus, delivering messages for the gods. Her tuxedo coat, like a map, guided her through the fields with ease.",
+  "fieldLog": "Found Saffron napping under a cherry blossom tree. Despite her playful nature, she quickly woke to fetch the morning dispatch. Always ready, no task too small.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "messager",
+    "tuxedo",
+    "garden"
+  ],
+  "tokenId": 1547,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1547,
+    "name": "Saffron",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "2dd79fd24853504eead8d18da9216cab7a7e976b4c59bd411c60b936b5d5ce17",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:20.891Z"
+}

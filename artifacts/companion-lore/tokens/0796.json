@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Liquidity Lass",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Fig was born beneath the glow of a marble temple, where the echoes of lost wags led to her. She became known as the liquidity frog, guiding wayward tails back to their owners.",
+  "fieldLog": "Found by the banks of the Moonlit Pond, Fig’s playful nature ensures she keeps the area's feline population well-connected. Her gold collar gleams under the moonlight.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "cat",
+    "frog",
+    "pond"
+  ],
+  "tokenId": 796,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 796,
+    "name": "Fig",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9a4a38c6ffc2dc5c2e755562c91558c70d6a2087d4b36a4461470b28bc6d7eef",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:57.900Z"
+}

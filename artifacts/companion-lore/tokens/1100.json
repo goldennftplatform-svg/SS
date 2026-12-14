@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Nutmeg roamed the lush gardens of Olympus Meadow, delivering vital news and gossip to the gods before the morning dew had even evaporated.",
+  "fieldLog": "Witnessed the dawn in the gardens, Nutmeg's playful leaps and paws ensured no news was lost to the gods. Known for speed and secrecy, she's a cat of many tales.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "garden",
+    "news",
+    "cat"
+  ],
+  "tokenId": 1100,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1100,
+    "name": "Nutmeg",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "e95a7a594e4a89c75f8d1c94fd4dd1af300fe92eef93b6eca09f297e48fc3cb8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:13.136Z"
+}

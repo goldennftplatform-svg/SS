@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Sunkeeper Husky",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Rain, a rare lilac husky, was born under the golden acropolis where the sun's rays dance upon the marble steps. Her green eyes sparkle with mischief and curiosity, reflecting the playful spirit of the sun.",
+  "fieldLog": "Spotter of cascading sunbeams and keeper of the kennel’s honesty, Rain’s playful nature ensures that all within the Golden Acropolis are quick to their tasks. Her Laurel accessory marks her as a trusted guardian of the sun’s light.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "sun",
+    "honesty",
+    "playfulness"
+  ],
+  "tokenId": 1449,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1449,
+    "name": "Rain",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "e83390d2ab874c792cb8eb829c924d1ea4adb2c76ef596cfa78f21d5356ddc32",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:54.996Z"
+}

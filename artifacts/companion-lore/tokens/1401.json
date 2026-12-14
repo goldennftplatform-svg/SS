@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Liquidity Cat",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Ginger was born under the shimmering light of the Moonlit Pond, where she learned to navigate the waters and the whispers of the night. Her onyx coat and amber eyes make her a beacon of mystery and clarity.",
+  "fieldLog": "Ginger's agility and keen sense of direction have helped countless companions find their way back home. Her presence alone calms restless spirits and guides them to safety.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "cat",
+    "sphynx",
+    "moonlit"
+  ],
+  "tokenId": 1401,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1401,
+    "name": "Ginger",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "cd76a6de3a5557afa78f7d9fb16d883c488683de393ffd12f0539b14c79145f2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:41.565Z"
+}

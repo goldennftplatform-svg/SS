@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Jasper, the Onyx Poodle, emerged from the heart of Olympus Meadow, where he was found by the gods themselves, embodying the virtues of loyalty and wisdom.",
+  "fieldLog": "Witnessed in the Golden Acropolis, Jasper is often seen conferring with the gods, his halo glinting in the light of Olympus. He is always the first to approve any quest, his presence a beacon of calm and serenity.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "wisdom",
+    "loyalty",
+    "calm"
+  ],
+  "tokenId": 516,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 516,
+    "name": "Jasper",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Halo",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "5d5073b1408351fb1125fc8b830a8faacd7f8c88ce8ed90185efca895f088212",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:21.055Z"
+}

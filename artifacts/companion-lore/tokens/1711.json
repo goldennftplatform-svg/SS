@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born in the shadow of the Golden Acropolis, Cinder’s sage coat and amber eyes hint at his keen senses and wisdom beyond his years. He was found wandering the marble steps, always on the lookout for the next adventure.",
+  "fieldLog": "Cinder’s curious nature and sharp bark can light up the darkest corners of the Acropolis. His presence is a beacon, guiding adventurers through hidden paths and ancient secrets.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "dog",
+    "corgi",
+    "golden acropolis"
+  ],
+  "tokenId": 1711,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1711,
+    "name": "Cinder",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "85d187e685491512d733081d69cf9d8ca3c03ee4cbb6725fff01a36828e98457",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:14.244Z"
+}

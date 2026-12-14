@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Oinker of the Mempool",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Born in the shadow of a grand marble temple, Pepper is always on the lookout for new adventures. Her keen sense of smell often leads her to uncover hidden treasures and, more importantly, suspicious activities within the sacred grounds.",
+  "fieldLog": "Pepper's curious nature often leads her to the marble steps where she sniffs out unusual occurrences, ensuring that no one pulls a rug under the feet of the Olympus Companions.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "corgi",
+    "marble"
+  ],
+  "tokenId": 2128,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2128,
+    "name": "Pepper",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Golden",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "2efb24488b6754a1dbaad6c32a97c5bb57c8c12d2e46183a54b7e325d489990d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:03.459Z"
+}

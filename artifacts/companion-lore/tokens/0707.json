@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Originating from the cascade sunset of Olympus, Clover was found wandering the golden streets by the gods themselves. They bestowed upon her the title of Scoopmarshal, keeper of the block-by-block honesty.",
+  "fieldLog": "Observed Clover patrolling the Golden Acropolis with a crown and gold collar, ensuring every scoop of ice cream is of the highest quality. Her presence brings laughter and a sense of order to the bustling city.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "cat",
+    "calico",
+    "onyx"
+  ],
+  "tokenId": 707,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 707,
+    "name": "Clover",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Crown",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "8e58f1d551dadff83bb4b2ced4d70e252354970b01787b5e69cc87a94c4f424b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:52.801Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Good-Boy Governor",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Wisp was found wandering the marble steps of an ancient temple, his cream coat and green eyes hinting at a noble lineage. He quickly became the governor of a nearby village, known for his approval of every quest that came his way.",
+  "fieldLog": "Wisp's presence ensures quests are seen to a satisfactory conclusion, his unwavering support a beacon of reliability. His bandana and leather collar are visible markers of his role.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "shiba",
+    "marble steps"
+  ],
+  "tokenId": 329,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 329,
+    "name": "Wisp",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "c1dad9691b2e89ecfe62f5fba4300863983eb04120b7f9fbb6d0f1d5fff0cc42",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:47.382Z"
+}

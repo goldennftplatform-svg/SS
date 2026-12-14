@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "The Oinker",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Cedar was born in the bustling markets of the Golden Acropolis, where the scent of olives and the sound of trade mingle. His keen sense of smell allows him to detect the faintest aroma of imposter tokens and bad transactions.",
+  "fieldLog": "Cedar's sharp copper eyes and lime collar make him a formidable guardian of the Golden Acropolis, ensuring that only the most genuine tokens pass through.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "curious",
+    "meme",
+    "guardian"
+  ],
+  "tokenId": 1622,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1622,
+    "name": "Cedar",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "27bb4550ed80f39190c440674d489d17747ca045799622859c768b3662110308",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:08.210Z"
+}

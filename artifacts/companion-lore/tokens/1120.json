@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "Masked Sentinel",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Echo was born under the marble steps of the Temple of Athena, where he was trained by the masked monk to guard the sacred path. His lilac coat and copper eyes reflect his noble heritage.",
+  "fieldLog": "Found patrolling the shadowed corners of the Marble Steps, Echo is a steadfast guardian of the temple's secrets. His presence is both comforting and commanding.",
+  "motto": "Guard and protect.",
+  "tags": [
+    "guardian",
+    "temple",
+    "sentinel"
+  ],
+  "tokenId": 1120,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1120,
+    "name": "Echo",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "e789f2140a10a1fd664fbcfb26a92525bf6104c39df36b6c6ef6d107a1655ad0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:43.048Z"
+}

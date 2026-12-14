@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Guardian of the Grass",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Fern was born in the lush meadows of Olympus, where she learned to be both curious and vigilant. Her role as the guardian of the private path through the grass has been passed down through generations.",
+  "fieldLog": "In the heart of the meadow, Fern ensures the safety of travelers along the hidden path, her keen green eyes never straying from their course.",
+  "motto": "Pathways kept, hearts safe.",
+  "tags": [
+    "guardian",
+    "meadow",
+    "vigilant"
+  ],
+  "tokenId": 2176,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2176,
+    "name": "Fern",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "0a2c5a350537bf610bf10db79cb05c5a34b39ceb0043aef8d2d4af9303ab461e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:09.941Z"
+}

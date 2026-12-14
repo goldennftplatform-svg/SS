@@ -1,0 +1,38 @@
+{
+  "title": "Mochi the Oracle",
+  "epithet": "Scooper of Truth",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Mochi, a Zen capybara with a charcoal coat, was born under the golden light of the Acropolis. Her wisdom and calm demeanor are said to be a result of the divine guidance she received from the ancient marble temples.",
+  "fieldLog": "Mochi’s presence in the gardens brings serenity and clarity, often leading to the discovery of hidden treasures and forgotten knowledge.",
+  "motto": "Truth lies in the light.",
+  "tags": [
+    "wisdom",
+    "serenity",
+    "oracle"
+  ],
+  "tokenId": 1196,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1196,
+    "name": "Mochi",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "bc749f265228bf95bb9e763d77ff408fde899af998c0d6905b9f075f481a36cd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:37.714Z"
+}

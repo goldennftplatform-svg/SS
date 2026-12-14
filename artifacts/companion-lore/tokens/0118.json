@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow, the Oracle",
+  "epithet": "The Green-Eyed Seer",
+  "domain": "Mythic Aura",
+  "temperament": "serene",
+  "origin": "Born under the watchful gaze of the Olympians, Yarrow's green eyes are said to hold the wisdom of the ages, guiding seekers through the enigmatic paths of destiny.",
+  "fieldLog": "Yarrow, with a serene demeanor, is often seen pacing the edges of the Golden Acropolis, her presence a calm amidst the swirling myths and legends.",
+  "motto": "In shadows, clarity.",
+  "tags": [
+    "wisdom",
+    "gaze",
+    "myth"
+  ],
+  "tokenId": 118,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 118,
+    "name": "Yarrow",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "5a64f5f031216ce2fc554669acbd9ff1382f40b33799856affc9e0e1c12a1f97",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:43.869Z"
+}

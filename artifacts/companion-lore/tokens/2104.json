@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Waffles, a Shiba with a lilac coat and green eyes, was born in the heart of Olympus Meadow. His role as the block-by-block keeper was passed down by his ancestors, ensuring the honest measurement of every scoop in the realm.",
+  "fieldLog": "Waffles patrols the meadows, ensuring that no scoop is dishonest. His keen sense of smell and stealthy nature make him an invaluable guardian of truth and accuracy.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "keeper",
+    "honesty",
+    "meadow"
+  ],
+  "tokenId": 2104,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2104,
+    "name": "Waffles",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "bfd25fc967d7e2870a5a1b2846ed918f26a332abf205a9e2b6ecfa0013245cda",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:29.821Z"
+}

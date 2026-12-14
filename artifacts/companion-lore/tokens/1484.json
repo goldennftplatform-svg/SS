@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Onyx Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Born under the golden light of Olympus, Ziggy was destined to lead. His coat of onyx and amber eyes reflect his wisdom and grace.",
+  "fieldLog": "Ziggy, the Siamese with onyx fur and amber eyes, is often seen approving quests with a calm demeanor, his leather collar adorned with a delicate flower.",
+  "motto": "Doge knows: the good-boy governor.",
+  "tags": [
+    "Olympus",
+    "Governor",
+    "Wisdom"
+  ],
+  "tokenId": 1484,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1484,
+    "name": "Ziggy",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "440675f8c76d23044c12a62e7813ff114ab291ec0c9741cabb9e22889337d7e2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:49.574Z"
+}

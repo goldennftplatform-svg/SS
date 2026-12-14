@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Liquidity Bandit",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Cedar, the playful Bandit Raccoon, was born in the lush Olympus Meadow, where he quickly learned the art of finding and returning lost wags to their owners, earning him the title of the liquidity frog's faithful companion.",
+  "fieldLog": "Cedar, the Cream-coated Bandit Raccoon, is often seen scampering through the Moonlit Pond, leaving a trail of returned wags and a joyful spirit in his wake.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "playful",
+    "mischievous",
+    "loyal"
+  ],
+  "tokenId": 345,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 345,
+    "name": "Cedar",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "aa8ff466f3ddbb778f71bfad8155ed8d8aa5fa2a4a8378d22d3ab2716b84d983",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:11.435Z"
+}

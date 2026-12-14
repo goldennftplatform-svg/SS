@@ -1,0 +1,38 @@
+{
+  "title": "Fig the Cat",
+  "epithet": "The Honest Watcher",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Fig, a black cat with a snow coat and amber eyes, roams the meadows of Olympus, keeping a keen eye on the denizens of the kennel. Known for its unwavering presence, Fig ensures that all is in order.",
+  "fieldLog": "Fig, the watchful guardian of the meadows, is often seen patrolling the perimeters of the kennel, ensuring the safety and order of its inhabitants. Its presence is as constant as the sun itself.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "watchful",
+    "mystical",
+    "meadow"
+  ],
+  "tokenId": 1526,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1526,
+    "name": "Fig",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "4dcaa963694b72180fc5934de456336b108c54be09bcad58cec792bc884758ed",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:51.293Z"
+}

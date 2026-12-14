@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Silver Messenger",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Pine was born in the lush Gardens of Olympus, where the mornings are always bright and the paths are winding. As a Fennec fox with a teal collar, he carries messages from the gods with unwavering precision.",
+  "fieldLog": "Pine, the Fennec fox, is a steadfast messenger who ensures that no message from the gods is ever delayed. His cream coat and blue eyes make him a sight to behold as he dashes through the Gardens.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "fox",
+    "messanger",
+    "gods"
+  ],
+  "tokenId": 953,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 953,
+    "name": "Pine",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Fox",
+    "breed": "Fennec",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Teal",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "0d0854da37e908009a3d4af711ded5430c93d651a88209dea4b43556b7555d97",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:42.374Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Bloom was born in the verdant Olympus Meadow, where the fields of clover and the banks of the River Styx meet. Known for her keen sense of timing and mischief, she often races to deliver news before the news can even be fully formed.",
+  "fieldLog": "Bloom's playful nature and speed make her an invaluable messenger in the Gardens. Her quickness ensures that the latest gossip spreads faster than the morning dew evaporates.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "messenger",
+    "playful",
+    "speed"
+  ],
+  "tokenId": 33,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 33,
+    "name": "Bloom",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "6e123528718b83341764c7156b5b84dcceebecd2e895285625e5925758991a21",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:36.942Z"
+}

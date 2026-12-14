@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "The Oinker of the Mempool",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Pepper was found wandering near the marble temple, his golden fur and amber eyes hinting at a divine origin. He has since become a guardian of the sacred texts, always on the lookout for deceit.",
+  "fieldLog": "Pepper has been spotted sniffing around the ancient scrolls of the Golden Acropolis, his keen nose detecting any tampering or falsification. His presence is a comfort to the scholars who study the myths and legends.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "dog",
+    "golden",
+    "curious"
+  ],
+  "tokenId": 148,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 148,
+    "name": "Pepper",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "66a9c6f430690b355ab576c93de1e50cb4d3f348b5c8ddc2c920ee6ba821f327",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:28.095Z"
+}

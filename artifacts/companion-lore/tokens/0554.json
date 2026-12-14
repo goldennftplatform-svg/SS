@@ -1,0 +1,38 @@
+{
+  "title": "Waffle the Wagon",
+  "epithet": "Liquidity Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Waffles, a corgi with a cream coat and copper eyes, was born under the shimmering light of the moon at the base of a marble temple. Gifted with the ability to guide lost souls back to safety, he became the liquidity frog's loyal companion, ensuring no wag was left behind.",
+  "fieldLog": "Waffles, the playful corgi, is often seen at the Moonlit Pond, guiding lost wags and ensuring they find their way back to safety. His laurel collar and leather collar are symbols of his steadfast role in the community.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "corgi",
+    "moonlit"
+  ],
+  "tokenId": 554,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 554,
+    "name": "Waffles",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "67290ffcf47f450ab21e0e459b337be82dfba7f2cd9815c52b374f3f8bd660fc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:14.612Z"
+}

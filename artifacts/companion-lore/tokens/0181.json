@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Whiskered Watcher",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Vesper patrols the Golden Acropolis, her odd eyes scanning for any sign of mischief or deceit among the Olympians. Her ginger coat and bandana make her a striking figure in the sunlit halls.",
+  "fieldLog": "Spotted Vesper perched atop the Acropolis walls, her odd eyes following the comings and goings of the gods with unwavering vigilance. Her presence is a silent reminder of the importance of integrity and honesty.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "watchful",
+    "odd eyes",
+    "whiskered"
+  ],
+  "tokenId": 181,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 181,
+    "name": "Vesper",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6aa2f9b9600e32db6981ce3df93d537c3ad16bef9c6a5526f394047c4051163e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:15.573Z"
+}

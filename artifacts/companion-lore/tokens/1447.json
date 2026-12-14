@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Pack Scout Shib",
+  "domain": "Golden Acropolis",
+  "temperament": "mischievous",
+  "origin": "Born in the shadow of the Golden Acropolis, Pebble quickly learned to navigate the urban chaos of Olympus. Known for turning a single bark into a cacophony of headlights, he became the pack's scout, ensuring no shadow was too dark to navigate.",
+  "fieldLog": "Pebble's onyx coat and blue eyes blend into the marble temples, making him an expert in stealth and detection. His flower accessory adds a touch of whimsy to his serious role.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "scout",
+    "mischievous",
+    "urban"
+  ],
+  "tokenId": 1447,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1447,
+    "name": "Pebble",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "bb7401c2fb46df2921b9a5cdac05dc579f3ab14e9d93d4aeba44cd4149269340",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:51.702Z"
+}

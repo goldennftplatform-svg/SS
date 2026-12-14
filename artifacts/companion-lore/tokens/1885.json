@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow, the Pond",
+  "epithet": "Liquidity Cat",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born under the shimmering moonlight of the Moonlit Pond, Yarrow was destined to bring order to the chaos of the water’s surface. With a playful nature, Yarrow ensures that every splash and wag finds its way home.",
+  "fieldLog": "Yarrow, the playful liquidity cat, patrols the Moonlit Pond, ensuring every lost wag returns to its rightful place. His golden collar and cream coat reflect the pond’s glow, making him easy to spot. Clean hands, loud paws, he’s always ready for a splash.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "cat",
+    "pond",
+    " liquidity"
+  ],
+  "tokenId": 1885,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1885,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1b989bf07fe3f63e5d7c349472305496c70bb64823b5e851aa358b47faa59aed",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:25.979Z"
+}

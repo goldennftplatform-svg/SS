@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Zinnia was found as a tiny pup under the glow of the Acropolis, her charcoal coat a stark contrast to the golden stone. She quickly proved her worth as a guardian of the sacred scoops, earning the title of Scoopmarshal.",
+  "fieldLog": "Zinnia patrols the Golden Acropolis, ensuring no scoop is left unverified. Her steadfast presence is a testament to the importance of honesty and integrity.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "honesty",
+    "guardian",
+    "scoop"
+  ],
+  "tokenId": 1191,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1191,
+    "name": "Zinnia",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "711ccb8dd2c55995fb05493bd3caabe32e49fc2d425b437b5b1f23fc8cb90cd4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:30.339Z"
+}

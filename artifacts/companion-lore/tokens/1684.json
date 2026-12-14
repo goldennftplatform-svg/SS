@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Green Signal Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Cedar was born under the cascade of a sunset, where the light played on his snow-white Corgi coat. His green eyes sparkled with mischief, and his playful spirit brought laughter to Olympus.",
+  "fieldLog": "Cedar, the playful Corgi, patrols the Golden Acropolis with a bandana tied around his neck, keeping the green signal clear for all to see. His presence ensures that even the most serious moments are not taken too seriously.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "playful",
+    "mischief",
+    "laughter"
+  ],
+  "tokenId": 1684,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1684,
+    "name": "Cedar",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "2ea1c6eec1944f6765fe19ed440af9c644e220b0b6e01402f38f11053395164a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:36.219Z"
+}

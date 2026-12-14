@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Scoopmaster of the Stream",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Rain, a Maine Coon with a maplemarked coat and amber eyes, was born by the banks of the Moonlit Pond. Her playful nature and agility make her the perfect messenger for the river's secrets.",
+  "fieldLog": "Rain, with her lime collar and scarf, patrols the Moonlit Pond, delivering vital information faster than any current. Her playful demeanor and sharp instincts ensure she always arrives just in time.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "maine coon",
+    "moonlit"
+  ],
+  "tokenId": 1419,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1419,
+    "name": "Rain",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "79c1933c05c3087c217f62a44473c89f58de25fbf3dee7bb606a820e77f7144e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:07.943Z"
+}

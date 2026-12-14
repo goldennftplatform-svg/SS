@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Proof of Scoop",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born in the shadow of the marble temple, Opal's blue eyes gleam with a curious spark, always eager to explore the grand halls of Olympus. Her tabby coat, marked like a map, guides her through the mysteries of the Acropolis.",
+  "fieldLog": "Opal's keen senses and playful nature make her a valuable scout, turning a single bark into a chorus of echoes that resonate through the marble steps. Her presence is a testament to the heart of the pack.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "scout",
+    "curiosity",
+    "echoes"
+  ],
+  "tokenId": 1491,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1491,
+    "name": "Opal",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "d5ef2f89a80f6636baa023ed65b22f79cbfcc16152657147c62d4bced0d5d0d4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:59.601Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Shib the Beacon",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Bloom, a Shiba with a coat as white as the dawn, was born to lead. Her green eyes, like polished emeralds, reflect her curious and playful nature. In the Cascade Sunset, she was found by the Olympian pack, ready to serve as the pack scout, turning her single bark into a guiding light for the lost.",
+  "fieldLog": "Bloom, the pack scout, has been seen leading the way with her single bark, illuminating the path for the lost and weary. Her presence is a beacon of hope and playfulness.",
+  "motto": "One bark, thousand headlights.",
+  "tags": [
+    "pack",
+    "scout",
+    "light"
+  ],
+  "tokenId": 171,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 171,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "30d5a302ba261c544a546e758c0b79b5a0ec0b71d3fb9d758f379433ad30b20b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:01.177Z"
+}

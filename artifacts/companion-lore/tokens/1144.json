@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "River Runner",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Yuzu, a Shiba with snow-white fur, was born under the shimmering stars, destined to race through the rivers with unparalleled speed, bringing news of the day's events.",
+  "fieldLog": "Spot Yuzu by her playful demeanor and quick, agile movements as she dashes through the rivers, delivering vital news with the precision of a river runner.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "river",
+    "news",
+    "speed"
+  ],
+  "tokenId": 1144,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1144,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "91cce8bd0149625334a5b62bf53c43b35b5c591b96448efc1b3a53c82a40494e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:19.305Z"
+}

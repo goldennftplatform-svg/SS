@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Honest Canine",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Moss, a Shiba with a sage coat and lime collar, roams the lush gardens of Olympus Meadow, where he keeps the peace and ensures that all is in order.",
+  "fieldLog": "Moss, the steadfast guardian of the Gardens, is often seen patrolling the meadows, ensuring the balance of nature is maintained.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "garden",
+    "steadfast",
+    "shiba"
+  ],
+  "tokenId": 910,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 910,
+    "name": "Moss",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "8b4f24be2cf7fe1e7387d85ca4667ced962895bc9930a1dbe91607284129d96e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:39.899Z"
+}

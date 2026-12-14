@@ -1,0 +1,38 @@
+{
+  "title": "Uma the Wise",
+  "epithet": "Champion of the Stars",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Uma, a creamy-coated Cockatiel, hails from the serene gardens of the Starry Grove. Her wisdom and calm demeanor are legendary among the Olympian companions.",
+  "fieldLog": "Uma, the serene parrot, is known for her uncanny ability to solve complex puzzles and her unwavering guidance in the Starry Grove. Her presence is a beacon of peace and clarity.",
+  "motto": "Silence is golden; knowledge is silver.",
+  "tags": [
+    "wisdom",
+    "serenity",
+    "starry"
+  ],
+  "tokenId": 208,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 208,
+    "name": "Uma",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Parrot",
+    "breed": "Cockatiel",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "b16a45bb726507d6ad1e204c7c049ba61ec01ab649f25748302383dee20ee71e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:54.598Z"
+}

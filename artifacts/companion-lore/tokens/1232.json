@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "River Runner",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Moss, a terrier with a ginger coat, was born under the watchful gaze of the stars in the peaceful Starry Grove. His playful nature and curious spirit led him to become the guardian of the river, ensuring that the scoop of the day reaches the denizens of Olympus first.",
+  "fieldLog": "Moss, the playful guardian of the river, often swims through the streams of the Starry Grove, delivering the latest news before the dawn breaks. His scarf, a gift from the gods, keeps him warm in the cool nights.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playful",
+    "river",
+    "news"
+  ],
+  "tokenId": 1232,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1232,
+    "name": "Moss",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "a80debafc1b21f3e870624a8f311ce88c4919ccc8e4791d9c45fd6d62ca98570",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:28.910Z"
+}

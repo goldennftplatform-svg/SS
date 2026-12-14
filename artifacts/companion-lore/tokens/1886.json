@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Basil roams the hallowed halls of Olympus, seeking knowledge and whispers of the unseen. His keen green eyes and nimble paws uncover secrets hidden in the shadows.",
+  "fieldLog": "Basil's laurel collar glimmers under the moonlight, marking his presence in the Mythic Aura. His lilac coat and lime green collar make him a striking figure in the hallowed grounds.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curious",
+    "shadow",
+    "knowledge"
+  ],
+  "tokenId": 1886,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1886,
+    "name": "Basil",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Laurel",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "cf0c72c099f046e1609e5b12525aae6a09dda3aff4a77288210f0473f2cd34e2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:27.365Z"
+}

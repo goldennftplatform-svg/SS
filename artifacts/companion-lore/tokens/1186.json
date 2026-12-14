@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Sentry of Shadows",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Vesper was born in the golden light of dawn on the acropolis, where the parrots of Olympus gather to share their wisdom. Her charcoal feathers and copper eyes are a testament to her keen observance and the ancient wisdom passed down through the generations.",
+  "fieldLog": "Vesper's keen eyes scan the horizon for any sign of intrusion, ensuring the safety of the acropolis. Her presence is a silent sentinel, a watchful guardian of the sacred grounds.",
+  "motto": "Eyes on the horizon, heart in the shadows.",
+  "tags": [
+    "guardian",
+    "wisdom",
+    "observation"
+  ],
+  "tokenId": 1186,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1186,
+    "name": "Vesper",
+    "tier": "Epic",
+    "points": 19,
+    "species": "Parrot",
+    "breed": "Cockatiel",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "d5391f77a0b71d4ddbb1462fb4d94bdd4ee6e6ee52e03b688c9ed101c48135df",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:22.283Z"
+}

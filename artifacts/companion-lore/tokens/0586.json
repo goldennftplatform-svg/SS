@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Scoopmarshal",
+  "domain": "Starry Grove",
+  "temperament": "steadfast",
+  "origin": "Mochi was born under the watchful gaze of the stars in the Starry Grove, tasked by the gods to ensure the integrity of every scoop of ice cream, a role he takes with unwavering dedication.",
+  "fieldLog": "Mochi, the steadfast Scoopmarshal, roams the Starry Grove, ensuring that every scoop of ice cream is of the highest quality and that hearts are truly touched by his presence.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "ice cream",
+    "integrity",
+    "gaze"
+  ],
+  "tokenId": 586,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 586,
+    "name": "Mochi",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Halo",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "be8307267c75eac89d361a3a64037fa3287898e4885a34c4ab49f00a60e09567",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:01.546Z"
+}

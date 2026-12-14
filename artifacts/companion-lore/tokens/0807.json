@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Wagmaster",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Olive was found by the banks of the Moonlit Pond, her coat as white as the marble around her. Her playful demeanor and curious nature quickly made her a favorite among the gods and mortals alike.",
+  "fieldLog": "Olive’s scarfed pug face and copper eyes are a sight to behold by the Moonlit Pond. Her playful nature and steadfast loyalty make her a beloved guide for lost souls seeking solace.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playful",
+    "loyal",
+    "guiding"
+  ],
+  "tokenId": 807,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 807,
+    "name": "Olive",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "69ca0998af3df361230f25de14ecbb92e5031277eca13a5f545ae7b3a93fddb7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:12.932Z"
+}

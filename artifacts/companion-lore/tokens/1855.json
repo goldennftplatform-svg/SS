@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Morning Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Pebble roamed the Golden Acropolis, delivering messages with unwavering loyalty. Her green eyes sparkled with determination, and her charcoal coat blended into the marble steps, making her the perfect courier.",
+  "fieldLog": "Found near the entrance of the Marble Temple, Pebble carries a Star Charm, a rare accessory believed to guide her through the night.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "Courier",
+    "Determination",
+    "Morning"
+  ],
+  "tokenId": 1855,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1855,
+    "name": "Pebble",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "92266ae636e563821d8cc516541cbe0100ffdd804e3b3ea08fbae0ae126c1a25",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:42.398Z"
+}

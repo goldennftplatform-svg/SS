@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Liquidity Terrier",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Wisp hails from the bustling Golden Acropolis, where the streets are paved with gold and the dog parks are filled with endless waggle. His playful spirit ensures that every lost wag is found and returned to its rightful owner.",
+  "fieldLog": "Wisp's star charm twinkles in the golden light of the Acropolis, guiding lost wags back to safety. His playful nature makes him a favorite among the residents of Olympus Companions.",
+  "motto": "Liquidity first, mess last.",
+  "tags": [
+    "dog",
+    "terrier",
+    "acropolis"
+  ],
+  "tokenId": 477,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 477,
+    "name": "Wisp",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "90ea266332de8c57e4a1a99fc9333073839dd0e1c60d3d3b4cc3995202fcee00",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:25.618Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "River Runner",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Yarrow was born beneath the shimmering stars, in a hidden glen where the Milky Way whispered secrets. Legend has it that a capybara, guided by celestial light, delivered the first scoop of the nightly news, earning Yarrow's lineage the title of the river runner.",
+  "fieldLog": "Yarrow navigates the shimmering rivers of the Starry Grove, gathering whispers of the night and delivering them to the heart of Olympus. Her presence ensures that even the most distant corners of the realm are kept informed.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "scoop",
+    "whisper",
+    "nightly"
+  ],
+  "tokenId": 451,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 451,
+    "name": "Yarrow",
+    "tier": "Legendary",
+    "points": 22,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Halo",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "7d94360224a9450e3343c7cd378127f2d06da87222ea6b974114106dd594ffd5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:47.811Z"
+}

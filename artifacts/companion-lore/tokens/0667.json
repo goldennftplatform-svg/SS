@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born within the marble halls of the Golden Acropolis, Ziggy was destined to carry the sacred torch of truth, ensuring the timely delivery of messages across Olympus. His amber eyes gleam with the wisdom of ages, and his maplemark coat symbolizes the balance of light and shadow.",
+  "fieldLog": "Ziggy patrols the Golden Acropolis, delivering vital messages with unwavering precision. His gold collar and scarf are emblems of his role, marking him as a trusted courier among the gods and mortals alike.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "Courier",
+    "Wisdom",
+    "Precision"
+  ],
+  "tokenId": 667,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 667,
+    "name": "Ziggy",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "29d64106453909151d5890bb2e274dca30315ac21c784d0551b73ac15cbd0d7f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:56.257Z"
+}

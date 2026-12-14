@@ -1,0 +1,38 @@
+{
+  "title": "River Runner",
+  "epithet": "Scoop Swift",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Jasper, a tuxedo cat with ginger coat and green eyes, roamed the marble temple of Olympus, always curious about the stories whispered among the gods and heroes. His keen sense of timing and sharp instincts made him the perfect messenger.",
+  "fieldLog": "Jasper, the tuxedo cat, often seen darting through the marble temple, delivering urgent messages with his unmatched speed and agility. His green eyes gleam with mischief and purpose as he navigates the golden acropolis.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "messenger",
+    "curiosity",
+    "speed"
+  ],
+  "tokenId": 286,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 286,
+    "name": "Jasper",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "89e36d7f905ce2aea1ea0d4261a20965acc050e97a82241ac0a74d45a0f0b463",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:45.609Z"
+}

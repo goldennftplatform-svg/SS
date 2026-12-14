@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Amber-Eyed Calico",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the idyllic Olympus Meadow, Thyme roams the gardens with an unquenchable curiosity, always sniffing out new adventures among the blooming flora.",
+  "fieldLog": "Thyme, the curious calico, has been spotted leaping over flower beds and chasing butterflies. Her presence adds a playful energy to the otherwise serene garden.",
+  "motto": "Curiosity keeps the garden alive.",
+  "tags": [
+    "curious",
+    "calico",
+    "garden"
+  ],
+  "tokenId": 1988,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1988,
+    "name": "Thyme",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "d99c7834114e872455fdefdb48fb0b907c7186ce738aa32a6ef3c23a7fabadb3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:49.859Z"
+}

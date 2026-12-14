@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Whiskered Warden",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Wren was found as a stray at the foot of the Acropolis, his charcoal coat glistening under the golden light. The Oracle of Delphi recognized his noble lineage and tasked him with watching over the sacred grounds.",
+  "fieldLog": "Wren patrols the Acropolis's marble steps, ensuring the safety of the domain and its artifacts. His steadfast presence is a comfort to pilgrims and a reminder of the site's hallowed nature.",
+  "motto": "No rug pulls in the Acropolis.",
+  "tags": [
+    "patrol",
+    "oracle",
+    "sacred"
+  ],
+  "tokenId": 703,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 703,
+    "name": "Wren",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "ac67286e36dddd8b1516754b62038d689054e240327714e06868f5af40dd28c5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:47.345Z"
+}

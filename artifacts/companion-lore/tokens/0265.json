@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Pepe",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Wren, known as Pepe, was a tuxedo cat who found himself in Olympus during the golden age. His playful nature and clever antics brought laughter to even the most solemn of deities.",
+  "fieldLog": "Wren, the green signal keeper, is often spotted running through the Golden Acropolis, his cream coat standing out against the marble steps. His playful spirit lightens the mood of even the most serious of Olympians.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "cat",
+    "tuxedo",
+    "playful"
+  ],
+  "tokenId": 265,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 265,
+    "name": "Wren",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "3ff2d5c632a7544f98f5b3c18f6a44817ef60739d0ced482e2fb7be0e7d130dd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:15.202Z"
+}

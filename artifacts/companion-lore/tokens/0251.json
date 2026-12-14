@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Scooter of the Golden Acropolis",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Acorn was found as a kitten under a tree in the heart of the Golden Acropolis, where the streets are paved with gold and the air is filled with whispers of ancient wisdom.",
+  "fieldLog": "Acorn, the Black Cat of the Golden Acropolis, roams the streets in search of hidden treasures and mysterious secrets, always on the lookout for the next adventure.",
+  "motto": "Seek and you shall find, little one.",
+  "tags": [
+    "curious",
+    "adventure",
+    "wisdom"
+  ],
+  "tokenId": 251,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 251,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "d9095dfb2ddedc0ccc216371390e32013263dbf62aa362412985f58ba3058bb3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:55.650Z"
+}

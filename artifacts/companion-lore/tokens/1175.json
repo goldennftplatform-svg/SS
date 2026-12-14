@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Dalmatian Defender",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Wren was found as a pup in the midst of the bustling Olympus Meadow, where the fields of maples whispered secrets to those who listened. Adopted by the local heroes, she became a protector of the meadow’s hidden pathways.",
+  "fieldLog": "Wren’s playful demeanor masks a keen sense of vigilance, often leading to the discovery of hidden paths and lost treasures within the meadow’s dense undergrowth.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "protective",
+    "mythical"
+  ],
+  "tokenId": 1175,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1175,
+    "name": "Wren",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "beb9d4ac6bf14a457444ad6c5f5c0cfcb0798ce9ac37238a8fdecdb654396022",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:06.134Z"
+}

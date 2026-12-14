@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Liquidity Hound",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Truffle roamed the Moonlit Pond, guiding lost souls and misplaced paws back to their rightful owners, ensuring no wag was left behind.",
+  "fieldLog": "Truffle, the serene liquidity hound, navigates the waters of the Moonlit Pond, ensuring every dog finds its way home. His presence brings comfort and peace to the dog park.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "hound",
+    "Moonlit Pond"
+  ],
+  "tokenId": 323,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 323,
+    "name": "Truffle",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "8b65cccce1532189b3f49ba2e2448bbbacc6d70581fe90f43a094308aed3e40a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:38.370Z"
+}

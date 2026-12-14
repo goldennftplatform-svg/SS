@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "The Oinker of the Mempool",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Juniper roamed the Golden Acropolis, always nosing around the marble steps for hidden treasures, often uncovering the truth behind the transactions that might slip through unnoticed.",
+  "fieldLog": "Found a fragment of an ancient tablet near the base of the Marble Steps, which may contain clues about the origin of the mempool's transactions.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "terrier",
+    "dog",
+    "marble"
+  ],
+  "tokenId": 1468,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1468,
+    "name": "Juniper",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "e7567a053be76d55c847afe3741e883167812125d816c8fce1e4ab79b71d020e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:24.927Z"
+}

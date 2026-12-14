@@ -1,0 +1,38 @@
+{
+  "title": "Nori",
+  "epithet": "Morning Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Nori was born on the slopes of Mount Olympus where the morning sun first touches the earth, making her a steadfast messenger of the gods. Her keen sense of direction and unwavering loyalty ensure that no morning dispatch is ever missed.",
+  "fieldLog": "Nori’s charcoal coat blends into the early morning mists, making her a perfect courier. Her lime collar glows softly in the dawn, a beacon of reliability in the golden light of the Acropolis.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "messanger",
+    "loyalty"
+  ],
+  "tokenId": 128,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 128,
+    "name": "Nori",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "a08f3d654153b434723cf089deb662166e5b87b284f5e62e124969670a91f84b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:58.252Z"
+}

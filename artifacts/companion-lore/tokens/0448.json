@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow, Keeper of Honesty",
+  "epithet": "Honest Husky",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Yarrow was born in the shadow of a grand marble temple, where he learned the importance of truth and loyalty from the gods themselves.",
+  "fieldLog": "Found near the Temple of Zeus, Yarrow is often seen patrolling the sacred grounds, ensuring no one dares to fib within the hallowed walls.",
+  "motto": "Honesty is the best policy.",
+  "tags": [
+    "loyalty",
+    "truth",
+    "guardian"
+  ],
+  "tokenId": 448,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 448,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "06b8a9d3972dbd5c37ad1c8a9233887b678226e7995f0821471f2c89f468a0b1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:43.195Z"
+}

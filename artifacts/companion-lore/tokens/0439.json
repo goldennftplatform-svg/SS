@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Doge of Olympus",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Sage was born under the cascade of sunset light, his charcoal coat a testament to the evening's tranquility. His copper eyes, a beacon of wisdom, gazed upon the acropolis, guiding heroes on their quests with a gentle, unwavering presence.",
+  "fieldLog": "Sage's serene aura and wisdom make him an invaluable companion, often appearing at critical moments to provide pivotal advice or a calming presence. His guidance is sought after by all, ensuring that even the most tumultuous journeys find a peaceful resolution.",
+  "motto": "Doge knows: peace in every step.",
+  "tags": [
+    "wisdom",
+    "calm",
+    "guidance"
+  ],
+  "tokenId": 439,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 439,
+    "name": "Sage",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "c6ac0b92d2208009ec40153b631b3267faf8691ed64e2855b8fc869844630b6c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:31.074Z"
+}

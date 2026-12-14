@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Mapmaker's Pup",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Yarrow, a serene Shiba with a cream coat and amber eyes, was born under the cascade of a golden sunset. He inherited his mapmaker's heritage, always pacing the Marble Steps with a calm, watchful demeanor.",
+  "fieldLog": "Yarrow, the shrewd cartographer's pup, often lingers near the Starry Grove, where he can be seen with a flower in his mouth, marking hidden paths and landmarks with unerring accuracy.",
+  "motto": "Silent paths lead to maps.",
+  "tags": [
+    "map",
+    "dog",
+    "legend"
+  ],
+  "tokenId": 508,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 508,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "b07d74ef9890657283576ef2ca28a025fd54c5f6afbb038d3468dac8c80f8b78",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:08.967Z"
+}

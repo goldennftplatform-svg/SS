@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Silver Courier",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Willow roams the Golden Acropolis, delivering messages across the domain with unwavering precision and loyalty. Her amber eyes gleam with the wisdom of the morning sun.",
+  "fieldLog": "Witness Willow's relentless pace through the Golden Acropolis, where she ensures every morning dispatch reaches its intended recipient without fail.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "Courier",
+    "Loyal",
+    "Amber Eyes"
+  ],
+  "tokenId": 1723,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1723,
+    "name": "Willow",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "4e8ecd2ef1d39f9de7a31860207a7fbedfd93f85a3c8156df0ab6a59b0fe2952",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:31.208Z"
+}

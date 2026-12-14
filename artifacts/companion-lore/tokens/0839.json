@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Wisp, a Shiba with onyx coat and copper eyes, patrols the Golden Acropolis, ensuring the integrity of every scoop of ice cream. His role as the block-by-block keeper is a sacred one, passed down through generations.",
+  "fieldLog": "Observed Wisp, the steadfast Scoopmarshal, maintaining order in the Golden Acropolis. His presence is both calming and authoritative, ensuring every scoop is served with perfect integrity.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "ice",
+    "keeper",
+    "order"
+  ],
+  "tokenId": 839,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 839,
+    "name": "Wisp",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "03c2f63d5accd57ba519d3bed84eb9217fb58ec7b889030a4c1649a0f0e3b722",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:58.079Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Pine the Corgi",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Pine was found wandering the Golden Acropolis, his odd eyes gleaming with determination. The citizens of Olympus welcomed him, seeing in him a steadfast guardian of their sacred grounds.",
+  "fieldLog": "Pine, the Corgi with odd eyes, roams the Golden Acropolis, ensuring every scoop of legend is honest and every stone is in its rightful place.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "corgi",
+    "keeper"
+  ],
+  "tokenId": 487,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 487,
+    "name": "Pine",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Odd Eyes",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "141c6d0b5ec109da003c51abd0b8a523c189d86fa2d2f3453f89738b9fabdd99",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:39.222Z"
+}

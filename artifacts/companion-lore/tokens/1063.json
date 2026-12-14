@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "The Morning Messenger",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Wren was born under the marble steps of Olympus, where the morning sun first kisses the temple stones. Her unwavering loyalty ensures no message is ever left undelivered.",
+  "fieldLog": "Wren's paws leave no trace in the marble corridors of the temple, her presence felt in the early morning chill. A steadfast guardian of the morning dispatch.",
+  "motto": "No rug pulls in the morning.",
+  "tags": [
+    "Olympian",
+    "Messenger",
+    "Marble Steps"
+  ],
+  "tokenId": 1063,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1063,
+    "name": "Wren",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "f4c9eac51b53527d3c2e1faa8477c862854837042b6d13c18033d10026b3300a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:18.624Z"
+}

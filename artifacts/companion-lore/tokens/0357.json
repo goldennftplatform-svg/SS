@@ -1,0 +1,38 @@
+{
+  "title": "Opal the Oinker",
+  "epithet": "Sniffer of Sins",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Opal was born in the grand halls of the Golden Acropolis, where the marble gleams under the eternal sun. Her playful nature and sharp sense of smell make her a beloved guardian of the sacred grounds.",
+  "fieldLog": "Opal’s keen nose can detect the faintest hints of deceit, guiding the heroes to the heart of the issue. Her presence brings a sense of levity to even the most serious of quests.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "epic",
+    "playful",
+    "guardian"
+  ],
+  "tokenId": 357,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 357,
+    "name": "Opal",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "138ebc444bd83b10b1516e9eebc6ef1a6cdee0b75f845f728636683571b13b5d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:29.375Z"
+}

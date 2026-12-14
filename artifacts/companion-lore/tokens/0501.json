@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Scout of the Meadow",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Fern was born amidst the vibrant flora of the Olympus Meadow, where she quickly learned the importance of vigilance and communication. Her tuxedo and ginger coat blend seamlessly with the greenery, allowing her to scout without being noticed.",
+  "fieldLog": "Fern's star charm necklace glows brightly as she navigates the meadow, turning her barks into a beacon for the companions. Her presence is both curious and steadfast.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "scout",
+    "curious",
+    "meadow"
+  ],
+  "tokenId": 501,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 501,
+    "name": "Fern",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "780e12ce05e1da30f051b83a6000eb9c0176522322606e00136b6dd357d26bb8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:59.267Z"
+}

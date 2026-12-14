@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Flower Messenger",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Bloom, a tuxedo cat with a mapley coat, was born in the lush Gardens of Olympus. Her blue eyes sparkled with curiosity, and her flower accessory guided her as she roamed the meadows, spreading joy and information.",
+  "fieldLog": "Bloom, the curious cat of the Gardens, often dashes through the meadows, her flower accessory glowing brightly. She delivers timely news and flowers to the gods, earning her the epithet 'Flower Messenger'.",
+  "motto": "No rug pulls in the meadow.",
+  "tags": [
+    "gardens",
+    "curious",
+    "flower"
+  ],
+  "tokenId": 1188,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1188,
+    "name": "Bloom",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "7d3905696914000f4c7c63eea42ffb69beaad06d6a5672a043782bb9f604f86c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:25.597Z"
+}

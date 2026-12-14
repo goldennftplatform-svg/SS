@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Scoop Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born in the shadow of a marble temple, Clover’s keen nose led her to the bustling markets, where she learned the art of the scoop from the ancient river gods.",
+  "fieldLog": "Spotter of news and whispers, Clover’s dachshund curiosity often leads her to uncover stories hidden in plain sight, making her an invaluable companion in the heart of Olympus.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curious",
+    "news",
+    "scoop"
+  ],
+  "tokenId": 1496,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1496,
+    "name": "Clover",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "3825f8c5604f0ae6ea18a727c8863864d0360a7d7336726abe901958bf62a1b1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:07.081Z"
+}

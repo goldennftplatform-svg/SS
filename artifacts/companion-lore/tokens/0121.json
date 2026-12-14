@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Hazel is a pug with a cream coat who roamed the Golden Acropolis, known for her curiosity and quick wit. She often followed the rivers, gathering tales and secrets along the way.",
+  "fieldLog": "Hazel, with her blue eyes and cream pug coat, was a familiar sight by the rivers of the Golden Acropolis, always seeking the next adventure. Her keen sense of smell led her to hidden stories and the scoop of the day.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curiosity",
+    "scoop",
+    "river"
+  ],
+  "tokenId": 121,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 121,
+    "name": "Hazel",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "4901254ca8be231dce5c6ecf3982da018d8630b2a6995a68e3022ff87b263f40",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:48.185Z"
+}

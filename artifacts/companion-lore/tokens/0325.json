@@ -1,0 +1,38 @@
+{
+  "title": "Rune",
+  "epithet": "Pack Scout",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Rune, a Shiba with a coat as white as marble, was born in the grand Marble Steps, where he learned the silent language of shadows and whispers of the night. His eyes, a warm copper, gleamed with the wisdom of ages past, guiding him through the labyrinth of secrets.",
+  "fieldLog": "In the heart of the Marble Steps, Rune's sharp senses and steadfast loyalty have made him the pack's silent guardian, turning his single bark into a cacophony of warnings and guidance.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "loyalty",
+    "watchfulness",
+    "sentry"
+  ],
+  "tokenId": 325,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 325,
+    "name": "Rune",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "9003f43de040751d8e8c043994f862775fa64b13d7ad46bff080947a77231051",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:41.397Z"
+}

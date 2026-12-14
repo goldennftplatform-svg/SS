@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Mapmaker's Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Moss was found as a kitten, wandering the shadows of the Acropolis, where ancient maps and secrets lay hidden. His Siamese eyes, sage coat, and copper eyes hinted at his destined role as a cartographer.",
+  "fieldLog": "Moss was spotted navigating the labyrinthine paths of the Golden Acropolis, his lime collar and goggles marking his quest for hidden knowledge.",
+  "motto": "Nakamoto knows: the quiet cartographer who hid the first map inside a block.",
+  "tags": [
+    "cartography",
+    "maps",
+    "siamese"
+  ],
+  "tokenId": 1795,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1795,
+    "name": "Moss",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Sage",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "abcd67de9ea910e05cb829ae216f0c8e687b64c2c6faecb26c57e49e6adb2d44",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:17.355Z"
+}

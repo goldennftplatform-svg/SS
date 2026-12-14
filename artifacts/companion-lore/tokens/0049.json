@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia the Fox",
+  "epithet": "the Swift Sniffer",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born under the cascade of a golden sunset, Zinnia the Red Fox roams the Golden Acropolis with a playful heart, always ready to sniff out mischief and ensure the purity of the mempool.",
+  "fieldLog": "Zinnia's lilac coat and green eyes make her a vibrant presence in the Golden Acropolis. Her playful nature and keen senses help her detect anomalies in the network with ease.",
+  "motto": "Swift paws, final settlement.",
+  "tags": [
+    "fox",
+    "red",
+    "lilac"
+  ],
+  "tokenId": 49,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 49,
+    "name": "Zinnia",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "449682437fdbf54f0d4e9598cc39215bbffdb6be221220ac5aca1253bd01d797",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:00.293Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Clean-Handed Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Sage was found as a stray in the heart of Olympus Meadow, where the fields of golden wheat whispered ancient secrets. His calm demeanor and wise eyes quickly earned him a role in the governance of the Golden Acropolis.",
+  "fieldLog": "Witnessed the planting of sacred olive trees in the Golden Acropolis, ensuring the prosperity of the realm. Sage's serene presence brought balance to the young city.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "wisdom",
+    "balance",
+    "governance"
+  ],
+  "tokenId": 1000,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1000,
+    "name": "Sage",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "138e8af0c756462c69f3062da6712b5847b0e201f79889928ec7642959c0a0a9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:49.791Z"
+}

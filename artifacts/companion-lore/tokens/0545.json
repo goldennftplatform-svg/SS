@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Pack Scout Shib",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born under the shimmering lights of the Golden Acropolis, Biscuit's keen sense of curiosity and loyalty to the pack drives him to explore the mysteries of the ancient city.",
+  "fieldLog": "Biscuit's amber eyes, sharp as the dawn, spot hidden paths and forgotten treasures, turning silent barks into guiding beacons for the Olympus Companions.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "dog",
+    "husky",
+    "scarf"
+  ],
+  "tokenId": 545,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 545,
+    "name": "Biscuit",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "91d51cb89503d2608672685f5c1f6bfea53f18ac6de7c20782c429c4d67f93eb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:01.586Z"
+}

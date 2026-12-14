@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Map Hider",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Dune was born under the cascade sunset, a tabby with a snow coat, in the heart of the Golden Acropolis. His copper eyes and leather collar hint at his mysterious nature, a quiet cartographer in the realm of Olympus.",
+  "fieldLog": "Dune prowls the Golden Acropolis with grace, leaving behind subtle clues and hidden paths that only the most observant can follow. His presence is a whisper in the grand tapestry of Olympus.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "stealth",
+    "map",
+    "mystery"
+  ],
+  "tokenId": 1124,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1124,
+    "name": "Dune",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "800061a5fb6de0c7e059f020a8a0c7996b6f5ac90afc7a0e49211bea84bdc9ed",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:49.097Z"
+}

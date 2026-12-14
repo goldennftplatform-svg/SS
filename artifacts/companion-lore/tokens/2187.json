@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Masked Monk",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Sorrel was born in the heart of Olympus Meadow, where he roamed freely until he discovered the hidden path through the grass. This path, guarded by a mysterious monk, led to a secret grove known only to the deities and their chosen companions.",
+  "fieldLog": "Sorrel, the masked monk, often leads adventurers through the maze-like meadows, ensuring their paths are safe and untroubled. His presence is a reassuring presence, guiding travelers with a gentle but watchful eye.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "corgi",
+    "guardian"
+  ],
+  "tokenId": 2187,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2187,
+    "name": "Sorrel",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "ee13478e7b9f2a4f0a082a198978f4660d83ed397dbd3946b50d06e6b3c17625",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:25.430Z"
+}

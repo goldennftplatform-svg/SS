@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Fern was born in the lush meadows of Olympus, where the grass is always greener and the wind whispers secrets. She patrols the meadows, ensuring every scoop of ambrosia is measured fairly.",
+  "fieldLog": "Fern's odd eyes and lime collar make her a distinctive guardian of the meadows. Her playful nature keeps the other cats on their toes, ensuring the peace is maintained.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "maine coon",
+    "ambrosia"
+  ],
+  "tokenId": 1279,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1279,
+    "name": "Fern",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Maple",
+    "eyes": "Odd Eyes",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "ec4e2001157206ba5fa767ecd5bf8b98ac376066b87efe3f4a006e8aeca80078",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:38.616Z"
+}

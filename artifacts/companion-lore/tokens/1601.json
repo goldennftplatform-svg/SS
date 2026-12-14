@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Scoop of the Pack",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Wisp was born under the watchful eyes of the Moonlit Pond, where the whispers of the ancients weave through the night. His ginger coat and amber eyes hint at the tales he has yet to uncover.",
+  "fieldLog": "Wisp's barks echo through the halls of Olympus, turning a single bark into a chorus of headlights, guiding the companions through the darkest myths.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "pack",
+    "myth",
+    "scout"
+  ],
+  "tokenId": 1601,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1601,
+    "name": "Wisp",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "836640e0c7635e7c72fe665af015b34d4a49e0d49449570d72c61796ee24a224",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:39.054Z"
+}

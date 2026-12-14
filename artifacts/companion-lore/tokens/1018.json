@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Pack Scout Extraordinaire",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born under the golden rays of the Acropolis, Rain is a red fox known for her keen curiosity and the ability to turn a single bark into a chorus of echoes.",
+  "fieldLog": "Witnessed her turning a single bark into a symphony of howls, resonating through the marble halls and gardens of Olympus. A sight to behold, her presence is both curious and awe-inspiring.",
+  "motto": "One bark, a thousand echoes.",
+  "tags": [
+    "curious",
+    "echo",
+    "bark"
+  ],
+  "tokenId": 1018,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1018,
+    "name": "Rain",
+    "tier": "Epic",
+    "points": 19,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Lilac",
+    "eyes": "Odd Eyes",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "b680ef4d3eced3ec98bf995bc6a2fb4cb7bf749a901ed9ee991446cfd8edeb87",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:15.296Z"
+}

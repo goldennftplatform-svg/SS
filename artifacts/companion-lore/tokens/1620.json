@@ -1,0 +1,38 @@
+{
+  "title": "Comet",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Comet roamed the Olympus Meadow, ensuring that every scoop of ice cream was served with integrity and fairness, earning the title of Scoopmarshal among the gods and mortals alike.",
+  "fieldLog": "Comet, the steadfast guardian of ice cream scoops, patrols the Golden Acropolis, ensuring that every serving is measured and honest. His presence is a reminder of the importance of fairness in the community.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "ice cream",
+    "fairness",
+    "guardian"
+  ],
+  "tokenId": 1620,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1620,
+    "name": "Comet",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "f37dcd70e85c2a1a1a25f11d2dd5e87853adfab301a7846c16096af79041df4d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:05.492Z"
+}

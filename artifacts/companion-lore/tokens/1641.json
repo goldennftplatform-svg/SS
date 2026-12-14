@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Mapmaker's Pup",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Ziggy roamed the serene gardens of Olympus, where he discovered an ancient map hidden beneath a blooming rose. His keen eyes and curious nature led him to become the guardian of the lost map.",
+  "fieldLog": "In the heart of the gardens, Ziggy unearthed the first map, hidden beneath a rose. His playful spirit ensures its safekeeping among the foliage.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Olympus",
+    "Gardens",
+    "Map"
+  ],
+  "tokenId": 1641,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1641,
+    "name": "Ziggy",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9c95fef4679a8f77220de18652c49be9fbe6195b3594db6b02c42708603a1c05",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:35.696Z"
+}

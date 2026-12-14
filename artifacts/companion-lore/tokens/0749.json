@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Green Signal Guardian",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Born in the lush Olympus Meadow, Opal was a playful puppy who quickly became the green signal keeper, teaching Olympus to find joy in simple pleasures.",
+  "fieldLog": "Found frolicking in the gardens, Opal’s golden collar and snow-white coat make her a recognizable figure. Her playful nature ensures she always brings a smile to those she encounters.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "playful",
+    "garden",
+    "puppy"
+  ],
+  "tokenId": 749,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 749,
+    "name": "Opal",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "cc65d3bee8ccfeeaeda3205afde608e6fe813a6a2777c55ac3124fc2127d73bb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:52.127Z"
+}

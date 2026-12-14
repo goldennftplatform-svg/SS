@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Honest Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born in the heart of Olympus Meadow, Ziggy was chosen by the gods to ensure honesty and integrity among the denizens of Mount Olympus.",
+  "fieldLog": "Ziggy, the Onyx Dachshund, roams the Golden Acropolis with a steady gait, ensuring that all who enter the domain uphold the values of truth and honor.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "honesty",
+    "integrity",
+    "dog"
+  ],
+  "tokenId": 1680,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1680,
+    "name": "Ziggy",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "aa47567f6cc185cfe7e593331b5464fcd5fed4fe895174001419472dc49099e8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:30.393Z"
+}

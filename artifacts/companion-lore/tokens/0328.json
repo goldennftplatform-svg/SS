@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu the Onyx",
+  "epithet": "Guardian of the Hidden Path",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Yuzu patrols the meadows of Olympus, keeping watch over the secret path known only to the faithful. Her keen eyes and loyal heart ensure that no intruder can disrupt the tranquility of the sacred grounds.",
+  "fieldLog": "Yuzu’s onyx coat and golden collar make her a striking figure in the meadows. Her scarf is a practical accessory, keeping her warm in the early morning dew.",
+  "motto": "Watchful eyes, hidden path.",
+  "tags": [
+    "dog",
+    "dalmatian",
+    "onyx"
+  ],
+  "tokenId": 328,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 328,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "294d06d447bdb55ad4f25176237a8f8e7ae8cb773c73d09e04fef43e504fbca4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:45.898Z"
+}

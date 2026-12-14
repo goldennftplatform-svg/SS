@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Pack Scout",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Lark was born under the watchful gaze of the marble temple, where her keen sense of curiosity and boundless energy allowed her to explore the hidden corners of Olympus. Her onyx coat and amber eyes made her a natural leader among the pack.",
+  "fieldLog": "Lark's keen nose and swift paws have led her to uncover ancient secrets hidden within the marble temple, leaving a trail of paw prints and whispers of wisdom.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "curious",
+    "swift",
+    "leader"
+  ],
+  "tokenId": 479,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 479,
+    "name": "Lark",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "92a58ecf18fdcfbd8f79f3b9898cf842e40fab361c5d30f4f28738793c8c36de",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:28.393Z"
+}

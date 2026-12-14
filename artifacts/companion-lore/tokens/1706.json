@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Pepe",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Waffles was found frolicking in the meadows of Olympus, his playful spirit quickly earning him a place in the heart of the gods. His teachings on laughter and joy spread throughout the domain, making him a beloved figure.",
+  "fieldLog": "Waffles, the playful dog with a golden bandana, was spotted bounding through the meadows, his joyful presence a reminder of the simple pleasures in life. His presence is a testament to the power of laughter and the unbreakable bonds of friendship.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "playfulness",
+    "laughter",
+    "friendship"
+  ],
+  "tokenId": 1706,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1706,
+    "name": "Waffles",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "5b3f1e78e359a5b47c1fee69f3bd4254d1061a19d891d592371c8a9a4469f11b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:06.866Z"
+}

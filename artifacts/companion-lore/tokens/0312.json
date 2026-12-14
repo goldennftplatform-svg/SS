@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Liquidity Pooch",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Honey, a rare golden retriever, was born under the soft glow of the moon, destined to guide lost souls back to the safety of the pond. Her cream coat and green eyes reflect the serene yet playful nature of her domain.",
+  "fieldLog": "Honey, with her golden collar and a flower as her accessory, has been spotted guiding lost wags back to the safety of the Moonlit Pond. Her playful demeanor makes her a cherished guardian of the realm.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "moonlit",
+    "guidance"
+  ],
+  "tokenId": 312,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 312,
+    "name": "Honey",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "c43a2e78e97889d21348799e3a6732ef992af2a0b9390c93d4d368388f89a10c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:22.358Z"
+}

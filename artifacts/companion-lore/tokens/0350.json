@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Masked Monk",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Thyme was found wandering the meadows of Olympus, his eyes a striking amber, with a teal collar marking his role as protector of the private path. His curiosity led him to the task of keeping the grassy trails safe from prying eyes.",
+  "fieldLog": "Thyme, the curious Maine Coon with a teal collar, patrols the meadows with a keen eye, ensuring the paths remain unseen by outsiders. His presence is a comforting reminder of the hidden wonders of the meadow.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "curious",
+    "protective",
+    "mystical"
+  ],
+  "tokenId": 350,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 350,
+    "name": "Thyme",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "3e460dadf4053d5bd24ccfbb09db81bb1b391737f0db2c83183e544f0591c8fe",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:18.751Z"
+}

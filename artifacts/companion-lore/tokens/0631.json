@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Liquidity Lily",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Poppy, a ginger cat with cream coat and amber eyes, was born under the watchful gaze of the stars in the enchanted gardens of Olympus. Her serene nature and gentle demeanor make her a guardian of the night, ensuring that every lost wag finds its way home.",
+  "fieldLog": "Spot Poppy lounging among the starflowers. Her presence is a beacon of calm, guiding lost souls back to safety. A true guardian of the night in the Starry Grove.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "cat",
+    "night",
+    "guardian"
+  ],
+  "tokenId": 631,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 631,
+    "name": "Poppy",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "d251aa9c28a0712d7a96dd8b538498d34f2190d2d51135834354c3e588e7252d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:04.539Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Sunlit Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Born under the cascade of a sunset, Opal's golden coat shimmers like the Acropolis at twilight, a symbol of enduring beauty and tranquility.",
+  "fieldLog": "Opal's goggles and maplemark coat make her a striking sight in the Golden Acropolis, where she patrols with a serene grace, ensuring all companions feel the warmth of the setting sun.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "sun",
+    "tranquility",
+    "patrol"
+  ],
+  "tokenId": 1163,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1163,
+    "name": "Opal",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "16091fea7020c14badf722da572ce4de2ab89d43ff4b41675caab01000582980",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:48.291Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born under the golden light of the Acropolis, Opal inherited the swift pace and keen eye of her ancestors, who patrolled the sacred rivers of Olympus. Her playful nature and unerring sense of timing make her a beloved messenger.",
+  "fieldLog": "Spotter of fleeting omens and harbinger of good fortune, Opal dashes across the marble steps of Olympus, her steps timed to perfection, delivering vital messages before the gods can react.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "messenger",
+    "swift",
+    "fortune"
+  ],
+  "tokenId": 2079,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2079,
+    "name": "Opal",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "8b028def02e286c240f6a5c21e60125cfad5d42113314c243b90db522ddb23be",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:55.587Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Feline Liquidity",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Born under the shimmering stars of the Starry Grove, Olive was destined to guide the lost and wandering souls back to their destiny.",
+  "fieldLog": "Found patrolling the gardens, Olive ensures no wanderer is left adrift, her presence a beacon of calm in the night.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "starry",
+    "guidance",
+    "serenity"
+  ],
+  "tokenId": 1533,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1533,
+    "name": "Olive",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "504b13b0e5063c6377cc00c6718e6af3df015ad56fa33e169b8e03680fb4c27c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:00.915Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Doge of Approval",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Yuzu, a terrier with a cream coat and amber eyes, was born in the grand marble temple of the Golden Acropolis. His role as the good-boy governor was bestowed upon him by the gods, ensuring every quest, no matter how absurd, was given the green light.",
+  "fieldLog": "Witness Yuzu's steadfast presence in the marble temple, where he ensures every quest is approved with a wag of his tail and a nod of his head. His role as the good-boy governor is both respected and sought after by adventurers seeking quick validation.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "terrier",
+    "approval"
+  ],
+  "tokenId": 2034,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2034,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "171cb2b4d2324962e2465ae47cd437f6ad5f54983e4362a69a1603c3c8c6bbf7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:53.423Z"
+}

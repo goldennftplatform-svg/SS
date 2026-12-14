@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Liquidity Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Honey was found wandering the marble temple grounds, her green eyes gleaming with curiosity. She quickly became the temple’s mascot, known for her playful antics and her uncanny ability to find lost offerings.",
+  "fieldLog": "Honey’s playful nature and keen senses have made her indispensable in the temple. She often leads lost offerings back to the altar, earning her the title of liquidity frog.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "cat",
+    "calico",
+    "marble temple"
+  ],
+  "tokenId": 15,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 15,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "5231809a6c149e0e0fe991e5037c119eaad0b5392b71148fb3213a666ff140e8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:10.940Z"
+}

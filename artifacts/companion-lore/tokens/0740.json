@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Scoopmarshal",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Pepper was found wandering the ancient marble steps of Olympus, his charcoal coat and amber eyes a stark contrast to the worn stones. He quickly became a familiar figure, often seen sniffing at the corners of the sacred temple.",
+  "fieldLog": "Pepper, the black cat with golden eyes, is a common sight on the Marble Steps. His presence is a comforting reminder of the steadfast guardianship that ensures the integrity of Olympus.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "curious",
+    "steadfast",
+    "guardian"
+  ],
+  "tokenId": 740,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 740,
+    "name": "Pepper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "e7e3855541f5220b258a9d78f74e65e13a898e71020dbc66ad53c01f036aa3fe",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:39.902Z"
+}

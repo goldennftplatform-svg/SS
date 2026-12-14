@@ -1,0 +1,38 @@
+{
+  "title": "River Runner",
+  "epithet": "Scoop Swiftly",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Uma, a terrier with a silver coat and amber eyes, roams the Starry Grove, delivering the latest gossip and news before the night sky fully descends.",
+  "fieldLog": "Caught Uma playing with flowers, her playful spirit shining as she dances through the starlight, delivering the day’s latest scoop to the grove’s denizens.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "gossip",
+    "playfulness",
+    "stargazer"
+  ],
+  "tokenId": 1177,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1177,
+    "name": "Uma",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "f99317b03bf470b2de952ff2098dd7400adaf5ba9c3ed6f8bc63c7544cfb605a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:09.126Z"
+}

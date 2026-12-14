@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "Liquidity Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Echo, a tabby cat with a sage coat and blue eyes, roams the lush meadows of Olympus. Known for her speed and grace, she ensures that every lost wag finds its way home.",
+  "fieldLog": "Spot Echo by her glowing gold collar and bandana. She moves with the agility of a liquidity stream, guiding lost souls back to safety.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "tabby",
+    "moonlit"
+  ],
+  "tokenId": 2094,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2094,
+    "name": "Echo",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "efebb58628237ae950b0ecf4488ec933cd789e61e44a71f15f38f1db0ff72217",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:16.039Z"
+}

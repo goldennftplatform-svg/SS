@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Scoopmaster",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Truffle roamed the Marble Steps, delivering the latest scoop before the Oracle's bell rings. His green eyes sparkled with mischief, ensuring no news went unheard.",
+  "fieldLog": "Truffle's cream coat and teal collar make him a unique sight in the Marble Steps. His playful nature ensures he always finds the freshest gossip.",
+  "motto": "Scoop before the bell.",
+  "tags": [
+    "gossip",
+    "mischief",
+    "Marble Steps"
+  ],
+  "tokenId": 1133,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1133,
+    "name": "Truffle",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "dc7f89a8127b41c0efe8c96ee43e192800ce961c4fd182d0b6949f2f991cd35b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:03.171Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu the Sniffer",
+  "epithet": "The Sage Sniffer",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Yuzu was found wandering the Golden Acropolis, his tuxedo coat gleaming under the sun's golden gaze. His copper eyes, sharp and keen, hinted at a feline with an innate sense of curiosity and a knack for uncovering the truth.",
+  "fieldLog": "Yuzu's copper eyes and sage coat make him a sight to behold in the Golden Acropolis. His curious nature and sharp senses help him sniff out secrets and truths hidden in plain sight.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curious",
+    "sage",
+    "sniffer"
+  ],
+  "tokenId": 1501,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1501,
+    "name": "Yuzu",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Sage",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "5c8d5075f6df7982f5e0b6e26a9744d11f46dcdeb87808ed6c53cb16729972fb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:14.992Z"
+}

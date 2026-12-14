@@ -1,0 +1,38 @@
+{
+  "title": "Nori",
+  "epithet": "Silver Messenger",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Nori roamed the verdant meadows of Olympus, delivering messages between the gods with unwavering precision and a playful spirit.",
+  "fieldLog": "In the serene Gardens, Nori is often spotted delivering important missives, always with a wag of his tail and a twinkle in his amber eyes.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "Messenger",
+    "Amber Eyes",
+    "Corgi"
+  ],
+  "tokenId": 1272,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1272,
+    "name": "Nori",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "988ea179391a4f37e361060f7bcb2a8b4b77a50c03c167a942b186695fc13fc2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:28.258Z"
+}

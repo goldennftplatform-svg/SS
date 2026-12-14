@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Zcash's Guardian",
+  "domain": "Starry Grove",
+  "temperament": "watchful",
+  "origin": "Honey, a rare Golden breed with a snow-white coat and odd eyes, was found by Zcash in the enigmatic pathways of the Starry Grove. He took her in, seeing in her a companion who would keep watch over his secret.",
+  "fieldLog": "Wandering the star-lit paths, Honey with her odd eyes and lime collar alerts Zcash to any unusual activity, ensuring the safety of their secluded path through the grove.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "starry",
+    "watchful",
+    "guardian"
+  ],
+  "tokenId": 768,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 768,
+    "name": "Honey",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Snow",
+    "eyes": "Odd Eyes",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "d6fc5b9d24a89a0e3a332574d3b24bddeffbcf8f67bb0922e5f19acc6b250fe2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:19.015Z"
+}

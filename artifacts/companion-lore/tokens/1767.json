@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Silver Messenger",
+  "domain": "Starry Grove",
+  "temperament": "steadfast",
+  "origin": "Ginger, a Shiba with a halo of green eyes, patrols the Starry Grove, delivering messages under the watchful gaze of the stars. Her loyalty and precision are unmatched, ensuring no dispatch is ever missed.",
+  "fieldLog": "Ginger, the silver messenger, navigates the Starry Grove with unwavering steadiness, her gold collar glinting in the moonlight. A constant presence, her reliability is unmatched in the pantheon.",
+  "motto": "Precision through steadfastness.",
+  "tags": [
+    "loyalty",
+    "dispatch",
+    "starry"
+  ],
+  "tokenId": 1767,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1767,
+    "name": "Ginger",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Halo",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "b9c848f140cb43d7e98bad2054dc7bb12cfffb27286080b9f4af82e9554ee7dd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:35.249Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Scoopmarshal",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Wren, a mischievous Sphynx cat with a ginger coat, was found wandering the marble steps of the ancient temple. Her playful nature and keen curiosity soon earned her the title of Scoopmarshal, the guardian of the temple’s secrets.",
+  "fieldLog": "Saw Wren lounging atop a marble column, her blue eyes gleaming with mischief. She vanished into the shadows, leaving behind a trail of curious artifacts and whispers of ancient lore.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curious",
+    "mischievous",
+    "guardian"
+  ],
+  "tokenId": 1631,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1631,
+    "name": "Wren",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "e712a895997f6aa20d88b9413f2f4fd4a181446a722179fa7aea8639edfceb41",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:21.014Z"
+}

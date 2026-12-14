@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Shib the Swift",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Cedar was born under the watchful eyes of the night sky, where the stars whispered tales of adventure to him. His playful nature and quick wit made him the perfect pack scout.",
+  "fieldLog": "Cedar, the ginger cat with snow-white fur, is often seen darting through the Starry Grove, leaving trails of starlight in his wake. His amber eyes gleam with mischief and curiosity.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "playful",
+    "adventure",
+    "starry"
+  ],
+  "tokenId": 1249,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1249,
+    "name": "Cedar",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "2205fbd8bc43d92cfd9b7de8c8564a60df30961a0ef56d02edfb719bb6a042f8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:54.580Z"
+}

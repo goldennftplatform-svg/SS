@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy the Sniffer",
+  "epithet": "Onyx-Eyed Whisker",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Ziggy roamed the shimmering fields of the Starry Grove, his onyx coat blending with the night. Curiosity led him to investigate the whispers of the mempool, and he became known for his keen sense of smell in sniffing out bad transactions.",
+  "fieldLog": "Ziggy's keen amber eyes and onyx fur make him a master of the Starry Grove. His ability to detect the scent of bad transactions ensures the integrity of the mempool’s transactions.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "whisker",
+    "sniffer",
+    "mempool"
+  ],
+  "tokenId": 632,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 632,
+    "name": "Ziggy",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "e527a8782258ddaf866fc31c5192a9ac446e16c3f42a824e2898ff4bf3eb9841",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:06.145Z"
+}

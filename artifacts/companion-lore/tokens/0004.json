@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Liquidity Lander",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Fern was born beneath the ancient marble temple of Poseidon, where the whispers of the gods and the gentle lapping of the pond waters cradle her every moment.",
+  "fieldLog": "Spot Fern near the marble temple’s edge, her maine coon grace and sage coat making her blend into the moonlit pond’s tranquility, her laurel collar a symbol of her role.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "pond",
+    "cat",
+    "maine coon"
+  ],
+  "tokenId": 4,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 4,
+    "name": "Fern",
+    "tier": "Legendary",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "dae3981f300e1f77ed15a8198c91eccb0eac65ea28f14a32298dc85bdcea894a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:46:55.013Z"
+}

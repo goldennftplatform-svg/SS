@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Cedar was born in the heart of Olympus Meadow, where the golden fields stretch to the horizon. Known for his unwavering loyalty and keen approval of every quest, he ensures that all adventures proceed smoothly.",
+  "fieldLog": "Cedar, the steadfast good-boy governor, has been spotted approving quests from the green meadows. His golden coat and green eyes shine under the sun, ensuring every expedition is set on the right path.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "loyalty",
+    "approval",
+    "meadow"
+  ],
+  "tokenId": 604,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 604,
+    "name": "Cedar",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "86a25cca1ffb4ec15d1d58970ceaea8fa616bf27000379dc52651e8e4603680e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:26.686Z"
+}

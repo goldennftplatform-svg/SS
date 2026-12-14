@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Scoopmarshal",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Born within the grand marble walls of a temple, Opal has always been a guardian of purity and order. Her onyx fur and blue eyes reflect the wisdom and discipline instilled by her environment.",
+  "fieldLog": "Opal patrols the sacred grounds, ensuring that all who enter the temple maintain a clean and orderly presence. Her regal crown and leather collar signify her role as the block-by-block keeper.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "guardian",
+    "order",
+    "wisdom"
+  ],
+  "tokenId": 1730,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1730,
+    "name": "Opal",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Crown",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "59eba87982f2ac7c3ee1e3c4a15e2ccd6a9f055dc6ed9c147a5138b460ef3857",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:41.262Z"
+}

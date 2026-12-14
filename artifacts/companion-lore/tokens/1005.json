@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Frosty Paws",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Truffle was born under a starry sky, a rare Arctic Fox whose charcoal coat and green eyes shimmer like the night. Known for her playful spirit, she roams the Starry Grove, guiding lost souls back to safety.",
+  "fieldLog": "Truffle’s playful demeanor and sharp instincts make her a key guide in the Starry Grove, often seen leading lost wanderers to their destinations with a mischievous wag of her tail.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "fox",
+    "arctic",
+    "starry"
+  ],
+  "tokenId": 1005,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1005,
+    "name": "Truffle",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "f6c110f7ef91571cd6f8aa6fe2f3030be5052c1317a1de9342b68bf280da39e4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:56.897Z"
+}

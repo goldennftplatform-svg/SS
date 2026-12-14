@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born under the cascade of a sunset, Vesper learned to navigate the golden terraces of Olympus with the grace of a cat and the agility of a messenger.",
+  "fieldLog": "Vesper’s calico coat blends into the golden light of the Acropolis, making her the perfect scout for the gods. Her presence goes unnoticed, yet her insights are invaluable.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "cat",
+    "calico",
+    "sun"
+  ],
+  "tokenId": 1975,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1975,
+    "name": "Vesper",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "82567b0d360bd4abccce1d6224fd94a74faf3e2bdf86a6c853363fc3612a88d7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:31.976Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Jester of Olympus",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Once a humble Dutch rabbit, Clover found laughter in the shadows of Olympus. With a heart full of joy, this epic rabbit brought a smile to the gods and mortals alike.",
+  "fieldLog": "Witness the playful antics of Clover, the rabbit who taught Olympus to find humor in the mundane. His presence brings a cascade of laughter and light to the Starry Grove.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "laughter",
+    "fun",
+    "joy"
+  ],
+  "tokenId": 2146,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2146,
+    "name": "Clover",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Rabbit",
+    "breed": "Dutch",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "c3009cdfe78a39a1437fa51b4bbc608e77ab2d3a16e66747925c100a058e8590",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:28.975Z"
+}

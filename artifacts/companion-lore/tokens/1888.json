@@ -1,0 +1,38 @@
+{
+  "title": "Sage Saffron",
+  "epithet": "Courier of the Morning",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Sage Saffron was born within the sacred walls of the Golden Acropolis, where she learned the importance of duty and loyalty. Her copper eyes and sage coat reflect the ancient stones of her birthplace.",
+  "fieldLog": "Sage Saffron is often seen at the marble temple's edge, delivering messages with unwavering precision. Her presence is a beacon of trust and reliability.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "loyalty",
+    "precision",
+    "duty"
+  ],
+  "tokenId": 1888,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1888,
+    "name": "Saffron",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Sage",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "4cabdd258b33903d3f2f0b01a0534c63e06ebf91b041bbee76eecb47ac2c0672",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:30.289Z"
+}

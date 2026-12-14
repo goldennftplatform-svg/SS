@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Scoop of the Golden Acropolis",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born under the golden light of the Acropolis, Thyme quickly learned to harness the echoes of the past, using his sharp wit and agile mind to uncover the mysteries that lay hidden in the ancient stones.",
+  "fieldLog": "Thyme's keen nose and alert eyes have led the pack to countless treasures, from forgotten scrolls to hidden artifacts, each discovery a testament to his unwavering curiosity and steadfast loyalty.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curious",
+    "bold",
+    "golden"
+  ],
+  "tokenId": 1986,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1986,
+    "name": "Thyme",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "f35c8ad76a25d4b3bb67b3e475cd4e384116739b8db5d79d2871db6f70f29d07",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:47.004Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Liquidity Pug",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Born amidst the serenity of Olympus Meadow, Clover's lilac coat and amber eyes reflect the natural beauty of the meadow. Despite his small size, he wades through the pond, ensuring no wag is left behind.",
+  "fieldLog": "Often seen paddling in the Moonlit Pond, Clover’s keen curiosity and steadfast nature help guide lost travelers back to safety. His presence is a beacon of calm in the otherwise chaotic environment.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "pug",
+    "meadow"
+  ],
+  "tokenId": 752,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 752,
+    "name": "Clover",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "5f573340feb9ef3b0fcbdd85d6d7e6d02154593e4e3b8ddcd53044b69b9578dc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:56.487Z"
+}

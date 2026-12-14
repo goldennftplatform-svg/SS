@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Pine roamed the Golden Acropolis, guarding the sacred grounds with unwavering loyalty. His amber eyes and snow-white coat made him a beacon of trust and honor among the gods.",
+  "fieldLog": "Pine, the block-by-block keeper, patrols the Golden Acropolis, ensuring every scoop of truth is honest and pure. His presence is a testament to the heart of Olympus.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "loyalty",
+    "honesty",
+    "guardian"
+  ],
+  "tokenId": 476,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 476,
+    "name": "Pine",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "2da015a3583c1f5b02559cd27de9e6ea623ab8605b62feebe08ad9fdb5f5078e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:24.122Z"
+}

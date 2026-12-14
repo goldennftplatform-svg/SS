@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Feline Guardian",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Willow roams the ancient Marble Steps, where she was born from the whispers of the marble statues, maintaining the sacred balance of the temple grounds.",
+  "fieldLog": "Witnessed by the temple's guardians, Willow's keen green eyes and ginger coat make her a master of stealth and observation, always ready to intervene.",
+  "motto": "Curious paws, steadfast heart.",
+  "tags": [
+    "guardian",
+    "marble steps",
+    "curiosity"
+  ],
+  "tokenId": 1384,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1384,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "7fa299dcf6c50ffacce507e8b844b1113bffaf47a48576b9153ab4adbc23d6d2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:16.241Z"
+}

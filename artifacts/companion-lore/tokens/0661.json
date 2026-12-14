@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Pepe the Jester",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Waffles, a Maine Coon with a snowy coat, was found under the cascade of a sunset in Olympus. His arrival coincided with the discovery of a star charm, which he wore proudly around his leather collar.",
+  "fieldLog": "Waffles, the playful star charm bearer, was spotted playing with the sunlight in the Golden Acropolis. His presence brings laughter and joy to the marble steps and gardens alike.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "laughter",
+    "joy",
+    "charm"
+  ],
+  "tokenId": 661,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 661,
+    "name": "Waffles",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "f9fb80aacef040fbf8facec96c79d3c662850a6196a16a59ad66790636a702b8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:47.772Z"
+}

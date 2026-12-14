@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Sunlit Siamese",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Fig was found as a kitten under a cascade of sunset hues, his ginger fur and amber eyes a beacon of warmth in the twilight. He was adopted by the Olympian cats, who saw in him a gentle guardian of their sacred gardens.",
+  "fieldLog": "Fig patrols the Golden Acropolis, his presence a soothing balm to the feline populace. His scarves add a touch of mystery to his serene demeanor, making him a favorite among the denizens of the Acropolis.",
+  "motto": "Serenity in the sun's embrace.",
+  "tags": [
+    "serene",
+    "golden",
+    "sunset"
+  ],
+  "tokenId": 1856,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1856,
+    "name": "Fig",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "b6b66b64a49bfbf165e8f490939a15e179cb59150903f2690e9a59e806099074",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:43.932Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Pond's Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Yarrow, a calico cat with onyx fur and blue eyes, found her home in the serene waters of Moonlit Pond. Her playful nature and keen sense of direction help guide lost souls back to safety.",
+  "fieldLog": "Yarrow, the playful cat of Moonlit Pond, is known for her ability to navigate the pond’s waters, ensuring that all lost wags find their way back home. Her spirit is as clear as the pond's surface, reflecting the calm and guiding nature of her domain.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "pond",
+    "guidance"
+  ],
+  "tokenId": 609,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 609,
+    "name": "Yarrow",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "62a4dd7cc6221d8f1139d85c30ddf0d5728881ad053b70a761abedf3f7a1726e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:33.458Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Ginger Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born under a cascade of sunset hues, Ziggy was found by the Oracle of Olympus, who deemed his ginger coat a sign of prosperity and good governance. Thus, he was named the good-boy governor of the Golden Acropolis, where he ensures all quests are approved with a clean heart and loud approval.",
+  "fieldLog": "Ziggy, the steadfast ginger governor, oversees the Golden Acropolis with a keen eye. His approval is a beacon for adventurers, but beware his strict standards for cleanliness and approval.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "governor",
+    "ginger",
+    "acropolis"
+  ],
+  "tokenId": 340,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 340,
+    "name": "Ziggy",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "93376e04b81527b40970d37cf469e88bea7bf259f9bb7713eb6d35b51b931375",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:03.663Z"
+}

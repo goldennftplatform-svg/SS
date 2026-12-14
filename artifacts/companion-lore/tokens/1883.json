@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Cartographer's Whisper",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Bloom roamed the serene Gardens of Olympus, mapping the hidden paths and secret meadows with her gentle, curious nature. Her lilac coat and amber eyes were a beacon to those seeking tranquility.",
+  "fieldLog": "Discovered in the heart of the Gardens, Bloom's precise mapping skills make her a valuable companion for navigating the ever-changing landscape of Olympus.",
+  "motto": "No rug pulls in the Gardens.",
+  "tags": [
+    "map",
+    "tranquility",
+    "rabbit"
+  ],
+  "tokenId": 1883,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1883,
+    "name": "Bloom",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "2061cae809fa6d1aca6a0be7f842143468a388ba5752b2f3c1cdf06924965691",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:23.144Z"
+}

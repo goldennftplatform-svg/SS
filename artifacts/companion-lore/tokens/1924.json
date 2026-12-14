@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born in the heart of the Golden Acropolis, Basil was found as a kitten by the Oracle, who saw his potential to lead with wisdom and approval.",
+  "fieldLog": "Basil, the Siamese with a star charm, has been spotted approving quests in the Golden Acropolis, his copper eyes always steady and his steps always sure.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "cat",
+    "siamese",
+    "oracle"
+  ],
+  "tokenId": 1924,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1924,
+    "name": "Basil",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "40d06ae92e84725baedc3625708c6d0ab17fbf0e9a2207a8d2d2b05bb83b8d52",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:20.278Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Rune",
+  "epithet": "Scoopy Sniffer",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Rune roamed the lush meadows of Olympus, honing his keen sense of smell to detect the faintest whiff of misfortune or malfeasance. His green eyes sparkled with a playful curiosity, always on the lookout for a good scoop.",
+  "fieldLog": "Rune's charcoal coat and gold collar blend into the meadows, but his sharp nose can pinpoint the location of any trouble brewing in the Olympus community.",
+  "motto": "Sniffing out the scoop",
+  "tags": [
+    "curious",
+    "playful",
+    "detective"
+  ],
+  "tokenId": 2106,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2106,
+    "name": "Rune",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "171775504e245a2199e96a90bf2a4c667acd5e428610ca1a8eb86f3c2b83b0d6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:32.738Z"
+}

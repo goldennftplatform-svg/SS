@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Yarrow, an Arctic Fox with a keen sense of smell, roamed the enigmatic glades of the Starry Grove, where the night's secrets whispered through the brush.",
+  "fieldLog": "Yarrow, with a lime collar and a scarf, prowls the darkened glades, detecting the faintest scents that hint at hidden mysteries within the Starry Grove.",
+  "motto": "Sniffing out secrets since the dawn of time.",
+  "tags": [
+    "fox",
+    "arctic",
+    "starry"
+  ],
+  "tokenId": 1908,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1908,
+    "name": "Yarrow",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "4539a7d595c6dc2ddfa000a669106fc184b2d92c0f61ee882f149306add683c6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:58.031Z"
+}

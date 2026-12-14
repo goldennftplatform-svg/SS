@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Saffron patrols the meadows of Olympus, ensuring that every scoop of ice cream is honest and pure, earning the title of Scoopmarshal in the process.",
+  "fieldLog": "Saffron was spotted in the heart of Olympus Meadow, maintaining the integrity of the ice cream scoops with her steadfast presence.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "ice cream",
+    "motto",
+    "keeper"
+  ],
+  "tokenId": 2126,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2126,
+    "name": "Saffron",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "42d79286993a909783f56fcfa572f0991011f828fa1e8541e3cb98b44b5ff99c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:00.474Z"
+}

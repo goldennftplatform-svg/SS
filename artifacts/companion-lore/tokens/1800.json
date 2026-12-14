@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Silver Courier",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Born within the echoing halls of a marble temple, Clover was destined to deliver messages with unwavering precision.",
+  "fieldLog": "Often seen sprinting through the marble steps with a bundle of scrolls, Clover ensures no message is ever delayed.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "marble",
+    "temple",
+    "courier"
+  ],
+  "tokenId": 1800,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1800,
+    "name": "Clover",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "167ed89f144a0fee3e169c75632f3d8f5d0eb6f020adb846078dd2b2c4f049e0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:23.922Z"
+}

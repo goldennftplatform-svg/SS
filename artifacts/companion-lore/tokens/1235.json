@@ -1,0 +1,38 @@
+{
+  "title": "Pine the Husky",
+  "epithet": "Scoopmarshal",
+  "domain": "Starry Grove",
+  "temperament": "watchful",
+  "origin": "Pine roamed the celestial meadows, ensuring that every scoop of ice cream was shared fairly among the stars. His green eyes watched over the heavens, maintaining order and balance.",
+  "fieldLog": "Pine, the watchful guardian of the skies, is often spotted patrolling the constellations, ensuring no scoop of ice cream is left unaccounted for in the heavens.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "ice cream",
+    "heavenly",
+    "order"
+  ],
+  "tokenId": 1235,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1235,
+    "name": "Pine",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "e5e5ac343b79fdea3ec22e0e979e93617dfde3b4df63f421d016aca84bd62054",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:33.659Z"
+}

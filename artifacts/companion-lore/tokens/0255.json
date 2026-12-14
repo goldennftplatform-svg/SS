@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Cartographer's Cat",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Nutmeg roamed the Golden Acropolis, her green eyes curious and her tuxedo coat shimmering under the sun's gaze. She was known to the gods for her meticulous nature and the quiet wisdom she brought to the realm.",
+  "fieldLog": "Nutmeg left paw prints in the soft meadows of Olympus, hiding maps and treasures for those who were both clever and kind-hearted.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "curious",
+    "wisdom",
+    "mystery"
+  ],
+  "tokenId": 255,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 255,
+    "name": "Nutmeg",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "2191d2f2dd72c5ae22bc3137e2db1c1f8e11aa83229c25d96f72b4bc2e38a1a3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:01.271Z"
+}

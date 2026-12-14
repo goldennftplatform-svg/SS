@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Guardian of the Hidden Path",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Saffron was born under the shimmering stars, her charcoal coat and green eyes reflecting the celestial light. She roams the Starry Grove, maintaining the hidden paths that only the most trusted can find.",
+  "fieldLog": "Saffron often wanders the Starry Grove, her presence known only by the faint glow of the stars she guards. A serene guardian, her mere presence ensures the safety of those who follow her trail.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "guardian",
+    "starry",
+    "pathfinder"
+  ],
+  "tokenId": 1428,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1428,
+    "name": "Saffron",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "00e56275f33942f9460361e37f95e49eefc01472d1e393119c510870b44bfa38",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:21.934Z"
+}

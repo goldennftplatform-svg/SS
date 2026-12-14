@@ -1,0 +1,38 @@
+{
+  "title": "Nori, Silent Navigator",
+  "epithet": "Map Whisker",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Nori, a rare Siamese cat with a cream coat and amber eyes, was found wandering the ancient marble temples of Olympus. Legend has it she was once Nakamoto, the quiet cartographer who hid the first map inside a block, now reborn as a cat to navigate the divine realms.",
+  "fieldLog": "Found within the Golden Acropolis, Nori moves with silent grace, her curious nature leading her to uncover hidden paths and ancient secrets. Her halo accessory shines brightly, marking her as a guide of the gods.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Silent",
+    "Navigator",
+    "Cartographer"
+  ],
+  "tokenId": 200,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 200,
+    "name": "Nori",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Halo",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "e46771e2222fc7d0559b320d7e425a4d6e2f8b323a448b184ad700459afeb5aa",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:42.819Z"
+}

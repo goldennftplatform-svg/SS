@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Pack Scout Shib",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Thyme, a rare Lop rabbit with a coat of maple hues, was born under the cascade of a sunset. Her keen senses and playful nature make her the perfect pack scout, turning a single bark into a chorus of headlights.",
+  "fieldLog": "Witness Thyme's playful antics as she navigates the Golden Acropolis, transforming a simple bark into a symphony of light, guiding the companions through the night.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "rabbit",
+    "pack scout",
+    "playful"
+  ],
+  "tokenId": 1172,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1172,
+    "name": "Thyme",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "5119b004ebbdbd62fd2f47c2277a2d2f2cb6a6d77cfed151581f56bababb87b3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:01.717Z"
+}

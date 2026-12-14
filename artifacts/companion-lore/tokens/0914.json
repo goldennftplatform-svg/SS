@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Jester Pug",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Yuzu was found wandering the Golden Acropolis, his copper eyes gleaming with a mischievous twinkle. He quickly became the mascot of the gods, bringing laughter and joy to even the most serious of Olympus residents.",
+  "fieldLog": "Yuzu, the playful pug, is often seen frolicking around the golden grounds, his cream coat a beacon of joy. His quick wit and infectious laughter make him a favorite among all.",
+  "motto": "Laugh and the gods smile",
+  "tags": [
+    "pug",
+    "laughter",
+    "joy"
+  ],
+  "tokenId": 914,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 914,
+    "name": "Yuzu",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "cfe305360f21582364ead817038647aa65034a96a504cc5d177f34682c0219e1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:45.801Z"
+}

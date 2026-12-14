@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Silver Courier",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Truffle was born under the golden rays of dawn, destined to carry messages swiftly between the gods and mortals. Her green eyes gleam with the promise of punctuality and reliability.",
+  "fieldLog": "Truffle, the silver courier, has delivered countless messages across the Golden Acropolis with unwavering speed and precision. Her presence ensures that no missives are delayed.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "courier",
+    "swift",
+    "reliable"
+  ],
+  "tokenId": 304,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 304,
+    "name": "Truffle",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "516f2a157dbe44bc305948fe653f56408328a996a8ed3288a98f4e139cc24323",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:11.314Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Fig patrols the meadows of Olympus, ensuring every scoop of ice cream is measured justly. His green eyes, like emeralds, watch over the sweetest treasures.",
+  "fieldLog": "Fig roams the meadows, verifying the integrity of each scoop. His presence ensures fairness in the sweetest exchanges.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "ice cream",
+    "Olympian",
+    "keeper"
+  ],
+  "tokenId": 36,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 36,
+    "name": "Fig",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "f116222eb70911aff2d972699fb570a785f81d830021d9af5e0f6209f2e162b7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:41.358Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Zinnia was found as a kitten in the shadows of the Golden Acropolis, where the ancient stones whispered secrets to him. He has since assumed a role as the guardian of the sacred grounds, ensuring that all who enter leave with the wisdom of the ages.",
+  "fieldLog": "Zinnia patrols the Golden Acropolis with a serene grace, his amber eyes always alert for any disturbance. He is a sight to behold, walking with the confidence of a leader who knows his place in the grand tapestry of Olympus.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "guardian",
+    "wisdom",
+    "patrol"
+  ],
+  "tokenId": 1440,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1440,
+    "name": "Zinnia",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "3f5f85e16dd70cee9e9a14351a4be48f2d6c7b4473a2901e94daa90998a6fbe9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:40.451Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Bloom was born under the watchful gaze of the marble temples of Olympus, destined to carry messages with the precision of the morning sun.",
+  "fieldLog": "Bloom, the golden dog with a sage coat, is often seen at the foot of the Golden Acropolis, delivering urgent messages with unwavering accuracy.",
+  "motto": "Swift and sure, no rug pulls.",
+  "tags": [
+    "Golden",
+    "Acropolis",
+    "Messenger"
+  ],
+  "tokenId": 2053,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2053,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "7add1f5204f318f6f40d579cea75aa7233303f0974f344b75f7e88fd2288eb97",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:19.566Z"
+}

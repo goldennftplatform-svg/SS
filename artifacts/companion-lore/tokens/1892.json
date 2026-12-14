@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Maple Stripe",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Zinnia, a Siamese cat with a maplemark coat, was found wandering near the ruins of a marble temple. Her curiosity and agility quickly earned her a place among the companions of Olympus.",
+  "fieldLog": "Found Zinnia near the marble temple, purring and eyeing the golden acropolis with a mischievous glint. She seems to thrive on exploration and adventure.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "curious",
+    "Siamese",
+    "Marble Temple"
+  ],
+  "tokenId": 1892,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1892,
+    "name": "Zinnia",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "48fbf6071dd5e13100ac2cd22ef19704548d5e16ad68f53eb3ecceead329305b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:35.732Z"
+}

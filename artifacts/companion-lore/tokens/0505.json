@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Acorn was born in the lush gardens of Olympus Meadow, where he quickly earned the reputation as a peaceful and wise leader among the woodland creatures.",
+  "fieldLog": "Acorn, the serene governor, has been seen in the Gardens, his charcoal coat blending with the shadows, often approving quests that seem too whimsical for most.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "governor",
+    "peaceful",
+    "wise"
+  ],
+  "tokenId": 505,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 505,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "99ea8393b61541d77128889c56c855ec67091b11118153b6c6717bf84eedb6a2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:04.665Z"
+}

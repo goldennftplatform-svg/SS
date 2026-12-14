@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Liquidity Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Truffle, a rare tabby cat with a sage coat and amber eyes, was found wandering near the ancient marble temple of the Moonlit Pond. Her arrival was seen as a sign, guiding lost souls and wagging tails back home.",
+  "fieldLog": "Truffle, the liquidity cat, often befriends lost dogs in the dog park, ensuring no wag is left behind. Her presence brings a sense of comfort and direction to the weary.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "cat",
+    "amber",
+    "marble"
+  ],
+  "tokenId": 2193,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2193,
+    "name": "Truffle",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "20b31eb22d001ad1812c630ccaea7d7b12bd2d8893879b351bf9b7c241191cb0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:33.771Z"
+}

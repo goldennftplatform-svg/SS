@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Whiskered Watcher",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Hazel roamed the grand marble steps of Olympus, keeping a vigilant eye on the comings and goings of the gods and mortals alike. Her keen green eyes never missed a detail.",
+  "fieldLog": "Spotted Hazel perched atop a marble pillar, fur ruffled and ears pricked, surveying the sacred grounds below for any untoward activity.",
+  "motto": "Eyes on the prize, whiskers on alert.",
+  "tags": [
+    "Marble Steps",
+    "Watchful",
+    "Whiskered"
+  ],
+  "tokenId": 1512,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1512,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "0c361aff45d61582911d0c16071ad6728760149f9987ad7149ff1ff36c04073f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:31.521Z"
+}

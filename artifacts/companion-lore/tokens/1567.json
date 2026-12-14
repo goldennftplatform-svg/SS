@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Starlight Whiskers",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Born under the shimmering night sky, Ziggy's star charm pendant glows with a gentle light, guiding him through the celestial fields of the Starry Grove.",
+  "fieldLog": "Ziggy's playful nature and star charm make him a beacon of light, often leading lost travelers to the safety of the Starry Grove’s glowing meadows.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "starry",
+    "playful",
+    "whiskers"
+  ],
+  "tokenId": 1567,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1567,
+    "name": "Ziggy",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "4175fb99670cef4a63bb49989011b2b4c389f073a567ed3b49b29769f1b7a2b6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:50.385Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Uma",
+  "epithet": "Maple Bandit",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Uma roamed the vast meadows of Olympus, her keen eyes and quick paws making her a master of the shadows. She became known as the quiet cartographer, hiding the first map inside a block of gold, leading adventurers to untold treasures.",
+  "fieldLog": "Found in the heart of the Golden Acropolis, Uma’s presence is marked by the subtle trail of her paws, leading to hidden caches and ancient maps. Her golden collar and bandana are her only visible clues.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "raccoon",
+    "map",
+    "treasure"
+  ],
+  "tokenId": 1564,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1564,
+    "name": "Uma",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "6588124f4a2e86be691065884cb4dfa95e490f80e90325916ab6304331e5610e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:45.981Z"
+}

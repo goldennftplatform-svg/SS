@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Starry Messenger",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Ziggy roams the Starry Grove, delivering gossip and secrets to the denizens of Olympus with his sharp sense of timing and an odd pair of eyes that see beyond the mortal world.",
+  "fieldLog": "Ziggy's playful nature and keen eyesight make him a valuable ally in uncovering hidden truths and delivering urgent messages across the grove's celestial paths.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "gossip",
+    "sight",
+    "messenger"
+  ],
+  "tokenId": 858,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 858,
+    "name": "Ziggy",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Odd Eyes",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "8396e98ae9b9f0033a83befa6afa7faf04cf2949d83f3340abcc41b2e394a364",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:25.234Z"
+}

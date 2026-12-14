@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Zcash the Sage",
+  "domain": "Mythic Aura",
+  "temperament": "serene",
+  "origin": "Willow, a ginger cat with odd eyes, roams the Mythic Aura, a realm of enigmatic wonders, where she is known as Zcash, the masked monk who protects the private path through the grass.",
+  "fieldLog": "Observed Willow, the serene cat with odd eyes, patrolling the Mythic Aura, ensuring the safety of the private path. Her presence is both calming and mysterious.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "cat",
+    "odd eyes",
+    "sage"
+  ],
+  "tokenId": 2143,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2143,
+    "name": "Willow",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Sage",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "42dff973713079dd3309550fae760c6b4ddf2ef8695825d426797fcda10c24a6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:24.640Z"
+}

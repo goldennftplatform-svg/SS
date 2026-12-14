@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Pack's Beacon",
+  "domain": "Mythic Aura",
+  "temperament": "playful",
+  "origin": "Born under the watchful eyes of the gods, Quill roamed the halls of Olympus, mastering the art of turning a simple bark into a chorus of light. His green eyes sparkled with mischief and curiosity.",
+  "fieldLog": "Quill, the golden ginger pup with a lime collar, has been spotted sprinting through the halls, leaving a trail of starlight in his wake. His playful spirit and keen senses make him a vital scout for the Olympus Companions.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "scout",
+    "light",
+    "mischievous"
+  ],
+  "tokenId": 2184,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2184,
+    "name": "Quill",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Star Charm",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "03fc51a6d9a3415d23bb08385aedb4912df5b8a74713c588a18c2409a645d7b2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:21.279Z"
+}

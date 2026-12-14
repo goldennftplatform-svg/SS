@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Pack Scout Shib",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Honey, a ginger Shiba, roams the lush gardens of Olympus, ever vigilant and curious. Her keen sense of smell and alert nature make her the perfect pack scout.",
+  "fieldLog": "Spotlights and shadows dance through Honey's field of vision as she navigates the gardens, turning a single bark into a chorus of lights. Her presence is both playful and watchful.",
+  "motto": "One bark, thousand headlights.",
+  "tags": [
+    "dog",
+    "shiba",
+    "garden"
+  ],
+  "tokenId": 908,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 908,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "d9fb736c6de60c42cfb01feb119b6e53acaa9dd9e2d0b8dcf87b36f72a64a898",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:37.220Z"
+}

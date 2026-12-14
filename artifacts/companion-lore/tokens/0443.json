@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Lark patrols the Olympus Meadow, ensuring every scoop of dog poop is properly disposed of. His vigilant nature keeps the meadow clean and tidy.",
+  "fieldLog": "Lark’s sharp eyes spot a misplaced scoop in the meadow. He barks a warning to the culprit, maintaining order in the garden.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "Olympus",
+    "gardener"
+  ],
+  "tokenId": 443,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 443,
+    "name": "Lark",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "98709c4e17e1f6e598c45466ca153503d91ca3ada549c04c27ae9cad3c2470f5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:36.371Z"
+}

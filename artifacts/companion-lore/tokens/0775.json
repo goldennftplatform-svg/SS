@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "The Oinker of the Meadow",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Pepper roams the lush meadows of Olympus, always ready to sniff out mischief and lend a playful nudge to the companions. Her sharp sense of smell and mischievous nature make her a beloved member of the Olympus Companions.",
+  "fieldLog": "Pepper's keen nose can detect the faintest whiff of trouble, guiding companions through the meadows with her playful yet vigilant presence. Her spirit brings joy and a touch of whimsy to every journey.",
+  "motto": "Nose for trouble, paws for fun.",
+  "tags": [
+    "playful",
+    "mischievous",
+    "detective"
+  ],
+  "tokenId": 775,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 775,
+    "name": "Pepper",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Rabbit",
+    "breed": "Dutch",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "baa0942f2d7ae7f8d7fa2a446d804d407a8e8ceb5b4744ed7ed2dd4563dd8bd0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:28.892Z"
+}

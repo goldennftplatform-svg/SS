@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Guardian of the Green Path",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Yuzu was born in the heart of Olympus Meadow, tasked with guarding the private path through the grass. His unwavering loyalty ensures only the pure of heart may traverse the meadow's secret way.",
+  "fieldLog": "Yuzu, a steadfast Dalmatian, marks the path with his presence, ensuring the sacred meadow remains hidden from prying eyes. A trusted companion to those who seek the meadow's secrets.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "guardian",
+    "meadow"
+  ],
+  "tokenId": 933,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 933,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "801676606176dec057d2bb66637307db55c1e527757ecd0f168721fce093e1e8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:13.424Z"
+}

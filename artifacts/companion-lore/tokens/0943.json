@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Bandit of the Maple Leaves",
+  "domain": "Golden Acropolis",
+  "temperament": "bold",
+  "origin": "Maple, a bold raccoon with a bandit's coat, was found under the cascade of a sunlit waterfall. His green eyes and leather collar hint at a life of adventure and mischief.",
+  "fieldLog": "Maple, the epic raccoon, roams the Golden Acropolis, his bold nature and curious spirit making him a guardian of the acropolis's treasures.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "adventure",
+    "curiosity",
+    "honesty"
+  ],
+  "tokenId": 943,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 943,
+    "name": "Maple",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "d882f247f11589a39d5a36684c12ac753e5b224cb58b222c1e8b9e9615f8c2a0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:27.452Z"
+}

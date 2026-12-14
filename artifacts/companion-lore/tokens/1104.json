@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Liquidity Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Basil, a rare tuxedo cat with sage coat and green eyes, was born amidst the golden splendor of the Acropolis. His playful nature and keen curiosity make him a beloved figure in the city, where he helps guide lost souls and wagtails back to their rightful homes.",
+  "fieldLog": "Basil, the liquidity frog in cat form, ensures the safe return of wandering wagtails to their starting points, maintaining the balance of the Acropolis. His swift and sure paws are a sight to behold.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "Acropolis",
+    "Liquidity",
+    "Feline"
+  ],
+  "tokenId": 1104,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1104,
+    "name": "Basil",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "679108fa28a01e350a0523c04c64e41b21d689974f3ac94cd154e95896b3641b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:19.818Z"
+}

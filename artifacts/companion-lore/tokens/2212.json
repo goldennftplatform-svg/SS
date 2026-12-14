@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Meme Meister",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Nutmeg was a golden dog with a sage coat, born in the heart of Olympus Meadow. With a pair of gold collar and goggles, she roamed the fields, spreading joy and laughter among the gods and mortals alike.",
+  "fieldLog": "Nutmeg's playful spirit and golden goggles made her a favorite among the gods, who often sought her out for a game or a laugh. Her sage coat and amber eyes were a sight to behold in the golden fields of Olympus.",
+  "motto": "Meme first, mess last",
+  "tags": [
+    "dog",
+    "playful",
+    "golden"
+  ],
+  "tokenId": 2212,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2212,
+    "name": "Nutmeg",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "4c190314636fd3235c7ca055abcf12ccc5abc83015d926032efc0bca36d070d8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:40:00.935Z"
+}

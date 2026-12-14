@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Sunshine Sentinel",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Pine was born under the golden Acropolis, where the sun's warmth and the city's grandeur shaped his gentle and watchful nature. His eyes, a piercing blue, reflect the clarity of the sky above the marble steps.",
+  "fieldLog": "Found wandering the gardens of the Acropolis, Pine's serene demeanor and keen eyesight make him an invaluable companion in the starry groves and marble steps alike.",
+  "motto": "Sunshine in every step",
+  "tags": [
+    "dog",
+    "shiba",
+    "lilac"
+  ],
+  "tokenId": 1702,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1702,
+    "name": "Pine",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "552a1bd7d23440f0c0f24cf08146b7b8b2ff9322fab87b5354a5dc2f8a469f30",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:01.185Z"
+}

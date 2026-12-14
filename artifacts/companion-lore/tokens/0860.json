@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "the Silent Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Maple, an Arctic Fox with onyx fur and green eyes, was entrusted with the task of exploring the Golden Acropolis. Her quiet and observant nature made her the perfect cartographer.",
+  "fieldLog": "Maple's keen eyes and silent steps have uncovered hidden pathways and ancient maps within the Golden Acropolis, making her a valuable companion for those seeking its secrets.",
+  "motto": "Silent paws, sharp eyes.",
+  "tags": [
+    "explorer",
+    "cartographer",
+    "arctic"
+  ],
+  "tokenId": 860,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 860,
+    "name": "Maple",
+    "tier": "Epic",
+    "points": 18,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "01e0809ce1bbb488d07d17753966557854baa966cc82b6696bbc3da6ad0b106d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:28.097Z"
+}

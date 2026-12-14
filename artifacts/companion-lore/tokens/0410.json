@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Honey, a curious tabby cat with a cream coat and amber eyes, roamed the meadows of Olympus. Her playful nature and keen sense of fairness earned her the title of Scoopmarshal, keeping the sweet treats of the gods in check.",
+  "fieldLog": "Found meandering through the flowers, Honey's playful spirit and watchful eyes ensure the balance of treats in the meadows. Her scarf and leather collar are her regalia.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "cat",
+    "meadow",
+    "treats"
+  ],
+  "tokenId": 410,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 410,
+    "name": "Honey",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "636888ba27426b2f3d17be064a205eb2550ce95fd4ac56a34a1e36b14cff657b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:47.923Z"
+}

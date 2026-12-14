@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Mapmaker of Olympus",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Opal, a Corgi with a snow-white coat and amber eyes, was born in the tranquil Garden of Olympus Meadow. She discovered an ancient map hidden beneath the roots of the sacred olive tree, which she guards with a watchful eye.",
+  "fieldLog": "Opal, the curious Corgi, roams the meadows of Olympus Meadow, her leather collar adorned with a scarf. She often leads the companions to hidden treasures, her path marked by the scent of wildflowers.",
+  "motto": "Mysteries lie where you least expect them.",
+  "tags": [
+    "map",
+    "guardian",
+    "olympus"
+  ],
+  "tokenId": 1872,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1872,
+    "name": "Opal",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "741288eb0ef3e770bdece09ccde72e72b9c9c5699460db039105ea9244dd0379",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:07.355Z"
+}

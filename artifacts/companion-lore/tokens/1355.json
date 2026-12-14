@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Cartographer's Pup",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Mochi, a ginger Corgi, roamed the lush gardens of Olympus Meadow. With keen eyes and a mischievous spirit, he often hid maps and treasures for the gods to find, much like his human Nakamoto.",
+  "fieldLog": "Mochi, the curious Corgi, left paw prints and hidden treasures in the Gardens of Olympus Meadow, awaiting discovery by those who seek them.",
+  "motto": "Whiskers on the trail",
+  "tags": [
+    "Olympus",
+    "Gardens",
+    "Cartographer"
+  ],
+  "tokenId": 1355,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1355,
+    "name": "Mochi",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "4d8425953666545c82d1d049d1028755bae254c3bec337e0770fcb793cfd4c35",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:32.842Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Golden Paws",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Honey was found as a kitten beneath the golden olive tree in the heart of Olympus Meadow, where the scent of honey and the whispers of myth intertwine.",
+  "fieldLog": "A tuxedo cat with cream fur and amber eyes, Honey patrols the meadow, her quick paws always ready to explore the mysteries that lie within the sacred grounds.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "myth",
+    "olympus",
+    "cat"
+  ],
+  "tokenId": 19,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 19,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "62ba8445063a45daf8c90a864060659ca609f7bee0edfc1662b2df01c53a8f2c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:16.818Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Meadow Whisker",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Poppy roamed the lush meadows of Olympus, her ginger coat a beacon among the greenery. Her copper eyes sparkled with a mischievous curiosity, always seeking the next adventure.",
+  "fieldLog": "Poppy patrols the meadows, her star charm twinkling as she investigates unusual occurrences, ensuring the purity of Olympus’ fields.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Curious",
+    "Mystical",
+    "Meadow"
+  ],
+  "tokenId": 445,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 445,
+    "name": "Poppy",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "f1e9b1c91c61ee468ce1c21016ab02720d147219ce91b119c5f4a73abf61b67e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:39.041Z"
+}

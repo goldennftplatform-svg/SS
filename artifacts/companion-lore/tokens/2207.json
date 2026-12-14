@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Mochi, the Sage Husky, was born from the divine union of a messenger of the gods and a noble wolf. Gifted with the ability to traverse the heavens and earth with grace, Mochi ensures the timely delivery of messages from Mount Olympus.",
+  "fieldLog": "Observations of Mochi reveal a steadfast guardian of the Golden Acropolis, ensuring the swift and secure delivery of important missives. His presence is marked by the soft glow of the cascade sunset.",
+  "motto": "Silver courier, never miss.",
+  "tags": [
+    "dog",
+    "husky",
+    "messager"
+  ],
+  "tokenId": 2207,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2207,
+    "name": "Mochi",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Crown",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "71ddb3f94807a7a25854363fb80ea69538753777cc69ef2bceeeeeb66cee8252",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:53.798Z"
+}

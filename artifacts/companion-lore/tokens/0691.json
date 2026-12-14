@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Masked Guardian",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Cinder was found by the ancient trees of the Starry Grove, wrapped in a scarf and with a gold collar bearing the mark of a long-lost order. Since then, she has watched over the grove with the calm resolve of a guardian.",
+  "fieldLog": "Cinder's keen eyes and stealthy movements make her a formidable protector of the Starry Grove's secrets. Her presence is a soothing balm to those who seek shelter from the night.",
+  "motto": "Silent watch, steadfast heart.",
+  "tags": [
+    "guardian",
+    "starry",
+    "night"
+  ],
+  "tokenId": 691,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 691,
+    "name": "Cinder",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Sage",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "8fd3c19352dcada0a76690cded01d7dac97a1f766f9ee450859667c946a19d17",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:29.662Z"
+}

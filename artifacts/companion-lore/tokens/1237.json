@@ -1,0 +1,38 @@
+{
+  "title": "Comet",
+  "epithet": "Amber Eye",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born under the golden light of the Acropolis, Comet's curious nature leads him to explore every corner of Olympus, seeking hidden treasures and forgotten secrets.",
+  "fieldLog": "Often found nosing around the marble steps, Comet's keen amber eyes spot unusual sights and sounds, hinting at untold stories and mysteries.",
+  "motto": "Curiosity leads to discovery.",
+  "tags": [
+    "curious",
+    "tabby",
+    "amber"
+  ],
+  "tokenId": 1237,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1237,
+    "name": "Comet",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "b9c26dc6b6eef8c7fcc9827ad860fc047445dfe30932607d61bfd4d49b63930b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:36.523Z"
+}

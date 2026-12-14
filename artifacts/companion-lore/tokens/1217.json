@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Truffle, a fennec fox with a coat as white as marble, was born within the grand halls of the Golden Acropolis. His copper eyes gleam with the wisdom of ages, guiding him in his duties.",
+  "fieldLog": "Truffle, the silver messenger, has been seen delivering urgent messages from the marble temple to the highest peaks of the Acropolis. His gold collar shimmers under the golden light of dawn.",
+  "motto": "Silver courier, steadfast and sure.",
+  "tags": [
+    "fox",
+    "messenger",
+    "marble"
+  ],
+  "tokenId": 1217,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1217,
+    "name": "Truffle",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Fox",
+    "breed": "Fennec",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "8f273c952fd7b4ea426977e13b5fe091a2daf208ed921490e263a786c6686355",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:07.689Z"
+}

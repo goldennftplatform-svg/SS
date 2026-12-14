@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Mapmaker's Paws",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Sorrel, a rare tuxedo cat with ginger coat and green eyes, was born in the heart of the Marble Steps. Legend has it that Nakamoto, the quiet cartographer, bestowed upon her the first map, hidden within her teal collar.",
+  "fieldLog": "Sorrel, with her steady gaze, navigates the ancient Marble Steps, leaving a trail of clues for adventurers seeking the hidden treasures of Olympus. Her presence is as calm as the temple's white marble.",
+  "motto": "steady paws, final settlement",
+  "tags": [
+    "map",
+    "temple",
+    "adventure"
+  ],
+  "tokenId": 409,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 409,
+    "name": "Sorrel",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "f1a984c8fff77926d516025e7827854d6f2fe4e6ba77f9b704b340675395f06d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:46.450Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Waffles was born in the heart of Olympus Meadow, where the fields are vast and the sunsets glow. He was raised to uphold the integrity of every scoop, ensuring that every block of earth is measured with care and respect.",
+  "fieldLog": "Waffles roams the meadows, ensuring that every scoop of earth is measured with precision. His unwavering dedication to the block-by-block truth is unmatched.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "keeper",
+    "honesty",
+    "meadow"
+  ],
+  "tokenId": 1741,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1741,
+    "name": "Waffles",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "822d2001b46cb50ad4a30f23014c5e12b09fc909c59929f93318d9f0baf6c246",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:57.173Z"
+}

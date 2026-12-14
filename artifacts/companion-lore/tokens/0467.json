@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Whiskered Sentinel",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Rain, a Maine Coon with a sage coat and piercing green eyes, was found wandering the sacred gardens of Olympus. Known for her playful nature and sharp senses, she quickly became a beloved guardian of the meadows.",
+  "fieldLog": "Rain, the playful guardian of the Golden Acropolis, is often seen frolicking in the meadows. Her keen senses help protect the sacred grounds, and her playful demeanor brings joy to all who encounter her.",
+  "motto": "Paws first, mess last.",
+  "tags": [
+    "guardian",
+    "playful",
+    "sage"
+  ],
+  "tokenId": 467,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 467,
+    "name": "Rain",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "94e44e5f546c3ebd9738b1aa1dff44a6637d34ce61881cc868dbb0f77a7d59db",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:11.750Z"
+}

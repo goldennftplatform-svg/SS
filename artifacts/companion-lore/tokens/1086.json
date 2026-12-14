@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Scooper of Truth",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Born under the cascade of sunset light, Zinnia was destined to watch over the den, ensuring honesty and integrity among her companions.",
+  "fieldLog": "Zinnia's onyx coat and copper eyes reflect the golden light of the Acropolis, making her a natural sentinel for truth and fairness.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "honesty",
+    "integrity",
+    "watchful"
+  ],
+  "tokenId": 1086,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1086,
+    "name": "Zinnia",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "e631d0ca24638e7afc92e5e738b1f7a2087cd0b80cbe249aea8f692c8b1a5eb7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:52.325Z"
+}

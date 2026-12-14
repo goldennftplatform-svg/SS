@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Masked Messenger",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Basil was born in the vibrant gardens of Olympus Meadow, where he quickly learned the secrets of the meadow's hidden paths. His keen curiosity often leads him to uncover mysteries unknown to the gods themselves.",
+  "fieldLog": "Basil's nimble paws and sharp senses make him a valuable ally in the garden. His knowledge of the meadow's hidden trails is unmatched, allowing him to navigate through the dense foliage with ease.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "fox",
+    "red fox",
+    "maple"
+  ],
+  "tokenId": 1659,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1659,
+    "name": "Basil",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "0477e7383014ceaef38ed8e61bfc805f1c35c013d566aded0026586c870c107a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:00.682Z"
+}

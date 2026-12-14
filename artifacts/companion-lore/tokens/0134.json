@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Map-Molder",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Biscuit was found as a pup beneath the ancient marble steps of Olympus, clutching a crumpled map. Since then, he has become the guardian and mapmaker of the Golden Acropolis, ensuring no secret is left undiscovered.",
+  "fieldLog": "Biscuit leads adventurers to hidden treasures, marking new paths with his paw prints. His curious nature and keen sense of smell have uncovered many a forgotten artifact.",
+  "motto": "Maps are made for those who seek.",
+  "tags": [
+    "guardian",
+    "mapmaker",
+    "adventurer"
+  ],
+  "tokenId": 134,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 134,
+    "name": "Biscuit",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "356b5f920042773c790daa68efb6d3a8ed73c44dbbbf911e2dae0c4bb982c2a7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:06.978Z"
+}

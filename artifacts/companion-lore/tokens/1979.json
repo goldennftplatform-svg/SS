@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Good-Boy Governor",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Cinder, a husky with odd eyes, was found wandering the Marble Steps. His unwavering loyalty and wisdom earned him the title of good-boy governor, tasked with approving quests.",
+  "fieldLog": "Cinder, the steadfast husky, is often seen patrolling the Marble Steps. His approval ensures that every quest is deemed worthy of Olympus Companions.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "loyalty",
+    "approval",
+    "Marble Steps"
+  ],
+  "tokenId": 1979,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1979,
+    "name": "Cinder",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "3968fdd8781880b2b90f86fcdca74a696c7baa51f0c0c6414eed53d12d3e318e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:37.391Z"
+}

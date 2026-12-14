@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Pork's Pup",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Moss, a rare corgi with a lilac coat and green eyes, was born under the cascade of a golden sunset. Legend has it, he carries the essence of Pork, the oinker of the mempool, and inherits his keen sense of detecting deceit.",
+  "fieldLog": "Moss, with his playful demeanor and lime collar, roams the Golden Acropolis, always on the lookout for mischief. His flower accessory makes him a sight to behold, and his presence brings joy and laughter to all.",
+  "motto": "Sniff out the fun, always in tune.",
+  "tags": [
+    "dog",
+    "corgi",
+    "playful"
+  ],
+  "tokenId": 379,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 379,
+    "name": "Moss",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "fdf3c259f9a79dd551da82c993f84f8f9ad2bbf929afb19e0691d442e4b9a8f4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:02.168Z"
+}

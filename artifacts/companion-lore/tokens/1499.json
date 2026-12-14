@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the idyllic Olympus Meadow, Waffles roamed the gardens, always nosing around for new adventures. His keen sense of fairness led him to be appointed the block-by-block keeper, ensuring every scoop of nectar is justly distributed.",
+  "fieldLog": "Waffles, the onyx-coated Corgi, patrols the Gardens with his gold collar and bandana, maintaining order and fairness among the gods and mortals alike. Known for his swift and decisive judgments.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "garden",
+    "corgi",
+    "scoop"
+  ],
+  "tokenId": 1499,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1499,
+    "name": "Waffles",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "681f6c786c223ed689afeb6bbfee1ff7a8dbc8d0fa6878a70c959a929eab2b7b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:11.737Z"
+}

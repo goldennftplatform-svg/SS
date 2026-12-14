@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Mapcat",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Rain, a curious Maine Coon with onyx fur and amber eyes, roamed the lush gardens of Olympus Meadow. Legend has it that Nakamoto, the quiet cartographer, left a map inside Rain’s fur during one of his visits, embedding a sense of adventure within the cat.",
+  "fieldLog": "Observed Rain padding through the gardens, exploring every nook and cranny, occasionally stopping to sniff the ground where Nakamoto once hid a map. His movements are stealthy and deliberate, hinting at a hidden quest.",
+  "motto": "Follow the trail, find the map.",
+  "tags": [
+    "map",
+    "curiosity",
+    "garden"
+  ],
+  "tokenId": 530,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 530,
+    "name": "Rain",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "9993746a5bc24653c0171f5eb013bae4211b2ea208095f36176c208f3880426d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:40.877Z"
+}

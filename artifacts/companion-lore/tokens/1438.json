@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Sunkeeper",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Moss, a lilac husky with amber eyes, was found wandering near the ancient ruins of the Golden Acropolis. Legends say he was once a god, chosen to watch over the treasures and keep the sun's warmth from fading.",
+  "fieldLog": "Sighting of Moss, the serene Sunkeeper, near the cascade sunset. His presence is said to ensure the sun's light remains constant, guiding the lost and protecting the sacred treasures of the Acropolis.",
+  "motto": "No rug pulls, no shadows fall.",
+  "tags": [
+    "sun",
+    "acropolis",
+    "watchful"
+  ],
+  "tokenId": 1438,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1438,
+    "name": "Moss",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "7835d15d9bf9ec8777a06a0f502bb809faf99d98f8c40525fe79fec5e22736bd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:37.159Z"
+}

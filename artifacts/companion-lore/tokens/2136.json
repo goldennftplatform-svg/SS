@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Sage Cartographer",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Jasper roamed the Golden Acropolis, his green eyes always observing the landscape with a cartographer's keen eye. He left his mark by hiding the first map inside a block, ensuring his legacy would be discovered.",
+  "fieldLog": "Found in the Cascade Sunset, Jasper's map reveals hidden paths within the Golden Acropolis. A true master of observation and subtle guidance.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "map",
+    "observation",
+    "legend"
+  ],
+  "tokenId": 2136,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2136,
+    "name": "Jasper",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "159faf8ef847b952c8185a78a85d9cd79524714e801012fd074426fcaf9413ed",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:14.413Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "River Runner",
+  "epithet": "Sage-Eyed Sphynx",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Yuzu, a curious Sphynx cat with sage-colored fur, was born in the heart of the Golden Acropolis. Her eyes, a piercing green, often spark with a sense of adventure as she navigates the marble pathways and hidden corners of this ancient city.",
+  "fieldLog": "Yuzu was spotted darting through the shadowed corridors of the Marble Temple, her green eyes gleaming with a mischievous curiosity. She appears to be a natural explorer, always on the lookout for the next adventure.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "curious",
+    "mischievous",
+    "explorer"
+  ],
+  "tokenId": 1837,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1837,
+    "name": "Yuzu",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "94159207f66d30033448e98b640fd17d8b1d0fd4f2ad2df9bbbdb0a3529da17f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:17.208Z"
+}

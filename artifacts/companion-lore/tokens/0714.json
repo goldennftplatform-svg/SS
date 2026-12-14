@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Basil hails from the grand marble temple of Olympus, where he was trained to govern with wisdom and approval. His role is to endorse every quest, no matter how absurd.",
+  "fieldLog": "Basil is often seen at the temple gates, his gold collar gleaming as he grants approval to adventurers. His presence brings a sense of finality and reliability to any endeavor.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "Olympus",
+    "Governor",
+    "Approval"
+  ],
+  "tokenId": 714,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 714,
+    "name": "Basil",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "f04531525a833eb5cc8762e18734a77910150e31665a5837fb920f33f77cc9b6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:02.976Z"
+}

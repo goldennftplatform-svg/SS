@@ -1,0 +1,38 @@
+{
+  "title": "Rune",
+  "epithet": "Snow-Eyed Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Rune was found as a kitten, wandering the sun-drenched terraces of Olympus, his amber eyes catching the cascading light. He was adopted by the gods, who saw in his curious nature a protector of their secrets.",
+  "fieldLog": "Rune's snowy coat and piercing amber eyes are a sight to behold. His presence is known by the gentle breeze that seems to follow him, as if he carries the whispers of the gods. Found in the Golden Acropolis, where the sun's warmth is a constant reminder of his protected domain.",
+  "motto": "Snow eyes, golden heart.",
+  "tags": [
+    "Siamese",
+    "Amber",
+    "Golden Acropolis"
+  ],
+  "tokenId": 394,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 394,
+    "name": "Rune",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "44dd0fe1124bda6f576d9c5d2ac91bf16288a17c7f39d3505def0614efada708",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:24.959Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Pepe the Jester",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Juniper, known as Pepe, was found abandoned in the Starry Grove. With a knack for laughter and mischief, she quickly became a favorite among the companions, teaching them to find joy in the small, unexpected moments.",
+  "fieldLog": "Juniper, or Pepe, often wears a bandana and is seen napping under the stars. She brings joy and laughter to the companions, reminding them to find the humor in life’s little challenges.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "jester",
+    "laughter",
+    "mischievous"
+  ],
+  "tokenId": 452,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 452,
+    "name": "Juniper",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "6fdf3b204686925d8cb63d73be71bafad2f4f87febb4bbbfc9247e8ec4e59bae",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:49.337Z"
+}

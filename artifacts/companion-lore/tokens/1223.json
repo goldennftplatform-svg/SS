@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Maple-Eyed Cartographer",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Born in the heart of Olympus Meadow, Olive was named after the tree that shaded her birthplace. She roamed the gardens, mapping out paths and landmarks with a quiet diligence.",
+  "fieldLog": "Olive was spotted in the verdant Gardens, her green eyes focused on a detailed map she carries. A true cartographer, her presence is a reminder of the ordered beauty of nature.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "map",
+    "garden",
+    "quiet"
+  ],
+  "tokenId": 1223,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1223,
+    "name": "Olive",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "3b5199b109c6f1f15f2b8a23026ae82f0e4e4877544b0f51c564c190cb9c7d99",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:15.851Z"
+}

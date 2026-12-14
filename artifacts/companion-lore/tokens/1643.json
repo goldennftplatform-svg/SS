@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Liquidity Meowth",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Beneath the shimmering waters of the Moonlit Pond, Clover was born with a natural affinity for guiding lost souls back to safety. Her golden fur and green eyes reflect the eternal light of the moon, lending her a serene grace.",
+  "fieldLog": "Spotted lounging atop a golden marble temple, her scarf fluttering in the breeze. Clover's presence is as soothing as the moon's glow, guiding travelers through the night.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "moonlit",
+    "temple",
+    "guidance"
+  ],
+  "tokenId": 1643,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1643,
+    "name": "Clover",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "05fa49157e8a65a1f0ce56c8fb9936bbd6c4756af667a81642d849788c597b93",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:38.667Z"
+}

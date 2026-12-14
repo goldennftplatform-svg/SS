@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "River Swift",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Born under the marble steps of the ancient temple, Dune was found scavenging among the ruins, his keen green eyes always on the hunt for new adventures.",
+  "fieldLog": "Dune, the curious Shiba with a snow-white coat, has been spotted near the sacred fountains, leaving paw prints in the marble steps as if guiding travelers to hidden treasures.",
+  "motto": "swift paws, untold tales",
+  "tags": [
+    "swift",
+    "curious",
+    "adventurer"
+  ],
+  "tokenId": 1089,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1089,
+    "name": "Dune",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "a463cb1d437aaf6a669b884dda7ff41024d9cc9ec27847b59d156de30c60c180",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:56.829Z"
+}

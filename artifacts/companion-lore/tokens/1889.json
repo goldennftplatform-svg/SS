@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Zen Oracle",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Olive, a capybara of the Zen breed, resides in the golden halls of the Acropolis, where she offers wisdom and guidance to those seeking answers.",
+  "fieldLog": "Olive's presence in the marble temple is often marked by the whispering of ancient stones and the soft glow of lilac light, hinting at her profound knowledge.",
+  "motto": "Wisdom is the path to truth.",
+  "tags": [
+    "wisdom",
+    "oracle",
+    "serenity"
+  ],
+  "tokenId": 1889,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1889,
+    "name": "Olive",
+    "tier": "Epic",
+    "points": 19,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "1bbbbc2855aa51e26470230bdbdd368ea932694ddb18a972ebc04e7cfabfbbf6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:31.558Z"
+}

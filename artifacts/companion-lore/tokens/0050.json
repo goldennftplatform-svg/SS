@@ -1,0 +1,38 @@
+{
+  "title": "Uma the Bright",
+  "epithet": "Pack Scout of Olympus",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born in the sun-dappled Olympus Meadow, Uma's golden coat and amber eyes reflect the light of the gods. She roams the Golden Acropolis with a mischievous spirit, often turning a single bark into a chorus of echoes.",
+  "fieldLog": "In the shadow of the Marble Steps, Uma's playful antics have turned a simple bark into a thousand headlights, illuminating the path for lost souls and curious adventurers.",
+  "motto": "One bark, a thousand lights.",
+  "tags": [
+    "playful",
+    "mischievous",
+    "echoes"
+  ],
+  "tokenId": 50,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 50,
+    "name": "Uma",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Halo",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "753101097f30e9d67bb8d0cb01f6ebded39a23d8ec7f1a8596dd293dc31ff99d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:01.829Z"
+}

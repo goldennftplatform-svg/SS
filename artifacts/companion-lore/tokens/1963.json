@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Sniffer of Sins",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Pebble, a Zen capybara, was born in the tranquil gardens of Olympus Meadow. With its odd eyes and playful nature, it roamed the meadows, always curious about the world around it.",
+  "fieldLog": "Pebble, the capybara of the Golden Acropolis, is known for its keen sense of smell, which allows it to detect the slightest hint of mischief or deceit in the meadows.",
+  "motto": "Pebble sniffs out trouble.",
+  "tags": [
+    "sniffer",
+    "mischief",
+    "curiosity"
+  ],
+  "tokenId": 1963,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1963,
+    "name": "Pebble",
+    "tier": "Legendary",
+    "points": 22,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Maple",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "f3f203ea6a4c96d43980b409084ee947f2cd1853825bd292eaaf87d34f178abb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:15.019Z"
+}

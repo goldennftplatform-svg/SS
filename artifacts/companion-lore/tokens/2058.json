@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Jester of the Grove",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Fern was born under the watchful gaze of the stars, her playful spirit guiding her to become the guardian of laughter in the Starry Grove. Her amber eyes twinkle with mischief, and her teal collar gleams with the wisdom of the night.",
+  "fieldLog": "Fern's playful spirit can be seen bounding through the Starry Grove, her bandana fluttering in the breeze as she leads young heroes in games and mischievous adventures. Her presence brings joy and laughter to all.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "playful",
+    "mischievous",
+    "serene"
+  ],
+  "tokenId": 2058,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2058,
+    "name": "Fern",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "656376c3735fbb3d70a71bd9903a6ad78f01b460ebf6b01c4d21627a283f1ad0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:26.746Z"
+}

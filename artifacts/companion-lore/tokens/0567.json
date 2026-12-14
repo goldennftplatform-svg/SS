@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Shib",
+  "domain": "Moonlit Pond",
+  "temperament": "mischievous",
+  "origin": "Poppy, a ginger tabby with a penchant for mischief, roams the tranquil shores of the Moonlit Pond. Her keen senses and playful spirit make her the perfect pack scout, turning a simple bark into a chaotic yet endearing spectacle.",
+  "fieldLog": "Spot Poppy near the Moonlit Pond, often seen playing with shadows and leaving a trail of giggles and confusion in her wake. Her bandana adds a touch of charm to her playful antics.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "mischievous",
+    "playful",
+    "meme"
+  ],
+  "tokenId": 567,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 567,
+    "name": "Poppy",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "ad9ae838f1eb6a6eb7ab32f4fd00206c5b44a33376c3c6e879cdab70c13c7925",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:34.075Z"
+}

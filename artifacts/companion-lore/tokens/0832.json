@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Silver Messenger",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the lush Olympus Meadow, Yarrow is a curious Maine Coon known for his silver coat and green eyes. His role as the silver messenger is to ensure that messages are delivered swiftly and accurately.",
+  "fieldLog": "Aided by his keen senses and graceful leaps, Yarrow ensures no message is left uncollected or delayed. His presence in the Gardens is a testament to his dedication and speed.",
+  "motto": "Swift and silent, Yarrow delivers.",
+  "tags": [
+    "messengers",
+    "Gardens",
+    "swift"
+  ],
+  "tokenId": 832,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 832,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "8d329313b62464dc6f00a2614f9895b61e14dc3b9d47cef72b56c0555105b2fb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:48.507Z"
+}

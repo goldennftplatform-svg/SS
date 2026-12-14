@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Echo roamed the meadows of Olympus, ensuring every scoop of ice cream was fairly distributed among the gods and heroes. Her keen green eyes and quick paws made her the perfect block-by-block keeper.",
+  "fieldLog": "Echo patrols the meadows, ensuring fairness in every scoop, her bandana fluttering in the breeze. A true guardian of the ice cream domain.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "ice cream",
+    "keeper",
+    "mystery"
+  ],
+  "tokenId": 1994,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1994,
+    "name": "Echo",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d76881c528a34e76a572e0155d824cb291475b0055d693b6e1feff3f4dcb61b9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:57.846Z"
+}

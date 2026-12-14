@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Jester of Olympus",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Basil, a cream husky, was found wandering near the ancient Marble Steps. Once adopted by the gods, he quickly became known for his mischievous pranks and joyous spirit, earning the title Jester of Olympus.",
+  "fieldLog": "Basil, the playful Jester of Olympus, is often seen frolicking near the Marble Steps, bringing laughter to all who pass by. His presence lightens even the most solemn of hearts.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "playfulness",
+    "mischievous",
+    "laughter"
+  ],
+  "tokenId": 78,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 78,
+    "name": "Basil",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "c3dcf5a56c9d204522763389dd8e2412220d5921c16143d42999299603e3c75b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:44.892Z"
+}

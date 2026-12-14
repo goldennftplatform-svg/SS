@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Corgi of the Orange Sun",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Zinnia, a ginger Corgi with amber eyes, roams the lush fields of Olympus Meadow, where she ensures that all companions follow the path of honesty and integrity.",
+  "fieldLog": "Spot Zinnia by her playful antics and the bandana that marks her as the orange sun of the meadow, guiding honest actions.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "honesty",
+    "playfulness",
+    "guidance"
+  ],
+  "tokenId": 679,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 679,
+    "name": "Zinnia",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "adc9d0f8ead5130c6fa1d6c3abe62069d7ec5371ac45fe12b38562071fb859c2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:12.848Z"
+}

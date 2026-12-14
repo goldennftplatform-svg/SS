@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Liquidity Pug",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Fern was found wandering the marble paths of the Moonlit Pond, her onyx coat and amber eyes hinting at a mysterious past. She was adopted by the guardians of the pond and now helps guide lost souls back to their rightful places.",
+  "fieldLog": "Fern's playful nature and golden collar make her a beloved figure around the Moonlit Pond, often seen chasing after shimmering fish and guiding lost travelers back to safety.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "Pug",
+    "Onyx",
+    "Amber"
+  ],
+  "tokenId": 1599,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1599,
+    "name": "Fern",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "99c16f97e387369a8e75f6e85d5e19fcd8979a7d81a779cf01621cd1c03ba197",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:36.387Z"
+}

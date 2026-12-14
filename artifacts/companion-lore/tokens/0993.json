@@ -1,0 +1,38 @@
+{
+  "title": "Scoopmarshal",
+  "epithet": "Block-by-Block Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Quill patrols the streets of Olympus, ensuring every scoop of ambrosia is distributed fairly. His halo ensures no one gets an unfair share.",
+  "fieldLog": "Quill marks his territory with a golden collar, ensuring every nook and cranny of the Golden Acropolis receives his vigilant oversight.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "fairness",
+    "ambrosia",
+    "guardian"
+  ],
+  "tokenId": 993,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 993,
+    "name": "Quill",
+    "tier": "Legendary",
+    "points": 26,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Halo",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "3b9bc0e932c4782eda24a39992bb9bddd992670839715972e15271b5ff7ed9cc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:39.867Z"
+}

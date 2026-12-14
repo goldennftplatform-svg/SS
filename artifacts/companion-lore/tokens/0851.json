@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Liquidity Pup",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Acorn, a Shiba with snow-white fur, was born in the lush Olympus Meadow. His green eyes sparkled with mischief, and his playful nature made him a beloved member of the meadow's community.",
+  "fieldLog": "In the Golden Acropolis, Acorn's playful spirit and keen sense of direction help guide lost souls back home. His journey is a testament to the power of loyalty and the joy of companionship.",
+  "motto": "Loyalty routes home",
+  "tags": [
+    "playful",
+    "mischief",
+    "companion"
+  ],
+  "tokenId": 851,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 851,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "14462030516e6ed68649237c342fa0c9b83a52f8f5e9fa1f7c502c9a9c7264bf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:14.590Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Liquidity Cat",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Acorn, a rare tabby with a mapley coat, was found lounging by the Moonlit Pond, known for its mystical aura. His copper eyes hinted at ancient wisdom, guiding him to his role in the Mythic Aura domain.",
+  "fieldLog": "Acorn, the liquidity cat, has been spotted near the Moonlit Pond, where his curious nature and golden collar make him a beacon for travelers lost in thought. His presence ensures that no one is left wandering in the mystical realm.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "mythic",
+    "curious",
+    "cat"
+  ],
+  "tokenId": 2028,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2028,
+    "name": "Acorn",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "155501e5e7ffa794ce86142af06f20a3f90234262e59d690bf993272fc9f6b6e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:45.072Z"
+}

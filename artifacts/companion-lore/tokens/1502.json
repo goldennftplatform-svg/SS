@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Pack Scout",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born under the shade of the olive trees in Olympus Meadow, Acorn quickly learned the value of a well-timed bark to keep the pack on the trail.",
+  "fieldLog": "Acorn’s copper eyes pierce through the dense underbrush, guiding the companions through the Gardens with his sharp senses and playful demeanor.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "pack",
+    "trail",
+    "bark"
+  ],
+  "tokenId": 1502,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1502,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "0cb373663f5c1fe79fbddba8a620081b9d4328557cf8708e10472b6fbfb2b0c3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:16.214Z"
+}

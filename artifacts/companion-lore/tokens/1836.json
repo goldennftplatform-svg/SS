@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Born in the lush gardens of Olympus Meadow, Zinnia was raised to lead with a gentle yet steady hand, ensuring every quest is deemed worthy of the gods' approval.",
+  "fieldLog": "Zinnia, the serene good-boy governor, often roams the meadows, approving quests with a knowing look and a nod of approval, making her a beloved figure among the companions.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "governor",
+    "serene",
+    "good-boy"
+  ],
+  "tokenId": 1836,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1836,
+    "name": "Zinnia",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "a17e651460d2043a2d0f516946de5b2ea2556ab8162762a0b9f67403c3abac13",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:15.572Z"
+}

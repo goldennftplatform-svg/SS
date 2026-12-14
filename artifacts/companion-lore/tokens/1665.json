@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Liquidity Fox",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Poppy, a fennec fox with sage coat and copper eyes, was born under the cascade sunset. Known for her playful spirit, she guides lost wags back to their homes in the moonlit pond.",
+  "fieldLog": "Spotter Poppy with her sage coat and copper eyes, often seen in the moonlit pond, routes lost wags back home with her playful demeanor.",
+  "motto": "Liquidity routes through playful paws.",
+  "tags": [
+    "fox",
+    "fennec",
+    "moonlit"
+  ],
+  "tokenId": 1665,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1665,
+    "name": "Poppy",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Fox",
+    "breed": "Fennec",
+    "coat": "Sage",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "3b062d44afaac808e8a0dfa3c00ada87e355f0dd76cc37f1f36ce1e352114697",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:09.666Z"
+}

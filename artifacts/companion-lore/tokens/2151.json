@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Scoopmaster",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Jasper, a Cockatiel of onyx plumage, was born in the lush gardens of Olympus Meadow. His green eyes sparkle with an inquisitive curiosity that sets him apart.",
+  "fieldLog": "In the vibrant meadows of Olympus, Jasper, the Crowned Cockatiel, observes the world with a keen eye, turning a simple bark into a spectacle of light and wonder.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Curiosity",
+    "Light",
+    "Olympus"
+  ],
+  "tokenId": 2151,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2151,
+    "name": "Jasper",
+    "tier": "Legendary",
+    "points": 25,
+    "species": "Parrot",
+    "breed": "Cockatiel",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Crown",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "e423b902aa3b5ba81d7a35e76a4452a472d9d17c24501a1e2d84389a1f6326d4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:35.780Z"
+}

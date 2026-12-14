@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Maple-Eyed Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Quill was born beneath the marble steps of the Acropolis, where ancient scrolls whispered tales of heroes and gods. His green eyes, like maples in autumn, watched over the city’s secrets.",
+  "fieldLog": "In the heart of the Golden Acropolis, Quill’s keen nose uncovers hidden paths and forgotten treasures, making him the most reliable companion for any quest.",
+  "motto": "Where the map ends, adventure begins.",
+  "tags": [
+    "mess",
+    "meme",
+    "explorer"
+  ],
+  "tokenId": 112,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 112,
+    "name": "Quill",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "0510b9511cfe073b640cecb4abbc134649dfa452028a07ee06e9a07c392853a5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:35.755Z"
+}

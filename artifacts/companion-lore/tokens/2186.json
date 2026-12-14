@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy the Honest",
+  "epithet": "Barker of Truth",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Ziggy roams the Golden Acropolis, where the light of truth illuminates his path. His blue eyes, as clear as the sky, see through the shadows of deceit.",
+  "fieldLog": "In the Golden Acropolis, Ziggy's presence ensures honesty and integrity, his bark echoing through the halls as a reminder of truth’s value.",
+  "motto": "Truth barks where deceit hides.",
+  "tags": [
+    "honesty",
+    "integrity",
+    "truth"
+  ],
+  "tokenId": 2186,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2186,
+    "name": "Ziggy",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "af70b2bc13376043cdd37205aa4534041d668152e8d6354a580638b18586cd06",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:23.861Z"
+}

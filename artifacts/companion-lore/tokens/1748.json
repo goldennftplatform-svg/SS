@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Ginger was found as a tiny rabbit in the midst of a bustling meadow, his coat a warm maple hue. He quickly became the governor of the area, earning a reputation for serenity and approval of all quests.",
+  "fieldLog": "In the serene domain of Olympus Meadow, Ginger's presence is felt in every field. His halo and lime collar make him a standout among the rabbits, always ready to approve your quests.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "serene",
+    "rabbit",
+    "approval"
+  ],
+  "tokenId": 1748,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1748,
+    "name": "Ginger",
+    "tier": "Epic",
+    "points": 19,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Halo",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "5ae6eb0ac7be2ae9ff1bff91f72eb9c30e71b2c0a2ebb7e870606a6124e22962",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:07.610Z"
+}

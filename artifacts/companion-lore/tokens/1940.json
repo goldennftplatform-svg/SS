@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Liquidity Lop",
+  "domain": "Moonlit Pond",
+  "temperament": "steadfast",
+  "origin": "Moss was found by the shores of the Moonlit Pond, his fur as soft as the meadow grass. His gold collar and lilac coat shimmer in the moonlight, guiding lost wag from the Olympus Meadow.",
+  "fieldLog": "Moss, the steadfast liquidity lop, has been seen near the Moonlit Pond, assisting lost wag back to their rightful places in the gardens and groves of Olympus.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "rabbit",
+    "epic",
+    "epic"
+  ],
+  "tokenId": 1940,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1940,
+    "name": "Moss",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1e9ce3920cc5158561b506e83169df775c96ea79923d43b8b957612adafb9654",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:42.486Z"
+}

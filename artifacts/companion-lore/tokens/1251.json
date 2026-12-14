@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "The Honest Watcher",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Miso roams the sacred gardens of Olympus, serving as a vigilant guardian of truth and honesty. His piercing blue eyes and ginger coat make him a familiar sight to the gods and heroes who seek the wisdom of the Acropolis.",
+  "fieldLog": "Miso's keen senses and unwavering loyalty have earned him the trust of the gods. He often provides cryptic advice, his words as reliable as the sun itself.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "guardian",
+    "truth",
+    "honesty"
+  ],
+  "tokenId": 1251,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1251,
+    "name": "Miso",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "43b7fcac3584ce71b92fef9b9235a544fb25c196c3567755f44ffbb01868cdcd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:57.440Z"
+}

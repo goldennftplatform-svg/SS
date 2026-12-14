@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Swift Messenger",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Willow, a nimble red fox with a cream coat, roams the tranquil waters of the Moonlit Pond. Known for her swiftness and keen senses, she often carries messages between the gods and mortals.",
+  "fieldLog": "Spotter of secrets and keeper of whispers, Willow, the red fox, dashes through the misty banks of the Moonlit Pond, her green eyes scanning for the next message to deliver.",
+  "motto": "Swift paws, final settlement.",
+  "tags": [
+    "fox",
+    "moonlit",
+    "messenger"
+  ],
+  "tokenId": 1679,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1679,
+    "name": "Willow",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "59eb90a2377a56955279f51e3c24c5bb595cac3dac443c49af39135995d9ccde",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:29.073Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Hazel the Watchful",
+  "epithet": "Guardian of the Path",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Hazel was born in the heart of Olympus, her ginger coat a beacon under the cascade sunset. She roamed the Golden Acropolis, where her keen senses and unwavering vigilance protected the sacred paths.",
+  "fieldLog": "Hazel's presence alone deters intruders on the private path through the grass. Her copper eyes pierce the shadows, ensuring the safety of those who tread on the sacred ground.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "watchful",
+    "sacred",
+    "protective"
+  ],
+  "tokenId": 20,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 20,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1eff52c46303f57ac89184d6a92a5a30df2390a9e090a7a8285e4efa599c6e3b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:18.333Z"
+}

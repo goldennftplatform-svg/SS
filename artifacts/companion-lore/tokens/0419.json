@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Pepe the Jester",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Yarrow was found wandering the Golden Acropolis, his ginger fur and charcoal coat blending with the sunset. His copper eyes sparkled with mischief, and he quickly became a favorite among the gods, teaching them to laugh and play.",
+  "fieldLog": "Yarrow, the ginger cat with charcoal markings, often dashes across the Golden Acropolis, bringing joy and laughter to all who cross his path. His presence lightens even the most solemn of moments.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "mischief",
+    "laughter",
+    "cat"
+  ],
+  "tokenId": 419,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 419,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "e1faac137dac15ca1e314c101fd87a8b708158bd3b2d9cd3ec5902e6ff7004eb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:01.293Z"
+}

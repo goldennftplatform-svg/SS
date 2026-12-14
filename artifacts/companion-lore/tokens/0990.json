@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Miso roams the lush gardens of Olympus, where the scent of nectar and the sound of babbling streams guide his playful steps.",
+  "fieldLog": "Miso dashes through the Gardens, delivering vital information and mischief before the gods can settle into their routines.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "cat",
+    "tabby",
+    "gardens"
+  ],
+  "tokenId": 990,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 990,
+    "name": "Miso",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "ca4e4be288871ca5aefbcfbeae4803b24576c90559a46af3a7cb5348891902e0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:35.416Z"
+}

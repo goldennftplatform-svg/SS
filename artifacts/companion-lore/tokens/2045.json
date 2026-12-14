@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Goggles-Wearing Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born amidst the grand marble halls of Olympus, Opal learned to navigate the politics of governance with a steady hand and a pair of goggles that see beyond the surface.",
+  "fieldLog": "Spotted in the bustling heart of the Golden Acropolis, Opal's green eyes and calico coat are hard to miss, especially with his trusty goggles that reflect his insightful nature.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Governor",
+    "Marble",
+    "Goggles"
+  ],
+  "tokenId": 2045,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2045,
+    "name": "Opal",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "d870ac6aff7163af035a879a025532be32c0d6c62561f5026880f2cc636adb69",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:08.391Z"
+}

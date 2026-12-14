@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Pack Scout Shib",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Poppy, a rare Husky with charcoal fur and odd eyes, roamed the fields of Olympus Meadow. Known for her sharp wit and agility, she became the pack scout, turning a single bark into a chorus of headlights.",
+  "fieldLog": "Witness Poppy's quick thinking and agility as she navigates the meadows, transforming a simple bark into a beacon of light for her companions.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "scout",
+    "light",
+    "agile"
+  ],
+  "tokenId": 259,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 259,
+    "name": "Poppy",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Charcoal",
+    "eyes": "Odd Eyes",
+    "collar": "Lime",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "0daacc6c9ad0cf26df106f61f0200984dfee6a9c6270e56c81ae4e74155af71f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:06.904Z"
+}

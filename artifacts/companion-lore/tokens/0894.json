@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Scoopmarshal",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Born under the watchful gaze of the stars, Pepper roamed the night, ensuring every scoop of ice cream was measured and honest. His role as Scoopmarshal was passed down through generations of Poodle guardians.",
+  "fieldLog": "Pepper's keen green eyes and nimble paws make him the perfect guardian of the ice cream scoops. His presence ensures that each scoop is just right, maintaining the integrity of the sweet trade.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "ice",
+    "scoop",
+    "guardian"
+  ],
+  "tokenId": 894,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 894,
+    "name": "Pepper",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "9d576876d7fcfcf1ee7daf3574914dd30bba9eba7b3a8a92ead20c22d4d619fc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:16.761Z"
+}

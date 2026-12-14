@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Born in the lush fields of Olympus Meadow, Juniper was raised by the gods themselves to ensure that every scoop of nectar and ambrosia is served with the utmost integrity.",
+  "fieldLog": "Juniper patrols the meadows, ensuring that all deities and heroes receive their rightful portions of nectar and ambrosia without any tampering or shortcuts.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "gods",
+    "ambrosia",
+    "nectar"
+  ],
+  "tokenId": 267,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 267,
+    "name": "Juniper",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "baef994dd8a3374d2df36950b246f359336da7efb48dbedcab50c53da725ecdf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:18.221Z"
+}

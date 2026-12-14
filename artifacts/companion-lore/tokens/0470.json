@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Honest Paws",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Born in the serene meadows of Olympus, Quill was adopted by the gods to ensure the honesty and integrity of their daily routines.",
+  "fieldLog": "Observed Quill patrolling the meadows, ensuring that all activities are conducted with clean hands and loud paws. A common sight among the gods, offering a gentle reminder of their own responsibilities.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "honesty",
+    "patrol",
+    "serene"
+  ],
+  "tokenId": 470,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 470,
+    "name": "Quill",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "50fcc5f33babbdb01b584221b9c8f56e49788ff468eba9d850dfd9f7c7c30a3c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:15.819Z"
+}

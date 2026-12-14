@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Cedar, a Lop rabbit with a golden coat, was born to deliver the morning dispatches of the Golden Acropolis. His sharp green eyes and steady nature ensure no message is ever overlooked.",
+  "fieldLog": "Cedar, the rabbit of the Golden Acropolis, has delivered countless messages with unwavering precision, earning him the epithet 'Silver Messenger.'",
+  "motto": "The morning dispatch is always on time.",
+  "tags": [
+    "rabbit",
+    "dispatch",
+    "morning"
+  ],
+  "tokenId": 876,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 876,
+    "name": "Cedar",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "3682be89b629f3da6ebc6a513196427011b1b1044085b10ce4b45ca7502426c3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:49.997Z"
+}

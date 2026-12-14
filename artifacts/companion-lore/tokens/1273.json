@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "Lilac Star",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Echo was found under the stars, a tiny Shiba with a lilac coat, wandering the paths of the night. The ancient spirits of the grove took pity and adopted him, teaching him the wisdom of the cosmos.",
+  "fieldLog": "Echo's serene presence and lilac coat make him a valuable guide in the Starry Grove, often seen walking among the constellations. His gold collar and flower accessory mark him as a rare and trusted companion.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "starry",
+    "serene",
+    "lilac"
+  ],
+  "tokenId": 1273,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1273,
+    "name": "Echo",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "686ea36d7380871ca6bf05c6efedb811a8466ca1e407b108d7ac7eb6ff4dcf2a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:29.796Z"
+}

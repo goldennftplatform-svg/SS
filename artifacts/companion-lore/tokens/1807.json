@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Scoopmarshal",
+  "domain": "Mythic Aura",
+  "temperament": "steadfast",
+  "origin": "In the hallowed halls of Olympus, Quill was found by the gods themselves, tasked with maintaining the order of scoops in the ever-growing mythic lore. His onyx coat and amber eyes reflect his steadfast nature.",
+  "fieldLog": "Quill, the poodle with lime collar and goggles, ensures the accuracy and integrity of every mythic scoop, patrolling the gardens and marble steps with unwavering vigilance.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "mythic",
+    "gods",
+    "scoop"
+  ],
+  "tokenId": 1807,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1807,
+    "name": "Quill",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "d256fe5238274ff27b3922800983bbd18a884fc573ddf09efb4262439d3b2fde",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:33.848Z"
+}

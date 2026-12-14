@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Scoopmarshal",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Wisp, a serene Red Fox with a Cream coat and Green eyes, patrols the night in the Starry Grove, ensuring the authenticity of every scoop of ice cream. Known as the Scoopmarshal, Wisp upholds the integrity of the ice cream community block by block.",
+  "fieldLog": "Wisp, the Scoopmarshal, roams the Starry Grove, verifying the legitimacy of ice cream scoops and maintaining the community’s trust. Watch for his distinctive Flower accessory and the glow of his Green eyes.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "ice cream",
+    "nightwatch",
+    "glen"
+  ],
+  "tokenId": 641,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 641,
+    "name": "Wisp",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "b51ba0d4f4fc705d2dab79a8b9c2e90b461014404267b0c18be7412189ee6899",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:18.744Z"
+}

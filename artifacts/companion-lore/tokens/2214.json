@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Scoopmarshal",
+  "domain": "Starry Grove",
+  "temperament": "watchful",
+  "origin": "Maple was found as a tiny, snow-white kitten beneath the ancient oak of the Starry Grove. Her amber eyes and Siamese breed hinted at a noble lineage, and she quickly took to her role as the block-by-block keeper of the grove.",
+  "fieldLog": "Maple patrols the grove with steadfast vigilance, ensuring that every scoop of the legendary ice cream is served with integrity and precision. Her bandana and leather collar are symbols of her role.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "ice cream",
+    "keeper",
+    "vigilance"
+  ],
+  "tokenId": 2214,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2214,
+    "name": "Maple",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "be9c9ca826e5e72bc0533b820adf24d695a4d20160c72f711a2d04728d25f56e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:40:03.866Z"
+}

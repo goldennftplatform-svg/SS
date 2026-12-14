@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Scented Sentinel",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Poppy roamed the lush fields of Olympus Meadow, her onyx coat blending with the shadows. Her keen sense of smell guided her through the meadows, where she sniffed out more than just scents, often uncovering hidden treasures.",
+  "fieldLog": "Poppy’s keen nose leads her to a hidden den of olives and honey, marking it with her bandana as a treasure trove for the meadow’s creatures.",
+  "motto": "Scenting the truth in every trail.",
+  "tags": [
+    "dog",
+    "poodle",
+    "scent"
+  ],
+  "tokenId": 2073,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2073,
+    "name": "Poppy",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "e88e90d510984c5c95574195054d32c36079393952fee7c54a476f152fc4154e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:47.348Z"
+}

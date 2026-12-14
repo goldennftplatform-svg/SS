@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Mapmaker’s Pup",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Olive was born in the heart of Olympus Meadow, where the grass is soft and the stories of the gods whisper in the breeze. Her blue eyes and cream coat make her a beacon of curiosity, always seeking the next adventure.",
+  "fieldLog": "In the Golden Acropolis, Olive’s keen nose and inquisitive spirit help uncover hidden paths and forgotten relics, earning her the respect of the gods and the admiration of heroes.",
+  "motto": "Every map has a beginning.",
+  "tags": [
+    "curious",
+    "adventure",
+    "mythical"
+  ],
+  "tokenId": 1069,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1069,
+    "name": "Olive",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "cefbb7bce89fe30bcd4311d280c75d0bacdbc222cb11202bd4187159663478da",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:27.418Z"
+}

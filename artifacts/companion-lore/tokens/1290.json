@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Vesper, a pug with a cream coat and green eyes, was born in the bustling gardens of Olympus Meadow. Her steadfast nature and love for order were evident from the start, earning her the title of Scoopmarshal among the gods and mortals alike.",
+  "fieldLog": "Vesper patrols the gardens with a leather collar and a scarf, ensuring that every scoop of nectar and honey is shared equitably. Her presence is as calming as it is watchful.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "order",
+    "honesty",
+    "gardens"
+  ],
+  "tokenId": 1290,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1290,
+    "name": "Vesper",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "86920094e08449bd5f1c0ee7ca52905b04e4553b5fe9fa1388287891a5a78d68",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:55.165Z"
+}

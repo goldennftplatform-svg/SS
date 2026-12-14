@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Fern roams the grand terraces of the Golden Acropolis, her tuxedo coat shining under the sun. Her odd eyes and curious nature make her the ideal pack scout, turning simple barks into grand adventures.",
+  "fieldLog": "Spotter of fleeting shadows and whispering breezes, Fern's keen senses guide the companions through the Golden Acropolis's hidden wonders.",
+  "motto": "One bark, a thousand headlights.",
+  "tags": [
+    "curious",
+    "adventure",
+    "Golden Acropolis"
+  ],
+  "tokenId": 1898,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1898,
+    "name": "Fern",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "b222e62f54e8090b5acb266f85ebe970d31d9c9c285d810bd07f8595902102f0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:43.925Z"
+}

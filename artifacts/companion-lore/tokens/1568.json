@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Pack Scout",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born under the silvery glow of the moon, Ziggy roams the pond's edge, using his green eyes to navigate the night. His playful nature and curious spirit make him a natural guide for those lost in the mysteries of the night.",
+  "fieldLog": "Ziggy, the pack scout, wanders the pond's edge, turning a single rustle into a trail of shimmering light. His bandana serves as a beacon, drawing adventurers to his side.",
+  "motto": "One rustle, a thousand lights.",
+  "tags": [
+    "moon",
+    "play",
+    "guide"
+  ],
+  "tokenId": 1568,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1568,
+    "name": "Ziggy",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "7eaae88b8c83cb4163e40dd13acc9dd53428a1d95ad38538c0f655907f1cb109",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:51.917Z"
+}

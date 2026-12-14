@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Scoopy Cartographer",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Pebble was found beneath the roots of an ancient oak in the Starry Grove, where the whispers of the cosmos and the tales of the gods intertwine. His charcoal coat and copper eyes hint at a celestial birth, destined to navigate the realms of myth and reality.",
+  "fieldLog": "Pebble roamed the night, his crown marking him as a guardian of ancient secrets. His serene demeanor and keen eyesight make him a valuable companion for any journey through the Starry Grove.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "myth",
+    "cosmos",
+    "guardian"
+  ],
+  "tokenId": 101,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 101,
+    "name": "Pebble",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "a1fb9a68db4f1fedfd455365d2caaab0475e2c4f35c5e0c8d552260c9929b1fd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:20.576Z"
+}

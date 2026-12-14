@@ -1,0 +1,38 @@
+{
+  "title": "Uma the Husky",
+  "epithet": "Pack Scout",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Uma roamed the ancient marble steps of Olympus, her copper eyes sharp and her spirit unbound. Legend has it she could turn a single bark into a chorus of headlights, alerting the gods to impending danger.",
+  "fieldLog": "In the shadow of the Marble Steps, Uma’s keen senses and watchful nature have allowed her to spot subtle changes in the air, foiling countless threats before they could reach the sacred grounds.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "watchful",
+    "ancient",
+    "bark"
+  ],
+  "tokenId": 820,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 820,
+    "name": "Uma",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "0c60a7a5a7860457b4760c0f61d13ad484453f7177313cbd9319cb052dade3d6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:31.362Z"
+}

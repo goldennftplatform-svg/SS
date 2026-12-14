@@ -1,0 +1,38 @@
+{
+  "title": "Kite",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Kite was found wandering near the ancient ruins of a marble temple. With a sage coat and amber eyes, he was adopted by the companions, who found his curious nature and knack for turning simple barks into grand adventures quite endearing.",
+  "fieldLog": "Kite's presence often draws curious attention, as he can transform a simple shadow into an epic hunt or a single bark into a chorus of echoes.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "Curiosity",
+    "Adventures",
+    "Echoes"
+  ],
+  "tokenId": 17,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 17,
+    "name": "Kite",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "eff98fd2b5abd044683ad8404399b5ab9ec61c003ae703a67908d4a79c50f30a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:13.892Z"
+}

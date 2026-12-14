@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Willow, a lilac-coated Corgi, was born in the shadow of the Marble Temple. Known for her quick wit and mischievous spirit, she often leads the pack on adventures, turning a simple bark into a chorus of lights.",
+  "fieldLog": "Willow’s star charm twinkles with every step, illuminating the path for her companions. Her playful nature ensures that every journey is filled with laughter and wonder.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playful",
+    "mischievous",
+    "adventurous"
+  ],
+  "tokenId": 1942,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1942,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "5e5a5fbb7c581d2fc184950925c2879a32fdf0df978531de5f10cbf02ade7028",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:45.529Z"
+}

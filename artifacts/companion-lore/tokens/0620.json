@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Liquidity Tabby",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Hazel roamed the lush meadows of Olympus, her tabby coat a blend of ginger and green, eyes sharp and full of wonder. She was discovered by the nymphs of the Moonlit Pond, who bestowed upon her the role of liquidity frog, guiding lost wags back to safety.",
+  "fieldLog": "Hazel's keen green eyes spot a stray wag in the underbrush, leading it back to the safety of the Moonlit Pond. Her scarfed silhouette becomes a familiar sight among the nymphs and patrons of the meadow.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "cat",
+    "tabby",
+    "meadow"
+  ],
+  "tokenId": 620,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 620,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "f70b93590c1d978a6f7e454282f49573eea4d817ac980fd2caba7b183fb53e3c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:49.210Z"
+}

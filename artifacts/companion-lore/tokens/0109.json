@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Doge of Olympus Meadow",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Bloom, a serene dachshund with lilac fur and amber eyes, was found wandering the Gardens of Olympus. He quickly became the governor, ensuring every quest was both ridiculous and successful.",
+  "fieldLog": "Bloom, the dachshund with a leather collar, roams the Gardens with a steady pace, ensuring peace and approval for every quest. His presence is a reminder of order and calm in the chaotic world.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "serene",
+    "Governor",
+    "Olympus"
+  ],
+  "tokenId": 109,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 109,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "dbdac68b3bac5439a8e0d919ea208795755d95520163c66b638a85afc4f058b0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:31.707Z"
+}

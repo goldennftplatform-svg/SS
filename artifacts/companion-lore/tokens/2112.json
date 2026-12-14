@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Jasper, a Sphynx cat with a coat as dark as night, was born under the golden light of Olympus. His playful spirit and sharp instincts make him the perfect messenger, darting through the halls of the gods with the speed of a river.",
+  "fieldLog": "Jasper, the River Runner, dashes through the Golden Acropolis, delivering messages and gossip with the grace of a swift current. His playful nature ensures no delay in his deliveries.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "messenger",
+    "swift"
+  ],
+  "tokenId": 2112,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2112,
+    "name": "Jasper",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "1b71dabec5e358fa6f0fba19203c5c08f703e1eb0c9e33183341e8933cc5db4b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:40.777Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Courier of the Dawn",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Poppy was born in the gleaming halls of the Golden Acropolis, destined to serve as a messenger of the gods. Her keen sense of duty and unwavering loyalty make her the perfect guardian of sacred messages.",
+  "fieldLog": "Found in the shadow of the marble temple, Poppy is a steadfast guardian of the morning dispatches, ensuring no message is ever delayed. Her golden collar gleams under the sun’s rays.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "guardian",
+    "messengers",
+    "morning"
+  ],
+  "tokenId": 1173,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1173,
+    "name": "Poppy",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "06cc6181578e07950ee8c564f6ff625b4d11a912fc3c219bcc4f2c0041fd68aa",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:03.202Z"
+}

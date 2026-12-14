@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Sniffer of Sins",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Juniper roamed the lush gardens of Olympus, ever alert for mischief and malfeasance, earning the title 'Sniffer of Sins'.",
+  "fieldLog": "Juniper's keen sense of smell detects fraudulent transactions in the gardens, ensuring the purity of Olympus' wealth.",
+  "motto": "Pork knows: fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "tuxedo",
+    "cream"
+  ],
+  "tokenId": 764,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 764,
+    "name": "Juniper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "5cc9b20445e63d017d37a22c914237a9d64595f385087212a2391397bea2fee6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:13.301Z"
+}

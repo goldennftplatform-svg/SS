@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Bloom was found as a tiny tabby kitten in the heart of Olympus Meadow, where the fields of golden wheat stretch to the horizon. She quickly proved her worth as a guardian of the meadow's tranquility.",
+  "fieldLog": "Bloom patrols the lush meadows, ensuring the harmony of nature and the safety of all who venture into this sacred space. Her star charm glimmers under the watchful gaze of the Olympian gods.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "guardian",
+    "harmony",
+    "nature"
+  ],
+  "tokenId": 2049,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2049,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "bb62e6b57e14bef16696ff7e9e02223b765bdca6b8196d2a04c33c2705fe90b6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:14.224Z"
+}

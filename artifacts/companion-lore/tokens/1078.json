@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Quill was born under the golden glow of Olympus, where he learned the secrets of swift and sure-footedness. His playful nature and keen curiosity have made him a trusted messenger, delivering the latest news across the realms.",
+  "fieldLog": "Quill’s keen nose and swift paws make him a valuable ally in tracking down elusive rumors and gossip. His loyalty and speed ensure that important tidings reach their destinations in record time.",
+  "motto": "The scoop always comes first.",
+  "tags": [
+    "Messenger",
+    "Speed",
+    "Gossip"
+  ],
+  "tokenId": 1078,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1078,
+    "name": "Quill",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "cbe01f6c44c33ae784eed65f857f42b1c6b9f884672f34694c3f6a8798ce482d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:41.834Z"
+}

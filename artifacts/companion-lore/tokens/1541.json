@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Pepe's Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Willow, a Siamese cat with a maple coat, was found under the cascade of a sunset by the god Hermes. Hermes, amused by her mischievous nature, adopted her and trained her to be the green signal keeper, teaching Olympus to find humor in life’s challenges.",
+  "fieldLog": "Discovered under a cascade of sunset, Willow's playful demeanor and sharp eyes make her an excellent signal keeper, often seen racing through the Golden Acropolis with a bandana in tow.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "playful",
+    "mischievous",
+    "signal keeper"
+  ],
+  "tokenId": 1541,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1541,
+    "name": "Willow",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9a18fb4f708f004f50a0821782b02569bc03892b3cbac4a822d3c5200639c819",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:12.492Z"
+}

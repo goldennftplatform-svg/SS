@@ -1,0 +1,38 @@
+{
+  "title": "Comet",
+  "epithet": "Morning Dispatch",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Comet was born under the golden rays of the Acropolis, destined to carry messages swiftly across Olympus. His green eyes, sharp and watchful, ensure no detail is overlooked in his sacred duties.",
+  "fieldLog": "Witnessed the dawn breaking over the Acropolis, delivering a crucial message to Zeus. His cream coat glistens with the morning dew, a sign of his purity and loyalty.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "Courier",
+    "Morning",
+    "Swift"
+  ],
+  "tokenId": 700,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 700,
+    "name": "Comet",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "d148976316e25dbf1079d3bf673382b3821d0375d2b736755b1381eaf4d46454",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:43.226Z"
+}

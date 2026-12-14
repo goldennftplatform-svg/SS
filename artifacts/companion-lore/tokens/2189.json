@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "River Racer",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Rain, a playful Golden breed with an onyx coat, was born beneath the cascade of a sunlit acropolis. Her eyes, as blue as the morning sky, reflect her spirited nature.",
+  "fieldLog": "Witness Rain's playful leaps as she dashes across the Golden Acropolis, delivering the scoop with unmatched speed and agility. Her presence is a reminder of the swift currents that guide the city’s flow.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "speed",
+    "playfulness",
+    "acropolis"
+  ],
+  "tokenId": 2189,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2189,
+    "name": "Rain",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "077c8969a2ef9b5afdca9dd74f0f010f780c8eeefb5e7ea8e80cc844b03942a4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:28.313Z"
+}

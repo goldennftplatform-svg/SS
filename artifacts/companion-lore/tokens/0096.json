@@ -1,0 +1,38 @@
+{
+  "title": "Cedar, the Oracle",
+  "epithet": "Sage of the Meadow",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Cedar was born in the lush gardens of Olympus Meadow, where the whispers of the earth and the secrets of the cosmos intertwine. His snowy coat and amber eyes reflect the wisdom of the ancients, making him a beacon of calm in the bustling life of the gods.",
+  "fieldLog": "Cedar, the Oracle, is often found perched on the edge of the meadow, his golden collar glinting in the sunlight. His presence is felt in the harmony of the garden, where he offers insights and guidance to those seeking clarity.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "wisdom",
+    "harmony",
+    "oracle"
+  ],
+  "tokenId": 96,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 96,
+    "name": "Cedar",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Halo",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "53c7281047a49b0d365681bc6803ac342e88aead13cea4b934e63768fda9b5e3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:12.646Z"
+}

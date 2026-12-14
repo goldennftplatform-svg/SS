@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "The Silent Watcher",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Echo, a rare Shiba with a lilac coat, was born in the shadow of a marble temple. Legend has it, he was the silent guardian of a private path through the grass, known only by the masked monk who protected it.",
+  "fieldLog": "Echo, the watchful Shiba, has been spotted near the marble temple, patrolling the sacred grounds with unwavering vigilance. His presence is a reminder of the ancient mysteries that lie within.",
+  "motto": "Silent sentinels see all.",
+  "tags": [
+    "guardian",
+    "marble",
+    "watchful"
+  ],
+  "tokenId": 196,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 196,
+    "name": "Echo",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "3e365422631bc4bb62960a40b0226a98895dbd9153cb2685b0bb858fc0d71d9e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:36.692Z"
+}

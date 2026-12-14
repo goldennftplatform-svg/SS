@@ -32,6 +32,7 @@
 .pet-jump label { display: grid; gap: 4px; flex: 1 1 130px; font: 700 12px/1.3 system-ui, sans-serif; }
 .pet-jump input { min-height: 40px; width: 100%; box-sizing: border-box; padding: 6px 8px; background: #191524; color: #fff2dc; border: 1px solid #8f7992; font: inherit; }
 .pet-small { margin: 0; color: #bfb0bd; font: 600 11px/1.4 system-ui, sans-serif; }
+.fieldlog-open { border-color: #d9b06b !important; color: #ffe6b6 !important; }
 
 .mint-preview { margin-top: 14px; padding: 12px; border: 1px dashed #d9b06b; background: #241d2b; }
 .mint-preview-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }

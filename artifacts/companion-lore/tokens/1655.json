@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Sniffer of Transactions",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Miso roamed the Golden Acropolis, curious about the bustling market and the whispers of transactions. His keen sense of smell led him to the marble temple where he would sit vigilantly, ensuring all was in order.",
+  "fieldLog": "Miso’s sharp senses detected a foul odor in the marketplace, leading him to the marble temple where he discovered a misaligned ledger. His vigilant presence ensured the transactions were clean.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Sniffer",
+    "Marketplace",
+    "Ledger"
+  ],
+  "tokenId": 1655,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1655,
+    "name": "Miso",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "6780c87de2822bd871e90a217b6ea8e84f9514823996fc6423776198cec39b2f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:55.102Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "The Honest Hound",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Bred in the serene fields of Olympus Meadow, where Clover was raised to serve as a trusted companion to the gods, ensuring honesty and integrity in their affairs.",
+  "fieldLog": "In the golden meadows of Olympus, Clover is often seen patrolling the sacred grounds, his amber eyes always vigilant for any signs of dishonesty or deceit among the immortal beings.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "honesty",
+    "vigilance",
+    "companionship"
+  ],
+  "tokenId": 800,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 800,
+    "name": "Clover",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "28383e9903b18eb0e9f37580a416d737ac3a867af9913f3f8b3ac2f38f9a7815",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:03.171Z"
+}

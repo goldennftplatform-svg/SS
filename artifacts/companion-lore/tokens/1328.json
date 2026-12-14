@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Honest Shiba",
+  "domain": "Marble Steps",
+  "temperament": "serene",
+  "origin": "Waffles was found at the base of the Marble Steps, his eyes reflecting the serenity of the ancient stones. He quickly became a loyal guardian of the sacred grounds.",
+  "fieldLog": "Waffles is often seen pacing near the Marble Steps, his presence a calming presence to those in need of tranquility. His blue eyes seem to hold ancient wisdom.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "serene",
+    "ancient",
+    "guardian"
+  ],
+  "tokenId": 1328,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1328,
+    "name": "Waffles",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "abc541ebe06779b7e3c66be5f1bfb654fa4af96e24fc9490d4b6ae8ee41fa260",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:51.785Z"
+}

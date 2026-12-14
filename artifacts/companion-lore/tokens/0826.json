@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "The Laughter Keeper",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Born among the green meadows of Olympus, Juniper was a pup destined to spread joy and laughter throughout the pantheon. Her playful spirit and mischievous nature quickly earned her the title of the 'green signal keeper,' teaching the gods to find humor in their daily lives.",
+  "fieldLog": "A Dalmatian with a lilac coat, Juniper roams the meadows, her blue eyes sparkling with mischief. She delights in playing tricks and spreading laughter among the gods, often leading them to unexpected adventures.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "mischief",
+    "joy",
+    "laughter"
+  ],
+  "tokenId": 826,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 826,
+    "name": "Juniper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9aade1323719ee1fcce8e463f85c6bfcea12b3dd28000cc199cb85aab6d0e870",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:40.270Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "the Sniffer",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Honey roamed the Golden Acropolis, drawn to the sweet scent of honey and the marble temples' grandeur. Her curiosity often led her to investigate the nooks and crannies of the city, always on the lookout for something new.",
+  "fieldLog": "Found a hidden stash of honey in a forgotten corner of the Acropolis. Honey's keen sense of smell and playful nature make her a valuable companion in uncovering secrets.",
+  "motto": "Scent of adventure, follow the trail.",
+  "tags": [
+    "curious",
+    "playful",
+    "adventure"
+  ],
+  "tokenId": 995,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 995,
+    "name": "Honey",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "dec625d35c4960409ea82938e3c3c1b7426981ce50cb8b16e3b7e132fa495abf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:42.797Z"
+}

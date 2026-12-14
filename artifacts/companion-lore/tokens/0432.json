@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Honey was born in the heart of Olympus Meadow, where the fields of honey are said to be guarded by a legendary Corgi. Known for its unwavering dedication to maintaining order, Honey has taken on the role of Scoopmarshal, ensuring that every scoop of honey is honest and true.",
+  "fieldLog": "Witnessed the sacred dance of bees and the gathering of nectar in the meadow. Ensured the honey harvest was conducted with integrity and fairness, earning the title of Scoopmarshal.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "honesty",
+    "order",
+    "guardian"
+  ],
+  "tokenId": 432,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 432,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "b39549cbf9ab1acd12816844a3cc68af1388b4f55eba68ecb7a8af460726ade1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:20.594Z"
+}

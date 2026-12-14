@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Morning Dispatch",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Sorrel was born in the lush Olympus Meadow, where the morning dew sparkles like silver. She is the guardian of the morning courier, ensuring that all messages are delivered with unwavering precision.",
+  "fieldLog": "Sorrel, the Shiba with snow-white fur, is often seen in the Gardens, her keen eyes always alert for the morning courier. She is a steady presence, never missing a dispatch, and her loyalty is unmatched.",
+  "motto": "Silver courier, steady heart.",
+  "tags": [
+    "deliver",
+    "loyalty",
+    "morning"
+  ],
+  "tokenId": 1756,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1756,
+    "name": "Sorrel",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "210f737c16473203ceb2c07cdaef339dd840987b3961173086ca34d2a19ec262",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:19.352Z"
+}

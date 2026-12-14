@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born within the marble walls of the Golden Acropolis, Clover was destined to uphold the sacred duty of maintaining order. As the block-by-block keeper, he ensures every scoop of dog park integrity remains pure.",
+  "fieldLog": "Found patrolling the marble pathways, Clover with a determined gait, ensuring the dog park's rules are never bent or broken. A steadfast guardian of the sacred spaces.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "keeper",
+    "order"
+  ],
+  "tokenId": 58,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 58,
+    "name": "Clover",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "452cd4eca35a39bac4b99cafdcbf1cdf4c26fbd9a3fe97744120e1646075d9cd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:14.205Z"
+}

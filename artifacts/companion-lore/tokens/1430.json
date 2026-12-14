@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Vesper was born under the watchful eyes of the gods within the marble temples of Olympus, where her playful nature and sharp wit allowed her to navigate the complex social dynamics of the divine beings.",
+  "fieldLog": "Witnessed by the gods, Vesper's playful demeanor and quick wit enabled her to deliver crucial news swiftly and accurately, earning her the title of River Runner among the divine.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "pug",
+    "marble"
+  ],
+  "tokenId": 1430,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1430,
+    "name": "Vesper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "77b5388e8bd69bf827f80517f7a43a81bc6284d52639f07356fed294594f3e33",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:24.843Z"
+}

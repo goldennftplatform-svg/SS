@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Masked Paws",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Mochi roams the fields of Olympus, his sleek cream coat and amber eyes a striking sight. As a sphynx cat, he is both curious and agile, often leading adventurers to hidden treasures in the meadows.",
+  "fieldLog": "Mochi, the sphynx cat, has been spotted leading travelers to secret paths and treasures within the lush meadows of Olympus. His bandana and leather collar are his only accessories, marking him as a guide and protector.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "sphynx",
+    "curious"
+  ],
+  "tokenId": 614,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 614,
+    "name": "Mochi",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "709cde927ce839c3e63bb90c153937681eb18cc8c13768ce06242623fb62cc05",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:40.413Z"
+}

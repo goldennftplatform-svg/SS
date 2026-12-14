@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Scoopmarshal",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Honey roamed the quiet corners of the Moonlit Pond, where the moonlight bathed the cobblestones in a soft glow. Her curious nature led her to investigate every scoop of ice cream, ensuring they were all honest and true.",
+  "fieldLog": "Honey's keen amber eyes spot suspicious scoops, ensuring the ice cream in the Moonlit Pond remains the fairest of them all.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "ice cream",
+    "honesty",
+    "cat"
+  ],
+  "tokenId": 575,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 575,
+    "name": "Honey",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "595c9648a64459fba93b8222c54b180cd6f3baa5d3903adfee644ef0bfa8ae18",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:45.214Z"
+}

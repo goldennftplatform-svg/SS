@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Hazel, a shiba with a ginger coat, roams the Golden Acropolis, delivering messages with unwavering precision. Her eyes, a warm copper, reflect her steadfast nature and unwavering loyalty.",
+  "fieldLog": "Hazel, the silver messenger, ensures no dispatch is missed, her steps always guided by the golden light of the Acropolis. Her presence brings calm and assurance to the bustling city.",
+  "motto": "Precision in every step.",
+  "tags": [
+    "Messenger",
+    "Loyalty",
+    "Precision"
+  ],
+  "tokenId": 62,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 62,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "2cfd972258525ad6da517c64ac112ce8126f1f81674533804a0337f6c0af6d75",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:20.174Z"
+}

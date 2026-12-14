@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Laurel-Clad Sniffer",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Vesper roamed the meadows of Olympus, her tuxedo coat and green eyes a striking contrast against the rolling hills. Her keen sense of smell often led her to uncover hidden treasures and secrets.",
+  "fieldLog": "Vesper's sharp nose can detect the faintest whispers of mischief in the meadows, guiding her to the heart of the matter. Her presence is a calming balm to those in need.",
+  "motto": "Sniffing out truth, meowing out peace.",
+  "tags": [
+    "meadow",
+    "tuxedo",
+    "curious"
+  ],
+  "tokenId": 1776,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1776,
+    "name": "Vesper",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "676069b327369f74ddcbd4cfe69f96c98a2da552dacc35a19ceffa07f5173de1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:48.634Z"
+}

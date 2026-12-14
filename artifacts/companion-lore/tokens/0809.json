@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Scout Shib",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Sorrel is a shrewd pack scout from the lush gardens of Olympus, known for turning a single bark into a symphony of headlights, guiding her companions through the night.",
+  "fieldLog": "Spotlights the path ahead with a single bark, ensuring no companion is left in the dark. Sorrel's presence brings light and laughter to even the darkest meadows.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "light",
+    "pack",
+    "guidance"
+  ],
+  "tokenId": 809,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 809,
+    "name": "Sorrel",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "01c33d00e05ca25075179ca4bee0d276d71812531a2f72837424d69a771d47c0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:15.567Z"
+}

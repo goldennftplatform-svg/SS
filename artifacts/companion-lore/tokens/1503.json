@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Silver Messenger",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Truffle roamed the meadows of Olympus, always curious about the secrets of the gods and the lives of mortals. His keen eyes and agile form made him the perfect courier for the gods, ensuring no message was ever missed.",
+  "fieldLog": "Truffle, the Siamese cat with onyx fur and amber eyes, has been sighted in the meadows of Olympus, delivering messages swiftly and silently. His presence is a testament to his role as a trusted messenger.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "messenger",
+    "cat",
+    "olympus"
+  ],
+  "tokenId": 1503,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1503,
+    "name": "Truffle",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "3b4bcdd77171d8ffd5316d1ddbd30ab70c1a65e482b4d66e719aade108f64e3b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:17.771Z"
+}

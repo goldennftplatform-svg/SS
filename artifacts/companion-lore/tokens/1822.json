@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Courier of the Dawn",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Born in the verdant Olympus Meadow, Zinnia has been a faithful messenger since her puppyhood, delivering messages across the pantheon with unwavering diligence.",
+  "fieldLog": "Zinnia, the ginger Dalmatian, ensures no message is ever late, her golden collar gleaming in the morning light as she traverses the gardens.",
+  "motto": "Morning dispatch, every day.",
+  "tags": [
+    "messenger",
+    "dawn",
+    "faithful"
+  ],
+  "tokenId": 1822,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1822,
+    "name": "Zinnia",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "bf0c36eae1a3b9ec0093abdcacff6f2a6c61c7f75a93aea406e4c783894e4066",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:55.763Z"
+}

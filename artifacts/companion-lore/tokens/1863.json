@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Pond's Pooch",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Olive was born under the cascade sunset, her dalmatian fur a patchwork of amber eyes and maples. She roamed the Moonlit Pond, where her calm demeanor guided lost souls and wagging tails back to safety.",
+  "fieldLog": "Olive, the serene dalmatian, has been spotted near the cascade sunset, her presence a beacon for those seeking a peaceful route home. Her maple-coated beauty is a sight to behold, especially at dawn.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "dalmatian",
+    "serene"
+  ],
+  "tokenId": 1863,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1863,
+    "name": "Olive",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "b52d569ce33ae3166b3b182bde76115e2135446c2a30c1028f745978b9fbdd60",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:54.164Z"
+}

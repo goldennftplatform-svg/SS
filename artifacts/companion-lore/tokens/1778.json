@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Morning Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Fig, a lop-eared rabbit with ginger fur and amber eyes, emerged from the Cascade Sunset fields at dawn, destined to deliver messages that traverse the Golden Acropolis with unwavering precision.",
+  "fieldLog": "Witnessed by the gods as they rise, Fig dashes through the Golden Acropolis, ensuring that no dispatch is delayed, earning the respect of all who know of his faithful service.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "morning",
+    "dispatch",
+    "faithful"
+  ],
+  "tokenId": 1778,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1778,
+    "name": "Fig",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "0e51b819fd6c713a4701c951bc8dd8d8fabd6eedaf4bd1542cfae85190d2b1f0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:51.395Z"
+}

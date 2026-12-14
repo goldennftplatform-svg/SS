@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Gnome of Giggles",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Juniper, a rare tuxedo cat with sage coat and copper eyes, was found under the marble steps of Olympus. Once a shy observer, Juniper now serves as the green signal keeper, teaching the immortals to find joy in chaos.",
+  "fieldLog": "Observed Juniper guiding visitors with a playful wink, often donning lime collar and goggles. Known for her mischievous pranks and infectious laughter.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "playful",
+    "mischievous",
+    "giggles"
+  ],
+  "tokenId": 1222,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1222,
+    "name": "Juniper",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Sage",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "266824d50fd5f1f5264565f76422c4faa94c78925269a808e9f72b40ab049902",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:14.477Z"
+}

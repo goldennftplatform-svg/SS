@@ -1,0 +1,38 @@
+{
+  "title": "Hazel the Sniffer",
+  "epithet": "Sniffer of Sins",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Hazel roams the lush meadows of Olympus, ever alert to the whispers of mischief and deceit. Her keen sense of smell ensures that no foul deed goes unnoticed in the divine realm.",
+  "fieldLog": "Tracks down the source of a peculiar stench in the meadow, leading to a hidden pool where a mischievous spirit has been causing trouble. Hazel’s nose never fails to lead her to the truth.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Meadow",
+    "Scent",
+    "Whisper"
+  ],
+  "tokenId": 511,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 511,
+    "name": "Hazel",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "599b70dfb042f6ab64b987ac63a6ad05b79cc2e9af9ddda3deb805b0ffd4a14a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:13.644Z"
+}

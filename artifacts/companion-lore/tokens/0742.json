@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "The Oinker of the Meadow",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Truffle, a golden dog with onyx fur, roams the lush meadows of Olympus. Known for his keen sense of smell, he often leads the way through the fields, sniffing out mischief and trouble.",
+  "fieldLog": "Truffle, the playful golden dog with onyx fur, is a familiar sight in the meadows. His sharp nose always leads him to the heart of any commotion, ensuring that no foul deeds go unnoticed.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "mischief",
+    "meadow",
+    "sniffer"
+  ],
+  "tokenId": 742,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 742,
+    "name": "Truffle",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "7ee0a1aff297b971a1dd5e1d58a5465e2c7937bc5c29aa3df92681e31ffc7dec",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:42.807Z"
+}

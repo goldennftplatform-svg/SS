@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Liquidity Terrier",
+  "domain": "Moonlit Pond",
+  "temperament": "steadfast",
+  "origin": "Biscuit hails from the tranquil Moonlit Pond, where the water mirrors the stars. Known for his unwavering loyalty and sharp instincts, he ensures no wag is left behind.",
+  "fieldLog": "Biscuit patrols the shores of the Moonlit Pond, guiding lost canines back to their owners with unwavering dedication. His green eyes pierce the night, never missing a beat.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "terrier",
+    "loyalty"
+  ],
+  "tokenId": 2083,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2083,
+    "name": "Biscuit",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "1593208a0885a194f4af92f5f21ea3d540a11c75980d7c2cb9140bbe8a68e9af",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:01.284Z"
+}

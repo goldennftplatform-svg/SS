@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Liquidity Lark",
+  "domain": "Moonlit Pond",
+  "temperament": "steadfast",
+  "origin": "Lark was born in the cool embrace of the Moonlit Pond, where she learned to navigate the waters and the skies with equal ease. Her onyx coat and green eyes reflect the night's mysteries, guiding lost souls back to safety.",
+  "fieldLog": "Observed Lark patrolling the Moonlit Pond, ensuring no wag is lost. Her steadfast presence is a beacon of comfort and reliability in the night's shadows.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "pond",
+    "dog",
+    "dachshund"
+  ],
+  "tokenId": 1511,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1511,
+    "name": "Lark",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "5fe7f17efdfb26cb6941dc8cd49418d5e5bea96e2cd6aaedbf173ade02fe0493",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:30.088Z"
+}

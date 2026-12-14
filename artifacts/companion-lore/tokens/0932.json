@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "The Stellar Feline",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Born under the shimmering stars, Honey's curiosity leads her through the celestial gardens, always seeking the next wonder among the constellations.",
+  "fieldLog": "Honey's playful nature often leads her to discover hidden treasures in the night, her blue eyes gleaming with the light of the stars she admires.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "curious",
+    "stellar",
+    "gaze"
+  ],
+  "tokenId": 932,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 932,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "6b8d59f656c414055f29f409bcf4b268dc892674fb0cbc28c2087754811c6dda",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:11.894Z"
+}

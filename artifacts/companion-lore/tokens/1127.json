@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "The Oinker",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Bloom, a Golden breed dog with a charcoal coat, was born under the golden rays of the Acropolis. Her playful spirit and keen sense of smell make her a guardian of the sacred grounds, always ready to chase away any misfortune with her charm.",
+  "fieldLog": "Bloom’s presence is a beacon of joy, often seen wandering the marble steps with a bandana tied around her neck, ensuring the gardens are free from any unwanted pests or mischief.",
+  "motto": "Pork knows: meme first, mess last.",
+  "tags": [
+    "dog",
+    "golden",
+    "playful"
+  ],
+  "tokenId": 1127,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1127,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "59228e61213dbb39a3c29308b2880dd4d9164327531f45e5492681db33d2b03e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:53.886Z"
+}

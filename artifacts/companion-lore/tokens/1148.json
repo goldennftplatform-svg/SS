@@ -1,0 +1,38 @@
+{
+  "title": "Fig the Golden",
+  "epithet": "Liquidity Pooch",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Born in the tranquil gardens of Olympus Meadow, Fig the Golden was destined to find his place among the canines. His golden coat and onyx markings are said to reflect the wisdom of the gods themselves.",
+  "fieldLog": "Fig the Golden, with his amber eyes and gold collar, roams the Moonlit Pond, ensuring no wag is lost. His presence calms the most anxious of canines.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "golden",
+    "serene"
+  ],
+  "tokenId": 1148,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1148,
+    "name": "Fig",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "db1043170a0750b74c872fef1058e0acb8aeea929bc4c768a07d4e0fc7ebdbb3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:25.135Z"
+}

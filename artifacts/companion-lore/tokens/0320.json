@@ -1,0 +1,38 @@
+{
+  "title": "Rain the Shiba",
+  "epithet": "Laughing Sentinel",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Born under the watchful gaze of the stars, Rain learned the joy of laughter from the green signal keeper, Pepe. His playful nature brought a smile to Olympus.",
+  "fieldLog": "Rain, the Shiba with a crown, roams the Starry Grove, leaving a trail of giggles and starlight in his wake. His playful energy keeps the spirits of the Grove alive and bright.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "starry",
+    "playful",
+    "sentinel"
+  ],
+  "tokenId": 320,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 320,
+    "name": "Rain",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Crown",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "d32dc11d84126efc1f7925b4a69d72a3cb7cb60a83015dc824832f51a3464184",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:34.008Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Olive the Sage",
+  "epithet": "The Oinker of Wisdom",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Olive, a Zen-bred capybara, was born under the cascade of golden acropoli, where she learned to navigate the labyrinthine paths of knowledge with grace and wisdom.",
+  "fieldLog": "Olive the Sage patrols the Golden Acropolis, her presence a calming presence, often found meditating by the ancient fountains, where she imparts wisdom to those seeking answers.",
+  "motto": "Peace in knowledge, wisdom in silence.",
+  "tags": [
+    "wisdom",
+    "calm",
+    "knowledge"
+  ],
+  "tokenId": 27,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 27,
+    "name": "Olive",
+    "tier": "Epic",
+    "points": 18,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "19e2f053231d2d30a6b719e049085414e4f1d9f7bd715bf8737e318099593951",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:28.399Z"
+}

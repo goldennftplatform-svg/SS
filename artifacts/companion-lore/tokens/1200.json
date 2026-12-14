@@ -1,0 +1,38 @@
+{
+  "title": "Echo",
+  "epithet": "Green Signal Guardian",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Echo roamed the verdant fields of Olympus, teaching the gods to find joy in simple moments and laugh at their own foibles.",
+  "fieldLog": "Spot Echo in the meadows, his dachshund form a sight to see, bringing laughter and play to the divine grounds.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "playful",
+    "mischief",
+    "olympian"
+  ],
+  "tokenId": 1200,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1200,
+    "name": "Echo",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "0c8924e5424fa4578e00214228572554cce97e75ab3709926b2afee59b2fc482",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:43.144Z"
+}

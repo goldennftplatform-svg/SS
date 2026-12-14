@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Maple Stripe",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born under the glow of the moon, Ziggy roams the serene shores of the Moonlit Pond, always ready to catch a stray wag or a lost tail.",
+  "fieldLog": "Found napping on a cascade sunset backdrop, Ziggy's playful nature ensures every lost wag finds its way back home through his mischievous antics.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "Moonlit",
+    "Pond",
+    "Liquidity"
+  ],
+  "tokenId": 1093,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1093,
+    "name": "Ziggy",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "2f94b79f87de164e59a4a3b6dfb43579715576ab30f470ef5206fd71446156ae",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:02.402Z"
+}

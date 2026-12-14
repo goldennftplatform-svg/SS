@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Silver Messenger",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Honey, a Corgi from Olympus Meadow, was chosen for his unwavering loyalty and keen sense of direction. He ensures that morning dispatches are never delayed.",
+  "fieldLog": "Witnessed Honey trotting across the Gardens with a golden collar, delivering messages swiftly and accurately. His presence is a beacon of reliability.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "loyalty",
+    "morning",
+    "dispatch"
+  ],
+  "tokenId": 920,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 920,
+    "name": "Honey",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "23a1df4fd47db26ffff18d62a843782cb152fb779e4efdfff701ba78cd3bcedc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:54.569Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Bloom was found wandering the ancient ruins of the Golden Acropolis, her onyx coat and green eyes hinting at a mysterious past. She roamed the marble steps, curious about the tales the stones whispered.",
+  "fieldLog": "Bloom often plays hide and seek among the marble pillars, her flower accessory glowing softly in the twilight. She brings joy and wonder to all who cross her path in the Golden Acropolis.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "dog",
+    "dachshund",
+    "marble temple"
+  ],
+  "tokenId": 781,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 781,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "7004bc9aea576ecaf09bb038c9d5aa4784591c990cee2eb6833e4f3d0ad53297",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:37.048Z"
+}

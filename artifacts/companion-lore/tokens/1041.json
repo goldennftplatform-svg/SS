@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Morning Dispatch",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Sorrel, a cockatiel with charcoal feathers and copper eyes, was born in the lush Gardens of Olympus. Her role is to ensure the timely delivery of messages from the gods to the mortal world.",
+  "fieldLog": "Sorrel's keen eyes and quick wit help her navigate the Gardens, collecting and delivering messages with unwavering precision. Her Laurel wreath is a symbol of her trustworthiness.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "gods",
+    "messengers",
+    "oaks"
+  ],
+  "tokenId": 1041,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1041,
+    "name": "Sorrel",
+    "tier": "Legendary",
+    "points": 21,
+    "species": "Parrot",
+    "breed": "Cockatiel",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9791d128df048149630f5b9808142f4d683d699c67c651f000f7bfd40a7b77fc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:48.068Z"
+}

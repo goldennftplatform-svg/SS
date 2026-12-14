@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Scoopmarshal",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Cinder patrols the Marble Steps, ensuring that every scoop of legend is properly laid. Her blue eyes and onyx coat make her the perfect guardian of the block-by-block truth.",
+  "fieldLog": "Cinder marks her territory with meticulous precision, her leather collar a symbol of her steadfast dedication to her role.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "guardian",
+    "legend",
+    "Marble Steps"
+  ],
+  "tokenId": 1752,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1752,
+    "name": "Cinder",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "935281072681f3afa28fa52d3d257b57e9d049cbd62fb0d1c2daa3571f0cbc33",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:13.298Z"
+}

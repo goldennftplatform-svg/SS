@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Minty Whiskers",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born among the fragrant herbs in the sacred Gardens of Olympus, Thyme has a natural curiosity about the world beyond her meadow home.",
+  "fieldLog": "Found frolicking amidst the rose petals, Thyme’s ginger coat and green eyes make her a striking sight in the lush Gardens.",
+  "motto": "Minty fresh, always curious",
+  "tags": [
+    "herbs",
+    "gardens",
+    "curiosity"
+  ],
+  "tokenId": 1592,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1592,
+    "name": "Thyme",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "92f1b3a7dc565b8ce053790a38fe2a54d6037f893279fdaa3bc57db0bd3fed3b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:26.627Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Masked Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Miso, a rare husky with a charcoal coat, was born in the Golden Acropolis, where he was trained by the gods to protect the sacred paths. His green eyes and lime collar are his only accessories, marking his role as a guardian of the divine.",
+  "fieldLog": "Miso, the serene guardian of the Golden Acropolis, has been observed patrolling the ancient marble steps, ensuring no intruders disturb the peace. His presence is a reassuring presence to all who walk the sacred grounds.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "guardian",
+    "serene",
+    "dog"
+  ],
+  "tokenId": 2198,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2198,
+    "name": "Miso",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "7a582581639eeeabc103239dff8263fa55f70eb894d774e37e1a442b1f47f79e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:40.999Z"
+}

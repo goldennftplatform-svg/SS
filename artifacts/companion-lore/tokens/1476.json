@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Silent Cartographer",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Cedar was born in the grand halls of the Golden Acropolis, where the whispers of the past echo through time. His odd eyes, a gift from the gods, see beyond the surface, revealing hidden paths and secrets.",
+  "fieldLog": "Cedar’s serene presence and sharp intellect make him a valuable companion on quests. His odd eyes often reveal hidden paths and ancient knowledge, guiding the way through treacherous terrains.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "serene",
+    "odd eyes",
+    "cartographer"
+  ],
+  "tokenId": 1476,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1476,
+    "name": "Cedar",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Lilac",
+    "eyes": "Odd Eyes",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "67e1758e980cba4e7d90adc462152e460bb7b37c58a203d462eb8fca9cc234de",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:37.046Z"
+}

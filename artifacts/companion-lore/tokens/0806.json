@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Pebble roamed the ancient streets of the Golden Acropolis, watching over the marble temples and patrolling the blocks. His keen eyes and unyielding spirit earned him the title of Scoopmarshal.",
+  "fieldLog": "Found within the shadowed corners of the Marble Temple, Pebble’s presence is both comforting and watchful, ensuring the integrity of every scoop of ice cream.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "watchful",
+    "marble",
+    "acropolis"
+  ],
+  "tokenId": 806,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 806,
+    "name": "Pebble",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "8bbf729152c57d2a905647fe330b6f7667fdb2b5af8e1d6d30f4bd2dab839d4d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:11.526Z"
+}

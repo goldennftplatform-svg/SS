@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Good-Boy Governor",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Saffron was found wandering the sacred marble steps of Olympus. His green eyes and pug nose were a sight to behold, and the gods quickly adopted him as their governor, known for his approval of every quest with a wag of his tail.",
+  "fieldLog": "Found Saffron sniffing around the marble steps, his curious nature leading him to discover the secrets hidden within the ancient stones. His flower accessory adds a touch of whimsy to his noble role.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "pug",
+    "marble steps"
+  ],
+  "tokenId": 1814,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1814,
+    "name": "Saffron",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "8c531e1902534a94dc0a123f4269e9a69d1f9edce1a1106032cf2e5fead528ca",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:44.126Z"
+}

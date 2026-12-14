@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Miso was found as a pup under the ancient ruins of Olympus. With a heart as golden as his coat, he quickly became the pack's eyes and ears, turning a single bark into a cascade of light.",
+  "fieldLog": "Miso's keen eyes and playful spirit allow him to scout ahead, turning the faintest glimmer into a radiant beacon for his companions.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "golden",
+    "curious",
+    "scout"
+  ],
+  "tokenId": 1667,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1667,
+    "name": "Miso",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Crown",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "046fb88e8d138833851ba48b69a4d2573ad9e22f7222da0e049e90e8d9e2ffb9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:12.617Z"
+}

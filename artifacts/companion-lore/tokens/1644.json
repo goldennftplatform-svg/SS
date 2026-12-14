@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "The Oinker of the Meadow",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Pepper roams the lush fields of Olympus Meadow, where he uses his keen sense of smell to detect and deter any foul play in the digital realm.",
+  "fieldLog": "Pepper's golden fur and bright blue eyes make him a familiar sight in the meadows. His playful nature and sharp senses ensure the safety and integrity of the area.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "Olympus",
+    "Meadow",
+    "Dog"
+  ],
+  "tokenId": 1644,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1644,
+    "name": "Pepper",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "83f06142cb6ec9f3e4f7b4f80657e0450e6e6319af121560994688f674e02eb1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:40.090Z"
+}

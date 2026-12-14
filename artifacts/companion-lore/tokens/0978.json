@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Pebble was found lounging in the sunlit meadows of Olympus, his ginger coat a beacon of warmth. The gods, amused by his regal demeanor, adopted him to oversee the tranquility of the Golden Acropolis.",
+  "fieldLog": "In the heart of the Golden Acropolis, Pebble is a sight to behold, his serene presence calming the bustling domain. Seek him out for guidance and serenity amidst chaos.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "cat",
+    "tuxedo",
+    "ginger"
+  ],
+  "tokenId": 978,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 978,
+    "name": "Pebble",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "3f16af8b44d803f69b766f07ce014eb387ff6d7d85c1582604db26915ffa0c49",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:19.030Z"
+}

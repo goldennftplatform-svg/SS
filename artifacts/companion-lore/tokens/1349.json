@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Courier of Dawn",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born under the golden rays of dawn, Fig was destined to carry messages swiftly and faithfully. His ancestors were known for their speed and reliability in delivering the morning’s omens and decrees.",
+  "fieldLog": "Observed Fig racing across the Acropolis, delivering urgent messages with unparalleled speed and precision. His amber eyes gleam with the determination of a steadfast courier.",
+  "motto": "swift paws, final settlement",
+  "tags": [
+    "Courier",
+    "Dawn",
+    "Reliable"
+  ],
+  "tokenId": 1349,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1349,
+    "name": "Fig",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "61606d80ab2af72365b5013f057f958b669fb9f505a27fe53877f633c8497e05",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:23.834Z"
+}

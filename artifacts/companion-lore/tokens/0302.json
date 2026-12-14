@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "The Oinker",
+  "domain": "Gardens",
+  "temperament": "mischievous",
+  "origin": "Waffles, a ginger poodle with a leather collar, roams the fields of Olympus Meadow, where he sniffs out bad transactions with his sharp sense of smell, earning him the title of the oinker of the mempool.",
+  "fieldLog": "Waffles, the mischievous poodle, has been spotted snuffling through the meadows, ensuring that no shady deals go undetected among the Olympian companions.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "meme",
+    "dog",
+    "Olympus"
+  ],
+  "tokenId": 302,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 302,
+    "name": "Waffles",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "88f485cd04ae75d2f1d5a680b2dad4cad173cbfc39f825f8c504eb9907c53899",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:08.745Z"
+}

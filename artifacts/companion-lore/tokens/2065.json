@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Onyx Glance",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the vibrant Olympus Meadow, Pepper's onyx coat and green eyes reflect the playful spirit of the canine world, often exploring the gardens with a mischievous twinkle in her step.",
+  "fieldLog": "Pepper, the Shiba with a teal collar, roams the Gardens with a flower in her mouth, her presence a reminder of the curious and bold nature that drives her to uncover hidden treasures.",
+  "motto": "Curious and bold, sniffing the wind.",
+  "tags": [
+    "dog",
+    "shiba",
+    "gardens"
+  ],
+  "tokenId": 2065,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2065,
+    "name": "Pepper",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "c86ee683c11c903b9f2ff42e9e4976b5399083f1d88f0007b688e26da4d41794",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:36.237Z"
+}

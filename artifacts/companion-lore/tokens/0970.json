@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Mapmaker Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born amidst the rolling meadows of Olympus, Ziggy’s coat is as white as snow, and his eyes, amber like autumn leaves. He was fostered by the gods to explore and map their realm, carrying the weight of ancient wisdom in his quiet steps.",
+  "fieldLog": "Sighting Ziggy in the Golden Acropolis, his keen eyes and curious nature lead him to uncover hidden paths and landmarks. His presence is a reminder of the mysteries still waiting to be discovered.",
+  "motto": "Maps tell stories, paws uncover them.",
+  "tags": [
+    "map",
+    "dog",
+    "curiosity"
+  ],
+  "tokenId": 970,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 970,
+    "name": "Ziggy",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Crown",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "76bfe0b2c6c00ff3c0fb58ef319724939b8f2f3d83b153ae70d1589fb7389e29",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:07.985Z"
+}

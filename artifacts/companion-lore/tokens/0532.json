@@ -1,0 +1,38 @@
+{
+  "title": "Comet",
+  "epithet": "Liquidity Corgi",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born under the golden rays of Olympus, Comet was destined to guide wandering souls back to their homes, much like a beacon in the night sky.",
+  "fieldLog": "Comet, the Sage Corgi with a lime collar, ensures that every lost wag finds its way back to the safety of home in the Golden Acropolis.",
+  "motto": "Liquidity first, mess last.",
+  "tags": [
+    "dog",
+    "corgi",
+    "golden acropolis"
+  ],
+  "tokenId": 532,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 532,
+    "name": "Comet",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "82d54cbf67add79679125287531116d6f0fe01b70f9e8d6bf63036ccb981843f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:43.684Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Hazel was born under the watchful eyes of the gods, within the marble walls of an ancient temple. Her fur, a rich maple coat, hints at her heritage, and her eyes, a piercing blue, reflect her unwavering loyalty.",
+  "fieldLog": "Found patrolling the sacred grounds of the Golden Acropolis, Hazel's presence ensures the timely delivery of messages between the Olympian domains.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "cat",
+    "maine coon",
+    "marble temple"
+  ],
+  "tokenId": 2064,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2064,
+    "name": "Hazel",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "27d60c0629314eee47a8708213a6a133e3e00d77cdfb8729394e216577eb638c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:34.835Z"
+}

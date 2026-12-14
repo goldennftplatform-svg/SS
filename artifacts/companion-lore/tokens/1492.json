@@ -1,0 +1,38 @@
+{
+  "title": "Wren of the Sage",
+  "epithet": "The Swift Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "bold",
+  "origin": "Wren was born in the heart of Olympus Meadow, where the golden light of dawn whispers secrets to the sage-coated fox. Her keen senses and swift paws make her the perfect courier for the gods.",
+  "fieldLog": "Wren's sage coat and golden collar shimmer under the Acropolis sun, making her an iconic figure among the gods and mortals alike. Her playful nature never wavers, yet her focus remains steadfast during missions.",
+  "motto": "Swift feet, swift missions.",
+  "tags": [
+    "fox",
+    "messanger",
+    "swift"
+  ],
+  "tokenId": 1492,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1492,
+    "name": "Wren",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "3ff17f963f92f7c1daab5d119c1d23767123a6526662ada0ef99110d04ecbeaf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:01.067Z"
+}

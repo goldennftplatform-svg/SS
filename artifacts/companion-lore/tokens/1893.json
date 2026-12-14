@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Jester of the Meadow",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Maple, a Maine Coon with a cream coat and amber eyes, roamed the lush gardens of Olympus, teaching the gods and mortals to find joy in simple pleasures.",
+  "fieldLog": "In the heart of the Gardens, Maple, the playful cat, can be found weaving through the meadow, often seen with a teal scarf, leaving a trail of laughter and mischievous antics.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "garden",
+    "playfulness",
+    "laughter"
+  ],
+  "tokenId": 1893,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1893,
+    "name": "Maple",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "e1392c3041d3cd466281ab4e69a0b1e516aab86cad4a0fe98d6d667703bf3130",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:37.103Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Cartographer's Pup",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born among the rolling hills of Olympus Meadow, Maple inherited the mapmaker's instincts from Nakamoto, the quiet cartographer who hid the first map inside a block.",
+  "fieldLog": "Often seen sniffing around ancient ruins, Maple's keen nose uncovers hidden paths and forgotten territories in the meadows.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "maps",
+    "hiking",
+    "explorer"
+  ],
+  "tokenId": 1025,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1025,
+    "name": "Maple",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "17ee2c682a25a8e1b7eccb4a1de932630d77581d8a06283d116455d58e6a53bc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:24.775Z"
+}

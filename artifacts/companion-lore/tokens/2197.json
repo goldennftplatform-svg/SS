@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "The Orange Sun",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Mochi roamed the Golden Acropolis, a curious tabby cat with green eyes, often seen sunbathing atop marble temples. His playful nature and keen intelligence made him a beloved figure among the companions.",
+  "fieldLog": "Found lounging atop a marble temple, Mochi’s cream coat and green eyes make him a striking sight. His playful demeanor and keen intellect suggest he has much to share with those who seek his company.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "tabby",
+    "golden acropolis"
+  ],
+  "tokenId": 2197,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2197,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "0ccdf32b1abe9958d4784e5477e4f9c82e0a5f6845d148cec0e11991a6670fa9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:39.446Z"
+}

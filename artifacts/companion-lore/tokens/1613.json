@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Courier of the Dawn",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Quill, a rare husky with a charcoal coat, was born under the golden light of the Acropolis. His steadfast nature and piercing green eyes make him a loyal companion and messenger.",
+  "fieldLog": "Quill, the silver courier, has been seen delivering messages at dawn across the Golden Acropolis. His swift and reliable nature makes him a trusted messenger among the gods and mortals alike.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "Messenger",
+    "Dawn",
+    "Reliable"
+  ],
+  "tokenId": 1613,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1613,
+    "name": "Quill",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "6ce8ec7f89cfe78c70d4ff44258a5b94ec417ede2427ce006f120679cc26d448",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:55.328Z"
+}

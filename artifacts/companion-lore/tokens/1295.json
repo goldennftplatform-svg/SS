@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Maple-Eyed Hare",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Willow, a curious Dutch rabbit with maple fur, roamed the Golden Acropolis, seeking hidden treasures and forgotten myths. Her blue eyes sparkled with wonder as she ventured into the ancient ruins, driven by a thirst for knowledge and adventure.",
+  "fieldLog": "In the heart of the Golden Acropolis, Willow's keen curiosity often led her to uncover ancient artifacts and lost secrets, making her a guardian of the Acropolis's hidden lore.",
+  "motto": "Seek and find, tale by tale.",
+  "tags": [
+    "curious",
+    "adventure",
+    "mythology"
+  ],
+  "tokenId": 1295,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1295,
+    "name": "Willow",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Rabbit",
+    "breed": "Dutch",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "b4563af7a9a88620eabef04a3c21f742a5bd32826e200d2c1963ab7bb08a672e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:02.421Z"
+}

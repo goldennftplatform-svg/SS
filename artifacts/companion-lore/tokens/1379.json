@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Liquidity Frog",
+  "domain": "Moonlit Pond",
+  "temperament": "bold",
+  "origin": "Born in the shadowed depths of the Moonlit Pond, Pepper was destined to guide lost souls and wagons back to safety.",
+  "fieldLog": "Found near the marble temple, Pepper is known for its golden coat and ginger markings, guiding lost travelers with its copper eyes.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "frog",
+    "axolotl",
+    "legendary"
+  ],
+  "tokenId": 1379,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1379,
+    "name": "Pepper",
+    "tier": "Legendary",
+    "points": 21,
+    "species": "Axolotl",
+    "breed": "Golden",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "1dbf6d4138661180453da2827254a48bad8e5568273d3ecd35b78aa80a57bb91",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:08.680Z"
+}

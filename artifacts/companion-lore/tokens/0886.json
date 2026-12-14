@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Pack Scout Shib",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Bloom, a rare Shiba with a golden coat and green eyes, was born in the lush Gardens of Olympus. Curious by nature, she roamed the meadows, turning her single bark into a chorus of lights that guided lost souls.",
+  "fieldLog": "Bloom, the pack scout, has left her mark on the Gardens with her distinctive lime collar. Her barks echo through the meadows, guiding travelers and keeping the pack's path illuminated.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "dog",
+    "olympian",
+    "scout"
+  ],
+  "tokenId": 886,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 886,
+    "name": "Bloom",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "f8d5dbb508c994899fed0656fa8ccf3a1d0f202d144fca37caf0b9f1560b4b5e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:04.841Z"
+}

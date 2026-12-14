@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Maple-Eyed Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Jasper, a golden dog with a maple coat, was found wandering the Golden Acropolis by the Olympians. Recognizing his steadfast nature, they appointed him governor, ensuring every quest was approved with his steady approval.",
+  "fieldLog": "Jasper, with his blue eyes and leather collar adorned with a bandana, is often seen pacing the marble steps of the Golden Acropolis, ready to approve any quest that comes his way.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "olympian",
+    "governor"
+  ],
+  "tokenId": 2144,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2144,
+    "name": "Jasper",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "5ef0f46fb086e0ca078b03adf547d0ec1972e2e129b35bfa031e52a1f77bf16a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:26.085Z"
+}

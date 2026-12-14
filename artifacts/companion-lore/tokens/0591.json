@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Sunlit Sentry",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Truffle was born under the golden rays of Olympus, where his coat shone like the setting sun. His eyes, bright and green, gazed steadfastly upon the world, embodying the serene wisdom of the Acropolis.",
+  "fieldLog": "Truffle, with his cream coat and green eyes, stands watch at the foot of the Golden Acropolis, his leather collar and bandana marking his place as a trusted sentinel of the domain.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Olympus",
+    "Sun",
+    "Guardian"
+  ],
+  "tokenId": 591,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 591,
+    "name": "Truffle",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "274e96e8f82ba4f9423ce2ea1122c60342ab0d3661c5d4555a78e66c36e2d2c0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:08.516Z"
+}

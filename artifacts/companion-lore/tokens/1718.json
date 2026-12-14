@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Map-Hider",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Willow, a golden dog with a cream coat, was born in the shadow of a grand marble temple. She guards the ancient maps within, ensuring they remain hidden from those who would misuse their power.",
+  "fieldLog": "Found near the Marble Steps, Willow carries the weight of history. Her steadfast nature keeps the secrets of the temple safe. A rare glimpse of her presence is a sign of great fortune.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "Marble Steps",
+    "Guardian",
+    "History"
+  ],
+  "tokenId": 1718,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1718,
+    "name": "Willow",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "50db55066a7f29255a7dcbe4af134e0ac376c7c45897197ebf0faa41bb681e6d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:24.089Z"
+}

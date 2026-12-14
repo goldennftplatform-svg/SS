@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Map-Master of the Starry Grove",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Born under the shimmering stars of the Starry Grove, Pepper was always drawn to the constellations, learning the secrets of the cosmos from the ancient trees.",
+  "fieldLog": "Pepper roams the night, collecting fragments of ancient maps and celestial lore, each piece bringing the mythic realm a step closer to enlightenment.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "maps",
+    "stars",
+    "legendary"
+  ],
+  "tokenId": 2,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2,
+    "name": "Pepper",
+    "tier": "Legendary",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Teal",
+    "accessory": "Goggles",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "be15aba3c1f424e5628006e0a04ebaa70c01a7fe0e5863e8e5fc451ace2f91dc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:46:52.176Z"
+}

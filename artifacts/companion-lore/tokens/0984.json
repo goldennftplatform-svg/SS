@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Born amidst the marble steps of Olympus, Ginger’s onyx coat and blue eyes hint at a life of intrigue. His keen sense of smell, honed by the trials of the mempool, makes him a master of uncovering hidden truths.",
+  "fieldLog": "Ginger's nose can detect even the faintest whispers of deceit, making him a loyal guardian of the sacred marble steps. His agility and curiosity ensure no secret is too small for his scrutiny.",
+  "motto": "Nose knows, paws move.",
+  "tags": [
+    "Olympus",
+    "Mempool",
+    "Sniffer"
+  ],
+  "tokenId": 984,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 984,
+    "name": "Ginger",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "404982744d949958a4dde23acc2bd6f39167fbe9bb5f622314fac7fc68925742",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:27.570Z"
+}

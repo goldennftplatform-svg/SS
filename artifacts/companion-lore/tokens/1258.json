@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Liquidity Pup",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Truffle roamed the Starry Grove, a place where the stars sprinkle magic on the ground, guiding lost souls and wagging tails. His keen nose and curious spirit led him to discover the secrets of the liquidity within the grove.",
+  "fieldLog": "Truffle's keen sense of smell helps him track down lost items and creatures in the Starry Grove, ensuring nothing gets left behind in the magical underbrush.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "Shiba",
+    "starry"
+  ],
+  "tokenId": 1258,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1258,
+    "name": "Truffle",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "a298ee633baf7e39d87ca6004a2154477398127baad4bc900b92adf86dd9f18c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:07.733Z"
+}

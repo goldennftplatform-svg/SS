@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow the Honest",
+  "epithet": "Proof of Scoop",
+  "domain": "Marble Steps",
+  "temperament": "serene",
+  "origin": "Yarrow, a dachshund of amber eyes and maple coat, was found serenely resting beneath the marble steps of a grand temple. His presence is said to bring clarity and honesty to those around him.",
+  "fieldLog": "Yarrow, with his serene demeanor, is often seen lounging near the marble temple steps. He is a reliable presence, known for his unwavering honesty and clarity of mind.",
+  "motto": "Proof of scoop, proof of heart",
+  "tags": [
+    "honesty",
+    "clarity",
+    "temple"
+  ],
+  "tokenId": 2076,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2076,
+    "name": "Yarrow",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "8752eecfb81821739fdf007d1d551137b250434ce3b23af0223352d15ecae1d3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:51.355Z"
+}

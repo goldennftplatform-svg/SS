@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Meadow Messenger",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born among the lush green meadows of Olympus, Poppy is known for her keen curiosity and boundless energy. She spends her days running through the fields, discovering new flowers and hidden treasures.",
+  "fieldLog": "Poppy's quick paws and sharp eyes ensure that no scoop is missed. Her presence in the Gardens is a constant reminder of the transient nature of beauty and the importance of timely reporting.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "Olympian",
+    "Meadow",
+    "Scoop"
+  ],
+  "tokenId": 737,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 737,
+    "name": "Poppy",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Crown",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "9453efffbb33faa456748dadbd5024faa58ce145cd9421180c6b19584b02f7db",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:35.795Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Laughing Guardian",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Pine was found in the lush gardens of Olympus, where he taught the gods to find joy in simple laughter. His presence brought light-heartedness to the stately pantheon.",
+  "fieldLog": "Pine’s playful nature endears him to the gods, often seen frolicking in the Gardens or leading impromptu games of fetch. A steadfast companion, he ensures the gods remain grounded and joyful.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "garden",
+    "playfulness"
+  ],
+  "tokenId": 463,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 463,
+    "name": "Pine",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "7123e7dfac43fc1f1c6cf68574aa3c0da2d0d62cfec0382f78848f25e1ea01fd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:05.888Z"
+}

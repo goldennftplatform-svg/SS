@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Ginger, a serene golden dog with blue eyes, was found lounging in the lush meadows of Olympus. His calm demeanor and wise gaze quickly earned him the title of the good-boy governor.",
+  "fieldLog": "Ginger, often seen with goggles, oversees the meadows with a tranquil eye, ensuring every quest is approved with his unflappable approval.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "serene",
+    "governor",
+    "approval"
+  ],
+  "tokenId": 626,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 626,
+    "name": "Ginger",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "f0f2a1abc5c349e30241994cff2addfe826e5cfe1b01dc3589fb1a51a6772b05",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:57.590Z"
+}

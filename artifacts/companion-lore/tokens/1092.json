@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Acorn was found wandering the slopes of Mount Olympus, covered in soot and with a bandana tied around its neck. The Shiba Inu quickly took to its role, ensuring that every scoop of ice cream was served with precision and integrity.",
+  "fieldLog": "Acorn, the steadfast Scoopmarshal, patrols the Golden Acropolis, ensuring that every visitor receives their ice cream with the proper block-by-block precision. A watchful guardian of tradition.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "ice cream",
+    "guardian",
+    "precise"
+  ],
+  "tokenId": 1092,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1092,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "1f8ba2c5a409d3d28bac91868eaab799120dd9712552aed492142c6ce9d54679",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:01.066Z"
+}

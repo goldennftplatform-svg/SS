@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Green Signal Guardian",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Born under the watchful eyes of the stars, Ziggy learned the art of mirth from the gods themselves. His playful nature spread laughter across Olympus, making him a beloved figure among the celestial beings.",
+  "fieldLog": "Ziggy patrols the Starry Grove, ensuring the green signal lights guide travelers safely. His presence brings joy and laughter to all who cross paths with him.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "laughter",
+    "guidance",
+    "starlight"
+  ],
+  "tokenId": 529,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 529,
+    "name": "Ziggy",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "ef8eb5cd2f093569c189c0776bb7882740908480c4856dff26552352928c38fb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:39.287Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "regal",
+  "origin": "Fig, a regal husky with a coat as golden as the Acropolis, was appointed by the gods to maintain order among the deities. His eyes, like warm copper, watch over the sacred grounds with unwavering dedication.",
+  "fieldLog": "Found patrolling the Golden Acropolis, ensuring all deities adhere to the divine code of conduct. Fig’s presence alone instills a sense of order and respect.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "order",
+    "deity",
+    "watchful"
+  ],
+  "tokenId": 47,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 47,
+    "name": "Fig",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "c3bccf526c5f136ccd2a39bdd17efa2adfd2840672f2d8aa7869869547994696",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:57.311Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Honest Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Juniper was found at the foot of the Golden Acropolis, a sage Lop rabbit with green eyes and a leather collar. Her presence was felt as a calming force, protecting the sacred grounds from chaos.",
+  "fieldLog": "Sighted at the Marble Temple during the dawn, Juniper was seen with her goggles on, ready to observe and ensure the sanctity of the area.",
+  "motto": "Honesty in the light of truth.",
+  "tags": [
+    "rabbit",
+    "sage",
+    "protector"
+  ],
+  "tokenId": 492,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 492,
+    "name": "Juniper",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "ef274249a87cade05e33e6528b85d6824ee9b830e2574fb40202b07df7e077b9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:46.780Z"
+}

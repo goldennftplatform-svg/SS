@@ -1,0 +1,38 @@
+{
+  "title": "Nori the Sage",
+  "epithet": "Good-Boy Governor",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Nori, a sage Dalmatian, was found lounging in the shadows of the Marble Steps. His wise, green eyes and calm demeanor suggested he was no ordinary dog but a guardian of ancient knowledge.",
+  "fieldLog": "Nori, the Sage of the Marble Steps, is often seen overseeing the construction of grand marble statues. His presence brings a sense of order and purpose to the bustling area.",
+  "motto": "Doge knows: order in chaos.",
+  "tags": [
+    "Marble Steps",
+    "Dalmatian",
+    "Sage"
+  ],
+  "tokenId": 307,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 307,
+    "name": "Nori",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "ac15177d62fa7dfd8b94f83c6c79a239ec0214ab1f2d8bba8c9cef18d0a9bccf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:15.347Z"
+}

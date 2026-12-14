@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Cartographer's Purr",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Dune was found wandering the mystical gardens of Olympus, his lilac coat and amber eyes hinting at a mysterious past. He now roams the meadows, always on the lookout for hidden paths and secrets.",
+  "fieldLog": "Dune's presence in the gardens is often marked by the faint scent of sage and the sound of whispered secrets. His curiosity leads him to uncover ancient maps and forgotten pathways.",
+  "motto": "Paws explore, map the unknown.",
+  "tags": [
+    "mystical",
+    "garden",
+    "navigator"
+  ],
+  "tokenId": 585,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 585,
+    "name": "Dune",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "921421937ec9609460896b59329fa897ca1f5a707a2bee92cd5c95f65e54355b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:00.105Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Masked Monk",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Jasper, a Maine Coon with a snow-white coat and copper eyes, was found wandering the meadows of Olympus. He adopted the role of the masked monk, protecting the private path through the grass from those who might seek to disrupt the peace.",
+  "fieldLog": "Jasper, the masked monk, often patrols the meadows, ensuring the path remains hidden and safe. His presence is a comforting sight to the inhabitants of Olympus who know he keeps watch over their sanctuary.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "curious",
+    "protector",
+    "masked"
+  ],
+  "tokenId": 1197,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1197,
+    "name": "Jasper",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "948d6cc8b6a12a13c176a5948830f25898a8319a16dd40226c2254433546384c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:39.269Z"
+}

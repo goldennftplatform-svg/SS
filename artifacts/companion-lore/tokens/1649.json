@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Onyx Paws",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Indigo, a shiba with onyx fur and amber eyes, was found under a starry night by the guardians of the Starry Grove. They deemed him fit to lead and protect the grove’s serenity.",
+  "fieldLog": "Indigo, with his calm demeanor, has been spotted patrolling the Starry Grove, ensuring the peace and tranquility of the celestial environment.",
+  "motto": "Doge knows: peace through patience.",
+  "tags": [
+    "serene",
+    "dog",
+    "shiba"
+  ],
+  "tokenId": 1649,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1649,
+    "name": "Indigo",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "f877e1a42cebad311c94b263ff428ed4b1c3d3cecff9fa7b2e5b46e82fcb14d9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:46.968Z"
+}

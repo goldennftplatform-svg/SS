@@ -1,0 +1,38 @@
+{
+  "title": "Nori, the Honest Paws",
+  "epithet": "Oracle of the Mythic Aura",
+  "domain": "Mythic Aura",
+  "temperament": "serene",
+  "origin": "Nori, born under the watchful gaze of the gods, has always been a beacon of truth in the kennel, his tuxedo coat a symbol of his rare and revered status.",
+  "fieldLog": "Nori, with his copper eyes and leather collar, is often seen pacing the halls of the Mythic Aura, his presence a silent reminder of the immutable truths that guide the companions.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "mythic",
+    "truth",
+    "gaze"
+  ],
+  "tokenId": 1064,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1064,
+    "name": "Nori",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "0e19c3c7e161f5c093a7b5852f0a875e414fbffada7e3dfb86ad0665876ae0be",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:20.047Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Pack Scout Shib",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Waffles, a terrier with a maple pattern, roamed the Starry Grove, using his speed and wit to guide the companions through the night. His amber eyes and quick bark became a beacon of hope and reassurance.",
+  "fieldLog": "Waffles, the pack scout, uses his playful demeanor and keen senses to navigate the Starry Grove, turning a single bark into a guiding light for all who follow.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "speed",
+    "guidance",
+    "night"
+  ],
+  "tokenId": 1909,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1909,
+    "name": "Waffles",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "4002f6fbf0fcace60336255ba66c1048db8d54d245d7428e16774bd019acc3ef",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:59.394Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Maple Whisker",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Willow, a shiba with a maple coat, was found wandering the Golden Acropolis. She possesses a keen curiosity, often sniffing around the marble steps and gardens, much to the amusement of the gods.",
+  "fieldLog": "Willow's keen nose led her to uncover an ancient laurel hidden beneath the marble temple, adding it to her collection of treasures.",
+  "motto": "Nose knows, tail wags.",
+  "tags": [
+    "curious",
+    "shiba",
+    "maple"
+  ],
+  "tokenId": 1465,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1465,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "a1913304a392d4c768bd7d67ccdc0208a69ea1657c2cb351ca8ec70d080fabfe",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:20.525Z"
+}

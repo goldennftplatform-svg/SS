@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Proof of Scoop",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Fern, a serene corgi with a maple coat, was born under the glow of the moonlit pond. Her calm demeanor and sharp instincts make her the perfect guardian of the pond’s secrets.",
+  "fieldLog": "Witnessed the guardianship of lost wags, ensuring they always return home safely. Fern’s presence is a beacon of tranquility and trust in the pond’s ecosystem.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "serene",
+    "guardian",
+    "pond"
+  ],
+  "tokenId": 1566,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1566,
+    "name": "Fern",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "3d9276625b2ebce90cdd5785470f7c85c01015eb6f854d4d6cd3cd2e0c9d77db",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:49.023Z"
+}

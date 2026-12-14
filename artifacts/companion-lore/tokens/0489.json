@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia the Sniffer",
+  "epithet": "the Nose of the Network",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Zinnia, a dapple-coated dachshund, was born under the cascade of the setting sun, where the light of Olympus and the glow of the blockchain intertwine. Her copper eyes and leather collar mark her as a guardian of truth, sniffing out the digital shadows of mischief and deceit.",
+  "fieldLog": "Her keen sense of smell leads her to the heart of the mempool, where she uncovers the foul stench of corrupted transactions. Zinnia's bravery and curiosity ensure the purity of the network's transactions.",
+  "motto": "Sniff out the truth",
+  "tags": [
+    "dog",
+    "dachshund",
+    "nose"
+  ],
+  "tokenId": 489,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 489,
+    "name": "Zinnia",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "509369038540b68d296759116cfe42acdc063a5022ed0c8d1ecbbd15bd4ec16f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:42.358Z"
+}

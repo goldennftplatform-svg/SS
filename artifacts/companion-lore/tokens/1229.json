@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Onyx Ambers",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Hazel roamed the lush gardens of Olympus, her onyx coat and amber eyes marking her as a loyal guardian of the sacred meadows.",
+  "fieldLog": "Spotter of hidden treats in the gardens, Hazel's keen nose leads her to the best morsels.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "gardens",
+    "onyx",
+    "amber"
+  ],
+  "tokenId": 1229,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1229,
+    "name": "Hazel",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "dfa011fde7d98c6d3a036b9e1f4674687577477bbb89c9e7229e91f809d39894",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:24.218Z"
+}

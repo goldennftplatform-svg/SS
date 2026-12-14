@@ -1,0 +1,38 @@
+{
+  "title": "Quill the Pack Scout",
+  "epithet": "The Thousand-Headlight Bark",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born under the silvery glow of the moon, Quill was destined to be the pack scout. His playful nature and sharp wit allowed him to turn a single bark into a thousand headlights, guiding his companions through the darkest of nights.",
+  "fieldLog": "Quill's playful antics often lead him to discover hidden paths and secrets in the moonlit forests. His Laurel accessory ensures he is always ready to share his discoveries with the pack.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "scout",
+    "rabbit",
+    "moonlit"
+  ],
+  "tokenId": 622,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 622,
+    "name": "Quill",
+    "tier": "Legendary",
+    "points": 21,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "cd6b276a262fef955fea3f67e79bc13639b8e607f246d8b563a64fb63061d01d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:51.941Z"
+}

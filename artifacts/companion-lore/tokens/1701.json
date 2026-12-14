@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Silver Messenger",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Jasper was born in the verdant fields of Olympus Meadow, where he honed his loyalty and reliability under the watchful eyes of the gods. His role as the silver courier ensures that messages travel swiftly and securely, earning him the epithet 'Silver Messenger.'",
+  "fieldLog": "Jasper has delivered countless messages across the domains, ensuring that no important missive is ever delayed. His unwavering dedication is a testament to his steadfast nature.",
+  "motto": "Silver courier, heart of gold.",
+  "tags": [
+    "loyalty",
+    "reliability",
+    "dispatch"
+  ],
+  "tokenId": 1701,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1701,
+    "name": "Jasper",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "23119fd62df6bc0c0c41becde9f1bab309c040bd7109bc1615f9e7eb18317b04",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:59.783Z"
+}

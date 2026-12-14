@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Mirthkeeper of Olympus",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Wren hails from the verdant Olympus Meadow, where laughter and play are as natural as the morning dew. A lop-eared rabbit with snow-white fur and amber eyes, Wren was once a simple meadow rabbit. However, after a chance encounter with a mischievous green signal, Wren learned the power of laughter and became the keeper of Olympus' playful spirit.",
+  "fieldLog": "Wren's presence in the Gardens brings joy and laughter, ensuring that even the most solemn of moments are lightened by the rabbit's whimsical nature and cheerful companionship.",
+  "motto": "Mirth first, order last",
+  "tags": [
+    "play",
+    "laughter",
+    "merriment"
+  ],
+  "tokenId": 12,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 12,
+    "name": "Wren",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "74c32365af47619e985c72f6e382eb3800993d336818884cbd95e468e534fc8d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:06.671Z"
+}

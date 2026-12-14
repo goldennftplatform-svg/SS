@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Mapmaster",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Sorrel is a Dutch rabbit with a ginger coat and green eyes, found near the ancient marble steps of a forgotten temple. Her golden collar and playful scarf hint at her adventurous spirit.",
+  "fieldLog": "Sorrel, the Mapmaster, was discovered near the marble steps of an ancient temple, her scarf fluttering in the breeze. Her presence suggests a cartographic mind, possibly hiding secrets within her scarf.",
+  "motto": "Maps are destiny.",
+  "tags": [
+    "map",
+    "rabbit",
+    "adventure"
+  ],
+  "tokenId": 1289,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1289,
+    "name": "Sorrel",
+    "tier": "Epic",
+    "points": 15,
+    "species": "Rabbit",
+    "breed": "Dutch",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "88dd12874407fd9d8f651b7bb218b18a4002759ceef3e8f56076a0c4b85feec6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:53.586Z"
+}

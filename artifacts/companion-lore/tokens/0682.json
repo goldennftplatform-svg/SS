@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "River Runner",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Born under the shadow of the marble temple, Wren was destined to be a cat of many tales, known for her playful spirit and quick wit.",
+  "fieldLog": "Wren is often seen scurrying across the marble steps, leaving a trail of whispers and giggles in her wake. Her playful nature ensures that no secret is too hidden from her keen, blue eyes.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cats",
+    "playful",
+    "marble"
+  ],
+  "tokenId": 682,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 682,
+    "name": "Wren",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "771e86e001a4b1201730aaf5058b5504eeef8901e0a81a4c1f91ccdbf22ec743",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:16.829Z"
+}

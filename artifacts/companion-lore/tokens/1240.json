@@ -1,0 +1,38 @@
+{
+  "title": "Fig the Siamese",
+  "epithet": "Meadow Mouser",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the sunlit meadows of Olympus, Fig explores the gardens and fields with an inquisitive nature, always seeking new adventures and hidden treasures.",
+  "fieldLog": "Fig, with its ginger coat and amber eyes, prowls the meadows, often leading the companions to forgotten treasures buried beneath the grass.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "cat",
+    "siamese",
+    "olympus"
+  ],
+  "tokenId": 1240,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1240,
+    "name": "Fig",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "e5eea6855f474187329dcfb46a06e7f42834acde37c3cba773f3fed707319e1f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:40.706Z"
+}

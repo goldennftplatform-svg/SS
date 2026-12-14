@@ -1,0 +1,38 @@
+{
+  "title": "Hazel the Oinker",
+  "epithet": "Sniffer of the Meadow",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Hazel roamed the lush meadows of Olympus, her keen sense of smell leading her to uncover the truth behind every transaction.",
+  "fieldLog": "Hazel’s keen nose helps her detect deceit and corruption, making her a trusted companion in the gardens of Olympus.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "curiosity",
+    "truth",
+    "mysteries"
+  ],
+  "tokenId": 126,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 126,
+    "name": "Hazel",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "30b20f0691890ea012497e0e5d772e0cf457b0a38b91ad5c84c7f2affa2778e3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:55.085Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Onyx Guardian",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Basil, a sphinx cat with onyx fur, was entrusted by the gods to watch over the sacred path through the meadows of Olympus. His blue eyes, sharp senses, and leather collar make him a formidable protector.",
+  "fieldLog": "Basil's keen eyes and onyx fur help him blend into the shadows, making him a master of observation and defense in the meadow. His presence ensures the safety of those who follow the private path.",
+  "motto": "No rug pulls in the meadow.",
+  "tags": [
+    "guardian",
+    "cat",
+    "sphinx"
+  ],
+  "tokenId": 658,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 658,
+    "name": "Basil",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "4194a6a9e53f7921e96f97bb93534b558d4868335e8aa2890510b6a91fec8b8d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:43.487Z"
+}

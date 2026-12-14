@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Garden Guardian",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Bloom roamed the lush gardens of Olympus, where the flowers whispered secrets of the earth and the trees held stories of the gods. His presence brought peace and prosperity to the meadows, earning him the title of Garden Guardian.",
+  "fieldLog": "Bloom’s serene presence calms the wildest of storms and nurtures the growth of rare, magical blooms. His bandana marks his role as a protector of the Gardens.",
+  "motto": "Peace blooms where Bloom roams.",
+  "tags": [
+    "garden",
+    "peace",
+    "bloom"
+  ],
+  "tokenId": 483,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 483,
+    "name": "Bloom",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "f2687f3e7903489a2de683c42aeb7678d9348491f71ea901b6555d639847dac5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:33.735Z"
+}

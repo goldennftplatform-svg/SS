@@ -1,0 +1,38 @@
+{
+  "title": "Kite",
+  "epithet": "Wagmaster of the Waves",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Kite, a rare terrier with a crown of gold, roams the Moonlit Pond. His playful spirit and keen sense of direction ensure that no wag is left unaccounted for in the shimmering water’s embrace.",
+  "fieldLog": "Spot Kite, the playful terrier with a crown, bounding across the Moonlit Pond. His presence brings laughter and ensures every lost wag is returned to safety.",
+  "motto": "Wags always find their way home.",
+  "tags": [
+    "terrier",
+    "playful",
+    "Moonlit Pond"
+  ],
+  "tokenId": 422,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 422,
+    "name": "Kite",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "375719695103d4b8428eeb056b564c417e26d3c0ed2593ddb133b988dfcb5a17",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:06.069Z"
+}

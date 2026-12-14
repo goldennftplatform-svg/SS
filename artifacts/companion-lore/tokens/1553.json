@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Map-Hider",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Willow roamed the vast gardens of Olympus, where the tales of the gods and heroes were etched in every leaf and stone. Her blue eyes, like the sky on a clear day, held secrets of ancient maps and hidden treasures.",
+  "fieldLog": "In the lush meadows, Willow often leads fellow companions on quests to uncover lost maps and artifacts, her lilac coat blending with the flowers she navigates.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "map",
+    "treasure",
+    "garden"
+  ],
+  "tokenId": 1553,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1553,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "296ef3a13fac77aac551df642ca498690a5f92a8c1211ffe51c12ee9a39bb1b8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:29.542Z"
+}

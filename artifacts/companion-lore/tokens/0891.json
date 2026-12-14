@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "River's Herald",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the heart of Olympus Meadow, Waffles was found by the riverbanks, where he would often frolic and fetch the messages of the gods. His green eyes and ginger coat made him a unique sight among the meadow's residents.",
+  "fieldLog": "Waffles, the curious poodle, roams the meadow, fetching messages and delivering them swiftly. His presence is a beacon of mischief and loyalty.",
+  "motto": "Swiftly fetch, faithfully deliver.",
+  "tags": [
+    "meadow",
+    "poodle",
+    "messenger"
+  ],
+  "tokenId": 891,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 891,
+    "name": "Waffles",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "1f213323eea53556170484e486ffb298f99c0cce7e991c3c20e39c6b3a30745c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:12.216Z"
+}

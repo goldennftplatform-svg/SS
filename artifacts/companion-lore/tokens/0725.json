@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Cedar was born in the heart of Olympus Meadow, where he quickly earned the trust and approval of the gods. His steadfast nature and clean hands ensured he rose through the ranks to become the governor, overseeing every quest with a regal yet playful demeanor.",
+  "fieldLog": "Found wandering the Golden Acropolis, Cedar’s presence is as calming as it is commanding. His copper eyes and ginger coat make him stand out, but it’s his approval that truly matters here.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "dog",
+    "husky",
+    "olympian"
+  ],
+  "tokenId": 725,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 725,
+    "name": "Cedar",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "8ae366b85aaaec2208693aa2725d72630fc334ed30885c381646885ab29425ae",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:19.162Z"
+}

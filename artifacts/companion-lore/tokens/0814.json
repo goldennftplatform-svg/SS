@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Hazel, a sphynx cat with cream fur, was born at the foot of a marble temple. Her agility and curiosity led her to become the river runner, delivering news with her swift paws.",
+  "fieldLog": "Hazel, the sphynx cat with cream fur and amber eyes, dashes through the Golden Acropolis, her gait swift and playful, ensuring the timely delivery of important news.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "sphynx",
+    "news"
+  ],
+  "tokenId": 814,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 814,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "f020590f20a166c1fa1bad42d37f03ba208ab0fde3fda3db567b67e378a7d6c6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:22.776Z"
+}

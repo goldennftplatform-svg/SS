@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Oracle of the Pack",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Sage was born beneath the marble temple of the gods, where the echoes of wisdom and ancient knowledge resonate. His amber eyes, like polished amber, hold the secrets of the universe, waiting to be shared.",
+  "fieldLog": "Sage, with his serene presence, often prowls the golden acropolis, his steps quiet and deliberate, always seeking the next wisdom to impart to the companions. His spirit is a beacon of calm and clarity.",
+  "motto": "Wisdom whispers in the wind.",
+  "tags": [
+    "wisdom",
+    "serenity",
+    "oracle"
+  ],
+  "tokenId": 2054,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2054,
+    "name": "Sage",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "7bc13ad5a7bfd81036fdc3b1c30f45eb5b836e7c3a0a9923254a5a30a29e5845",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:20.991Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "The Oinker",
+  "domain": "Starry Grove",
+  "temperament": "watchful",
+  "origin": "Pepper, a charcoal-coated Pug, patrols the Starry Grove with keen eyes and a nose for mischief. His alert demeanor and sharp senses make him a guardian of the grove's tranquility.",
+  "fieldLog": "Pepper's keen nose can sniff out trouble before it blooms. His watchful presence keeps the Starry Grove safe from any lurking dangers.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "watchful",
+    "mischief",
+    "guardian"
+  ],
+  "tokenId": 478,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 478,
+    "name": "Pepper",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "2602e143a3c369541e6ce157faa6a940e598cd90950d15f79e8e5e752c274fb8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:26.971Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Pack Scout Shib",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Truffle, a ginger dachshund, roamed the golden acropolis with an insatiable curiosity, turning a single bark into a chorus of lights that led the way for the gods.",
+  "fieldLog": "Truffle’s cascade sunset coat shines under the golden acropolis’s light, making him a beacon for adventurers seeking the path of enlightenment.",
+  "motto": "One bark, a thousand lights.",
+  "tags": [
+    "dog",
+    "curiosity",
+    "guidance"
+  ],
+  "tokenId": 248,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 248,
+    "name": "Truffle",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "e8371c5ec6b061df9d963992f97e57de483bdad117158da51586fed892e4474e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:51.653Z"
+}

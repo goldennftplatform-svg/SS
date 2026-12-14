@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Liquidity Sprite",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Pebble was born under the glow of the moon in the tranquil waters of Olympus Meadow, where he plays and guides stray feline paws back to their homes.",
+  "fieldLog": "Spotted near the shimmering waters, Pebble can be seen leading lost Siamese cats back to safety, his star charm twinkling as he navigates the night.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "cat",
+    "moonlit",
+    "guidance"
+  ],
+  "tokenId": 1731,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1731,
+    "name": "Pebble",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "834014fc30d00dad70010b519f84874ddeeb75d15b9a8536317a4d80ccab7ea4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:42.604Z"
+}

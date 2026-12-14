@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Scoopmarshal",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Indigo is a Corgi who roams the Starry Grove, ensuring that every scoop of ice cream is measured with the utmost fairness and honesty. His green eyes gleam with a sense of calm and justice, making him the block-by-block keeper of the grove.",
+  "fieldLog": "Indigo patrols the Starry Grove, ensuring every scoop of ice cream is distributed fairly. His presence brings a sense of tranquility and honesty to the grove's residents.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "justice",
+    "ice cream",
+    "stargazer"
+  ],
+  "tokenId": 2181,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2181,
+    "name": "Indigo",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "a25a555cbb40d86365463a7b6dae79679d756f925218b1f618e7fbcce00f0857",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:16.873Z"
+}

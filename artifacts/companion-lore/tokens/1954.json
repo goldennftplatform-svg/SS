@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Silver Courier",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Maple, a dachshund with onyx fur, was born in the heart of a marble temple, destined to deliver messages swiftly and accurately.",
+  "fieldLog": "Maple's green eyes shine with determination as she dashes through the marble steps, ensuring every message reaches its destination without delay.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "courier",
+    "swift",
+    "temple"
+  ],
+  "tokenId": 1954,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1954,
+    "name": "Maple",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "a2ec69846d49f0148f248b36fd6ea67e19906511b52a073c84f9be963dccca24",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:01.905Z"
+}

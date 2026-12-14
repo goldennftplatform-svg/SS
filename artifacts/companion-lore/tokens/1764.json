@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Liquidity Rabbit",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Yarrow, an epic Angora rabbit with a lilac coat and piercing blue eyes, was born in the grand marble temple of the Moonlit Pond. Legend has it, his quick paws ensure that every lost wag is returned home, making him the guardian of Pond’s liquidity.",
+  "fieldLog": "Spot Yarrow near the ancient marble temple in the Moonlit Pond. His playful nature and keen sense of direction make him a valuable guide for adventurers seeking lost items or treasures.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "rabbit",
+    "angora",
+    "moonlit"
+  ],
+  "tokenId": 1764,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1764,
+    "name": "Yarrow",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Rabbit",
+    "breed": "Angora",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "e1089a37f413d11475d7931c15c3c403e4c1c8c4a225148d38ffaf44b4848238",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:31.127Z"
+}

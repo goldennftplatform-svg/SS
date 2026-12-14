@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Liquidity Lop",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Truffle, a serene lop rabbit with a maple coat and golden collar, resides in the tranquil waters of the Moonlit Pond. Her gentle nature and keen sense of direction ensure the safety and well-being of all who seek her assistance.",
+  "fieldLog": "Truffle, the serene liquidity lop, has been observed guiding lost wag messages back to their intended recipients in the depths of the Moonlit Pond. Her presence is a calming force for all who encounter her.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "rabbit",
+    "meadow",
+    "pond"
+  ],
+  "tokenId": 1786,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1786,
+    "name": "Truffle",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "c1110cdb2810de6a5aaa7a4516a6a13adfbf4594f869629d67fc3bcbad7d795b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:02.988Z"
+}

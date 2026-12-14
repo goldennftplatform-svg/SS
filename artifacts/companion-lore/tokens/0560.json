@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "The Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Juniper was found as a pup beneath the marble steps of the Acropolis, his ginger coat and amber eyes a stark contrast against the ancient stones. The priests, recognizing his noble lineage, raised him to be a guardian of the sacred site.",
+  "fieldLog": "Spot Juniper patrolling the Golden Acropolis. His star charm twinkles in the light, a beacon of hope and approval for all who seek his blessing.",
+  "motto": "Doge knows: approval granted.",
+  "tags": [
+    "dog",
+    "shiba",
+    "marble"
+  ],
+  "tokenId": 560,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 560,
+    "name": "Juniper",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "c28b3691c67f10ab878c40f04b6be243bd4903fb305326d8a63c6982119102e1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:23.289Z"
+}

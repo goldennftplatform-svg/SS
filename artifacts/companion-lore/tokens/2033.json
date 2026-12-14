@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Ginger Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Cinder, a dachshund with ginger fur, roamed the Golden Acropolis, watching over the marble temple's sacred grounds. His keen eyes and steady gait made him an ideal protector of the ancient site.",
+  "fieldLog": "Cinder, the watchful guardian of the Golden Acropolis, is often seen patrolling the marble temple's perimeter, ensuring the safety of its historic treasures.",
+  "motto": "Guardian of the sacred stones.",
+  "tags": [
+    "dog",
+    "protective",
+    "marble"
+  ],
+  "tokenId": 2033,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2033,
+    "name": "Cinder",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "67e09812609b44aa5f5df7f5873f218b860f816c7cd93a423390d6338e2aa8c6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:51.812Z"
+}

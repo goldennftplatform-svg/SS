@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Liquidity Bandit",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Fern was found in the misty glades of Olympus Meadow, a raccoon with a knack for collecting shiny trinkets. Her mischievous nature and keen eyesight made her the perfect guide for lost treasures.",
+  "fieldLog": "Fern's scarf, adorned with a leather collar, often catches the moonlight, guiding lost raccoons and other creatures back to safety in the Moonlit Pond.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "playful",
+    "mischievous",
+    "guiding"
+  ],
+  "tokenId": 488,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 488,
+    "name": "Fern",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "39330b4b10fb4d80405226babd9335704dc4a83fc0d64054d2bdac77799ea871",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:40.669Z"
+}

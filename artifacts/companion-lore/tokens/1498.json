@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Whiskered Watcher",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Indigo roamed the Golden Acropolis, observing the bustling gods and mortals below. His tuxedo coat and cream markings made him a sight to behold, blending seamlessly into the marble surroundings.",
+  "fieldLog": "Indigo was spotted napping under an olive tree in the heart of the Golden Acropolis, his amber eyes always alert, as if mapping the unseen paths of Olympus.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "watchful",
+    "tuxedo",
+    "amber"
+  ],
+  "tokenId": 1498,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1498,
+    "name": "Indigo",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "7864598196f64612d4f5ba1df67d15bfa13a10c9d18d289ed44ac3179c938a27",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:10.155Z"
+}

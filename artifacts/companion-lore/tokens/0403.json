@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Sphynx of the Starry Grove",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Ziggy roams the Starry Grove, a mischievous Sphynx cat with a penchant for unraveling the mysteries of the night sky.",
+  "fieldLog": "Witnessed Ziggy perching atop a fallen oak, gazing at the stars with a curious gleam in his blue eyes, as if deciphering celestial messages.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "starry",
+    "sphynx",
+    "curious"
+  ],
+  "tokenId": 403,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 403,
+    "name": "Ziggy",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "c541538f06aef4482ec1ff5953c892498d7dd1e8ecf1398a624639f0349ab671",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:37.880Z"
+}

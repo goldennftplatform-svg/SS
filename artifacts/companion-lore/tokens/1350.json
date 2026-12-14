@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Meadow Mischief",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Born amidst the vibrant wildflowers of Olympus Meadow, Opal's playful nature ensures the puppies' spirits remain bright and curious.",
+  "fieldLog": "Often seen frolicking in the fields, Opal's presence is marked by a joyful spirit and a mischievous twinkle in her amber eyes.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Gardens",
+    "Playful",
+    "Mischief"
+  ],
+  "tokenId": 1350,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1350,
+    "name": "Opal",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "2be7db59c9cfeacfa6b75fc5cde0ba5c6430f60ac1988f9daac0e50cb6d2ecb9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:25.130Z"
+}

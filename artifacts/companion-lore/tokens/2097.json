@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Morning Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Truffle, a curious tabby with a lilac coat, roams the golden terraces of Olympus, delivering messages that sparkle with wit and wisdom.",
+  "fieldLog": "Truffle, the silver courier of the Golden Acropolis, ensures that every message, no matter how trivial, is delivered with a dash of mischief and a touch of elegance.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "messenger",
+    "wit",
+    "mischief"
+  ],
+  "tokenId": 2097,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2097,
+    "name": "Truffle",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "84d0785af127769d5daade2c4db09dd2c755a2fa3a827d574c78a82b8a24ade3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:20.028Z"
+}

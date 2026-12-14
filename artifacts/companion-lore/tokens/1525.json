@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Silver Courier",
+  "domain": "Mythic Aura",
+  "temperament": "steadfast",
+  "origin": "Ziggy, a Golden Sage-coated dog, was chosen by the gods to deliver messages across Olympus, ensuring no missives were ever delayed.",
+  "fieldLog": "Ziggy, the Silver Courier, has been seen dashing through the halls of the Golden Acropolis, his blue eyes focused and unyielding.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "mythic",
+    "golden",
+    " courier"
+  ],
+  "tokenId": 1525,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1525,
+    "name": "Ziggy",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "7d22788ac2e8d83f8b3409f90c4eaa79e569607134368c22c22bc9350c7163f3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:49.747Z"
+}

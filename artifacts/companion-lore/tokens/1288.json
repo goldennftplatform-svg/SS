@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Green Keeper",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Olive, a corgi with a snow-white coat and amber eyes, was once a mere pup in Olympus Meadow. She quickly learned to control the flow of laughter, earning her the title of Green Keeper.",
+  "fieldLog": "Olive, a playful corgi, keeps the peace and laughter in Olympus Meadow. Her lime collar and bandana are familiar sights to all who visit the Gardens.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "dog",
+    "corgi",
+    "gardens"
+  ],
+  "tokenId": 1288,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1288,
+    "name": "Olive",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "edbcf0dcd0406394cfb9eaefabf65f1f82830814ced1e32a00159400da1fae11",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:52.147Z"
+}

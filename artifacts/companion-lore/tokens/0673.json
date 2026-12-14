@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Mapmaker",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Quill roamed the meadows of Olympus, leaving behind a trail of maps that guided heroes and deities alike through the mythic lands.",
+  "fieldLog": "Quill’s maps are not just blueprints; they are imbued with the wisdom of the meadows, guiding adventurers with unwavering accuracy.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "maps",
+    "meadows",
+    "wisdom"
+  ],
+  "tokenId": 673,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 673,
+    "name": "Quill",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "7c5bd764d754c87e520c7313820f22342a03ae6641448f63ddaf52b5b3a6e48c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:04.549Z"
+}

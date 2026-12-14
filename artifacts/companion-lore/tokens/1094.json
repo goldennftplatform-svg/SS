@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Oinker of the Mempool",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Moss, a rare calico cat with an onyx coat and amber eyes, was found sunbathing on the marble steps of Olympus. Legend has it, he was chosen by Zeus himself to ensure the purity of the mempool.",
+  "fieldLog": "Moss, with his lime collar and crown, roams the Golden Acropolis, sniffing out corrupt transactions with his keen sense of smell. His presence ensures the integrity of the digital realm.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "calico",
+    "mempool"
+  ],
+  "tokenId": 1094,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1094,
+    "name": "Moss",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Crown",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "f9d05fb4f4c6e09e3be1b16530f7671f960f48ac71b1e3287fbf5f71a42250c4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:04.036Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Truffle roams the verdant fields of Olympus Meadow, delivering news and gossip with unparalleled speed. Known for his golden coat and sharp blue eyes, he ensures that every tale reaches its destination before the sun sets.",
+  "fieldLog": "Truffle dashes through the meadows, ensuring that the latest news reaches the Olympians before the nightfall. His playful nature and keen sense of smell make him the perfect messenger.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "messenger",
+    "news",
+    "playfulness"
+  ],
+  "tokenId": 176,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 176,
+    "name": "Truffle",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Golden",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "55e29575809a2284f9ff57d2eab4f48ea49a815e60d8b5503eb3f0f3a9911eb7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:08.281Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Pine, a rare Maine Coon with a unique coat of cream and odd eyes, was found wandering the Golden Acropolis. His eyes, one blue and one green, seem to see beyond the mortal realm, making him a guardian of the sacred grounds.",
+  "fieldLog": "Pine, the watchful guardian of the Golden Acropolis, has been seen patrolling the cascade sunset background, ensuring no intruders or dark forces threaten the sanctity of the domain.",
+  "motto": "Eyes on the horizon, paws on the path.",
+  "tags": [
+    "guardian",
+    "odd eyes",
+    "maine coon"
+  ],
+  "tokenId": 1897,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1897,
+    "name": "Pine",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Cream",
+    "eyes": "Odd Eyes",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "7d1202a5c9cffd5d7ce1b1a3184da9195a0671d7bae8658820377f785efa7135",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:42.604Z"
+}

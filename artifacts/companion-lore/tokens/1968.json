@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Governor's Pup",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born in the shadow of the Golden Acropolis, Zinnia inherited the wisdom and governance of her ancestors, guiding the realm with a calm and unyielding resolve.",
+  "fieldLog": "Observed in the bustling markets, Zinnia maintains order with a steady gaze, ensuring the prosperity of the Golden Acropolis through her unwavering dedication.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "shiba",
+    "onix"
+  ],
+  "tokenId": 1968,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1968,
+    "name": "Zinnia",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "71acd958db45d3ddf3005ef9485868766dda15ddd006b12ca9c09e85d3cf2ea5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:22.000Z"
+}

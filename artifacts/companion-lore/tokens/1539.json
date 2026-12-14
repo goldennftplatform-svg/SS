@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Governing Zen",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Opal was found in the gardens of an ancient acropolis, her ginger coat shimmering under the golden light. She quickly became the governor's pet, known for her calm and collected demeanor.",
+  "fieldLog": "Spot Opal lounging in the cascading gardens, her serene presence and green eyes a sight to behold. Her approval is sought for every quest, for she is the good-boy governor's trusted advisor.",
+  "motto": "Doge knows: peace in every step.",
+  "tags": [
+    "governor",
+    "zen",
+    "garden"
+  ],
+  "tokenId": 1539,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1539,
+    "name": "Opal",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "eb62a1f0b782ac4902b059a333863ca77fa11adaf375cdeb95a9c0a722370164",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:09.474Z"
+}

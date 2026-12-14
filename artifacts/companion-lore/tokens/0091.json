@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Olive patrols the Golden Acropolis, ensuring that every scoop of mythic lore is meticulously documented and verified. Her presence is a testament to the unyielding order of the Olympian realm.",
+  "fieldLog": "Olive, the serene Scoopmarshal, roams the Golden Acropolis, her green eyes always alert for any missteps in mythic record-keeping. Her crown shines like the sun, a symbol of her unwavering dedication.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "order",
+    "verification",
+    "mythology"
+  ],
+  "tokenId": 91,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 91,
+    "name": "Olive",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "3f7963ef923c00d6d2bd08022002b5f2f7068837681bdc6162b1ba29f6ea35f4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:04.377Z"
+}

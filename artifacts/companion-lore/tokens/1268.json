@@ -1,0 +1,38 @@
+{
+  "title": "Scoopmarshal",
+  "epithet": "Block-by-Block Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Hazel, a rare Siamese cat with a lilac coat and copper eyes, roamed the streets of Olympus until she found her true calling as the Scoopmarshal of the Golden Acropolis, ensuring cleanliness and order.",
+  "fieldLog": "Scoopmarshal patrols the Golden Acropolis, ensuring every scoop is properly disposed of and the streets remain pristine. Her presence is a beacon of steadfastness and cleanliness.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "cleanliness",
+    "order",
+    "patrol"
+  ],
+  "tokenId": 1268,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1268,
+    "name": "Hazel",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "7c5d76d9083986cc49837b3b4b6e7b0040e5a5fc18bd0674acc1595c231142a8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:22.360Z"
+}

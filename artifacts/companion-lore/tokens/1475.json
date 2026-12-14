@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow, the Green Signal",
+  "epithet": "Ginger Gleeful",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Born under the cascade of a sunset, Yarrow, a ginger cat with sage coat, learned to play amidst the gardens of Olympus. His playful nature and mischievous antics brought laughter to even the most serious of deities.",
+  "fieldLog": "Found frolicking among the sunflowers, Yarrow, the playful ginger cat, wears goggles and delights in the gardens' vibrant colors. His presence is a reminder to find joy in the simple pleasures.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "playful",
+    "mischievous",
+    "sage"
+  ],
+  "tokenId": 1475,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1475,
+    "name": "Yarrow",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "e0fa60a1048e029a26ec1b69dea703f56fabfd0687ed2e8e9d995e4f9a8fac2d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:35.561Z"
+}

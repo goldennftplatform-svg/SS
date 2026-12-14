@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Masked Guardian",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Saffron roamed the meadows of Olympus, curious about the secrets hidden among the flowers and the paths that led to the gods' domain. Her golden coat and copper eyes made her a beacon of wonder in the green fields.",
+  "fieldLog": "Saffron's presence in the meadows is a sign of the unknown paths and secret knowledge waiting to be discovered. Her steps are quick and sure, always leading to the next mystery.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "curious",
+    "mystical",
+    "protective"
+  ],
+  "tokenId": 2044,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2044,
+    "name": "Saffron",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Golden",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d9839b5939df901e96f44f4ae5d60ddaeabb8fdc53e54d35b025fa222a659501",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:07.068Z"
+}

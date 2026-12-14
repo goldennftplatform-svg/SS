@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Sniffer of Scandals",
+  "domain": "Marble Steps",
+  "temperament": "mischievous",
+  "origin": "Biscuit, a rare Arctic Fox, roams the hallowed Marble Steps of Olympus, seeking out the faintest whiff of corruption. His green eyes gleam with a playful yet watchful curiosity, always ready to pounce on injustice.",
+  "fieldLog": "Biscuit’s keen sense of smell has led him to the heart of several scandals, uncovering deceit and dishonesty with his swift and silent paws. A true guardian of the marble steps, he ensures justice prevails.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "fox",
+    "arctic",
+    "sniffer"
+  ],
+  "tokenId": 929,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 929,
+    "name": "Biscuit",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "a7bb2255196282619e489d6e6dbbfb3fd84422ebdd9ea7fa08e5ea4a08d6819a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:07.583Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Whiskered Witty",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Fig was found under the moonlit stars, meowing softly. His onyx coat and green eyes shone like the night sky, and he quickly became the guardian of the giggles in the Starry Grove.",
+  "fieldLog": "Spotted Fig purring contentedly, surrounded by twinkling stars. His playful nature ensures that joy and laughter spread throughout the grove.",
+  "motto": "Paws for laughter, always.",
+  "tags": [
+    "playfulness",
+    "laughter",
+    "night"
+  ],
+  "tokenId": 2014,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2014,
+    "name": "Fig",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "cc929225e5219cd374a34aa8c64ecd545f44d123674f0051bbcf70953dfc0f56",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:25.860Z"
+}

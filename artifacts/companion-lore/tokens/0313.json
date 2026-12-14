@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "The Sniffer",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Born under the watchful gaze of the stars, Cinder’s golden coat and blue eyes reflect the celestial beauty of the grove. Her keen sense of smell, inherited from her cat lineage, allows her to detect the subtlest of anomalies.",
+  "fieldLog": "Cinder prowls the Starry Grove, her nose leading her to uncover hidden truths and dispel shadows. Her presence is as mysterious as the night sky above.",
+  "motto": "Sniffing out the truth in the night.",
+  "tags": [
+    "cat",
+    "starry",
+    "detective"
+  ],
+  "tokenId": 313,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 313,
+    "name": "Cinder",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Golden",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "2b1e5ff0e764f8818e5ff0f035a8f5268f9344f381a5d9f1f8d1d521e1a057aa",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:23.777Z"
+}

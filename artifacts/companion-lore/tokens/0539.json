@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "River Swift",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Born amidst the lush Gardens of Olympus, Indigo honed its playful nature among the nymphs, racing through the meadows and waterways.",
+  "fieldLog": "Spotted sprinting across the Gardens, leaving a trail of sparkling droplets. Known for its agility and speed, Indigo is always the first to break the calm with its playful antics.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "corgi",
+    "snow"
+  ],
+  "tokenId": 539,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 539,
+    "name": "Indigo",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "Crown",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "4d0d7154f36dd3cd8557d53513eb2aad4a9a75ab5a3d9e0a6d2a1766e4d790de",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:53.070Z"
+}

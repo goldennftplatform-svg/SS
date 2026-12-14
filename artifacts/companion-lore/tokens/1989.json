@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "The Swift Protector",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Indigo was born under the watchful eyes of Olympus Meadow, where he roamed the grassy paths with a curious spirit. His keen sense of mischief and playfulness kept him always alert for adventures.",
+  "fieldLog": "Indigo, a corgi with a maple coat, is often seen bounding through the fields. His leather collar is a subtle accessory, fitting for his role as the meadow's protector.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "corgi",
+    "olympus",
+    "protector"
+  ],
+  "tokenId": 1989,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1989,
+    "name": "Indigo",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "45b4daa5d78f931f79c37955b54020b905e72eeb00120ecef68a4bf15524a42d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:51.273Z"
+}

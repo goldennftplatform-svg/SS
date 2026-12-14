@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Pug of the Lilac Dawn",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Bloom was born under the golden light of the Acropolis, where the marble steps whisper tales of ancient wisdom. His coat, a soft lilac, glows like the dawn, marking him as a rare and precious companion.",
+  "fieldLog": "Discovered playing amidst the ruins of an ancient temple, Bloom’s presence is as comforting as the first light of day. His gold collar and scarf add a touch of regal charm to his playful demeanor.",
+  "motto": "Dawn’s first light, mischief in sight.",
+  "tags": [
+    "dog",
+    "pug",
+    "lilac"
+  ],
+  "tokenId": 1262,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1262,
+    "name": "Bloom",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "aea3072ae6f388364864dc12d198ba498f49294df253c2453584c724af5d3992",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:13.399Z"
+}

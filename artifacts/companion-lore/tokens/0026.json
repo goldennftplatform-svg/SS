@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Liquidity Tabby",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Born under the glow of a marble temple, Pine's curious nature guides him in his role as a liquidity cat, ensuring every lost wag finds its way home.",
+  "fieldLog": "Observed Pine navigating the Moonlit Pond with ease, his gold collar and bandana marking his path as the legendary liquidity cat.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "cat",
+    "tabby",
+    "marble"
+  ],
+  "tokenId": 26,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 26,
+    "name": "Pine",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "3019db5c2d76a927fd5e76690561a3c742fba8ead323954b218bacda605c5ef9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:47:26.891Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Oinker of the Mempool",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Maple, a rare ginger cat with a cream coat and amber eyes, was born under the cascade sunset of Olympus. Her playful nature and keen sense of smell make her the oinker of the mempool, sniffing out bad transactions with unmatched precision.",
+  "fieldLog": "Maple's leather collar and crown accessory make her a sight to behold, but it's her ability to quickly identify fraudulent transactions that truly sets her apart. Her presence in the Golden Acropolis is both whimsical and essential.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "oinker",
+    "precision"
+  ],
+  "tokenId": 1424,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1424,
+    "name": "Maple",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Crown",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d3968d1e765a73fc789901a1b034204faba51b9b031a9e5d5a3a43c64dc5e967",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:15.489Z"
+}

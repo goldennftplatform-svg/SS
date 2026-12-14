@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Laughing Sentry",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Wren was born in the heart of Olympus Meadow, where the fields dance under the golden sun. His playful nature and keen sense of humor quickly endeared him to the gods and mortals alike.",
+  "fieldLog": "Wren, the Onyx Corgi, is often seen frolicking in the meadows, his lime collar a splash of color amidst the greenery. He is known for his mischievous spirit and the joy he brings to those who cross his path.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "mischief",
+    "laughter",
+    "meadow"
+  ],
+  "tokenId": 1805,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1805,
+    "name": "Wren",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "28f0b61a8a12f93a198335aa67347cf8ce79814ceff8754508639195f1a93909",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:30.971Z"
+}

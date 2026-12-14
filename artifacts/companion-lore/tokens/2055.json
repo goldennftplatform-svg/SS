@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Masked Monk",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Acorn was found as a kitten beneath the marble steps, with a mysterious collar adorned with lime. Legends say he was adopted by a masked monk who guards the secret path through the grass.",
+  "fieldLog": "Acorn, the tuxedo cat with onyx coat and amber eyes, roams the marble steps, ever watchful and silent. His presence is felt as a guardian of ancient knowledge.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "guardian",
+    "legend",
+    "mask"
+  ],
+  "tokenId": 2055,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2055,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "d17dc412ece2cd4a5291e3455723e086ad95b3ac4f39f870d62e4860ef099ba8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:22.334Z"
+}

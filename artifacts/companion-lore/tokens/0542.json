@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow the Scoopmarshal",
+  "epithet": "Block-by-Block Keeper",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Yarrow patrols the meadows of Olympus, ensuring that every scoop of ice cream is measured correctly and the streets remain clean. His green eyes and lime collar are his badge of honor.",
+  "fieldLog": "Found in the heart of Olympus Meadow, Yarrow ensures that the sacred balance of ice cream distribution is maintained. His presence is a testament to the importance of order and tradition.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "ice cream",
+    "order",
+    "keeper"
+  ],
+  "tokenId": 542,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 542,
+    "name": "Yarrow",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "405342a7bcf63293a493a7b2548c2cf66f408fba8be8595802813a4a34d0f8e3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:57.437Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Pond",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Ginger roamed the lush meadows of Olympus, always in search of the perfect puddle. Her curious nature led her to the tranquil waters, where she became known as the liquidity frog, guiding lost wag of cats back to their homes.",
+  "fieldLog": "Ginger's playful nature and keen sense of direction ensure that no cat is left lost in the labyrinthine paths of Olympus. Her bandana marks her as a trusted guide.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "cat",
+    "mystery",
+    "guidance"
+  ],
+  "tokenId": 1335,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1335,
+    "name": "Ginger",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Sage",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "da3cebe15789fd7cb4a7dafc89ef1241a464015488b558d9003ff4d8b62fc811",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:02.624Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Hazel roamed the verdant meadows of Olympus, where the rivers flowed freely and the flowers whispered secrets to the breeze.",
+  "fieldLog": "Hazel's fur shines with the warmth of the sun, making her a beacon in the Gardens. She ensures the timely delivery of news and gossip, keeping the Olympians well-informed.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "river",
+    "gossip",
+    "calico"
+  ],
+  "tokenId": 2090,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2090,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "ec6760104ba6f49ae0cbd6fe098968b410e2954d70fa9854dc42de90d8359fdc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:10.796Z"
+}

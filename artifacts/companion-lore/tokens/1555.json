@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Liquidity Rabbit",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Hazel, a lop-eared rabbit with a maple coat, was born in the idyllic Olympus Meadow. She was destined to become the guardian of lost wags, ensuring every wandering soul found their way back home.",
+  "fieldLog": "In the tranquil Moonlit Pond, Hazel is known for her playful nature and unwavering dedication to guiding lost wags back to safety. Her halo shines brightly, a beacon in the night.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "rabbit",
+    "halo",
+    "pond"
+  ],
+  "tokenId": 1555,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1555,
+    "name": "Hazel",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Halo",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "bff077126fe98fb1b672bb4b141476e8d2c124b9d8895b3b212b1cef64bf9cb0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:32.447Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Saffron roamed the lush Olympus Meadow, where the gods and mortals alike would leave their scoops of delicious treats. She quickly learned the importance of honesty and fairness, earning the title of Scoopmarshal.",
+  "fieldLog": "Found wandering the meadows, Saffron demonstrates a keen interest in the world around her, particularly in the distribution of treats. Her presence ensures that every scoop is accounted for and fair.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "garden",
+    "mystery",
+    "fairness"
+  ],
+  "tokenId": 1708,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1708,
+    "name": "Saffron",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "3fcc829bcac72e33e9af7a76a557788ff24f02e175c8607d6afad9b4f1183845",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:09.687Z"
+}

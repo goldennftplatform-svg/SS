@@ -1,0 +1,38 @@
+{
+  "title": "Uma the Warden",
+  "epithet": "Clean Paws",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Uma roams the hallowed Marble Steps, her odd eyes ever vigilant for signs of mischief or deceit. Her presence is a silent reminder of the sacred trust maintained within the temple's walls.",
+  "fieldLog": "In her role as the warden of the Marble Steps, Uma frequently patrols the temple grounds, her keen senses detecting even the subtlest of disturbances. Her odd eyes never stray from their task, ensuring the purity of the sanctuary.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Marble Steps",
+    "Vigilant",
+    "Warden"
+  ],
+  "tokenId": 280,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 280,
+    "name": "Uma",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "f6b7035e0e26f1d5d14cb9ac9d6a2388c173721c6726a3b07fc976f42bccba28",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:36.877Z"
+}

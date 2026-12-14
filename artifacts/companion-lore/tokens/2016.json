@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow the Scoopmarshal",
+  "epithet": "Keeper of the Blocks",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born amidst the golden light of Olympus, Yarrow was destined to safeguard the sacred scoops of Mount Olympus. His green eyes, sharp and watchful, ensured no scoop was ever mishandled.",
+  "fieldLog": "Yarrow patrols the Golden Acropolis, ensuring every scoop of ice cream is served with integrity and a touch of divine oversight.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "ice cream",
+    "scoop",
+    "Olympian"
+  ],
+  "tokenId": 2016,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2016,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "129246cf441e02cc46ef2a54eb5d7a3796fb9dc2f7e32fdf6e8e65e458f6cefe",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:28.711Z"
+}

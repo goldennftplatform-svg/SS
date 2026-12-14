@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Juniper roamed the lush meadows of Olympus, delivering news and gossip with the swiftness of a river. Her charcoal coat and amber eyes made her a beacon of curiosity among the gods and mortals alike.",
+  "fieldLog": "Witness Juniper's agility as she dashes through the Gardens, her flower accessory fluttering in her wake, ensuring no gossip goes unreported.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "gossip",
+    "swift",
+    "maverick"
+  ],
+  "tokenId": 396,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 396,
+    "name": "Juniper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "ba49bb118b2c2b610a2ddf74205a3a72cde9a93a1409e88d6d0cf321d561602f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:27.942Z"
+}

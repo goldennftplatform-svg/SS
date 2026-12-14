@@ -1,0 +1,38 @@
+{
+  "title": "Fig the Scoopmarshal",
+  "epithet": "Paws of Honesty",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Fig was born in the heart of Olympus Meadow, where the dirt paths are always clean and the scoops are always honest. As a tuxedo cat with ginger coat and copper eyes, he was destined to uphold the purity of the meadow’s traditions.",
+  "fieldLog": "Spot Fig patrolling the meadow paths, ensuring every scoop of dirt is clean and every visitor’s paws are washed. His presence is a testament to the enduring cleanliness of Olympus Meadow.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "clean",
+    "patrol",
+    "honesty"
+  ],
+  "tokenId": 960,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 960,
+    "name": "Fig",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "d303914189253f7cbc73e0d2c9a61fad840d92121b6e1b0427e5a81965c951f5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:53.151Z"
+}

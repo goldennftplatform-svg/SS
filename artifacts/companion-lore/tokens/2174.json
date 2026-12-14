@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Morning Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Lark roamed the Golden Acropolis, delivering messages that required the swiftest of paws and the most unwavering of hearts.",
+  "fieldLog": "Spot Lark darting through the Golden Acropolis at dawn, ensuring every message reaches its destination with the speed of a courier's duty.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "swift",
+    "duty",
+    "morning"
+  ],
+  "tokenId": 2174,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2174,
+    "name": "Lark",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "77b42be34863f395de47b5d8a8b5debf80929170cb1b460d160865afe8195078",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:06.953Z"
+}

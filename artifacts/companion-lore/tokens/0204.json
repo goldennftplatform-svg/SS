@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Scout of the Pack",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the heart of Olympus Meadow, Cinder was raised by the pack to be a scout. His onyx coat and piercing blue eyes make him a formidable and mysterious figure.",
+  "fieldLog": "Cinder, the Dalmatian with a mysterious onyx coat, roams the meadows, turning a single bark into a chorus of headlights. His presence is both enigmatic and reassuring.",
+  "motto": "One bark, thousand lights",
+  "tags": [
+    "pack",
+    "scout",
+    "mystery"
+  ],
+  "tokenId": 204,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 204,
+    "name": "Cinder",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "2f539b0171d18e4babc7ba4ca53535b33645359e43a4dca837212dc8f258770e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:48.932Z"
+}

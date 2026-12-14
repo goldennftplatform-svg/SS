@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Silver Courier",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born within the hallowed walls of the Marble Temple, Jasper was raised to deliver messages swiftly and accurately, ensuring the smooth operation of Olympus' most sacred rituals.",
+  "fieldLog": "Jasper's charcoal coat and green eyes make him blend into the shadows, allowing him to traverse the Golden Acropolis undetected, ensuring every message reaches its destination on time.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "courier",
+    "marble",
+    "silver"
+  ],
+  "tokenId": 1921,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1921,
+    "name": "Jasper",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "f53c72a46aff48133f4e8dbd5eeed6f014c5ca5e15e0954157325676be2a1f76",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:15.894Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Guardian of the Path",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Willow was born within the shadow of the ancient Marble Steps, where the whispers of the past and the secrets of the future intertwine. Her green eyes, like emeralds, have seen the dawn and the dusk, guiding travelers through the hallowed grounds.",
+  "fieldLog": "Willow patrols the Marble Steps with unwavering loyalty, her charcoal coat blending into the stone pathways. Her presence is a silent sentinel, ensuring the sanctity of the grounds remains unbroken.",
+  "motto": "Guardian of the Path",
+  "tags": [
+    "steadfast",
+    "guardian",
+    "Marble Steps"
+  ],
+  "tokenId": 1571,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1571,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "b531a4af62a47fa59e3488f7dc29581f0b083daf88bcf98d360876c4d17e95ce",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:56.422Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Map-Hider",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born amidst the lush fields of Olympus Meadow, Cinder was found with a mysterious map embedded in its fur, hinting at hidden treasures of the divine realm.",
+  "fieldLog": "Cinder's fur reveals an ancient map, likely left by a guardian of the meadows, marking the path to untold secrets.",
+  "motto": "Maps are destiny.",
+  "tags": [
+    "map",
+    "meadow",
+    "treasure"
+  ],
+  "tokenId": 2092,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2092,
+    "name": "Cinder",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "06f2f473ddd0027b12b0c819246ede693f74a2c142f544039da56f84a1f16a25",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:13.419Z"
+}

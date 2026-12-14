@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow the Jester",
+  "epithet": "Crowned Jester of Olympus",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Yarrow was born in the radiant halls of the Golden Acropolis, where he quickly discovered his knack for mischief and mirth. His playful nature earned him a special collar adorned with a crown, making him the jester of Olympus.",
+  "fieldLog": "Yarrow, the playful cat with a crown, roams the Golden Acropolis, bringing laughter and light to the Olympians. His sage coat and copper eyes hint at his wisdom in bringing joy to even the most serious of gods.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "jester",
+    "mischief",
+    "laughter"
+  ],
+  "tokenId": 2201,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2201,
+    "name": "Yarrow",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Sage",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Crown",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "340321f281125ce3485744967e88454e88e1fc70283b6e00bc09eb0eb07adb9e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:45.336Z"
+}

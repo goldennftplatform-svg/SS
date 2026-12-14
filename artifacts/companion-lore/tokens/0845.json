@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Masked Guardian",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Fern patrols the verdant fields of Olympus Meadow, ensuring the sacred paths remain hidden and safe from prying eyes.",
+  "fieldLog": "Spotter of intruders in the meadows, Fern's sharp eyes and agile paws keep the private trails secure.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "cat",
+    "siamese",
+    "onyx"
+  ],
+  "tokenId": 845,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 845,
+    "name": "Fern",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "fbe80bbf60d232cebb5505da0d59b5790c31ad1610c00c7e991e285ea844ff95",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:06.027Z"
+}

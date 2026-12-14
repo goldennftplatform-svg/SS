@@ -1,0 +1,38 @@
+{
+  "title": "Kite the Husky",
+  "epithet": "Courier of the Dawn",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born under the golden light of Olympus, Kite was destined to carry messages across the realms, ensuring that no dispatch was ever delayed.",
+  "fieldLog": "Witnessed by the gods, Kite’s loyal and punctual nature has made him a trusted courier, navigating the realms with unwavering dedication.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "husky",
+    "courier"
+  ],
+  "tokenId": 2108,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2108,
+    "name": "Kite",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Crown",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "fa5cccc02bbfbde62b064f7da6be04c663e82b34c873c32fdc8156979b3a32ba",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:35.333Z"
+}

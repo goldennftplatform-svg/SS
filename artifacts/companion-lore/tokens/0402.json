@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Scout of Shadows",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Born beneath the marble steps of the ancient temple, Juniper learned to navigate the shadows, turning a single bark into a thousand headlights. Curious and playful, she watches over the companions, ensuring they stay on the path of adventure.",
+  "fieldLog": "Found prowling the temple's shadowy corners, Juniper's green eyes gleam with mischief. A playful yet vigilant protector, she keeps the peace with a single, well-placed bark.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "cat",
+    "ginger",
+    "shadow"
+  ],
+  "tokenId": 402,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 402,
+    "name": "Juniper",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "925898fd7eb1d4c61a9397a1626e474084acf2e2e8beaf5c5787be09cbbf2eaf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:36.505Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Meadow Messenger",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the heart of the Olympus Meadow, Vesper roams the fields with an insatiable curiosity, turning a simple meow into a cacophony of whispers.",
+  "fieldLog": "Often seen darting through the meadows, Vesper’s presence is felt as the flowers seem to whisper to the breeze.",
+  "motto": "A meow, a thousand tales.",
+  "tags": [
+    "curious",
+    "messenger",
+    "meadow"
+  ],
+  "tokenId": 1194,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1194,
+    "name": "Vesper",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "da313780fe01819936e7e9558412a970b8bf867228818b456b9d5613270433cb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:34.952Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Scout of the Maple",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Bloom, a capybara of the Zen breed, was born in the lush green meadows of Olympus. With a knack for turning simple barks into epic adventures, she quickly became the pack's scout, leading her companions through the wonders of the meadow with her playful spirit.",
+  "fieldLog": "Bloom's playful energy transforms the mundane into the magical, guiding adventurers through the meadows with a scarf that catches the light and a bark that echoes like a thousand headlights.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playfulness",
+    "adventure",
+    "mischief"
+  ],
+  "tokenId": 292,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 292,
+    "name": "Bloom",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "437dacfd020b87d6e413df17c4b86008feccaf8b5eda704eead8a16c4d66df01",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:54.222Z"
+}

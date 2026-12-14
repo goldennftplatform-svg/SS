@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Sniffer of Truth",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Poppy was born in the verdant fields of Olympus Meadow, where she learned to sniff out the truth with her keen green eyes and lilac coat. Her curiosity led her to become the oinker of the mempool, ensuring transactions were honest and fair.",
+  "fieldLog": "Poppy's keen nose detects dishonesty in the heart of Olympus Meadow, guiding her to uncover truths hidden in plain sight.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curious",
+    "truthful",
+    "sniffer"
+  ],
+  "tokenId": 401,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 401,
+    "name": "Poppy",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "a81ed1fa96aaedb2d9595c24a4eb71a34a1422f7c189153865544efab259b210",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:34.989Z"
+}

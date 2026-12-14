@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Bitcoin's Feline Oracle",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Mochi, a Maine Coon of creamy hue and green eyes, dwells within the Golden Acropolis. Legends say she was born under the marble temple's glow, a serene guardian of the kennel's wisdom.",
+  "fieldLog": "Mochi, the serene guardian of the kennel, is often seen lounging near the marble temple, offering wisdom and comfort to all who seek her presence. Her calm demeanor and piercing green eyes make her a revered figure among the companions.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "bitcoin",
+    "wisdom",
+    "guardian"
+  ],
+  "tokenId": 976,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 976,
+    "name": "Mochi",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "51efb4647b98961be92639b0ef81b2ff8b50884793d383ce00b364d25735f113",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:16.362Z"
+}

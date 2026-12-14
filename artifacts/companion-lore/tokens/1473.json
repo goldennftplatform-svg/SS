@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Ginger was found as a stray in the heart of Olympus Meadow, his serene demeanor and wise gaze quickly earning him the title of 'the good-boy governor'. He now oversees the meadow with a watchful eye, ensuring all are treated with kindness and fairness.",
+  "fieldLog": "Ginger, with his serene presence, can be seen napping in the sun or guiding lost travelers through the meadow. His wisdom and calm are a comfort to all who seek his guidance.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "meadow",
+    "wisdom"
+  ],
+  "tokenId": 1473,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1473,
+    "name": "Ginger",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "cf055be5d5676d0bfd90e0e36768f7e14d7baeb2a9081dd62b2bd44b21cb0d46",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:32.619Z"
+}

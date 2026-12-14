@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Silver Messenger",
+  "domain": "Starry Grove",
+  "temperament": "steadfast",
+  "origin": "Cinder, a husky with a green gaze, roamed the Starry Grove, delivering messages under the watchful eyes of the stars. Known for its unwavering loyalty and speed, it became the guardian of the morning dispatches, ensuring no message was delayed.",
+  "fieldLog": "Cinder, the silver messenger, has delivered countless messages across the Starry Grove, maintaining the integrity of the morning dispatches. Its steadfast nature ensures every message reaches its destination on time.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "starry",
+    "messenger",
+    "swift"
+  ],
+  "tokenId": 854,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 854,
+    "name": "Cinder",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "dc55469583abd2aea9f3f2cad92493297f801924c891be38d4a9217edd92ca1d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:19.287Z"
+}

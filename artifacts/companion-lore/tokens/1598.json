@@ -1,0 +1,38 @@
+{
+  "title": "Maple the Corgi",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Maple roamed the Golden Acropolis, a place where golden light and marble steps meet, as a guardian of the dog park. Her role was to ensure every scoop of dog waste was properly disposed of, earning her the title of Scoopmarshal.",
+  "fieldLog": "In the Golden Acropolis, Maple's unwavering dedication to her role as Scoopmarshal is evident, as she patrols the dog park with a watchful eye, ensuring cleanliness and order among the denizens of Olympus.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "guardian",
+    "cleanliness"
+  ],
+  "tokenId": 1598,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1598,
+    "name": "Maple",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "ee54a13810498dbe7ef525fcee5f3043bd9f258b2e6f6ef0203c1eff495ead9e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:34.959Z"
+}

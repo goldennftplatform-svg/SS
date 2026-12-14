@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Oinker of Olympus Meadow",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Maple, a Dalmatian with onyx coat and odd eyes, was born in the vibrant Olympus Meadow. Known for her keen sense of smell, she roams the golden steps, seeking out mischief and resolving disputes.",
+  "fieldLog": "Found in the bustling gardens of Olympus Meadow, Maple is a playful guardian with a unique flair for sniffing out trouble and resolving conflicts among the deities.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "mischief",
+    "guardian"
+  ],
+  "tokenId": 544,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 544,
+    "name": "Maple",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Onyx",
+    "eyes": "Odd Eyes",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "ffecfa3fa9c0e8648ab3ef0844ff62931493c09497c2b464ddf6149f43c0c899",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:00.139Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Golden Governance",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Bloom, a golden dog with a maple coat, was born in the lush gardens of Olympus. With his amber eyes, he watches over the meadows with a gentle curiosity, ensuring that every quest is approved with a wagging tail and a knowing smile.",
+  "fieldLog": "Bloom, the governor of Olympus Gardens, is often found in the meadows, his golden fur blending with the wildflowers. He enjoys exploring and plays a crucial role in approving quests, always ensuring that the spirit of adventure prevails.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "governor",
+    "curious"
+  ],
+  "tokenId": 417,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 417,
+    "name": "Bloom",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "c6d86bff2c8bad7fca9640109d4de764b506c3ace1f8d96a93b9378e1bbbb240",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:58.167Z"
+}

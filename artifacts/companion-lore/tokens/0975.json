@@ -1,0 +1,38 @@
+{
+  "title": "Uma",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Uma was born under the golden rays of the rising sun, destined to deliver messages with unmatched precision and loyalty. Her tuxedo coat and golden fur shimmer in the light of Olympus, reflecting her unwavering dedication.",
+  "fieldLog": "Uma's keen eyes and steadfast nature make her a reliable courier of urgent messages across the domains of Olympus. Her leather collar and goggles enhance her journey, ensuring she never misses a beat.",
+  "motto": "Silver courier, always on time.",
+  "tags": [
+    "courier",
+    "precision",
+    "loyalty"
+  ],
+  "tokenId": 975,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 975,
+    "name": "Uma",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "0cce4c613eb98105b1ebbd49fdf290d828c9cec856915227189b821cb73a934d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:14.825Z"
+}

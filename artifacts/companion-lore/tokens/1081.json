@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Scoopmarshal",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Willow roamed the starry nights of the grove, ensuring every scoop of ice cream was honest and true, earning the title of Scoopmarshal.",
+  "fieldLog": "Found patrolling the grove, ensuring the integrity of every ice cream scoop. A serene guardian of flavor and truth.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "ice cream",
+    "guardian",
+    "nights"
+  ],
+  "tokenId": 1081,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1081,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "4a3d780304e3558519eac3e6f7751e186d2fc0a8cd9b857c2524e935126f5927",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:45.824Z"
+}

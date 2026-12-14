@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Opal patrols the Golden Acropolis, ensuring every scoop of mythic truth is honest and accurate. Her green eyes, always watchful, catch any mischief or misinformation.",
+  "fieldLog": "Witness Opal’s vigilant presence in the Golden Acropolis, where she maintains the integrity of every mythic narrative. Her gold collar shines brightly, a beacon of steadfast reliability.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "myth",
+    "truth",
+    "watchful"
+  ],
+  "tokenId": 982,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 982,
+    "name": "Opal",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "a78ce46ecfe996384822832f18cadb6c8b10d4db239a2c7af277fb6ddf6d3279",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:24.546Z"
+}

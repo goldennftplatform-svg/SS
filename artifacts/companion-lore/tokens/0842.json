@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Meadow Wanderer",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Waffles roamed the verdant meadows of Olympus, seeking adventure and mischief among the divine. With each playful chase, the sun sparkled like glitter in his lilac fur.",
+  "fieldLog": "Spotted Waffles lounging atop a hill, observing the meadow below with a mischievous gleam in his green eyes. His presence brought a playful breeze to the otherwise tranquil landscape.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playful",
+    "mischief",
+    "meadow"
+  ],
+  "tokenId": 842,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 842,
+    "name": "Waffles",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "b7c9b97b0d422b276450bd6f5ee0f56098630a16661f389438bcf2457f3ee2ca",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:02.100Z"
+}

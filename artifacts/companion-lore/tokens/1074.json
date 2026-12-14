@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Silver Courier",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Maple was found under a starry night, a Siamese cat with ginger fur and striking blue eyes, destined to be the swift messenger of the gods.",
+  "fieldLog": "Witnessed in the twilight of the Starry Grove, Maple’s golden collar gleams under the moon’s watchful gaze, a beacon of speed and reliability.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "Siamese",
+    "messenger"
+  ],
+  "tokenId": 1074,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1074,
+    "name": "Maple",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "a61a06b593adcf8f52cbe4d32ae4ecb942277a78bcff42591a2674992fa00826",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:34.786Z"
+}

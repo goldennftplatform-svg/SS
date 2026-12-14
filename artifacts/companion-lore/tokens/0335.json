@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Oinker of the Mempool",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Acorn was born under the cascade of a sunset, with a mischievous twinkle in his blue eyes. His role as the oinker of the mempool was bestowed upon him by the gods, ensuring he keeps the digital realm free of foul transactions.",
+  "fieldLog": "Acorn patrols the Golden Acropolis, his playful demeanor often masking his sharp sense of detection. His presence is a beacon of serenity in the bustling domain, where he swiftly resolves any digital disputes.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "corgi",
+    "cream"
+  ],
+  "tokenId": 335,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 335,
+    "name": "Acorn",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "33e9dd374a7b658201cbe34cc1c0b5788286e46fa3e4c4960994dc6ead41405c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:55.927Z"
+}

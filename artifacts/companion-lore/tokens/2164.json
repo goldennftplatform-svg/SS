@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Sage Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born under the ancient marble temple, Fig's wisdom and curiosity are as old as the stones themselves. His tuxedo coat and sage fur hint at the secrets he has witnessed over the millennia.",
+  "fieldLog": "Fig, with his leather collar and flower accessory, roams the Golden Acropolis, his paws guiding the way for heroes and the curious alike. His presence is a reminder of the eternal cycle of life and wisdom.",
+  "motto": "Wisdom paws the path",
+  "tags": [
+    "wisdom",
+    "curiosity",
+    "ancient"
+  ],
+  "tokenId": 2164,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2164,
+    "name": "Fig",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "c9b9e25527b82e796c60393f1165f59e5ecc96e1d6275cf8097fcde1ecb5baec",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:53.432Z"
+}

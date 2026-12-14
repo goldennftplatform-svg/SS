@@ -1,0 +1,38 @@
+{
+  "title": "Kite",
+  "epithet": "Cartographer's Cat",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Kite was found meowing under a starlit sky, with a tiny leather collar bearing an ancient map fragment. Legend has it, he was once Nakamoto's feline companion, guiding him with his curious nature.",
+  "fieldLog": "Spotter of celestial patterns, Kite often perches atop the tallest trees, observing the night sky in search of hidden constellations. His keen eyesight and inquisitive spirit make him invaluable to the mythic scouts.",
+  "motto": "Stars guide the way.",
+  "tags": [
+    "starry",
+    "navigator",
+    "siamese"
+  ],
+  "tokenId": 475,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 475,
+    "name": "Kite",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Charcoal",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "clean hands, loud paws",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "18102e4c7c3bd41a2f62d83e74df7fa348dd1d08ad3a91fc220fe021a411f660",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:22.745Z"
+}

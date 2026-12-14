@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "The Onyx Guardian",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Ginger patrols the sacred Marble Steps, a guardian of the secret paths hidden within the temple walls. His keen eyes and stealthy nature ensure that only those worthy may traverse the forbidden grounds.",
+  "fieldLog": "Ginger's onyx coat and lime collar blend into the marble steps, making him a master of the shadows. His blue eyes reveal a playful curiosity that never strays from his protective duty.",
+  "motto": "Mysteries wait behind every pillar.",
+  "tags": [
+    "guardian",
+    "marble",
+    "curiosity"
+  ],
+  "tokenId": 1417,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1417,
+    "name": "Ginger",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "ac3b53cb4eeeadcca0b9a9e1ef762296ab4d29b6bb884355e5b97cf2466ca966",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:05.102Z"
+}

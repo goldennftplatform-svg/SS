@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Sage Fox",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Sorrel, a rare red fox with a maple coat and amber eyes, hails from the serene Golden Acropolis, where the sun casts a golden hue over the marble steps and gardens. His calm presence and wisdom earned him the title of Sage Fox among the companions.",
+  "fieldLog": "In the Golden Acropolis, Sorrel’s sage advice and tranquil nature help guide companions through the most challenging quests. His presence is a beacon of peace and clarity.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "wisdom",
+    "serenity",
+    "acropolis"
+  ],
+  "tokenId": 1286,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1286,
+    "name": "Sorrel",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "04ea2242cd18daa41d1f88175e6ad48f4a8d96111058b677ef563bb84d590b5c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:49.338Z"
+}

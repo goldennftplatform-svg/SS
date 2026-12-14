@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Pepe the Jester",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "In the lush gardens of Olympus, Yarrow was born under the watchful eyes of the gods. His playful nature taught the meadow creatures to find joy in simple things.",
+  "fieldLog": "Yarrow, the red fox with a lilac coat, was spotted frolicking through the gardens, leaving a trail of laughter and green signals in his wake.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "fox",
+    "amusement",
+    "laughter"
+  ],
+  "tokenId": 969,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 969,
+    "name": "Yarrow",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "4511094c4db5df21cd13e14ce26da226bb921e32744de6264090550b8a9d8d6b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:06.460Z"
+}

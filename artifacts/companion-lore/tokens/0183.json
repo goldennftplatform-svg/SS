@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Silver Messenger",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Saffron was born under the watchful eyes of the marble temple, destined to carry messages between the realms. Her blue eyes and teal collar are symbols of her unwavering loyalty and the morning dispatch she never misses.",
+  "fieldLog": "Found in the shadow of the marble temple, Saffron carries a message from the gods, her maple coat a testament to her journey through the realms. A true steadfast messenger.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "messenger",
+    "loyal",
+    "temple"
+  ],
+  "tokenId": 183,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 183,
+    "name": "Saffron",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Teal",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "6c046298a787f25383b975d1dc0cdd741da1bfaf5b71eff910f7a5ad1432b937",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:18.555Z"
+}

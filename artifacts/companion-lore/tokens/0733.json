@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Silver Messenger",
+  "domain": "Starry Grove",
+  "temperament": "steadfast",
+  "origin": "Cinder, a cream-ringed raccoon with a lime collar, was born under the watchful gaze of the stars. Known for his punctuality, he was tasked with delivering messages across the realm, ensuring no task was ever left undone.",
+  "fieldLog": "Cinder, the silver messenger, has been seen darting through the night skies of the Starry Grove, his bandana fluttering in the breeze as he carries urgent messages from the gods.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "messenger",
+    "starry",
+    "punctual"
+  ],
+  "tokenId": 733,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 733,
+    "name": "Cinder",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "91f339dc4874db2f52b62f93e49f38fbd08a395e730cb2c46fc7f4c3726384e9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:30.380Z"
+}

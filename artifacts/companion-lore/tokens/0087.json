@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Blue-Eyed Governor",
+  "domain": "Starry Grove",
+  "temperament": "regal",
+  "origin": "Wisp, a regal raccoon, was born under the shimmering stars of the Starry Grove. With a keen sense of duty and a touch of mischief, he was destined to guide the companions on their quests, ensuring that every adventure is as chaotic as it is glorious.",
+  "fieldLog": "Wisp, the Sage-coated raccoon, roams the Starry Grove, his eyes always watching for signs of trouble. Known for his quick wit and steadfast nature, he ensures that every companion is well-prepared for their journey.",
+  "motto": "Duty first, chaos second.",
+  "tags": [
+    "starry",
+    "regal",
+    "watchful"
+  ],
+  "tokenId": 87,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 87,
+    "name": "Wisp",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "4a2c6a89971ae392855580b5b882fe75423188d71aece8c39e7fb7e5fbb49101",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:58.562Z"
+}

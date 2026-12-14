@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Honest Paws",
+  "domain": "Marble Steps",
+  "temperament": "serene",
+  "origin": "Born amidst the grandeur of the Marble Steps, Yuzu's serene demeanor and clean hands have earned her the role of the honest guardian of the kennel.",
+  "fieldLog": "Often found lounging in the cool marble shadows, Yuzu is a vigilant protector, ensuring that all within the kennel adhere to the highest standards of integrity.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "serene",
+    "honest",
+    "guardian"
+  ],
+  "tokenId": 1735,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1735,
+    "name": "Yuzu",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "2af55dd2f6452445bf55f432cf27d972347a1021ee2c6e9eb29372676cf5f1ae",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:47.882Z"
+}

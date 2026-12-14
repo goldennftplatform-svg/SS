@@ -1,0 +1,38 @@
+{
+  "title": "Scoopmarshal",
+  "epithet": "Block-by-Block Guardian",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Hazel, the ginger cat with a golden collar and a star charm, was appointed by the gods to ensure the purity of the marble steps, a sacred site where the boundaries between Olympus and the mortal world are thin.",
+  "fieldLog": "Found in the shadow of the Marble Steps, Hazel patrols the area, ensuring no dirt or impurities mar the sacred site. Her presence is a reassuring presence for all travelers.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "guardian",
+    "marble steps",
+    "purity"
+  ],
+  "tokenId": 355,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 355,
+    "name": "Hazel",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "4fd80f0ef914ea4e96bbfcf66a66461b9af81e1986ac1df335ce6791c1bdf2b4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:26.175Z"
+}

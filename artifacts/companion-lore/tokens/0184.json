@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Honest Hop",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Born within the shadow of the grand Marble Temple, Pebble's presence is as quiet and steady as the marble itself, earning him the respect of both gods and mortals.",
+  "fieldLog": "Pebble's serene demeanor and unwavering loyalty make him a trusted advisor in matters of honor and integrity, often sought out for his sage counsel.",
+  "motto": "Honesty is the golden rule.",
+  "tags": [
+    "honesty",
+    "serenity",
+    "rabbit"
+  ],
+  "tokenId": 184,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 184,
+    "name": "Pebble",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "a400523beee9498ca04dafae7b83a39eab46ae4e1702dac49bbba77458ffded3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:19.889Z"
+}

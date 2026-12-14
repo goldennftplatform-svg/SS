@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Fig, a loyal husky, was born under the golden rays of Olympus, tasked with ensuring the integrity of every scoop of ice cream in the eternal city. His role is to maintain the highest standards of quality and honesty, no matter the challenge.",
+  "fieldLog": "Fig, the block-by-block keeper, roams the Golden Acropolis, ensuring every scoop of ice cream is served with the utmost integrity and fairness. His presence is a beacon of trust in the sweetest of trades.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "ice cream",
+    "Husky",
+    "Olympian"
+  ],
+  "tokenId": 1939,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1939,
+    "name": "Fig",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "fast paws, final settlement",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "b0b2beee4c24522e404d1bc87690f78313509934885318ee7d6d41d7e7f55504",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:41.091Z"
+}

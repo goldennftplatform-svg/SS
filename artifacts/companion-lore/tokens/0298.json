@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Pepe the Green Signal Keeper",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Nutmeg, a Sphynx cat with snow-white fur and emerald eyes, was adopted from the shadows of the Starry Grove. She was found hiding behind the green signal lights, teaching the young gods to laugh and play.",
+  "fieldLog": "Nutmeg's playful nature and green signal accessory make her a beloved figure in the Starry Grove, where she keeps watch over the night sky and the gods below.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "cat",
+    "playful",
+    "Starry Grove"
+  ],
+  "tokenId": 298,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 298,
+    "name": "Nutmeg",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "f0018e18e34d96c8e2f8d9c54cea5f7516ed823d2c38305f4881eb35c9d9e91a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:03.012Z"
+}

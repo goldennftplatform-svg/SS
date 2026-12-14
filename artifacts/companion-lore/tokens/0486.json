@@ -1,0 +1,38 @@
+{
+  "title": "Bloom",
+  "epithet": "Proof of Heart",
+  "domain": "Marble Steps",
+  "temperament": "serene",
+  "origin": "Bloom was born in the shadow of the Marble Temple, where she learned the secrets of the ancient cartographers. Her amber eyes hold the wisdom of the ages, guiding her with a serene grace.",
+  "fieldLog": "Discovered in the serene gardens of the Marble Steps, Bloom's presence is a testament to the enduring bond between man and nature. Her sage coat and tranquil demeanor make her a rare find among the Olympian companions.",
+  "motto": "proof of heart, proof of peace",
+  "tags": [
+    "serene",
+    "ancient",
+    "cartography"
+  ],
+  "tokenId": 486,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 486,
+    "name": "Bloom",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "096ef093609b07f206ddb94719eda4f6525df1eb05325313c0d233d48f9039f0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:37.868Z"
+}

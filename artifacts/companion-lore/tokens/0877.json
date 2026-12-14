@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Mistress of Meows",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Fern was born in the lush gardens of Olympus, where she frolics among the flowers and basks in the golden light of Eos, the morning star. Her playful nature and mischievous spirit make her a favorite among the gods and mortals alike.",
+  "fieldLog": "A ginger cat with a snow-white coat and emerald green eyes, Fern is often seen twirling star charms around her lime green collar. Her presence in the gardens brings a playful energy, making her a treasure to behold.",
+  "motto": "Meme first, mess last",
+  "tags": [
+    "garden",
+    "cat",
+    "playful"
+  ],
+  "tokenId": 877,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 877,
+    "name": "Fern",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "e24ccce7e77bc2f4f50cfedf039654f4da6e442f8cc92dc68028af08114e380d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:51.657Z"
+}

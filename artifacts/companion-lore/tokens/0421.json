@@ -1,0 +1,38 @@
+{
+  "title": "Scoopmarshal",
+  "epithet": "Keeper of the Blocks",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Wren, a rare dachshund with an onyx coat and green eyes, roamed the Gardens of Olympus, ensuring every scoop of ice cream was placed with precision and honesty. His halo collar symbolizes his dedication to truth and fairness.",
+  "fieldLog": "Scoopmarshal patrols the Gardens, ensuring that every scoop of ice cream is correctly placed and that no one cheats the system. His presence is a reminder of the importance of integrity and honesty.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "integrity",
+    "honesty",
+    "precision"
+  ],
+  "tokenId": 421,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 421,
+    "name": "Wren",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Halo",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "1e1dcc8f226378b6b0439bd123d3deb774514ad8fcf08e6754661bb43c5db2af",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:04.583Z"
+}

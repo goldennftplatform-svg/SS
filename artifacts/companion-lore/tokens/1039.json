@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Oinker of the Meadow",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Saffron, a playful pug from the lush Olympus Meadow, was born under the watchful gaze of the gods. With his onyx coat and gold collar, he patrols the meadows, ensuring that no bad transactions mar the tranquility of the realm.",
+  "fieldLog": "Saffron, the oinker of the meadow, has sniffed out numerous missteps in the economic dealings of Olympus. His keen sense of smell and mischievous nature make him a valuable guardian of the gardens.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "pug",
+    "meme"
+  ],
+  "tokenId": 1039,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1039,
+    "name": "Saffron",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "7a5272db72601b5f45c24408c7d91dced717aab71df912b198fcb8305aeb45b7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:45.252Z"
+}

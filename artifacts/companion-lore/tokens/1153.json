@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Ginger Guardian",
+  "domain": "Starry Grove",
+  "temperament": "watchful",
+  "origin": "Yarrow, a Maine Coon with a ginger coat and amber eyes, was born under the watchful gaze of the stars. He roams the Starry Grove, ensuring the safety of the paths and the secrets they hold.",
+  "fieldLog": "Yarrow, the Ginger Guardian, has been spotted patrolling the edges of the Starry Grove, keeping a keen eye on any intruders or disturbances. His presence is both calming and vigilant.",
+  "motto": "No rug pulls in the Starry Grove.",
+  "tags": [
+    "watchful",
+    "guardian",
+    "starry"
+  ],
+  "tokenId": 1153,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1153,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "8521450230c809151e63f29128d9786e507490e863e525ac569aac0cdd3a5796",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:32.869Z"
+}

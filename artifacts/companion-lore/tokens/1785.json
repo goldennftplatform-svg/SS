@@ -1,0 +1,38 @@
+{
+  "title": "Olive the Marshal",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Olive roamed the lush fields of Olympus Meadow, where she learned the importance of order and fairness, earning the title of Scoopmarshal among the gods and mortals alike.",
+  "fieldLog": "In the Gardens, Olive patrols tirelessly, ensuring every scoop is honest and fair, her gold collar gleaming in the sun.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "order",
+    "fairness",
+    "patrol"
+  ],
+  "tokenId": 1785,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1785,
+    "name": "Olive",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "clean hands, loud paws",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "f64b47cd392feabd1e25dc3dd95d9b387126d9a98f22ecef40e8d9db89cb7e38",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:01.302Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Mapmaker's Paws",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born among the rolling hills and whispering winds of Olympus Meadow, Pepper learned the secrets of the meadow from an early age, often following the paths of the gods and mortals alike.",
+  "fieldLog": "Pepper's bandana marks her as a guardian of hidden truths, often leading travelers to the heart of the meadow where ancient maps and whispers of old tales reside.",
+  "motto": "Where the map ends, the journey begins.",
+  "tags": [
+    "mystic",
+    "navigator",
+    "meadow"
+  ],
+  "tokenId": 1179,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1179,
+    "name": "Pepper",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d09da98dad5d43600655bcf91fd24f9a7a2638ea4063dcc58b3979121126e41b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:12.086Z"
+}

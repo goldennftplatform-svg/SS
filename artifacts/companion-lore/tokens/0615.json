@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Ginger was found as a pup in the heart of Olympus Meadow, where the fields of myth and reality intertwine. His calm demeanor and unflappable nature quickly earned him the title of the good-boy governor.",
+  "fieldLog": "Ginger's presence is a balm to the troubled spirits of Olympus Meadow. His serene nature ensures that even the most chaotic quests are handled with grace and efficiency.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "serene",
+    "meadow"
+  ],
+  "tokenId": 615,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 615,
+    "name": "Ginger",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "81fe3902afa171b6cf9f22e14bc02ddb5dbbf5d6026cbf8481f9b20a2bc798f0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:41.798Z"
+}

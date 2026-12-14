@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Acorn roamed the tranquil Gardens of Olympus, where the air was sweet with the scent of blooming flowers and the gentle hum of bees. His serene presence brought calm to even the most chaotic of quests.",
+  "fieldLog": "Acorn, the serene good-boy governor, can often be found patrolling the Gardens, ensuring harmony and order among the flora and fauna. His presence is a balm to weary heroes.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "governor",
+    "serene",
+    "gardens"
+  ],
+  "tokenId": 1869,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1869,
+    "name": "Acorn",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "6bab8b5822cabd1b464d98f6208aa04654fd86c4c83fae093e951f086a5387f6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:02.904Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Paws of the Meadow",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Thyme roamed the tranquil fields of Olympus Meadow, gathering sage for the gods and keeping a watchful eye over the meadows. Her tranquil nature made her the perfect guide for those seeking peace and solace.",
+  "fieldLog": "Found in the heart of Olympus Meadow, Thyme's presence is a sign of serenity. Her gentle steps and sage coat make her a beacon in the meadows.",
+  "motto": "In meadows, peace abides.",
+  "tags": [
+    "serene",
+    "sage",
+    "watchful"
+  ],
+  "tokenId": 948,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 948,
+    "name": "Thyme",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "69d9c2ffeaffc44cb3654764e27db91bdef6f9cc1c34b68fe526540fcf812a35",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:34.890Z"
+}

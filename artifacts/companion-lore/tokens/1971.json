@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Maple Whisper",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the verdant Olympus Meadow, Pepper's shaggy maple coat is said to shimmer like autumn leaves. Her eyes, a warm copper, reflect the changing seasons.",
+  "fieldLog": "Pepper's keen sense of smell leads her to hidden treasures in the Gardens, often uncovering artifacts left behind by the gods themselves.",
+  "motto": "Maple leaves whisper secrets.",
+  "tags": [
+    "garden",
+    "shiba",
+    "map"
+  ],
+  "tokenId": 1971,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1971,
+    "name": "Pepper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9e3be466d52fdb5e0cf2f2362095b8706e0d8c842b3ca65f977dc740df08e793",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:26.253Z"
+}

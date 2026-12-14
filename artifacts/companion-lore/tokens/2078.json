@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Good-Boy Governor",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Fern roamed the serene meadows of Olympus, known for her unwavering serenity and wisdom. She was often sought after for her approval of quests, earning her the title of the good-boy governor.",
+  "fieldLog": "Witnessed in the tranquil meadows of Olympus, Fern is a serene Shiba with a golden collar, her presence calming all who approach. Her flower accessory and amber eyes make her a sight to behold.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "serene",
+    "dog",
+    "meadow"
+  ],
+  "tokenId": 2078,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2078,
+    "name": "Fern",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "aafa808fc9be88d90ce0a0113b5454cc433c560709488d6d396071f082d26397",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:54.189Z"
+}

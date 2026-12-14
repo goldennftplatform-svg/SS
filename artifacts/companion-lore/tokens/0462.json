@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "River Runner",
+  "domain": "Mythic Aura",
+  "temperament": "playful",
+  "origin": "Thyme, a dachshund of creamy coat and copper eyes, roams the realms, delivering timely and often comedic news before the events unfold. Known as the River Runner, Thyme ensures that the tales of Olympus are spread far and wide, sometimes in a whirl of mischief and chaos.",
+  "fieldLog": "Thyme, the playful River Runner, has been spotted sprinting through the golden fields of the Golden Acropolis, delivering the scoop before the bell rings, leaving a trail of laughter and tales in its wake.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "dachshund",
+    "meme"
+  ],
+  "tokenId": 462,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 462,
+    "name": "Thyme",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "332a3befaff551c6302c9948c99a2b088cb9b1232eb7d8eed488d241191abed8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:04.385Z"
+}

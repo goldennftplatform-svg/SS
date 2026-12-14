@@ -1,0 +1,38 @@
+{
+  "title": "Comet",
+  "epithet": "Pork's Pup",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Comet was born under the watchful eyes of the gods in the grand marble temple, where he learned to playfully navigate the labyrinthine halls with ease.",
+  "fieldLog": "Comet, with his onyx coat and copper eyes, bounds through the golden chambers, his playful nature a beacon for the curious and the lost.",
+  "motto": "In play, find the way.",
+  "tags": [
+    "hound",
+    "marble",
+    "acropolis"
+  ],
+  "tokenId": 874,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 874,
+    "name": "Comet",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "2de056296960bee6e502eab449b29368a45febdb233ba340d0db956020a253c7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:07:47.152Z"
+}

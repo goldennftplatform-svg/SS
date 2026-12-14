@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Scout Shib",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Pepper roams the Golden Acropolis, a curious Shiba whose ginger coat and blue eyes reflect the sun's golden light. Known for turning a simple bark into a thousand headlights, Pepper scouts the meadows with unmatched playfulness.",
+  "fieldLog": "Pepper's playful barks echo through the Golden Acropolis, guiding lost travelers with a burst of light. His presence is both joyous and illuminating.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "scout",
+    "shine"
+  ],
+  "tokenId": 952,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 952,
+    "name": "Pepper",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "0a8deb488e1cc0fc587688e65f79948e3e60f2305ddaea2772bc0b64f2007e0c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:40.729Z"
+}

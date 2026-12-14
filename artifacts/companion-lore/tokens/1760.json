@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "River Runner",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Born under the shimmering stars, Clover zipped through the rivers of the Starry Grove, delivering the scoop of the moment before the dawn. Its playful spirit and sharp instincts made it a beloved figure among the denizens of the grove.",
+  "fieldLog": "Clover zipped through the rivers, leaving a trail of glittering droplets and whispers of the night's news. A capybara of unmatched agility and mischief, it was always the first to break the silence with its lively chatter.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "river",
+    "scoop",
+    "starry"
+  ],
+  "tokenId": 1760,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1760,
+    "name": "Clover",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "89f79a43d35417420bcb4db552d332368e1f955974113b914185b7b2ab149a21",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:25.230Z"
+}

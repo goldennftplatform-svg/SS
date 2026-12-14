@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "the Pious Pouncer",
+  "domain": "Marble Steps",
+  "temperament": "serene",
+  "origin": "Born amidst the grandeur of the Marble Steps, Basil was found curled beneath the statue of a noble warrior, his green eyes gleaming with a quiet wisdom.",
+  "fieldLog": "Often seen lounging on the steps of the Marble Temple, Basil’s presence is a soothing presence, his mapled coat a stark contrast against the polished stone.",
+  "motto": "In silence, wisdom finds its voice.",
+  "tags": [
+    "serene",
+    "wisdom",
+    "marble"
+  ],
+  "tokenId": 60,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 60,
+    "name": "Basil",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "a46b2a23eae09b5fc8c6231fdcbf5c1b47334f25304ea7fdb937cec57aaba98f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:17.117Z"
+}

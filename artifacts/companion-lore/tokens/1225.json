@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu the Frost",
+  "epithet": "Liquidity Fox",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born within the frosty marble temple, Yuzu guides lost souls and wagging tails through the icy paths of the Moonlit Pond, ensuring no one gets left behind.",
+  "fieldLog": "Spot Yuzu frolicking near the temple, often seen guiding lost spirits and wandering dogs back to safety. Her presence brings warmth and direction in the coldest of times.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "fox",
+    "ice",
+    "guidance"
+  ],
+  "tokenId": 1225,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1225,
+    "name": "Yuzu",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "cf9aff959ef9d78f59dfaa26e1fbe40cad2444d3bcbf2368c84d39e669dc8074",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:18.687Z"
+}

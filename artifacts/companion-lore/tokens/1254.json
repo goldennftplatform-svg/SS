@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "bold",
+  "origin": "Hazel, a golden dog with a charcoal coat, serves as a messenger of the Golden Acropolis, delivering vital information to the Oracle before the bell rings.",
+  "fieldLog": "Hazel's keen sense of timing and bold nature ensure that no message is delayed, making her an indispensable guardian of the Oracle's wisdom.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "messenger",
+    "oracle",
+    "golden"
+  ],
+  "tokenId": 1254,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1254,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "a22eac37e63949c962b74fbc77ba7d25b69baec62d3bf0615b881310df82c224",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:01.591Z"
+}

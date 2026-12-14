@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Whiskered Sage",
+  "domain": "Mythic Aura",
+  "temperament": "serene",
+  "origin": "Pine roamed the sacred grounds of Olympus, his calm demeanor and keen eyesight earning him the respect of the gods. They bestowed upon him a rare flower to wear, symbolizing his wisdom and watchfulness.",
+  "fieldLog": "Pine was spotted pacing the gardens, his lilac coat blending seamlessly with the twilight. His serene presence and sharp gaze suggest he is a guardian of ancient knowledge.",
+  "motto": "Silent paths, wise heart.",
+  "tags": [
+    "wisdom",
+    "guardian",
+    "twilight"
+  ],
+  "tokenId": 1586,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1586,
+    "name": "Pine",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "3534fe51ceb736540bea4e5ba003181b929b5a768ad9e8f7b6a03e90139a852a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:17.833Z"
+}

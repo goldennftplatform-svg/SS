@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Proof of Scoop",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Biscuit, a serene corgi with a lilac coat and blue eyes, was found under the watchful gaze of the stars in the serene gardens of Olympus. His presence brings a sense of calm and honesty to the mythic aura of the realm.",
+  "fieldLog": "Biscuit, with his gold collar and bandana, roams the Starry Grove, his blue eyes reflecting the eternal stars above. His presence is a beacon of honesty and tranquility, guiding travelers through the mythic landscape.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "starry",
+    "serene",
+    "honesty"
+  ],
+  "tokenId": 1471,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1471,
+    "name": "Biscuit",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "dd16db70cb66197b682de5d6a60291b3766f92ecbb80b6df8a519e8814b0893c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:29.631Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Sorrel roamed the meadows of Olympus, known for her agile leaps and playful demeanor. She would often deliver important news before the gods could even ring the bell.",
+  "fieldLog": "Sorrel, the cat of the meadows, is quick and curious. She brings the latest gossip to the gods before anyone else. Watch her dash through the fields at breakneck speed.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playful",
+    "agile",
+    "gossipy"
+  ],
+  "tokenId": 77,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 77,
+    "name": "Sorrel",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "419d90a9ad82e3fd50f21268af9da19df079049e9512da66b6d064e2ddffc35c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:43.306Z"
+}

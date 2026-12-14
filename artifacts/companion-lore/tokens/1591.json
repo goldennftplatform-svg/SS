@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Saffron was born within the golden walls of the Acropolis, where she was raised to deliver messages with unwavering precision and speed. Her odd eyes, a gift from the gods, allow her to see the path of destiny clearly, guiding her every step.",
+  "fieldLog": "Saffron, the Lop rabbit with onyx fur and teal collar, is a revered messenger of the gods. Her scarf protects her from the harsh marble steps, ensuring her swift and safe journey.",
+  "motto": "Silver courier, no miss, no fear.",
+  "tags": [
+    "messenger",
+    "precise",
+    "destiny"
+  ],
+  "tokenId": 1591,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1591,
+    "name": "Saffron",
+    "tier": "Legendary",
+    "points": 23,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Onyx",
+    "eyes": "Odd Eyes",
+    "collar": "Teal",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "0c509d52ff4fada1cbf9b8c7f8d8add58c82165bf7bf6cfd0dd3a08cd655549c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:25.351Z"
+}

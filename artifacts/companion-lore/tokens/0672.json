@@ -1,0 +1,38 @@
+{
+  "title": "Rune",
+  "epithet": "Pepe the Jester",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Rune, a lilac Corgi with green eyes, was born under the cascade of a sunset. Known for his mischievous demeanor, he taught Olympus to find humor in even the messiest of situations.",
+  "fieldLog": "Rune, the playful Corgi, roams the Golden Acropolis, often leaving a trail of laughter and chaos in his wake. His bandana is a constant reminder of his role as the green signal keeper of Olympus’ humor.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "humor",
+    "chaos",
+    "laughter"
+  ],
+  "tokenId": 672,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 672,
+    "name": "Rune",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "a0ccb99a9728bd420c5e715383d858298d573aa54ca9db3b70fe9360fa592ed1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:03.334Z"
+}

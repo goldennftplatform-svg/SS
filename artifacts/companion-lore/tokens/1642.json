@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Miso roamed the gardens of Olympus, always curious about the scoops of ice cream left behind by the gods. His keen sense of smell led him to become the block-by-block keeper, ensuring every scoop was accounted for.",
+  "fieldLog": "Miso has been spotted patrolling the meadow, nose to the ground, ensuring no ice cream scoop is left unaccounted for. His green eyes never miss a detail.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "ice",
+    "gardens",
+    "keeper"
+  ],
+  "tokenId": 1642,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1642,
+    "name": "Miso",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "0c9745e5479692323a32618a6e7002f931e9931ec947495ab0e712ae9dc5d1f4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:37.166Z"
+}

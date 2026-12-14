@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Sorrel was born under the golden rays of the Acropolis, where he learned the art of governance and approval. His steady presence and wise decisions earned him the title of the good-boy governor.",
+  "fieldLog": "Witness Sorrel’s presence in the Golden Acropolis, where his steadfast nature ensures the prosperity and harmony of the realm. His wisdom is sought by all who seek approval and guidance.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "rabbit",
+    "epic",
+    "governor"
+  ],
+  "tokenId": 769,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 769,
+    "name": "Sorrel",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "a112ad7c4e752392a2ae832b4408443ed585f1c9ac53254542a38c6a2276f4f8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:20.391Z"
+}

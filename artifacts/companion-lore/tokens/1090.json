@@ -1,0 +1,38 @@
+{
+  "title": "Uma the Onyx",
+  "epithet": "Mirthful Guardian",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Uma was a stray pup who found a home in Olympus Meadow. Her playful nature brought laughter and joy to the gods, earning her a place as the guardian of the green signal.",
+  "fieldLog": "Witnessed the birth of Olympus' sense of humor, Uma the Onyx roams the meadows, ensuring the green signal is always clear for laughter's sake.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "laughter",
+    "guardian",
+    "playfulness"
+  ],
+  "tokenId": 1090,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1090,
+    "name": "Uma",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "b5c39cc92e898ea27c55f6d2e548021da53831c951893816e93b6e8c440c9dc2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:58.242Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Olive",
+  "epithet": "River Runner",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Olive was found meandering near the ancient marble steps of Olympus, always on the lookout for the next thrilling adventure. She’s known for her sharp senses and quick wit, often delivering crucial information before the events unfold.",
+  "fieldLog": "Olive has been spotted near the sacred marble steps, always alert and ready to spring into action. Her presence is a reminder of the constant flow of information through the heart of Olympus.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "marble",
+    "sphinx",
+    "swift"
+  ],
+  "tokenId": 220,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 220,
+    "name": "Olive",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "ae9e8acff79a36dc8b57324cab3fd5cc7777c4ab7ae139fc161ad350701cd53d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:13.101Z"
+}

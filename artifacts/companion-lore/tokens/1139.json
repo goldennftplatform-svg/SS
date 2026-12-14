@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Scout of the Shadows",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Jasper roamed the vast fields of Olympus Meadow, his keen senses and swift paws making him the perfect scout for the Olympian companions. His calico coat and ginger fur are a testament to the wild meadows he calls home.",
+  "fieldLog": "Jasper’s sharp eyes and agile body make him invaluable in navigating the winding paths of the Golden Acropolis. His presence ensures that no secret goes unnoticed.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "scout",
+    "calico",
+    "olympian"
+  ],
+  "tokenId": 1139,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1139,
+    "name": "Jasper",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "69dd7be87518d8d27e6a3a14bf072ae67781c12f4c2d218857656c7519081558",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:12.213Z"
+}

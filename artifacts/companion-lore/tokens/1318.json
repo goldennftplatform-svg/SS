@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Shadow Prowler",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Fig was born under the golden acropolis, where shadows and whispers weave through the ancient stones. His onyx coat and amber eyes make him a master of the dark, navigating the labyrinthine paths of the city with ease.",
+  "fieldLog": "Observed Fig darting through the shadows of the Golden Acropolis, his movements fluid and silent. His keen senses and stealthy nature make him a formidable protector of the sacred grounds.",
+  "motto": "In the shadows, I watch and wait.",
+  "tags": [
+    "shadow",
+    "stealth",
+    "acropolis"
+  ],
+  "tokenId": 1318,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1318,
+    "name": "Fig",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "cbe0ff0f8d9cd269185363bab315b0ddd0d4cb73a1bacb3ac99013fc4da8e679",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:36.825Z"
+}

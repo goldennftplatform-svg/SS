@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Scooter of Speed",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Dune was born under the golden rays of Olympus, where the wind whispers tales of swift delivery. His green eyes, like emeralds, gleam with the thrill of adventure.",
+  "fieldLog": "Dune, the husky with a maplemark coat, roams the Golden Acropolis, delivering messages with unmatched speed. His gold collar glitters as he dashes through the marble steps.",
+  "motto": "Swift as the wind, true as the heart.",
+  "tags": [
+    "speed",
+    "adventure",
+    "delivery"
+  ],
+  "tokenId": 726,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 726,
+    "name": "Dune",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9ee757601d7dfd01ddf7a950f65c567123076bd658ec64e8461471757a80bc18",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:20.536Z"
+}

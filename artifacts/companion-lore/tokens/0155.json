@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Pepe the Corgi",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Mochi, a rare lilac Corgi with amber eyes, was found frolicking in the meadows of Olympus. Known for his infectious laughter, he taught the gods to lighten their burdens with humor.",
+  "fieldLog": "Mochi, a playful Corgi, was spotted bounding through the meadows, his lime green collar a flash of color. He often shares his wisdom, reminding the gods to keep their spirits light.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "humor",
+    "playfulness",
+    "mishmash"
+  ],
+  "tokenId": 155,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 155,
+    "name": "Mochi",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "25d0088cbb20acd62e7937a232317894c77320042c1d66e57c89063815cfdcb5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:37.955Z"
+}

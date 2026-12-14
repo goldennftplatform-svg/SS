@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Silver Courier",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Born within the hallowed halls of the Marble Steps, Thyme was destined to carry messages with the grace and precision of a cat. Her amber eyes gleam with the determination of a courier who never misses a dispatch.",
+  "fieldLog": "Thyme, the Sage Tabby with Lime collar and Goggles, was sighted delivering a secret message from the Temple's inner sanctum. Her presence is a testament to the unbreakable bond between duty and trust.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "Courier",
+    "Amber Eyes",
+    "Lime Collar"
+  ],
+  "tokenId": 766,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 766,
+    "name": "Thyme",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "09aec4d587b0764f61188197ccdeec2fc7decadb42f3a84a2f045cce6f350e83",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:15.960Z"
+}

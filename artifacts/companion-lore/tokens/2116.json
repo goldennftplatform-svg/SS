@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Scout of the Streaks",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Once a stray in the bustling markets of Olympus, Rain found solace in the meadows, learning to navigate the labyrinthine paths of the Acropolis with ease.",
+  "fieldLog": "In the shadow of the Acropolis, Rain’s charcoal coat blends with the marble steps, making it a master of silent patrols and swift rescues.",
+  "motto": "Routes of the lost, found in the streaks.",
+  "tags": [
+    "raccoon",
+    "mystic",
+    "navigator"
+  ],
+  "tokenId": 2116,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2116,
+    "name": "Rain",
+    "tier": "Epic",
+    "points": 20,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "Teal",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "8483fe04b02997c3f73efbaff458606cc726516b93328b81d3211365d86ff2df",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:46.288Z"
+}

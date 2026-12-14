@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Maple-Eyed Whisperer",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Basil was born under the golden light of the Acropolis, where ancient secrets whisper through the marble halls. His amber eyes, like autumn leaves, hold the mysteries of the past.",
+  "fieldLog": "Basil roams the Acropolis, mapping hidden paths and forgotten treasures. His curiosity leads him to uncover ancient artifacts left by the gods themselves.",
+  "motto": "Maps of the mind, treasures unseen.",
+  "tags": [
+    "curiosity",
+    "mystery",
+    "history"
+  ],
+  "tokenId": 1201,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1201,
+    "name": "Basil",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Fox",
+    "breed": "Fennec",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "4ddd716b87dc9a0ab36a955dd0adf74ecf4aa3dad2e866020dd8f21f931dfe9f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:44.449Z"
+}

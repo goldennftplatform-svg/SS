@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Liquidity Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born in the heart of the Moonlit Pond, Clover's fur bears the map of the temple's labyrinth, guiding lost souls and wagging tails back to safety.",
+  "fieldLog": "Found lounging atop a marble statue, its calico coat glows under the moonlight, ensuring no wag is left behind in the temple's depths.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "cat",
+    "maple",
+    "temple"
+  ],
+  "tokenId": 235,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 235,
+    "name": "Clover",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "a461a60130b5dde69880bdd6874bceeaf69835d49cfe1c53ca7fd730081abc4c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:33.828Z"
+}

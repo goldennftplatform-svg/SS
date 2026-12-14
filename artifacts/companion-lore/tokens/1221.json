@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Pine was born under the golden light of Olympus, where the ancient rivers whisper secrets of the cosmos. His keen curiosity leads him to uncover hidden truths.",
+  "fieldLog": "Pine's keen eye for detail reveals the secrets of the Golden Acropolis, from the whispering statues to the hidden paths beneath the city.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curiosity",
+    "delivery",
+    "secrets"
+  ],
+  "tokenId": 1221,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1221,
+    "name": "Pine",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "c7d2549d2668f8a29480d779ccf65247992e7390ec7c223fa4ce100bffc3cfe2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:13.022Z"
+}

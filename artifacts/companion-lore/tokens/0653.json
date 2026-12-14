@@ -1,0 +1,38 @@
+{
+  "title": "Sorrel",
+  "epithet": "Liquidity Cat",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Sorrel was found padding around the edges of the Moonlit Pond, her ginger coat blending with the mossy banks. Her playful nature and curious eyes hinted at a feline with a purpose.",
+  "fieldLog": "Sorrel's playful demeanor and keen sense of direction make her an invaluable guide in navigating the winding paths of the Moonlit Pond. Her presence brings joy and a hint of mystery to the area.",
+  "motto": "No rug pulls in the pond.",
+  "tags": [
+    "cat",
+    "playful",
+    "guiding"
+  ],
+  "tokenId": 653,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 653,
+    "name": "Sorrel",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "059100f9b2d5e4390dbbd7393c44e0863fa7136600487fbfa16c804ff746a315",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:36.245Z"
+}

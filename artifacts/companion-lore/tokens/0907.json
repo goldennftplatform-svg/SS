@@ -1,0 +1,38 @@
+{
+  "title": "Uma the Tabby",
+  "epithet": "The Oinker of the Mempool",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Born in the grand marble halls of Olympus, Uma's keen sense of smell and mischievous nature make her a valued guardian of the sacred grounds, ensuring no foul deeds go unnoticed.",
+  "fieldLog": "Sighting Uma in the marble corridors, her cream coat and teal collar stand out amidst the ancient stones. She's always on the lookout for trouble, her copper eyes gleaming with mischief and curiosity.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "tabby",
+    "guardian"
+  ],
+  "tokenId": 907,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 907,
+    "name": "Uma",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "Teal",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "52095a559b72aa763047582f351d08e8787ceed4cc68b6eadd0433e95dfac576",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:35.826Z"
+}

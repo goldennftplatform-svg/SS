@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Wisp was born under the golden rays of dawn, destined to carry messages swift as the morning breeze. Her red fox coat, dappled with the cascade of a sunset, ensures she stands out among the shadows of Olympus.",
+  "fieldLog": "Wisp navigates the Golden Acropolis with unwavering precision, her amber eyes piercing through the morning mist. Her bandana and leather collar are more than just accessories; they are symbols of her steadfast reliability.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "swift",
+    "reliable",
+    "dawn"
+  ],
+  "tokenId": 1030,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1030,
+    "name": "Wisp",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "6fbfea7507404f3372215c516830d99efff51fc7c3e3da6c2086b7994e58a720",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:31.852Z"
+}

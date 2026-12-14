@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Maple-Eyed Cartographer",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Miso roamed the Golden Acropolis, mapping the mystical grounds with a serene demeanor. His keen eyes, a shade of green like the maple leaves, guided him through the marble paths, documenting every nook and cranny.",
+  "fieldLog": "Miso's serene presence and sharp eye have led to the discovery of hidden pathways in the Golden Acropolis, enhancing the wonder of the domain.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "serene",
+    "mapper",
+    "dog"
+  ],
+  "tokenId": 618,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 618,
+    "name": "Miso",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "7596181195a6007364cb683281c0600a6a54614ce795d4376378c64ac3e1298e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:01:46.215Z"
+}

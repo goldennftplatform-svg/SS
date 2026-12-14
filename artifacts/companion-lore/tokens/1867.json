@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Mistress of Mirth",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Poppy is a mischievous red fox with onyx fur and amber eyes, born under the golden light of Olympus Meadow. Her playful nature and sharp wit make her a beloved figure in the gardens, often seen leading the other foxes in pranks and games.",
+  "fieldLog": "Poppy, the red fox with onyx fur and amber eyes, is often spotted in the Gardens, weaving through the flower patches and leading her pack in playful antics. Her gold collar and scarf add to her regal yet whimsical appearance.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "fox",
+    "mischievous",
+    "gardens"
+  ],
+  "tokenId": 1867,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1867,
+    "name": "Poppy",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "adbf18426aa6f9f5121525576d4229050d961c17434bb62d1b4053edc6141418",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:00.148Z"
+}

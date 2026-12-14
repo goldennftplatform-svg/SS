@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Green Signal Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Mochi roamed the Golden Acropolis, where golden light and playful spirits danced. His green eyes sparkled with mischief, teaching the Olympians to find joy in the simple dips and laughter.",
+  "fieldLog": "Wanders the Golden Acropolis, leaving a trail of playful joy and green signals that light up the path. A true master of making the mundane magical.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "corgi",
+    "golden"
+  ],
+  "tokenId": 837,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 837,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "b3fd45ea30a1ed2f4bc0e84caf330c61335c691d361575e0f7a39bd0bfcb9d3d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:55.293Z"
+}

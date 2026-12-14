@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Masked Guardian",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Biscuit roamed the enigmatic realms of the Mythic Aura, his Arctic Fox nature granting him the keen senses to uncover hidden truths and protect the secrets of Olympus.",
+  "fieldLog": "Biscuit, the Arctic Fox with a leather collar and a cream scarf, has been spotted in the enigmatic gardens, his curious nature leading him to uncover ancient mysteries.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "fox",
+    "guardian",
+    "mythic"
+  ],
+  "tokenId": 1824,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1824,
+    "name": "Biscuit",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "b5a83d03a6b192d0cbfc19a2065c3a8cc31261eb6df80fc71bed4a2048c53bd0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:58.567Z"
+}

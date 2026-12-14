@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Lark, a ginger pug with a curious temperament, roamed the meadows of Olympus, delivering news and gossip before the gods themselves. Her playful spirit and keen nose made her the perfect messenger in the divine lands.",
+  "fieldLog": "Lark's agile leaps and sharp sense of smell make her a formidable gatherer of information, ensuring that the latest news from Olympus reaches the gods in time. Her loyalty and playfulness are unmatched among the canine companions of Mount Olympus.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "messenger",
+    "playful",
+    "curious"
+  ],
+  "tokenId": 1408,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1408,
+    "name": "Lark",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "65b6597ba7990f6bc4c035ffdc1de8d42e824aa19743199da9a454ecae18a08f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:51.958Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Ginger Oracle",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Miso, a rare calico cat with ginger coat and green eyes, roamed the halls of the Mythic Aura, seeking knowledge and understanding of the universe's mysteries. His leather collar and goggles adorned with runes hinted at his scholarly pursuits.",
+  "fieldLog": "Miso, the Ginger Oracle, has been spotted near the ancient tablets in the heart of the Mythic Aura, observing and deciphering the cryptic messages left by the gods themselves.",
+  "motto": "Runes and riddles, Miso deciphers.",
+  "tags": [
+    "Mythic",
+    "Oracle",
+    "Ginger"
+  ],
+  "tokenId": 1339,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1339,
+    "name": "Miso",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "553f776d2a2e4a6d372bd99bc1ca665f71272b53a27d9cf59f861e7acc8f7def",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:08.879Z"
+}

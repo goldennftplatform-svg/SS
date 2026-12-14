@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Liquidity Terrier",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Fig was born under the cascade of a sunset, his lilac coat blending with the twilight. His copper eyes gleam with mischief, always ready to chase the next wag home.",
+  "fieldLog": "Observed Fig navigating the Moonlit Pond, his terrier spirit unwavering as he ensures no wag is left behind. His playful nature keeps the water's edge lively and safe.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "terrier",
+    "lilac"
+  ],
+  "tokenId": 1577,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1577,
+    "name": "Fig",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "627c85f64fbdd74c17fec4119bc94c6f19729a8e36423a8ac882d29645285a10",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:04.817Z"
+}

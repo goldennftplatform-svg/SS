@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Wisp roamed the golden halls of Olympus, delivering messages swiftly across the marble steps and gardens. His lilac coat and teal collar make him a sight to behold.",
+  "fieldLog": "Wisp's agility and speed make him invaluable in the meadows of Olympus, darting between the gardens and the starry groves with ease.",
+  "motto": "Swift as the morning star",
+  "tags": [
+    "cat",
+    "tuxedo",
+    "lilac"
+  ],
+  "tokenId": 678,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 678,
+    "name": "Wisp",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "f78224c8ea47d2110cf59ba5fedead40c7ea077eed7bce5ab9aac4dd99405d3a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:11.536Z"
+}

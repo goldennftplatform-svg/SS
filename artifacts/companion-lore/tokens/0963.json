@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Opal was born within the grand halls of the Golden Acropolis, where her keen senses and playful nature allowed her to explore the vast corridors and hidden chambers of the temple.",
+  "fieldLog": "Opal's curious nature and sharp senses make her a valuable companion, alerting the companions to hidden dangers and secrets in the ancient halls of the Golden Acropolis.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "curious",
+    "playful",
+    "alert"
+  ],
+  "tokenId": 963,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 963,
+    "name": "Opal",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "4ce569df57251bf3f093977e1f8bd66afa42c3a06df5831534ae46419157abd4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:57.446Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Pack Scout of the Zen",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Cinder, born of the Zen breed, roamed the Golden Acropolis, where the sun's warmth and the gods' favor intertwined. His onyx coat and copper eyes shone under the marble steps, a testament to his lineage.",
+  "fieldLog": "Cinder's laurel accessory glimmers in the cascade sunset, marking his path as a skilled pack scout of the Zen. His gold collar gleams with the weight of his legendary status.",
+  "motto": "One bark, thousand headlights.",
+  "tags": [
+    "zen",
+    "curious",
+    "legendary"
+  ],
+  "tokenId": 1183,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1183,
+    "name": "Cinder",
+    "tier": "Legendary",
+    "points": 22,
+    "species": "Capybara",
+    "breed": "Zen",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "ae5a4f5982d3f7b44e024daeb5813226c2f5d4c7938baff328fa0f9a6d99234b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:17.740Z"
+}

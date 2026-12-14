@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Silent Courier",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Wisp was a poodle with a silver collar, known for delivering messages with unwavering precision, even in the chaotic mornings of Olympus. His lilac coat and copper eyes made him stand out, but it was his dedication that earned him a place among the gods.",
+  "fieldLog": "Wisp’s cascade sunset background hints at his role as a messenger who navigates the golden acropolis with ease, ensuring that no message is left undelivered.",
+  "motto": "Silent courier, steadfast heart.",
+  "tags": [
+    "messenger",
+    "precision",
+    "dedication"
+  ],
+  "tokenId": 282,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 282,
+    "name": "Wisp",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "f0c9d06a76df5c42e15e0ed309249b8ed4613b4e32138193abf00ad0884e5b9b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:39.700Z"
+}

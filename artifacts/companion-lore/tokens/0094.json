@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Pack Scout Shib",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Indigo, a golden Corgi with amber eyes, hails from the grand Marble Steps. His keen curiosity and sharp barks earned him the title of Pack Scout among the divine pack, turning a single bark into a chorus of headlights, guiding the way for the Olympians.",
+  "fieldLog": "Indigo, the Pack Scout, has been seen pacing the Marble Steps, his golden coat gleaming in the sun. His alert presence and swift paws are a sight to behold, ensuring no path is left unexplored.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "corgi",
+    "marble steps"
+  ],
+  "tokenId": 94,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 94,
+    "name": "Indigo",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "430871cc8f2957d150e1c116c6ce5beb828aa01b4f3c95ae9ff715cc39105db2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:09.235Z"
+}

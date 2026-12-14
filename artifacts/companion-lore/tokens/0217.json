@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Meadow Wisp",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Wisp was born under the watchful gaze of the gods in the idyllic Olympus Meadow, where the flowers dance and the breeze whispers secrets of the cosmos.",
+  "fieldLog": "Spot Wisp in the Gardens, where the fields are alive with the laughter of the deities and the chirping of mythical creatures. Always ready for a playful chase or a serene nap in the sun.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "corgi",
+    "wispy"
+  ],
+  "tokenId": 217,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 217,
+    "name": "Wisp",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "e4336fc6d5c2152e754b558ad14eeb33a3c22268a74ccc6e966ecb332ce76434",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:08.655Z"
+}

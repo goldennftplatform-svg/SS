@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Juniper, born in the misty waters of Olympus Meadow, is known for her keen curiosity and swift movement. Her golden coat and sage markings reflect the lush, verdant surroundings of her homeland.",
+  "fieldLog": "Observing Juniper gliding through the Gardens, one can see the elegance and speed of the river runner, making her a valuable asset for gathering vital information.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "river",
+    "curiosity",
+    "swift"
+  ],
+  "tokenId": 1441,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1441,
+    "name": "Juniper",
+    "tier": "Epic",
+    "points": 18,
+    "species": "Axolotl",
+    "breed": "Golden",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6cbdf92d879a7afd81d9bc4bbe9734a329a96b40a3eb52cc359d88d58814ad79",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:41.896Z"
+}

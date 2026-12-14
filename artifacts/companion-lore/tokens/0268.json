@@ -1,0 +1,38 @@
+{
+  "title": "Basil",
+  "epithet": "Liquidity Paws",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Basil, a rare Tuxedo cat with lilac coat and blue eyes, hails from the serene shores of Moonlit Pond, known for its cascading twilight. His curious nature and steadfast spirit guide him as he navigates the pond’s mysteries.",
+  "fieldLog": "Basil’s presence ensures lost waggle marks are swiftly directed back to their owners, making him a beacon of reliability in the pond’s ecosystem.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "cat",
+    "Tuxedo",
+    "Moonlit"
+  ],
+  "tokenId": 268,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 268,
+    "name": "Basil",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "216824d291db7dc92de696af46b8df4c72a76e7e010d4fc4fe841210deacd6fa",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:19.643Z"
+}

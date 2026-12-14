@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Scoopmarshal",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Dune was found wandering the twilight edges of the Starry Grove, his golden coat shimmering under the moonlight. The stars seemed to guide him to the companions, drawn to their collective energy.",
+  "fieldLog": "Dune, the ever-watchful Corgi, patrols the Starry Grove, ensuring every scoop of myth is measured and honest. His green eyes pierce the night, never missing a detail.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "corgi",
+    "golden"
+  ],
+  "tokenId": 1257,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1257,
+    "name": "Dune",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "45694e86529d916dcbf9683f935d1678a15de66b2c11d3b28cda2eac6811e8fc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:06.250Z"
+}

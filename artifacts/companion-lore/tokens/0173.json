@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Green-Eyed Crusader",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born amidst the blooming meadows of Olympus, Clover's green eyes and tuxedo coat make her a beacon of curiosity and elegance among the immortal felines.",
+  "fieldLog": "Found frolicking in the meadows, Clover's presence is noted for her playful demeanor and the sage coat that whispers of the ancient gardens.",
+  "motto": "Curiosity keeps the garden growing.",
+  "tags": [
+    "curious",
+    "garden",
+    "tuxedo"
+  ],
+  "tokenId": 173,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 173,
+    "name": "Clover",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "32eeb05f15851ee71e9cef9966117a9682732fde1edfdc3b6a95a20d21f530f7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:04.020Z"
+}

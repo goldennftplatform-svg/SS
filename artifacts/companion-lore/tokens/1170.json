@@ -1,0 +1,38 @@
+{
+  "title": "Comet",
+  "epithet": "Liquidity Cat",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Born under the shimmering glow of the Moonlit Pond, Comet was found by the waters' edge, with a coat as dark as night and eyes as bright as the greenest meadow. Legend has it, he helps guide lost spirits back to the safety of Olympus Meadow.",
+  "fieldLog": "Comet, the playful liquidity cat, often patrols the Moonlit Pond, ensuring that any lost souls or spirits find their way back home. His onyx coat and green eyes make him a familiar sight to those in need.",
+  "motto": "Guide lost souls back home.",
+  "tags": [
+    "cat",
+    "pond",
+    "guidance"
+  ],
+  "tokenId": 1170,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1170,
+    "name": "Comet",
+    "tier": "Common",
+    "points": 1,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "5d883fa4d03f81720f00446ccfe5acbbe9ca2603570a8b5c5039ca348709f427",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:58.707Z"
+}

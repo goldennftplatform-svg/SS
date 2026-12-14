@@ -1,0 +1,38 @@
+{
+  "title": "Maple the Jester",
+  "epithet": "Green Signal Keeper",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Maple was born under the watchful gaze of the Marble Steps, where he learned to balance the weight of Olympus's humor with the lightness of laughter. His tuxedo coat and golden fur were a stark contrast to the marble's cool, giving him a role in bridging the gap between the gods and their playful side.",
+  "fieldLog": "Found near the Marble Steps, Maple’s playful demeanor and golden coat make him a rare sight. His collar is lime green, matching his role as the green signal keeper. A true jester of Olympus.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "jester",
+    "marble steps",
+    "tuxedo cat"
+  ],
+  "tokenId": 1035,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1035,
+    "name": "Maple",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Golden",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "96f3132509b31953d960b535c63f3f150960d4482ee7a37efb6f9177764492b2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:39.410Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "Zcash's Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Ziggy was born on the Golden Acropolis, where he learned to navigate the sacred grounds with the grace of a corgi and the wisdom of an ancient guardian.",
+  "fieldLog": "Ziggy, the Sage-coated corgi, is often seen patrolling the Golden Acropolis, ensuring the paths remain clear and safe for all who visit.",
+  "motto": "Guardian of the sacred grounds.",
+  "tags": [
+    "dog",
+    "corgi",
+    "protector"
+  ],
+  "tokenId": 185,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 185,
+    "name": "Ziggy",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "d94e3e78e9496e9c1b2c9bfb2d882b0223a4275d9f3d93764ea52373c348f265",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:21.248Z"
+}

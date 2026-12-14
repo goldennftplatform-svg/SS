@@ -1,0 +1,38 @@
+{
+  "title": "Wisp",
+  "epithet": "Pepe the Poodle",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Wisp, a Onyx-coated Poodle, found his place at the base of the Marble Steps. His playful nature and mischievous eyes quickly became a favorite among the gods and mortals alike.",
+  "fieldLog": "Spot Wisp, the Onyx Poodle, playing near the Marble Steps. His playful demeanor and curious nature make him a beloved figure around Olympus.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "playful",
+    "mischievous",
+    "dog"
+  ],
+  "tokenId": 2113,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2113,
+    "name": "Wisp",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "cc738c05f274752b98d20867c404773bfb417b7b23605fad9a09880e566055b1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:42.131Z"
+}

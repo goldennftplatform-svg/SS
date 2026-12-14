@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Frog of the Puddle",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Willow was born under the shimmering glow of the Moonlit Pond, where she learned to navigate the waters with grace and speed. Her odd eyes, one green and one blue, allow her to see in the shadows, making her the perfect guide for lost souls.",
+  "fieldLog": "Willow, the liquidity frog, ensures that every stray wag finds its way back home, her quick paws bringing final settlement to all who wander too far from the pond's embrace.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "frog",
+    "pond",
+    "guidance"
+  ],
+  "tokenId": 1654,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1654,
+    "name": "Willow",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Snow",
+    "eyes": "Odd Eyes",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "ed91adbbedbece25194b13e8edd76d15e15937a1100c870855494526381c8de3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:53.678Z"
+}

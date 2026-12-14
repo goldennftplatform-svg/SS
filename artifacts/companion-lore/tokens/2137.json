@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Opal roamed the streets of Olympus, ensuring that every scoop of divine ice cream was shared fairly among the gods and mortals alike. Her unwavering dedication to order and justice earned her the title of Scoopmarshal.",
+  "fieldLog": "Spot a cascade of golden sunset in the Golden Acropolis, and there you'll find Opal, the steadfast guardian of ice cream scoops, maintaining harmony in the sweetest realm.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "ice",
+    "harmony",
+    "guardian"
+  ],
+  "tokenId": 2137,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2137,
+    "name": "Opal",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "925352107ae22e8efb7ba55884fb8118f9af3071dee166aab0d6e4e7ed38e675",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:15.818Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Rune",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Rune, a tabby cat with a sage coat and copper eyes, is the guardian of the morning dispatches from the Golden Acropolis. His precision and reliability ensure that the sacred messages are delivered without fail.",
+  "fieldLog": "Rune's bandana is adorned with the emblem of the Golden Acropolis, marking him as a trusted courier. His presence is a sign of the dawn, ensuring the day's messages are safely delivered.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "Courier",
+    "Morning",
+    "Reliable"
+  ],
+  "tokenId": 557,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 557,
+    "name": "Rune",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Sage",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "2a5b775a8548d9bdd817f93d1fe4639272802a4bcab84169ca29591edb97ceff",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:18.831Z"
+}

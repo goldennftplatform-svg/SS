@@ -1,0 +1,38 @@
+{
+  "title": "Nori",
+  "epithet": "Mapmaker of Marble",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Nori, a golden pug with an amber gaze, was born in the shadow of the Marble Temple, where ancient maps whispered secrets of lost realms. His quiet demeanor concealed a keen intellect, always eager to explore and uncover hidden truths.",
+  "fieldLog": "Nori's paws have scoured the Marble Steps, uncovering clues to forgotten histories and hidden treasures. His presence is as curious as his discovery of the first map embedded in a block of marble.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "curious",
+    "mapmaker",
+    "pug"
+  ],
+  "tokenId": 1949,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1949,
+    "name": "Nori",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "30750bb10e715943f58b16eaaada46737145788a26e4972ca34e66b124906ace",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:54.956Z"
+}

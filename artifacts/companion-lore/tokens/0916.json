@@ -1,0 +1,38 @@
+{
+  "title": "Scoopmarshal Uma",
+  "epithet": "Guardian of the Golden Acropolis",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Uma, a rare Shiba with a lilac coat and green eyes, was born under the watchful gaze of the Golden Acropolis. She was chosen to uphold the integrity of every scoop, ensuring that the blocks of Olympus Companions are built with the utmost honesty and heart.",
+  "fieldLog": "Scoopmarshal Uma patrols the Golden Acropolis, ensuring that every scoop is genuine and heartfelt. Her Star Charm glows bright, a beacon of her unwavering dedication.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "honesty",
+    "integrity",
+    "guardian"
+  ],
+  "tokenId": 916,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 916,
+    "name": "Uma",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "81d6b34a504cd7537ea95d369cb8941fd108ed3e0ffefd7990c803767ae63e0f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:49.089Z"
+}

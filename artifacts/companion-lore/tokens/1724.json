@@ -1,0 +1,38 @@
+{
+  "title": "Wren the Swift",
+  "epithet": "The Ginger Fox",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Wren, a Red Fox of ginger coat and green eyes, roamed the fields of Olympus Meadow. Her agility and curiosity often led her to the sacred grounds of the Golden Acropolis, where she earned her rare status among the foxes.",
+  "fieldLog": "Wren's presence in the Golden Acropolis is noted for her swift movements and insatiable curiosity. She often brings back tales of the gods' activities in the mortal realm.",
+  "motto": "Swift paws, final settlement.",
+  "tags": [
+    "curious",
+    "swift",
+    "fox"
+  ],
+  "tokenId": 1724,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1724,
+    "name": "Wren",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "bfd58e457507aa4402da4dd8fdf55744ac2df29f11b7f159d05df61c4d64aee7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:32.641Z"
+}

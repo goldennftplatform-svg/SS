@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Morning Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Waffles is a loyal Maine Coon with an onyx coat and blue eyes, always seen in a teal bandana. His role as the silver courier who never misses the morning dispatch has made him a revered figure in the Golden Acropolis, known for his unwavering commitment to his duties.",
+  "fieldLog": "Waffles has been observed delivering messages with precision and speed, often seen scurrying across the marble floors of the Golden Acropolis, his blue eyes never leaving his path.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "courier",
+    "loyalty",
+    "messengers"
+  ],
+  "tokenId": 997,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 997,
+    "name": "Waffles",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Teal",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "54da410a149452b08f007d2839c928659b09113cb0bdf05ce7f67429b5c01f2d",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:45.613Z"
+}

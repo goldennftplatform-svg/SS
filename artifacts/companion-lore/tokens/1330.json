@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy the Bandit",
+  "epithet": "Goggles of Approval",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Ziggy, a Bandit raccoon with onyx fur and copper eyes, was found rummaging through the treasures of a marble temple. His gold collar and goggles hint at his role in securing and approving quests.",
+  "fieldLog": "Sighted near the grand marble steps, Ziggy was seen approving a quest to retrieve a lost golden acorn. His presence ensures the quest’s success.",
+  "motto": "Doge knows: approval for all.",
+  "tags": [
+    "approval",
+    "treasure",
+    "governor"
+  ],
+  "tokenId": 1330,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1330,
+    "name": "Ziggy",
+    "tier": "Epic",
+    "points": 19,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "8a6cc1a0733bcb2fe970886c347d6376ed1c65a8ce0845e4c560a9c565434700",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:54.870Z"
+}

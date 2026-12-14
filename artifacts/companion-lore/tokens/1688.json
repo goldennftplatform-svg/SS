@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "Pork the Oinker",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Miso, a golden dog with a maple coat, was born under the cascade of a sunset, bringing joy and playfulness to the Golden Acropolis. He is known for his keen sense of smell, often leading his companions on quests to uncover hidden treasures.",
+  "fieldLog": "Miso, the oinker, was spotted sniffing around the marble steps, leading a group of companions to a hidden chest filled with golden acorns. His playful nature and sharp nose make him a valuable ally.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "playful",
+    "scent",
+    "treasure"
+  ],
+  "tokenId": 1688,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1688,
+    "name": "Miso",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "e33bfd13fc6d1cfe23f3ce4f8fb2399f51dc06883a9733741d84343ec40ea31e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:41.827Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Truffle was born in the golden fields of Olympus, where the sun's rays dance upon the poodle’s maple coat. His playful nature and sharp instincts make him a valuable companion in the grand games of the gods.",
+  "fieldLog": "Truffle’s keen sense of smell and swift paws make him an invaluable guide through the golden acropolises, delivering crucial news before the echoes of fate can settle.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "poodle",
+    "messy"
+  ],
+  "tokenId": 2057,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2057,
+    "name": "Truffle",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "ba53d42fdb8f6383d18143fc9a6cb9229a5fff248fc6aac0886e7bcfa1291969",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:25.182Z"
+}

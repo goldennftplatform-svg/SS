@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Sunkeeper",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Born within the walls of a marble temple, Lark was raised to watch over the sacred grounds, ensuring the balance of light and order.",
+  "fieldLog": "Her keen eyes and golden collar mark Lark as a guardian of the Golden Acropolis, often seen observing the stars and guiding the faithful.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "guardian",
+    "balance",
+    "light"
+  ],
+  "tokenId": 1383,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1383,
+    "name": "Lark",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "52814852d39467d840344d4738be1a430d38bdeb426685d917f79bcb61669641",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:14.753Z"
+}

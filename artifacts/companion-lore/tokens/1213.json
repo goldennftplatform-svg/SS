@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Scoopmarshal",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Moss, the River Otter, patrols the lush meadows of Olympus, ensuring that no scoop of earth is left unaccounted for. His role as the block-by-block keeper is integral to the harmony of the Gardens.",
+  "fieldLog": "Moss, the legendary River Otter, roams the meadows, his keen eyes scanning for any missing scoops, ensuring the sanctity of the land. His presence is a testament to the steadfastness of the Gardens.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "harmony",
+    "harvest",
+    "landkeeper"
+  ],
+  "tokenId": 1213,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1213,
+    "name": "Moss",
+    "tier": "Legendary",
+    "points": 23,
+    "species": "Otter",
+    "breed": "River",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "fc39d4711d47426b28a4eb88135368ff1b1480b01cb5e9ee044426c0e6c5b9f2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:01.917Z"
+}

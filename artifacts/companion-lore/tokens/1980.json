@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Zinnia was born in the lush meadows of Olympus, where she learned the importance of swift and accurate communication. Her golden fur and ginger coat are a testament to her origins, while her blue eyes reflect her keen observational skills.",
+  "fieldLog": "Zinnia, the dog of the Gardens, ensures that important news travels quickly and accurately, much like a river flows unimpeded through the meadows. Her presence is both playful and essential.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "golden",
+    "gardens"
+  ],
+  "tokenId": 1980,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1980,
+    "name": "Zinnia",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Ginger",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "8e854cf67130704ba8cb4f02cb2d361523b98673521383c8cfb0a2e26c059ee1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:38.819Z"
+}

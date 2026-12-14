@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Masked Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Vesper was born under the watchful eyes of the Acropolis, where he learned to protect the sacred paths. His coat, as dark as night, blends into the shadows, making him the perfect guardian of the private path.",
+  "fieldLog": "Vesper patrols the golden citadel's perimeters, ensuring that only the purest of souls may traverse the hallowed grounds. His presence is both a warning and a comfort.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "guardian",
+    "Acropolis",
+    "Husky"
+  ],
+  "tokenId": 823,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 823,
+    "name": "Vesper",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "caf37cde5c39b5447d7dcfb6d96f66f35b62e729f8cf4b4259862764bd0e6185",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:35.891Z"
+}

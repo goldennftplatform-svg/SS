@@ -1,0 +1,38 @@
+{
+  "title": "Rune",
+  "epithet": "Block-by-Block Guardian",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Rune was born in the heart of the Olympus Meadow, where the boundaries between myth and reality blur. As a Sphynx cat, he possesses a keen intellect and an insatiable curiosity that leads him to explore every nook and cranny of the sacred grounds.",
+  "fieldLog": "Rune's odd eyes often catch glimpses of the divine, guiding him to uncover forgotten relics and protect the sacred meadows from encroaching chaos. His gold collar shimmers under the golden light of the Acropolis.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "curious",
+    "guardian",
+    "Sphynx"
+  ],
+  "tokenId": 1422,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1422,
+    "name": "Rune",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Charcoal",
+    "eyes": "Odd Eyes",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "17e400f2941dab012af62624fba857d99723e9b6bb107c9d87d92a36312fc677",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:12.597Z"
+}

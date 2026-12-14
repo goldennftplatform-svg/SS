@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Haloed Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Indigo, a rare husky with a golden collar and a halo, was born under the cascade of a sunset, destined to deliver messages across Olympus. His blue eyes gleam with a serene confidence, a beacon of trust and reliability.",
+  "fieldLog": "Indigo, the haloed messenger, ensures the swift and secure delivery of divine missives, his snowy coat shimmering in the golden light of the Acropolis. A true steed of Olympus, he never falters in his duty.",
+  "motto": "Swift and sure, messengers of Olympus.",
+  "tags": [
+    "swift",
+    "reliable",
+    "divine"
+  ],
+  "tokenId": 1987,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1987,
+    "name": "Indigo",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Halo",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "f71e4630895da6d4a560f27d3001ef65463534df9f99db58675965523d2f6896",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:48.553Z"
+}

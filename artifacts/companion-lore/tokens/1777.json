@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Pack Scout",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Born under the shimmering stars, Dune inherited the pack's instinct for turning simple barks into epic adventures, illuminating the night with the light of curiosity and mischief.",
+  "fieldLog": "Dune's golden coat glimmers like the stars, making him a beacon in the dark. His amber eyes, sharp and watchful, guide him through the shadows, ensuring the pack's tales are always told with flair.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "curious",
+    "mischief",
+    "starry"
+  ],
+  "tokenId": 1777,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1777,
+    "name": "Dune",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "406dfdfad7aacf439bcb2bf41749c69228bed04ed35dff589887dd3be12fa053",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:29:50.058Z"
+}

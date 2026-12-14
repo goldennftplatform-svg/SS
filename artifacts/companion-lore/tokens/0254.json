@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Goggles-Eyed Mirthbringer",
+  "domain": "Mythic Aura",
+  "temperament": "playful",
+  "origin": "Zinnia, a rare Ginger Husky, was born under the watchful eye of the gods, her playful spirit blending with their own. Her mischievous nature led her to become the green signal keeper, teaching Olympus to find humor in life's simplest moments.",
+  "fieldLog": "Spot Zinnia, the playful Husky with Goggles, in the Mythic Aura. Her presence brings laughter and joy, making even the most solemn of moments lighter.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "playfulness",
+    "humor",
+    "mischievous"
+  ],
+  "tokenId": 254,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 254,
+    "name": "Zinnia",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "73c6859fc172abc9f5ac2550a7084a9f0924b99272e0d3263604414728404410",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:59.896Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Pack Scout Shib",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Honey, a curious Shiba with cream coat and green eyes, roamed the Golden Acropolis, always on the lookout for new adventures and mysteries to share with the companions.",
+  "fieldLog": "Spotlights appear when Honey barks, illuminating the path for travelers in the Golden Acropolis. Her playful energy keeps the realm brightly lit and full of wonder.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "playful",
+    "bark"
+  ],
+  "tokenId": 1788,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1788,
+    "name": "Honey",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "04c772e330527acbda001cdc622c37721522a89587c284eedd614d8b4de81545",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:06.216Z"
+}

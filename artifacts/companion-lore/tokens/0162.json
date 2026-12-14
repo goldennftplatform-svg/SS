@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Honest Husky",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Born under the watchful gaze of Zeus, Clover roams the lush meadows of Olympus, where peace and honesty reign supreme.",
+  "fieldLog": "Spotted in the tranquil fields of Olympus, Clover often leads lost souls to the heart of the meadow. A serene presence, always honest and trustworthy.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "Honesty",
+    "Peace",
+    "Meadow"
+  ],
+  "tokenId": 162,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 162,
+    "name": "Clover",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "42628cb5bfbf9830234bd19ca80bb2beb6de9f23bf4df00fb261dae1aa192e57",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:48.035Z"
+}

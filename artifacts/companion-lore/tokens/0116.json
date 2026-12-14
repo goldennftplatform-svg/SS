@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Bark of Many Lights",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born beneath the marble temple of Olympus, Rain inherited the legendary spirit of Shib, the pack scout who turns one bark into a thousand headlights.",
+  "fieldLog": "Often seen frolicking near the temple ruins, Rain's presence is marked by a playful spirit and a unique collar adorned with a bandana.",
+  "motto": "One bark, a thousand lights.",
+  "tags": [
+    "playfulness",
+    "legendary",
+    "Olympian"
+  ],
+  "tokenId": 116,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 116,
+    "name": "Rain",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "181fe2a1c5cd984462181e0bf1e03c1d2bfc1c8f414bffd83978a9d2f23a6602",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:40.949Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Cinder",
+  "epithet": "Proof of Scoop",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born under the golden rays of Olympus Meadow, Cinder was destined to be the pack scout, turning a simple bark into a cacophony of lights that guided his companions through the night.",
+  "fieldLog": "Cinder, the sphynx cat with lilac fur and amber eyes, uses his curious nature to navigate the meadows, turning a single bark into a thousand headlights for his fellow companions.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "scout",
+    "curious",
+    "light"
+  ],
+  "tokenId": 1161,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1161,
+    "name": "Cinder",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "6105e9b599291a546e3386e3f49831cd7fcc80282967a3318775716bcf5e5979",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:45.326Z"
+}

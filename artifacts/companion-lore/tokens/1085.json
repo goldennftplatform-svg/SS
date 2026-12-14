@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Morning Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Honey patrols the Golden Acropolis, delivering messages with unwavering reliability, ensuring no important dispatch is ever missed.",
+  "fieldLog": "Spotted running through the Acropolis gardens, delivering a critical message from the Pantheon. Honey’s steadfastness ensures the timely transfer of important information.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "delivery",
+    "reliability",
+    "morning"
+  ],
+  "tokenId": 1085,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1085,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "clean hands, loud paws",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "2a751e362735c70a68d042942028393ebff9a6a9b9e35f6d349f95c46742a438",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:51.072Z"
+}

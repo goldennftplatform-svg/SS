@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Silver Courier",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Poppy was born under the golden rays of the Acropolis, where she was trained to deliver messages swiftly and reliably. Her green eyes and cream coat are as steadfast as her commitment to her role.",
+  "fieldLog": "Witness Poppy's precision and speed as she navigates the Acropolis, ensuring no message is ever delayed. Her star charm glows brightly, a beacon of reliability.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "Courier",
+    "Reliability",
+    "Speed"
+  ],
+  "tokenId": 1624,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1624,
+    "name": "Poppy",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Star Charm",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "9bc938f72e0c1e8391912c3a7acd951643a272ed4fce90d17888dddaf036cbdd",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:26:10.942Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Masked Monk",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Truffle, a rare black cat with cream coat and amber eyes, was born under the cascade sunset of the Golden Acropolis. His tranquil nature and mysterious demeanor earned him the title of the masked monk, tasked with safeguarding the private path through the grass.",
+  "fieldLog": "Truffle, the serene masked monk, patrols the Golden Acropolis, ensuring the privacy and sanctity of the paths. His presence is a calming force, often seen under the golden glow of sunset.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "masked",
+    "cat",
+    "sunset"
+  ],
+  "tokenId": 1681,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1681,
+    "name": "Truffle",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Goggles",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "0bddad4a515e6989ee58d9b9e86c9e6fef07a2d8401062ae7b577dfcae9aa332",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:31.877Z"
+}

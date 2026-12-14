@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia the Dachshund",
+  "epithet": "Onyx Paws",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Zinnia was found scavenging near the grand Marble Steps, her onyx coat gleaming in the morning light. She soon became a favorite of the gods, known for her mischievous spirit and playful nature.",
+  "fieldLog": "Her playful spirit and onyx coat make Zinnia a striking sight in the Marble Steps. Discover her by the temple’s ancient columns where she often plays hide-and-seek with visitors.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "dog",
+    "dachshund",
+    "marble steps"
+  ],
+  "tokenId": 815,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 815,
+    "name": "Zinnia",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "5257425d78b3ef45767a1ea74a98aba582f7a2d9e4147c1b0fc38d5de18a501c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:24.267Z"
+}

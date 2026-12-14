@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Laurel-Wrapped Governor",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Hazel hails from the lush, verdant meadows of Olympus, where she roamed freely as a young rabbit. Her curiosity led her to the marble steps of Mount Olympus, where she became the governor, known for her approval of every quest.",
+  "fieldLog": "Found in the heart of the Gardens, where Hazel's presence is marked by a laurel wreath. Her keen eyes and nimble paws are always ready for adventure.",
+  "motto": "Doge knows: clean hands, loud paws.",
+  "tags": [
+    "rabbit",
+    "governor",
+    "meadow"
+  ],
+  "tokenId": 395,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 395,
+    "name": "Hazel",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Rabbit",
+    "breed": "Dutch",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Laurel",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "be7c0a5f1ff4043e91d09f93dcf203ac3bf8d81c0249d8e1431eee1504de1001",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:26.532Z"
+}

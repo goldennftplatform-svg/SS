@@ -1,0 +1,38 @@
+{
+  "title": "Starry Whisper",
+  "epithet": "Maple-Eyed Guardian",
+  "domain": "Starry Grove",
+  "temperament": "watchful",
+  "origin": "Jasper, a tabby cat with a mapley coat, was found under a starry night. He was adopted by the guardians of the Starry Grove, who saw his potential to protect the paths through the grass.",
+  "fieldLog": "Jasper, with his blue eyes and lime-green collar, often patrols the Starry Grove, ensuring the paths are safe for travelers at night. He is known for his silent, watchful presence and sharp senses.",
+  "motto": "Silent paws, steadfast heart.",
+  "tags": [
+    "starry",
+    "guardian",
+    "night"
+  ],
+  "tokenId": 1065,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1065,
+    "name": "Jasper",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "clean hands, loud paws",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "de78cbb28483e62f9bd68dfc82daf638f45cd32728121a6e60280516c1742884",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:21.557Z"
+}

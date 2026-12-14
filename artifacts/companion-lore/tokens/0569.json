@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Sunset Corgi",
+  "domain": "Golden Acropolis",
+  "temperament": "regal",
+  "origin": "Lark was born under the golden acropolis where the sun sets, imbuing her with a regal aura. Her parents, noble corgis, taught her the importance of order and honesty.",
+  "fieldLog": "Lark patrols the Golden Acropolis, ensuring the harmony and order of the realm. Her presence is a reminder of the immutable truths that guide the gods and mortals alike.",
+  "motto": "Order in the cosmos, order in the kennel.",
+  "tags": [
+    "harmony",
+    "honesty",
+    "order"
+  ],
+  "tokenId": 569,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 569,
+    "name": "Lark",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "c34595398c86cb27a5e29a0e99698626bdcbe510499d18fc1d0c61cfae2d6062",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:00:36.813Z"
+}

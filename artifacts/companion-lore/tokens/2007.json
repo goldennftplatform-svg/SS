@@ -1,0 +1,38 @@
+{
+  "title": "Juniper",
+  "epithet": "Sniffer of the Sacred",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born under the watchful eyes of the marble temple, Juniper was destined to protect the sanctity of Olympus Companions. Her playful nature and sharp nose make her a valued guardian.",
+  "fieldLog": "Found snuffling near the sacred grove, Juniper's golden coat and lime collar stand out against the marble temple backdrop. Her keen sense of smell alerts us to the purity of our domain.",
+  "motto": "Sniff out the truth, wag with pride.",
+  "tags": [
+    "guardian",
+    "playful",
+    "scented"
+  ],
+  "tokenId": 2007,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2007,
+    "name": "Juniper",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Golden",
+    "eyes": "Green",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "4895348d7024f91d700aa5ed12db29e0d59341fb7401cb75747a33809678fa75",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:15.796Z"
+}

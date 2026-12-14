@@ -1,0 +1,38 @@
+{
+  "title": "Nori, the Onyx Flash",
+  "epithet": "Sunkeeper of the Kennel",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Nori, a calico cat with onyx fur and amber eyes, was found under the cascade of a sunset. Her presence brought a sense of finality and honesty to the denizens of the kennel.",
+  "fieldLog": "Nori, with her distinctive calico markings and onyx coat, was discovered during a rare cascade sunset. Her arrival marked a new era of trust and transparency among the cats.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "calico",
+    "sun"
+  ],
+  "tokenId": 514,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 514,
+    "name": "Nori",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "32a0afbf91794e5521c88816b9b8b28e14fb1222e34448376738658c9a42bbf7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:18.114Z"
+}

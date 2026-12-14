@@ -1,0 +1,38 @@
+{
+  "title": "Vesper",
+  "epithet": "Good-Boy Governor",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Vesper, a shiba with a golden collar, was found in the shadow of the Marble Steps, where he was quickly adopted by the local council. His presence brought a sense of trust and stability to the community.",
+  "fieldLog": "Vesper, the steadfast dog of the Marble Steps, often seen pacing near the temple's entrance, is a familiar sight to travelers. His demeanor is one of unwavering loyalty and approval.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "dog",
+    "shiba",
+    "marble steps"
+  ],
+  "tokenId": 1011,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1011,
+    "name": "Vesper",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "9e71448eb0291a209bf84d1fb19dcb275a200fbe7cd2845c68db1ff80a8b3894",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:05.503Z"
+}

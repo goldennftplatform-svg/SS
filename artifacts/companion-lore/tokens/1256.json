@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Maple Sunset Husky",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Quill was born under the cascade of a maple sunset, his coat a canvas of golden hues. His curious nature led him to discover the first map hidden within a block, marking him as the quiet cartographer of Olympus.",
+  "fieldLog": "Quill was found near the Golden Acropolis, his eyes of amber guiding him to uncover ancient maps. His keen sense of curiosity ensures he never misses a detail.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "map",
+    "hound",
+    "sunrise"
+  ],
+  "tokenId": 1256,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1256,
+    "name": "Quill",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "f5691850f5d1a6811b3565e8f003612b58a30429988b306aeab29e543b8c5d38",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:04.805Z"
+}

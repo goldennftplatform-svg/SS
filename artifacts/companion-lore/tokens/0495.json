@@ -1,0 +1,38 @@
+{
+  "title": "Ziggy",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born in the shadow of a marble temple, Ziggy learned to navigate the city’s bustling waterways, delivering news with unparalleled speed and agility.",
+  "fieldLog": "Ziggy is often spotted scurrying along the city’s canals, his bandana fluttering as he races to deliver crucial information.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "dog",
+    "dachshund",
+    "river"
+  ],
+  "tokenId": 495,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 495,
+    "name": "Ziggy",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "d0462e3d05fa5c631a44af343a2177a5c5d07b7fcdecdd16b5645648f0cc0dcb",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:50.612Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Maple was found as a pup at the foot of the Golden Acropolis, where he quickly earned the trust of the gods by fetching their lost treasures. He now governs with a steady hand, ensuring every quest is both just and efficient.",
+  "fieldLog": "Found at the base of the Golden Acropolis, Maple is a steady Corgi with a crown, often seen fetching lost artifacts. His presence brings a sense of order and reliability.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "corgi",
+    "governor"
+  ],
+  "tokenId": 2199,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2199,
+    "name": "Maple",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Crown",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "55d81b1c12ea7e0d168631a4181b1670ca33aae407d2dba2909d1ebe6a08b219",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:42.458Z"
+}

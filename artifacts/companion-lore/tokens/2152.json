@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Starry Messenger",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Born under the shimmering stars of the Starry Grove, Pebble was destined to carry the messages that weave through the celestial tapestry of the night sky.",
+  "fieldLog": "Seen bounding across the fields, delivering messages with the grace of the stars themselves. Pebble's playful nature ensures no message goes unattended.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "starry",
+    "messenger",
+    "playful"
+  ],
+  "tokenId": 2152,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2152,
+    "name": "Pebble",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "2f5469c935b629e39801ad59add51951f7a665580ae2f62b18aa43aecfa80276",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:37.006Z"
+}

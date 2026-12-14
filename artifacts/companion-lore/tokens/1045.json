@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Willow roams the sacred marble steps of Olympus, delivering news and gossip to the gods. Her playful nature ensures she never misses a beat.",
+  "fieldLog": "Found in the heart of the Golden Acropolis, Willow is a common golden dog with a bandana. She is known for her quick delivery and sharp senses.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "news",
+    "delivery",
+    "playful"
+  ],
+  "tokenId": 1045,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1045,
+    "name": "Willow",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "eb3672fb3a6931d0595d801655415cbc64e0cb85f310d3cc9359bd5f345d84e9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:53.292Z"
+}

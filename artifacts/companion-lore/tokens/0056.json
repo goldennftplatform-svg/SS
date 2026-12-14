@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "The Green Signal Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Jasper, a sphynx cat with a cream coat and copper eyes, was found under the ancient Oracle of Delphi. His curiosity and playful nature quickly earned him the role of the green signal keeper, teaching Olympus to find joy in laughter and embrace the unexpected.",
+  "fieldLog": "Found under the Oracle of Delphi, Jasper's playful demeanor and unique appearance make him a favorite among the Gods and mortals alike. His presence is often a sign of good fortune and merriment.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "playfulness",
+    "curiosity",
+    "laughter"
+  ],
+  "tokenId": 56,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 56,
+    "name": "Jasper",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Cream",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "a57463cd9716944bab03840423523d5b525a5b84c58ffcc79c35adbde0bff92f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:11.281Z"
+}

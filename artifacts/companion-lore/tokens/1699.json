@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Fig roams the golden halls of Olympus, his odd eyes ever watchful for whispers of mischief and deceit. His tabby coat, a sage hue, blends into the marble steps, allowing him to observe the bustling gods and mortals alike.",
+  "fieldLog": "Witnessed a minor dispute between Hermes and Apollo over the fastest messenger. Fig’s keen senses detected a hidden message in the air, a whisper of dark intent lurking in the shadows.",
+  "motto": "Sniff out the truth.",
+  "tags": [
+    "curious",
+    "odd eyes",
+    "watchful"
+  ],
+  "tokenId": 1699,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1699,
+    "name": "Fig",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Sage",
+    "eyes": "Odd Eyes",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "fast paws, final settlement",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "d4600041b9258741e348eb2cc6e1cab51e7711f37f554757215f338e57462dc8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:27:56.779Z"
+}

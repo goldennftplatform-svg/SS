@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Guru of the Starry Grove",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Sage, a rare Sphynx with ginger coat and amber eyes, roamed the Starry Grove, a realm of starlight and whispers, before finding a home in Olympus Companions.",
+  "fieldLog": "Sage, the serene guardian of the Starry Grove, is often seen napping beneath the celestial stars. His presence brings tranquility and wisdom to those who seek guidance.",
+  "motto": "In stillness, wisdom blooms.",
+  "tags": [
+    "wisdom",
+    "tranquility",
+    "stargazer"
+  ],
+  "tokenId": 1715,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1715,
+    "name": "Sage",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Laurel",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "clean hands, loud paws",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "7766a57803e5defbb4c592ad7b20dc8d0f944b82faacf292ddc24faaef524bff",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:19.695Z"
+}

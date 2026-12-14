@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "Bandit Moon",
+  "domain": "Golden Acropolis",
+  "temperament": "mischievous",
+  "origin": "Born under the cascade of sunset hues, Yuzu roams the Golden Acropolis, leaving a trail of curiosity and chaos in her wake.",
+  "fieldLog": "Witnessed sneaking through the marble steps at dusk, Yuzu’s onyx fur and amber eyes blend seamlessly into the twilight, making her hard to spot.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "Raccoon",
+    "Epic",
+    "Bandit"
+  ],
+  "tokenId": 998,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 998,
+    "name": "Yuzu",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "5aaa5cb7bfa388fc0040204c622d51f5f6994b03e34b9863a16c16ecb9152395",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:46.899Z"
+}

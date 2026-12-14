@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Pebble was born in the bustling streets of Olympus, navigating the chaotic flows of the city with a keen sense of timing and a playful spirit.",
+  "fieldLog": "Pebble is often seen darting through the golden avenues of the Acropolis, delivering important news with a bouncy gait and a wagging tail.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "news",
+    "playful",
+    "delivery"
+  ],
+  "tokenId": 242,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 242,
+    "name": "Pebble",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "b39c6096e3443ea13c713823a282220138230aeddab877fcc5e626bbdf3bcb9c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:43.531Z"
+}

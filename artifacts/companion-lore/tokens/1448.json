@@ -1,0 +1,38 @@
+{
+  "title": "Dune",
+  "epithet": "Morning Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Dune was born under the golden light of the Acropolis, where he honed his relentless dedication to his duties. His odd eyes, a gift from the gods, allow him to see the paths of destiny clearly.",
+  "fieldLog": "Dune patrols the Golden Acropolis, ensuring messages are delivered on time. His steady gaze and unwavering commitment make him a trusted guardian of Olympus's secrets.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "messanger",
+    "dedication"
+  ],
+  "tokenId": 1448,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1448,
+    "name": "Dune",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Maple",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "29654f03819c9497102b81b47d8449d664931cb026ae0cb27da7eb2d027c882e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:21:53.209Z"
+}

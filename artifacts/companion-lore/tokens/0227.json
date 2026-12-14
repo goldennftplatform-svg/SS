@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Morning Messenger",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the lush gardens of Olympus Meadow, Nutmeg was tasked with delivering messages from the gods to the mortal world. His keen curiosity and sharp senses make him an invaluable courier.",
+  "fieldLog": "Nutmeg, the silver courier, often meanders through the gardens, his green eyes scanning the landscape for hidden messages. His gold collar gleams in the morning light.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "maine coon",
+    "gardens"
+  ],
+  "tokenId": 227,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 227,
+    "name": "Nutmeg",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "fd085f9b46b024af33ec52e4fd18e8917bdb9f83636fe1e97b7147d0e1d5323e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:22.550Z"
+}

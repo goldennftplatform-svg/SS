@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Pack Scout",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Thyme was born under the shimmering stars of the Starry Grove, where the night air is filled with whispers of ancient tales. Always eager to explore, Thyme learned to turn a simple bark into a beacon of light for the pack, guiding them through the darkest nights.",
+  "fieldLog": "Thyme's playful nature and sharp instincts have earned them the title of Pack Scout. Their ability to turn a single bark into a thousand headlights is a mystery that has sparked countless myths among the companions.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "pack",
+    "night",
+    "bark"
+  ],
+  "tokenId": 644,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 644,
+    "name": "Thyme",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "fast paws, final settlement",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "06d5549556321edd8abee22db0f1fd833d65cf01af78bedcecf1a677679c91f1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:02:23.132Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Fig",
+  "epithet": "Jester of Olympus",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Born in the lush gardens of Olympus, Fig was found as a playful puppy by the gods, who saw in him a spirit of joy and mischief. He quickly became a favorite, often entertaining the immortals with his antics and mischievous nature.",
+  "fieldLog": "Spot Fig frolicking in the flower beds, his odd eyes gleaming with mischief. He delights in playing tag with the gods, his dalmatian coat standing out among the greenery. A true jester of the domain.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "dalmatian",
+    "mischief"
+  ],
+  "tokenId": 1233,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1233,
+    "name": "Fig",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Dalmatian",
+    "coat": "Maple",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "fb220744e9badde8c6763439c7ff3099e3e172dc5b194e56d550545d7899cbcf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:30.667Z"
+}

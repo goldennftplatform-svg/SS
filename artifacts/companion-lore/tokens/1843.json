@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "Pack Scout Shib",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Nutmeg roamed the peripheries of the Starry Grove, honing her skills as a pack scout. Her amber eyes and cream coat made her a beacon of curiosity among the forest creatures.",
+  "fieldLog": "Nutmeg’s bark echoes through the Starry Grove, illuminating paths for travelers and guiding the lost. Her playful energy keeps the forest alive with laughter and adventure.",
+  "motto": "no rug pulls in the dog park",
+  "tags": [
+    "dog",
+    "corgi",
+    "starry"
+  ],
+  "tokenId": 1843,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1843,
+    "name": "Nutmeg",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "717a484d016e1a9101743cda54c95d9e34e4d734ff07402aef2c316282a689f3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:25.831Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Liquidity Corgi",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Maple was found wandering near the shimmering waters of the Moonlit Pond. With a wag that could charm any passerby, she quickly became known as the liquidity corgi, ensuring every lost wag found its way back home.",
+  "fieldLog": "Maple's golden collar glimmers under the moonlight, making her easy to spot. Her playful nature and sharp instincts make her an invaluable companion for navigating the pond's mystical waters.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "corgi",
+    "pond"
+  ],
+  "tokenId": 1247,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1247,
+    "name": "Maple",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "e1c4b0af81bced00e3e89583cbae39b5cb8ad2319931f197197f391e4ecfd325",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:51.454Z"
+}

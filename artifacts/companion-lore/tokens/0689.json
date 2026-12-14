@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Silver Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Wren roamed the golden halls of Olympus, a black cat with a snow-white tail, entrusted with delivering messages that could change the fate of gods and mortals.",
+  "fieldLog": "Witnessed the dawn at the marble temple, where Wren's green eyes gleamed with the urgency of a silver courier. Swift and silent, she ensured no message was ever late.",
+  "motto": "Silver courier, swift and true.",
+  "tags": [
+    "courier",
+    "cat",
+    "marble"
+  ],
+  "tokenId": 689,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 689,
+    "name": "Wren",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "8151c234d863f3be37e819c493383ca2fa7ede1673556d4f44bef1933cdc2cbf",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:26.611Z"
+}

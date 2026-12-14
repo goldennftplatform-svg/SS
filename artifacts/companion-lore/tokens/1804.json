@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Wren was born in the lush gardens of Olympus, where the meadows run wild and the rivers flow freely. Always seeking the latest gossip, Wren’s quick feet make her the perfect messenger through the winding paths of the meadow.",
+  "fieldLog": "Wren, the ginger cat with amber eyes, swiftly navigates the gardens, delivering urgent news and tales before the sun sets. Her agility and speed are unmatched.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "messenger",
+    "garden",
+    "curious"
+  ],
+  "tokenId": 1804,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1804,
+    "name": "Wren",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Ginger",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "205fd74e83c0412cb88fbc309e98052ebd5c29ea6b30097f38fb6c93708d3570",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:29.415Z"
+}

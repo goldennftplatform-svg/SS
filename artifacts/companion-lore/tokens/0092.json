@@ -1,0 +1,38 @@
+{
+  "title": "Cascade Whisper",
+  "epithet": "Feline Navigatoress",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Basil, a rare calico cat with odd eyes, was born under a cascade sunset. Known for her playful nature and nimble paws, she roamed the Moonlit Pond, guiding lost wags back to safety.",
+  "fieldLog": "Spot Basil, the playful calico with odd eyes, navigating the Moonlit Pond with a lime collar and scarf. Her presence ensures every lost wag finds its way home.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "odd eyes",
+    "navigation"
+  ],
+  "tokenId": 92,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 92,
+    "name": "Basil",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Ginger",
+    "eyes": "Odd Eyes",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "af9314e5fbd28283639494151d0fabd653d73a92201e5109ee25efec9a75baf2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:49:05.879Z"
+}

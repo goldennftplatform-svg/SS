@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Scoopy Heart",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Indigo was found under the glow of the cascade sunset, her cream coat and blue eyes glistening like the stars. She was given the name of the color of her coat, a fitting tribute to the serene beauty of the Golden Acropolis.",
+  "fieldLog": "Indigo, with her calm demeanor, has been seen wandering the Golden Acropolis, often found near the serene gardens, where her presence brings a sense of peace to the surroundings.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "serene",
+    "cream",
+    "blue"
+  ],
+  "tokenId": 316,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 316,
+    "name": "Indigo",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "dd2ddefcfcdf2bbd925530b05047b4671602f07537cd133ab56297c6da401fa5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:28.106Z"
+}

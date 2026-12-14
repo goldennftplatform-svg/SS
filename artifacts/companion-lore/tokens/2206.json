@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Scoop of the Pack",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Born under the watchful gaze of the moon, Maple learned to turn the shadows to light, guiding her companions with the glow of her eyes.",
+  "fieldLog": "In the whispers of the night, Maple's green gaze lights up the darkness, illuminating the path with a beacon of courage and clarity.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Shib",
+    "Moonlit",
+    "Guidance"
+  ],
+  "tokenId": 2206,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2206,
+    "name": "Maple",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "602c2cd0f90c8834748979b8df403f91b3c4f36935c87e039731fafe81a8116b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:52.329Z"
+}

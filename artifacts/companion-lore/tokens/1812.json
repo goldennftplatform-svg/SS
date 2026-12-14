@@ -1,0 +1,38 @@
+{
+  "title": "Pebble",
+  "epithet": "Mistress of the Meadow",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Pebble was found in the heart of Olympus Meadow, her calico coat a patchwork of adventure. She roamed freely, her onyx fur a contrast to the golden sunlight that danced around her.",
+  "fieldLog": "Discovered napping under a cherry blossom tree, Pebble’s blue eyes twinkled with mischief. Her playful nature makes her a valuable companion for any quest through the Gardens.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "Gardens",
+    "curious",
+    "calico"
+  ],
+  "tokenId": 1812,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1812,
+    "name": "Pebble",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "b8f1d0bc5b2fda77b0c517f7956c20ebaeab30a895394714667e48e3ad00e304",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:41.217Z"
+}

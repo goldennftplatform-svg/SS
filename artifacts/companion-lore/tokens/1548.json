@@ -1,0 +1,38 @@
+{
+  "title": "Clover",
+  "epithet": "Ginger Parrot",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born in the grand halls of the Golden Acropolis, Clover's unique ginger plumage and amber eyes make her a spectacle among the Olympians. Her playful nature often brings joy and laughter to even the most solemn gatherings.",
+  "fieldLog": "Found perched on a marble column adorned with golden leaves. Clover's presence adds a splash of color and a hint of mischief to the temple's serene atmosphere.",
+  "motto": "Bright as the sun, ever curious",
+  "tags": [
+    "curious",
+    "mischievous",
+    "playful"
+  ],
+  "tokenId": 1548,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1548,
+    "name": "Clover",
+    "tier": "Epic",
+    "points": 20,
+    "species": "Parrot",
+    "breed": "Cockatiel",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "1bbf3a8c7a4a458d1844da257e4da77c7d04b7c49401664e1f53354413d9647a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:22.302Z"
+}

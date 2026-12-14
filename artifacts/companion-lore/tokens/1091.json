@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Mapmaker of the Frost",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Waffles roamed the icy realms, mapping territories with precision, and concealed the first map within a block of ice, marking the start of a great journey.",
+  "fieldLog": "Found in the shadow of the Marble Temple, Waffles' map reveals hidden paths and ancient secrets, guiding adventurers to new lands.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "map",
+    "ice",
+    "treasure"
+  ],
+  "tokenId": 1091,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1091,
+    "name": "Waffles",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Laurel",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "f00d184dc2f3bae38670483b2e9087b786460082575c4c338cfe57e76c342e95",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:59.512Z"
+}

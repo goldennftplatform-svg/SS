@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born under the golden rays of the Acropolis, Pepper was destined to traverse the city's intricate waterways, delivering news before the sun sets.",
+  "fieldLog": "Pepper’s quick wit and agile movements make her an invaluable messenger, darting through the city’s marble streets with the grace of a fox in a foxhole.",
+  "motto": "First to the finish, never a loser.",
+  "tags": [
+    "fox",
+    "messager",
+    "acropolis"
+  ],
+  "tokenId": 1298,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1298,
+    "name": "Pepper",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "42cf09e2c194063b29f4fe840c9fbb11cdbb3982098afbc74f1bead48e60abd2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:06.764Z"
+}

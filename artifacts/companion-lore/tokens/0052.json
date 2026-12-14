@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Sunshine Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Mochi roamed the Golden Acropolis, basking in the eternal sunlight and playing among the marble steps, where his presence brought joy and laughter to the gods and mortals alike.",
+  "fieldLog": "Mochi, the playful golden dog with a lilac coat, was spotted frolicking near the starry grove, his star charm twinkling in the evening light as he chased after the golden rays of the setting sun.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "playful",
+    "sunshine"
+  ],
+  "tokenId": 52,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 52,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "meme first, mess last",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "f5b8028d9b6a989b55c6b56245c06b47beb53805c4087c71dd4c5b7f85104421",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:48:04.923Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Pine",
+  "epithet": "Governor's Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Pine was found as a kitten under the ancient marble steps of the Golden Acropolis, where he quickly earned the trust of the people, becoming the good-boy governor. His steadfast nature ensures every quest is handled with care.",
+  "fieldLog": "Spotter reports Pine's presence on the Acropolis' highest platforms, often seen with a star charm, overseeing the city with a steady gaze. His rare presence is a sign of prosperity and good governance.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "governor",
+    "marble steps",
+    "steadfast"
+  ],
+  "tokenId": 219,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 219,
+    "name": "Pine",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "Star Charm",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "ac90cef46a2d55d5cb65b2b93b242df0ef5664e59a8f7e4d9717ebdd9c357e26",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:11.673Z"
+}

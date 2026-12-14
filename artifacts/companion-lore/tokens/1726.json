@@ -1,0 +1,38 @@
+{
+  "title": "Acorn",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Acorn was found as a pup in the ancient ruins of the Golden Acropolis, where the marble steps and golden architecture stood as testaments to the city’s glory. He quickly became the guardian of the sacred grounds, earning the title of Good-Boy Governor.",
+  "fieldLog": "Acorn’s serene presence is often mistaken for indifference, but his green eyes hold a depth of wisdom gained from centuries of watching over the Golden Acropolis. His scarf adds a touch of elegance to his refined demeanor.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "guardian",
+    "wisdom",
+    "serenity"
+  ],
+  "tokenId": 1726,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1726,
+    "name": "Acorn",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "cdd414b6aa052a0475c7abf45bb0704cd0d714583288ce2da4b67301a5448130",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:35.692Z"
+}

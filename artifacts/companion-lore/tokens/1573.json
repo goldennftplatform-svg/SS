@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Scoop Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Mochi was born under the golden rays of the Acropolis, where the ancient stones whisper tales of swift runners. She was named for her agility and charm, as she would scamper like a river through the marble pathways.",
+  "fieldLog": "Mochi, the playful cat, dashes through the marble temple, leaving paw prints that tell the tale of her speed and grace. Her bandana and gold collar are symbols of her noble heritage.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "speed",
+    "charm",
+    "marble"
+  ],
+  "tokenId": 1573,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1573,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "03d461585fef16e702d354c829acf97f0536c12046e1dd9803d9699a9acf6a99",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:59.427Z"
+}

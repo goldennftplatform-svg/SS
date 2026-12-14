@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Silver Courier",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Born in the sun-kissed streets of Olympus, Moss was trained from birth to deliver messages swiftly and accurately. His reliability and focus ensured he always delivered the morning dispatch without fail.",
+  "fieldLog": "Moss, the Shiba Inu with a lilac coat and blue eyes, delivers messages through the Golden Acropolis with unwavering precision. His leather collar and scarf are symbols of his role.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "Courier",
+    "Reliability",
+    "Swift"
+  ],
+  "tokenId": 271,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 271,
+    "name": "Moss",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "b8cb1c71337bce020cfc971a17c3722dda8603a64580e0133908c5417aa6df2c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:23.975Z"
+}

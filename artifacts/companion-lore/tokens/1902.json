@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Good-Boy Governor",
+  "domain": "Marble Steps",
+  "temperament": "serene",
+  "origin": "Ginger was born in the grandeur of the Marble Steps, where his calm and composed nature was nurtured. His parents, wise and ancient, taught him the importance of stability and approval in the chaotic world of Olympus.",
+  "fieldLog": "Ginger's serene presence is often sought after in times of crisis, as his steady mind helps to diffuse tension and guide others towards peaceful resolutions.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "serene",
+    "calm",
+    "stability"
+  ],
+  "tokenId": 1902,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1902,
+    "name": "Ginger",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Rabbit",
+    "breed": "Angora",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "98ee0453488f35e636c1956066dcaf14c098e750980e88e2a1752c932f22890c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:49.172Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "the Sniffer",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Honey, a Shiba with a keen nose, roams the lush meadows of Olympus, always on the hunt for the next adventure or a tasty morsel hidden in plain sight.",
+  "fieldLog": "Honey’s sharp sense of smell has led her to many hidden treasures and dubious scents in the meadows, making her a valuable companion for those seeking adventure or a good laugh.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "Meadow",
+    "Dog",
+    "Sniffer"
+  ],
+  "tokenId": 885,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 885,
+    "name": "Honey",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Snow",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "55e2df57326188eb1d8d1df5807a6410712014b334d6991da0efb3213275fb15",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:03.267Z"
+}

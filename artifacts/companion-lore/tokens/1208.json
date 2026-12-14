@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Sunset Sentinel",
+  "domain": "Golden Acropolis",
+  "temperament": "watchful",
+  "origin": "Born amidst the golden light of the Acropolis, Indigo was discovered by the guardians of the city as a kitten, with a collar of lime-green thread. His eyes, a warm amber, suggest he has seen much of the world.",
+  "fieldLog": "Indigo patrols the golden stairways of the Acropolis, his scarf fluttering in the breeze as he keeps watch over the city’s treasures. A steadfast guardian of the golden light.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "cat",
+    "tabby",
+    "amber"
+  ],
+  "tokenId": 1208,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1208,
+    "name": "Indigo",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "60c52569fa798c278c9524e521ce4f624ad14a41926965304f3221efe6a943e6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:54.368Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Silent Courier",
+  "domain": "Mythic Aura",
+  "temperament": "steadfast",
+  "origin": "Truffle was born under the watchful gaze of the Gods, tasked with delivering messages across the realms with unwavering loyalty.",
+  "fieldLog": "Truffle, the onyx-coated poodle, has delivered countless missives with precision and diligence, earning the respect of both mortals and deities alike.",
+  "motto": "Silent but sure, Truffle delivers.",
+  "tags": [
+    "mythic",
+    "loyal",
+    "messenger"
+  ],
+  "tokenId": 348,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 348,
+    "name": "Truffle",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Dog",
+    "breed": "Poodle",
+    "coat": "Onyx",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "c8449de4dc2319454039cdb4054c16f302b0e2ec3243206e63cfbb94ca181f81",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:15.887Z"
+}

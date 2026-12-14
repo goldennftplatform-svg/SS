@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Jasper, a corgi with snow-white fur and amber eyes, was born under the cascade of a sunset. He is known for his calm demeanor and his role in approving every quest with his wise approval.",
+  "fieldLog": "Spot Jasper, the serene dog with a snow-white coat, at the Golden Acropolis. He's the good-boy governor who ensures every quest is deemed worthy. His presence is a testament to approval and wisdom.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "dog",
+    "corgi",
+    "approval"
+  ],
+  "tokenId": 2001,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2001,
+    "name": "Jasper",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "e9cc1a256c628c5fdf95ebd50478b2847f3f7a978da61ba5d907d480b05c0d0e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:07.080Z"
+}

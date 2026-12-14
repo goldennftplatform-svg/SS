@@ -1,0 +1,38 @@
+{
+  "title": "Waffles",
+  "epithet": "Scoopmarshal",
+  "domain": "Marble Steps",
+  "temperament": "curious",
+  "origin": "Waffles, born amidst the grandeur of the Marble Steps, is known for his insatiable curiosity and love for mischief. His blue eyes often sparkle with the promise of new adventures in the bustling city below.",
+  "fieldLog": "Waffles, the block-by-block keeper, has been spotted patrolling the Marble Steps, ensuring every scoop of ice cream is honest and fair. His presence is a delightful sight, often leading to unexpected commotion and laughter.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "calico",
+    "marble steps"
+  ],
+  "tokenId": 1037,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1037,
+    "name": "Waffles",
+    "tier": "Common",
+    "points": 0,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "meme first, mess last",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "fdf05c738c666b790dd12d4a4cae4ddd5e23e617b76ff4817f90c7bda7274be6",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:42.257Z"
+}

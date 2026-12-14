@@ -1,0 +1,38 @@
+{
+  "title": "Kite",
+  "epithet": "Silver Courier",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Kite is a Corgi with a cream coat and blue eyes, found running through the marble streets of the Golden Acropolis, delivering messages swiftly and reliably.",
+  "fieldLog": "Often seen with a lime collar, Kite ensures no message is left undelivered, maintaining the integrity of the morning dispatches.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "corgi",
+    "messengers"
+  ],
+  "tokenId": 1514,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1514,
+    "name": "Kite",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "20cf4cdeb9d6f93255588bb03a53689fea83c4ac7c2767ad93c8ea2d8be9e500",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:23:34.253Z"
+}

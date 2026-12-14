@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Silver Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Wren, the Golden Dog with a lilac coat, was born in the heart of Olympus Meadow, destined to carry messages swiftly across the Golden Acropolis. Her eyes, a piercing blue, reflect her unwavering commitment to her duties.",
+  "fieldLog": "Wren, the steadfast Golden Dog with a lilac coat, ensures that no message is left untransmitted in the Golden Acropolis. Her presence is a reminder of the importance of timely communication.",
+  "motto": "Swiftly and sure-footed",
+  "tags": [
+    "messenger",
+    "swift",
+    "commitment"
+  ],
+  "tokenId": 1602,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1602,
+    "name": "Wren",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "Halo",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "meme first, mess last",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "4ebe10382b9845718325f27eafceb592ed5f64d77ba33e48ce496ebaa75e2586",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:40.519Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Masked Guardian",
+  "domain": "Gardens",
+  "temperament": "watchful",
+  "origin": "Indigo roams the mystical Olympus Meadow, guarding the secret path known only to the most trusted companions. His presence ensures the privacy and sanctity of the sacred ground.",
+  "fieldLog": "Witness the elegance and alertness of Indigo, the rare calico cat with a halo, patrolling the gardens with a golden collar. His amber eyes never stray from the path he protects.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "cat",
+    "guardian",
+    "amethyst"
+  ],
+  "tokenId": 504,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 504,
+    "name": "Indigo",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Calico",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Halo",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "6bd7efe1ce4354e8741c0deb007321f9f557c8726ca55c649879670d8ac5c35e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:59:03.404Z"
+}

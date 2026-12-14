@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Green Signal Keeper",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Fern was born under the green meadow where Olympus meets the mortal world, her playful nature teaching the gods to laugh and find joy in simple moments.",
+  "fieldLog": "Spot Fern frolicking in the meadow, her star charm glinting as she keeps the green signal, ensuring laughter and joy spread among the gods.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "meadow",
+    "laughter",
+    "corgi"
+  ],
+  "tokenId": 1849,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1849,
+    "name": "Fern",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "fast paws, final settlement",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "f76cd1960a7f03cd5e6c0e6fe0c9977092ea2477b8d955e5a2fc0c780b831725",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:34.333Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Scoopmarshal",
+  "domain": "Moonlit Pond",
+  "temperament": "watchful",
+  "origin": "Saffron patrols the shadows of the Moonlit Pond, ensuring every scoop is honest in the eternal game of cat and mouse.",
+  "fieldLog": "In the cool night air, Saffron's green eyes gleam, watching over the pond's perimeter, ready to intervene if necessary.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "shadows",
+    "honesty",
+    "patrol"
+  ],
+  "tokenId": 388,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 388,
+    "name": "Saffron",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "8681d59a09e13b54db431e6a33c14cbe15eeeba605aeeb013cc66d45a9d73cee",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:15.932Z"
+}

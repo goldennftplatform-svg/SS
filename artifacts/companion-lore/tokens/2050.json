@@ -1,0 +1,38 @@
+{
+  "title": "Quill",
+  "epithet": "Pond's Purr-fect Companion",
+  "domain": "Moonlit Pond",
+  "temperament": "curious",
+  "origin": "Quill roamed the tranquil waters of Olympus Meadow, guided by the gentle whispers of the pond's magic, until he found his role as Pond's loyal companion.",
+  "fieldLog": "Spotted near the edges of the Moonlit Pond, Quill often assists in guiding lost souls back to safety, a testament to his keen curiosity and unwavering loyalty.",
+  "motto": "Together, we find the way.",
+  "tags": [
+    "loyalty",
+    "curiosity",
+    "magic"
+  ],
+  "tokenId": 2050,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2050,
+    "name": "Quill",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Charcoal",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "4108a2dabdd9957aa8f9aad998717249c87e920ee29890883a6228f4b75a0c8c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:36:15.542Z"
+}

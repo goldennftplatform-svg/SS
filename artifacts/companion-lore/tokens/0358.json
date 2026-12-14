@@ -1,0 +1,38 @@
+{
+  "title": "Indigo",
+  "epithet": "Pack Scout",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Indigo hails from the icy peaks of the Arctic, where the aurora borealis dances and whispers secrets to the night. A swift and curious Arctic Fox, he was adopted by the Olympian scouts, known for turning a single bark into a chorus of voices, illuminating the path with the light of a thousand stars.",
+  "fieldLog": "Indigo's odd eyes and keen sense of curiosity have led him to uncover hidden pathways and ancient artifacts, each bark a beacon in the dark. His presence is a reminder that even the smallest voice can echo the loudest.",
+  "motto": "One bark, thousand headlights.",
+  "tags": [
+    "curious",
+    "bark",
+    "aurora"
+  ],
+  "tokenId": 358,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 358,
+    "name": "Indigo",
+    "tier": "Epic",
+    "points": 18,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Maple",
+    "eyes": "Odd Eyes",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "no rug pulls in the dog park",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "74161498de9be7bf569919d49f1be500fd3389a336567108341615980851c670",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:31.148Z"
+}

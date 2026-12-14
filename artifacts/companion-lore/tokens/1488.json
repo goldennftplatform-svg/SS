@@ -1,0 +1,38 @@
+{
+  "title": "Ginger",
+  "epithet": "Scoopmarshal",
+  "domain": "Starry Grove",
+  "temperament": "steadfast",
+  "origin": "Ginger roamed the streets of Olympus, ensuring every scoop of ice cream was accounted for in the grand ice cream parade. Her steadfastness earned her the title of Scoopmarshal.",
+  "fieldLog": "Ginger's charcoal coat gleams under the moonlight, making her the perfect guardian of the Starry Grove's nocturnal treasures.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "ice cream",
+    "guardian",
+    "nocturnal"
+  ],
+  "tokenId": 1488,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1488,
+    "name": "Ginger",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Siamese",
+    "coat": "Charcoal",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "063937097505959719d31edf2cc824c49ed3e8407f1be9b8bb43b00f424be848",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:22:55.410Z"
+}

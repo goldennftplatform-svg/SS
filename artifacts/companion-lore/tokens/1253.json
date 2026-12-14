@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Gentle Guardian",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Rain, a serene Cockatiel with ginger feathers and green eyes, was born in the lush Garden of Olympus. Known for his wise and gentle nature, he often assists the gods in their duties, ensuring harmony in the garden.",
+  "fieldLog": "Rain, the gentle guardian, can be found perched on the ancient oak tree in the Garden of Olympus, ready to offer his sage advice and assistance to those in need.",
+  "motto": "Harmony in every feather.",
+  "tags": [
+    "serene",
+    "gentle",
+    "garden"
+  ],
+  "tokenId": 1253,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1253,
+    "name": "Rain",
+    "tier": "Epic",
+    "points": 20,
+    "species": "Parrot",
+    "breed": "Cockatiel",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "7705578b9d961d2b67a66a97a5d4051b99e18c74570f56acf42593ba5cb896f8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:00.286Z"
+}

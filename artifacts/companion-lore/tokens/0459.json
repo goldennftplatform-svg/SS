@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Honest Hound",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Truffle, a curious dachshund, roams the halls of Olympus, known for his keen sense of smell and unwavering honesty. His blue eyes and cream coat make him a standout among the mythic companions.",
+  "fieldLog": "Truffle, the Honest Hound, is often seen sniffing around the Golden Acropolis, where his keen nose can detect anything from hidden treasures to lost artifacts.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "honesty",
+    "curiosity",
+    "mythical"
+  ],
+  "tokenId": 459,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 459,
+    "name": "Truffle",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Dachshund",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "fast paws, final settlement",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "7cf128a0bdcb60ac23e019f8879080e80bc2e370fa194e2f9fdbedfff8d46fe8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:59.531Z"
+}

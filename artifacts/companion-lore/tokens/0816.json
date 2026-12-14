@@ -1,0 +1,38 @@
+{
+  "title": "Rain",
+  "epithet": "Whispering Cartographer",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Rain was found under a starlit sky, his onyx coat glistening like the night itself. A copper gaze and a teal collar hint at his mysterious past.",
+  "fieldLog": "Discovered in the shadows of the Starry Grove, Rain's presence is as quiet as the night. His bandana and onyx coat make him a rare sight among the mythic aura.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "Starry",
+    "Onyx",
+    "Map"
+  ],
+  "tokenId": 816,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 816,
+    "name": "Rain",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Onyx",
+    "eyes": "Copper",
+    "collar": "Teal",
+    "accessory": "Bandana",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "815d3053e10dfca49c575b6e81efead727735679661d017cab349c03e99b227b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:06:25.598Z"
+}

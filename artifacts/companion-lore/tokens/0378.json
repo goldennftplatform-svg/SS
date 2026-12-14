@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Pond's Pooch",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Thyme, a ginger husky with amber eyes, was found wandering near the marble temple of the Moonlit Pond. She was adopted by Pond, the liquidity frog, and now serves as his loyal companion, guiding lost waggle-wags back to safety.",
+  "fieldLog": "Thyme, the serene husky, has been spotted near the pond's marble temple. Her presence is often a sign of lost or wandering dog spirits seeking guidance back to their rightful places.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "husky",
+    "garden"
+  ],
+  "tokenId": 378,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 378,
+    "name": "Thyme",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "1a1ee8bfb55b55ee814603e5b374b4d2dc0dab25c0200bcb24f41f78faf2b7ac",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:00.424Z"
+}

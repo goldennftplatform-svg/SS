@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Poppy was born in the lush gardens of Olympus Meadow, where she learned to navigate the streams and spread the news with grace and mischief.",
+  "fieldLog": "Often seen leaping across the meadow’s waterways, Poppy delivers vital information to the gods before the morning dew has evaporated.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "garden",
+    "river",
+    "messy"
+  ],
+  "tokenId": 1947,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1947,
+    "name": "Poppy",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Maple",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "7e822e8f8f8f249bc588550ccfff269585bb3a84e98d840cf1d788ecc8ecbb5c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:33:52.090Z"
+}

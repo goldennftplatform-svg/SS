@@ -1,0 +1,38 @@
+{
+  "title": "Moonlit Dune",
+  "epithet": "Scout of the Shadows",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Dune roamed the edges of the Moonlit Pond, using his onyx coat to blend into the night. His green eyes, sharp and keen, helped him navigate the darkness, ensuring the safety of the pack.",
+  "fieldLog": "Dune's presence is subtle yet ever-present, his playful nature always on the lookout for hidden dangers. A true moonlit guardian.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "shadow",
+    "guardian",
+    "cat"
+  ],
+  "tokenId": 1040,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1040,
+    "name": "Dune",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Onyx",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "588f4a1b18aa042432dbce3389107b0141de06f827dbff4c56cc20cf33c8806b",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:46.626Z"
+}

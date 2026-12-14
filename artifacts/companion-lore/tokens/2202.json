@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "The Quiet Cartographer",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Hazel, a wise husky with onyx fur and amber eyes, roamed the Golden Acropolis, mapping its secrets. Her peaceful demeanor and keen intellect made her a trusted guide to the Olympians.",
+  "fieldLog": "Discovered in the heart of the Golden Acropolis, Hazel’s presence is marked by her serene nature and the wisdom of ages. Her map-making skills remain legendary among the companions.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "map",
+    "wisdom",
+    "companionship"
+  ],
+  "tokenId": 2202,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2202,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "07ec80f33671520e7fefda0859cd570ea67cac8fa5ee49993e0a8be29c883a81",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:39:46.711Z"
+}

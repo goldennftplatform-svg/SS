@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Maple Whisper",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Saffron roamed the tranquil Gardens of Olympus, where the scent of blooming flowers and the gentle rustle of leaves lull her into a state of peaceful contemplation.",
+  "fieldLog": "In the shadow of the towering marble statues, Saffron leaves behind a trail of shimmering silver footprints, marking her serene path through the lush meadows.",
+  "motto": "Tranquil steps, hidden truths.",
+  "tags": [
+    "serene",
+    "flower",
+    "whisper"
+  ],
+  "tokenId": 1729,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1729,
+    "name": "Saffron",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Sphynx",
+    "coat": "Maple",
+    "eyes": "Copper",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "8f6641cb6545c805f5e2aee7258ee5470942e73216cf462f1e3118b6c888cc4e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:39.882Z"
+}

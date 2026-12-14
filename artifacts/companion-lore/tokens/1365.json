@@ -1,0 +1,38 @@
+{
+  "title": "Nori, the Pug Sage",
+  "epithet": "Pepe’s Pug",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Nori, a lilac-coated pug, was found by the god Hermes in the midst of a cascade sunset. Hermes, amused by Nori’s playful spirit, adopted the pug and trained him to be the green signal keeper, teaching Olympus to find joy in laughter.",
+  "fieldLog": "Nori, the pug with a touch of cascade sunset, is often spotted atop the Golden Acropolis, his scarf fluttering in the breeze, ensuring the green signal remains steady. Known for his playful demeanor and the joy he brings to Olympus.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "pug",
+    "playful",
+    "signal keeper"
+  ],
+  "tokenId": 1365,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1365,
+    "name": "Nori",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "clean hands, loud paws",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "45d7d78e511a68633bc65b76583a18d4446c8d4ad7192eb7afba6162f0bcf017",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:19:48.023Z"
+}

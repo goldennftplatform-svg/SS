@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Honest Pug",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Mochi, a rare Onyx Pug, was born under the watchful eyes of the marble temples of Olympus. His steadfast nature ensures he always keeps his paws clean and his spirit honest.",
+  "fieldLog": "Mochi is often seen pacing near the Golden Acropolis, his leather collar gleaming under the golden light. A loyal companion, he ensures the truth is always known.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "honesty",
+    "pug",
+    "steadfast"
+  ],
+  "tokenId": 140,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 140,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Bitcoin",
+      "role": "the orange sun that keeps the whole kennel honest",
+      "mood": "clean hands, loud paws",
+      "line": "Bitcoin knows: the orange sun that keeps the whole kennel honest. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "c82375d5d06f904794c35bacb843608ded7b63e0f92fc1512b1912c096c42f0f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:15.702Z"
+}

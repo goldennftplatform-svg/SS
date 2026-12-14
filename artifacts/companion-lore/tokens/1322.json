@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Maple Whisper",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Thyme, a red fox with a coat as golden as the acropolis, was found in the shadowed corners of the city, plotting the most intricate maps with her amber eyes. She is the quiet cartographer who hid the first map inside a block, a symbol of her subtle yet profound influence.",
+  "fieldLog": "A serene red fox named Thyme, known for her meticulous mapping and hidden maps. Her golden coat and amber eyes are as mysterious as the ancient city she calls home.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "map",
+    "fox",
+    "myth"
+  ],
+  "tokenId": 1322,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1322,
+    "name": "Thyme",
+    "tier": "Epic",
+    "points": 16,
+    "species": "Fox",
+    "breed": "Red Fox",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Flower",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "7b297aace76f4d037a8d4de54a37c3fe01cfe08c651446278a2156f1a126b6ff",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:18:43.242Z"
+}

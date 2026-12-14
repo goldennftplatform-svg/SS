@@ -1,0 +1,38 @@
+{
+  "title": "Fern",
+  "epithet": "Good-Boy Governor",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Fern was found as a stray in the serene meadows of the Starry Grove. Her gentle demeanor and keen intelligence quickly earned her the trust of the forest dwellers.",
+  "fieldLog": "Sighted in the moonlit paths of the Starry Grove, Fern moves with a calm grace, often pausing to admire the celestial light that bathes the landscape.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "serene",
+    "governor",
+    "dog"
+  ],
+  "tokenId": 923,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 923,
+    "name": "Fern",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "39d9edd48084bb4206b508deec44508337d63d7a52ef312b1fb25cee65969530",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:08:58.743Z"
+}

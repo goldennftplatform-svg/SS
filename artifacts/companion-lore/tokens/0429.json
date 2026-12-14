@@ -1,0 +1,38 @@
+{
+  "title": "Dune Runner",
+  "epithet": "Swift Messenger",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Dune, a husky with a cream coat and amber eyes, roamed the Golden Acropolis, curious about the mysteries that lay within the marble temples and the bustling city life.",
+  "fieldLog": "Dune, the star charm around her neck, dashes through the Golden Acropolis, delivering crucial messages faster than any messenger could dream.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "swift",
+    "messenger",
+    "curious"
+  ],
+  "tokenId": 429,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 429,
+    "name": "Dune",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "ff6b8e7bfd9ac973d54d88c755ec4457a5811f8255c57e92f082a1f8fa075f15",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:57:16.094Z"
+}

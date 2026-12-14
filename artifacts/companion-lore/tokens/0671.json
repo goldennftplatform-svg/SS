@@ -1,0 +1,38 @@
+{
+  "title": "River Runner",
+  "epithet": "Scoop Swift",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Yuzu, a tuxedo cat with a keen sense of adventure, roams the ancient marble temple of Olympus, seeking the latest news to deliver to the gods. Her green eyes gleam with the thrill of discovery.",
+  "fieldLog": "Found in the bustling corridors of the Golden Acropolis, Yuzu's agility and curiosity make her a valuable companion for those seeking timely information. Her scarf adds a touch of mystery to her already intriguing presence.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "cat",
+    "marble",
+    "news"
+  ],
+  "tokenId": 671,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 671,
+    "name": "Yuzu",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Scarf",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "proof of scoop, proof of heart",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "bc3066a75064c586da695433c73927d627847f1286bf5613ee24ceda6b518470",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:03:01.830Z"
+}

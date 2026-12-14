@@ -1,0 +1,38 @@
+{
+  "title": "Lark",
+  "epithet": "Sniffer of Secrets",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Lark was born under the golden light of Olympus Meadow, where she roamed freely among the shepherds and gods. Her curious nature led her to discover the hidden secrets of the meadow, earning her the title of Sniffer of Secrets.",
+  "fieldLog": "Lark’s keen nose can detect the faintest of scents, guiding her to uncover the truth behind the murkiest of deals in the heart of Olympus Meadow.",
+  "motto": "Sniffing out the truth, one scent at a time.",
+  "tags": [
+    "dog",
+    "corgi",
+    "olympus"
+  ],
+  "tokenId": 1171,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1171,
+    "name": "Lark",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "e54b1769fcff0eb41d0fe93be15f12fc843b5ce9ca80a570fd6c08a69c489ac3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:00.267Z"
+}

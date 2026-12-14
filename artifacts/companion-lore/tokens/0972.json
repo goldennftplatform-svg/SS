@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "Liquidity Pouncer",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Wren, a tuxedo cat with ginger fur and amber eyes, was born under the stars of the Starry Grove. Her curiosity led her to explore the shimmering ponds, where she discovered the secret of routing lost wags back to their homes.",
+  "fieldLog": "Found in the reflective shallows of the Starry Grove, Wren the Liquidity Pouncer ensures that every stray wag finds its way home. A true guardian of the night’s puddles.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "cat",
+    "starry",
+    "route"
+  ],
+  "tokenId": 972,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 972,
+    "name": "Wren",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "meme first, mess last",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "9d858a45ce3cf629ee196e4366989c2f532e0473a2c1b698fd60667d5601b2c1",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:10.894Z"
+}

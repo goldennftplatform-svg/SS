@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Masked Guardian",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Yarrow, a tuxedo cat with onyx fur and amber eyes, roamed the Golden Acropolis, protecting the sacred paths from intruders. His collar, a vibrant lime green, marked his station as a steadfast guardian.",
+  "fieldLog": "Yarrow patrols the Golden Acropolis, ensuring the sanctity of the private paths remains unaltered. His presence is a reassuring beacon for those seeking the path's mysteries.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "guardian",
+    "paths",
+    "sacred"
+  ],
+  "tokenId": 218,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 218,
+    "name": "Yarrow",
+    "tier": "Uncommon",
+    "points": 4,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "13b8bcef2772bc8005ff9ce7f3a3b3657cf2c00d898eeb9c6f4e3729522f097f",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:52:10.140Z"
+}

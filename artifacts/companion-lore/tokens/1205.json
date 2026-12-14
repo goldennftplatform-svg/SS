@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Pack Scout Shib",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Saffron, a ginger pug, was found wandering the Starry Grove by the ancient wolves who have roamed these lands since time immemorial. They took her in, teaching her the secrets of the night and the importance of light in guiding the pack.",
+  "fieldLog": "Saffron, the pack scout, can transform a single bark into a dazzling array of headlights, illuminating the path for her companions and guiding them through the darkest nights of the Starry Grove.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "gryphon",
+    "wolf",
+    "stargazer"
+  ],
+  "tokenId": 1205,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1205,
+    "name": "Saffron",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Goggles",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "dfa6680b084986ce08cee9c2e4aac6811a1521d5ab86113f24a0f8b603041717",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:15:50.372Z"
+}

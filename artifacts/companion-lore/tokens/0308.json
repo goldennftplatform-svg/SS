@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "River Runner",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Poppy was found as a small, curious corgi puppy by the cascading fountains of Olympus, where she quickly learned to navigate the waterways, becoming a trusted messenger of the gods.",
+  "fieldLog": "Spotted by the shimmering cascade, Poppy dashes through the water, delivering messages swiftly and reliably, often before the divine bell rings.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "corgi",
+    "dog",
+    "messager"
+  ],
+  "tokenId": 308,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 308,
+    "name": "Poppy",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "04b23dd45d87067c66975dd4fd47cb51488ffd1b17d87800ba40dc8dc065b100",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:16.639Z"
+}

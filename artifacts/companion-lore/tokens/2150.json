@@ -1,0 +1,38 @@
+{
+  "title": "Moss",
+  "epithet": "Sniffer of Shadows",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Born amidst the golden ruins of the Acropolis, Moss roams the ancient stones, his keen nose leading him to hidden treasures and forgotten secrets.",
+  "fieldLog": "Moss's keen sense of smell guides him to the heart of the Acropolis, uncovering lost artifacts and mysteries buried beneath the marble steps.",
+  "motto": "Nose to the grindstone.",
+  "tags": [
+    "Golden",
+    "Acropolis",
+    "Curious"
+  ],
+  "tokenId": 2150,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2150,
+    "name": "Moss",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "0bbbc741a02942b944f3b2d09694672abc1da8ccea61b746169f60cbee73a5c3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:38:34.416Z"
+}

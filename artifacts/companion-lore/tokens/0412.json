@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Pork of the Pools",
+  "domain": "Marble Steps",
+  "temperament": "playful",
+  "origin": "Biscuit, a Corgi with a maple coat and amber eyes, roamed the marble steps of Olympus, where he was known for his keen nose for detecting mischief and bad transactions in the mempool. His star charm accessory glimmers with the wisdom of his role.",
+  "fieldLog": "Biscuit, the playful Corgi with the maple coat, was seen frolicking near the Marble Steps, his star charm twinkling as he sniffed out the foul stench of deceit in the mempool.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "dog",
+    "corgi",
+    "marble steps"
+  ],
+  "tokenId": 412,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 412,
+    "name": "Biscuit",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "meme first, mess last",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "7077d159eaac551749143800eadd88221ca334fd4a77db238197064e8af667b9",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:50.812Z"
+}

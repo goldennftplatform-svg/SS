@@ -1,0 +1,38 @@
+{
+  "title": "Saffron the Wise",
+  "epithet": "Proof of Heart",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Saffron, the serene lop rabbit with lilac coat and copper eyes, was born in the tranquil Garden of Olympus. Her calm demeanor and wisdom earned her the role of governor, overseeing the meadow with a gentle yet firm hand.",
+  "fieldLog": "Witness the serene Saffron, the good-boy governor of the Garden of Olympus. Her presence brings peace and approval to every quest, making her an invaluable companion in times of need.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "governor",
+    "serenity",
+    "approval"
+  ],
+  "tokenId": 1561,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1561,
+    "name": "Saffron",
+    "tier": "Epic",
+    "points": 14,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Lilac",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "3e76f05282e841279a80f58bf97c3da24809d89cbef6009a3f0f7a167cdb754a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:24:41.148Z"
+}

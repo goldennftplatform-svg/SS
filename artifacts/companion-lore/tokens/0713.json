@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Masked Monk",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Biscuit roamed the serene fields of Olympus Meadow, protecting the sacred path from the prying eyes of mortals. His green eyes and cream coat blended into the grass, making him a guardian unseen by the unworthy.",
+  "fieldLog": "Biscuit, the serene guardian of the sacred path, has been sighted in the lush meadows of Olympus, his presence a silent sentinel against the curious.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "guardian",
+    "meadow",
+    "serenity"
+  ],
+  "tokenId": 713,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 713,
+    "name": "Biscuit",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "927cb23f77b92502c650f72c845342d56d49bd3953d45f17a701f25af7ca15c7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:04:01.646Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Willow",
+  "epithet": "Map-Hider",
+  "domain": "Gardens",
+  "temperament": "serene",
+  "origin": "Willow roamed the quiet meadows of Olympus, where her blue eyes and sage coat earned her the trust of the gods. She hid the first map inside a block, ensuring the safety of their secrets.",
+  "fieldLog": "In the Gardens of Olympus, Willow's serene presence and star charm make her a valuable ally. Her blue eyes and sage coat are a sight to behold, guiding adventurers through hidden paths.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "map",
+    "garden",
+    "cat"
+  ],
+  "tokenId": 1894,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1894,
+    "name": "Willow",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Sage",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "fast paws, final settlement",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "c4f8db33da9df4d919a2d1fc6ec66f324499a9ae6515520477327156f3fe3ea5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:32:38.464Z"
+}

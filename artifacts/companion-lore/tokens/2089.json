@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Good-Boy Governor",
+  "domain": "Golden Acropolis",
+  "temperament": "serene",
+  "origin": "Mochi, a pug with a lilac coat and amber eyes, was found in the serene gardens of Olympus Meadow. He quickly became known for his steady and composed nature, earning the title of the good-boy governor.",
+  "fieldLog": "Mochi, the good-boy governor, is often seen pacing the marble steps of the Golden Acropolis, his presence a calming presence among the bustling companions. His steady approval of quests is a testament to his wisdom and serenity.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "pug",
+    "lilac"
+  ],
+  "tokenId": 2089,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 2089,
+    "name": "Mochi",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Lilac",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "666354103a503ca612562ebc06b05b859aa7331f363a5c8c6f0fbe6be747cc50",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:37:09.562Z"
+}

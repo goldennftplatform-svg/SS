@@ -1,0 +1,38 @@
+{
+  "title": "Quill the Terrier",
+  "epithet": "Mapmaker of Olympus",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Born in the tranquil gardens of Olympus, Quill was destined to explore and chart the wonders of the divine realm. His keen curiosity led him to discover the first map hidden within a block of stone, a gift from the gods.",
+  "fieldLog": "Quill's onyx fur and golden collar make him a sight in the gardens. His playful scarf adds a dash of whimsy as he navigates the meadows, always on the lookout for new paths.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "garden",
+    "map",
+    "terrier"
+  ],
+  "tokenId": 343,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 343,
+    "name": "Quill",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Terrier",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Gold",
+    "accessory": "Scarf",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "484e47ac0cd40757a73e918897f89a457a4ce12561b4b803a80a8b8e70473883",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:55:08.453Z"
+}

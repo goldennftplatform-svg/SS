@@ -1,0 +1,38 @@
+{
+  "title": "Starry Watcher",
+  "epithet": "Pepe the Husky",
+  "domain": "Starry Grove",
+  "temperament": "playful",
+  "origin": "Hazel, a husky with onyx fur and blue eyes, roamed the Starry Grove, teaching the mythic beings to find joy in chaos and laughter in the dips of life.",
+  "fieldLog": "Witnessed by the stars, Hazel's playful spirit brought laughter and light to the darkest nights, making the Starry Grove a brighter place.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "playfulness",
+    "chaos",
+    "laughter"
+  ],
+  "tokenId": 1277,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1277,
+    "name": "Hazel",
+    "tier": "Common",
+    "points": 2,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "meme first, mess last",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "a19e3c68a066192de1a08665477fa4c425e019eecb1ff47a53e939f4bc1671d7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:17:35.686Z"
+}

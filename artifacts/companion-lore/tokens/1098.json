@@ -1,0 +1,38 @@
+{
+  "title": "Maple",
+  "epithet": "Masked Guardian",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Maple, a Bandit Raccoon, was found at the foot of the Marble Steps, wearing a leather collar with a crown, and bearing the mark of a protective spirit. He was entrusted with guarding the secret path through the grass, a task he takes very seriously.",
+  "fieldLog": "Spot Maple near the Marble Steps, where he diligently watches over the hidden path. His presence is a reminder of ancient protections and the enduring nature of his duty.",
+  "motto": "No rug pulls here.",
+  "tags": [
+    "guardian",
+    "marble steps",
+    "epic"
+  ],
+  "tokenId": 1098,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1098,
+    "name": "Maple",
+    "tier": "Epic",
+    "points": 18,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Crown",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "no rug pulls in the dog park",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "2d06c8a4dfa268e4a9496c73f2aaa0614fe8363b850a794b6259f813916d24c2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:10.274Z"
+}

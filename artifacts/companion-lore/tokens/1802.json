@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Starbrowed Guardian",
+  "domain": "Marble Steps",
+  "temperament": "watchful",
+  "origin": "Hatched in the shadows of a marble temple, Sage was found perched on a sacred pillar, its blue eyes gleaming with the wisdom of the ancients.",
+  "fieldLog": "Sage, the starbrowed guardian, is often spotted atop the temple’s highest steps, its star charm glinting under the moonlight, ever vigilant for threats to the sacred path.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "wisdom",
+    "guardian",
+    "ancient"
+  ],
+  "tokenId": 1802,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1802,
+    "name": "Sage",
+    "tier": "Legendary",
+    "points": 22,
+    "species": "Parrot",
+    "breed": "Cockatiel",
+    "coat": "Lilac",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "Star Charm",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "299b645f96fb0f74e5e2a87902a3fae121548c0c14cfd8964c3015092a66f5bc",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:26.547Z"
+}

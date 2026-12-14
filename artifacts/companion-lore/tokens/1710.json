@@ -1,0 +1,38 @@
+{
+  "title": "Nutmeg",
+  "epithet": "The Oinker",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Nutmeg was born under the golden rays of Mount Olympus, where the scent of ambrosia and the sound of laughter fill the air. Her playful spirit and keen nose for mischief earned her the title of the oinker of the mempool, where she sniffs out bad transactions with a mischievous grin.",
+  "fieldLog": "Nutmeg's presence in the Golden Acropolis is marked by cascading sunbeams and the soft murmur of Olympus's residents. Her playful nature and keen senses make her a cherished companion and a watchful guardian of the sacred domain.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "ambrosia",
+    "laughter",
+    "mischief"
+  ],
+  "tokenId": 1710,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1710,
+    "name": "Nutmeg",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Onyx",
+    "eyes": "Blue",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "a5d45fcc0e285223b10cfc9ce206edd6dacf49220794224e14c3e9a82a77a685",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:28:12.836Z"
+}

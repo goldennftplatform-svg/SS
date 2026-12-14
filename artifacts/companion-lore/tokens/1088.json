@@ -1,0 +1,38 @@
+{
+  "title": "Starry Kite",
+  "epithet": "Governor's Pupil",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Born under the watchful gaze of the stars, Kite's serene nature and good-boy demeanor reflect the celestial serenity of the Starry Grove. His odd eyes, a mystery even to the gods, add a touch of enigma to his character.",
+  "fieldLog": "Witnessed in the tranquil forests of the Starry Grove, Kite's presence brings calm and harmony to the surrounding environment. His serene demeanor makes him a valuable ally in quests requiring patience and wisdom.",
+  "motto": "Starry skies, calm hearts.",
+  "tags": [
+    "serene",
+    "odd eyes",
+    "governor"
+  ],
+  "tokenId": 1088,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1088,
+    "name": "Kite",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Sage",
+    "eyes": "Odd Eyes",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "13eb43ec4aeb4c52f2223562a969638aae4258080195e55e4be86202a1bef5f7",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:12:55.421Z"
+}

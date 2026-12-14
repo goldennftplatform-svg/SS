@@ -1,0 +1,38 @@
+{
+  "title": "Miso",
+  "epithet": "River Runner",
+  "domain": "Starry Grove",
+  "temperament": "curious",
+  "origin": "Miso was born under the watchful eyes of the stars, in the peaceful gardens of the gods. With a curious nature, he roams the groves, delivering news and tidbits of information.",
+  "fieldLog": "Miso, the Shiba with a sage coat, has been spotted sprinting across the Starry Grove, his amber eyes gleaming with the thrill of a new discovery.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "dog",
+    "shiba",
+    "sage"
+  ],
+  "tokenId": 1859,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1859,
+    "name": "Miso",
+    "tier": "Uncommon",
+    "points": 6,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Scarf",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "fast paws, final settlement",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "7c1fd269aa0acf698c919afbc66ad2c6e14b3fdd74be078efdbe75c2153e391c",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:48.302Z"
+}

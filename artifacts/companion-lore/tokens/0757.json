@@ -1,0 +1,38 @@
+{
+  "title": "Yuzu",
+  "epithet": "The Sage Guardian",
+  "domain": "Marble Steps",
+  "temperament": "serene",
+  "origin": "Yuzu was born under the marble steps of Olympus, where the ancient guardians whisper secrets of the past. Known for his calm presence, he watches over the sacred grounds with unwavering dedication.",
+  "fieldLog": "Found in the shadow of the Marble Steps, Yuzu's sage coat and tranquil eyes hint at his serene nature. A true guardian of the sacred paths.",
+  "motto": "Meme first, mess last.",
+  "tags": [
+    "guardian",
+    "serene",
+    "ancient"
+  ],
+  "tokenId": 757,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 757,
+    "name": "Yuzu",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Sage",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "meme first, mess last",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "fc8b524644978529dc8f0049f2aefd490ca2da665390ad48ccb8c83272d9e022",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:05:03.761Z"
+}

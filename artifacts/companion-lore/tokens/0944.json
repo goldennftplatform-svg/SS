@@ -1,0 +1,38 @@
+{
+  "title": "Yarrow",
+  "epithet": "Ginger Masked Monk",
+  "domain": "Starry Grove",
+  "temperament": "watchful",
+  "origin": "Hunted by the eyes of the night, Yarrow, a Lop rabbit with ginger fur and green eyes, dons gold goggles and a cloak to protect the private path through the Starry Grove. His agility and speed are unmatched.",
+  "fieldLog": "Spotted by travelers navigating the Starry Grove, Yarrow moves with grace and speed, ensuring the safety of those on their secret journeys.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "rabbit",
+    "goggles",
+    "pathfinder"
+  ],
+  "tokenId": 944,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 944,
+    "name": "Yarrow",
+    "tier": "Epic",
+    "points": 17,
+    "species": "Rabbit",
+    "breed": "Lop",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "Goggles",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Zcash",
+      "role": "the masked monk who protects the private path through the grass",
+      "mood": "fast paws, final settlement",
+      "line": "Zcash knows: the masked monk who protects the private path through the grass. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "5081d24ea9dc0797d21d0a6425c99d6a18ee815076a06ac785687862b575a2d2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:28.912Z"
+}

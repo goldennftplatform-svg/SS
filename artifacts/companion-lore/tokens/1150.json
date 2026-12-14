@@ -1,0 +1,38 @@
+{
+  "title": "Biscuit",
+  "epithet": "Pack Scout Shib",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Born in the grand halls of the Golden Acropolis, Biscuit was raised among the noble felines, learning the art of stealth and the power of a well-timed bark.",
+  "fieldLog": "Biscuit's charcoal coat and amber eyes make him blend into the marble steps, while his leather collar and goggles help him navigate the golden light. A master of turning a simple bark into a dazzling display of headlights.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "cat",
+    "maine coon",
+    "golden acropolis"
+  ],
+  "tokenId": 1150,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1150,
+    "name": "Biscuit",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Maine Coon",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "834082fe8fa8376f2096d162b1f9175ab1c81561071902769a817c204a60ae89",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:14:28.220Z"
+}

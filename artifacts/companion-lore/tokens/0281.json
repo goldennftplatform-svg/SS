@@ -1,0 +1,38 @@
+{
+  "title": "Uma",
+  "epithet": "Proof of Scoop",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Uma roamed the vast meadows of Olympus, her golden coat and copper eyes making her a beacon of curiosity. Her keen sense of smell and playful nature allowed her to uncover hidden secrets and tales of the gods.",
+  "fieldLog": "Uma’s bandana and gold collar mark her as a trusted scout, her presence often turning silent meadow strolls into lively discoveries of mythic wonders.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "curious",
+    "playful",
+    "trusted"
+  ],
+  "tokenId": 281,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 281,
+    "name": "Uma",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Snow",
+    "eyes": "Copper",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "2400079f844500814df7cbae18b471b224cc1e4d84c116146dd5edd3bf730c72",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:38.252Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Silver Messenger",
+  "epithet": "Morning Dispatch",
+  "domain": "Gardens",
+  "temperament": "steadfast",
+  "origin": "Juniper, a rare Angora rabbit with cream fur and green eyes, was born in the lush Gardens of Olympus. She was chosen to deliver the morning dispatches across the meadows, ensuring no message was ever missed.",
+  "fieldLog": "Observed Juniper darting through the Gardens, her green eyes focused and her cream fur gleaming under the morning sun. A steadfast messenger, she never misses a beat.",
+  "motto": "No rug pulls in the dog park",
+  "tags": [
+    "rabbit",
+    "messenger",
+    "gardens"
+  ],
+  "tokenId": 1998,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1998,
+    "name": "Juniper",
+    "tier": "Rare",
+    "points": 10,
+    "species": "Rabbit",
+    "breed": "Angora",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "no rug pulls in the dog park",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "5071a5678a67b8596a62a66d8d01c43b4912a519c0ad95be1798e2cf18234754",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:35:02.898Z"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Pepper",
+  "epithet": "Scoopmarshal",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Pepper was found wandering the marble steps of the Golden Acropolis, emaciated but with a determined look. A local feline with a keen sense of justice adopted him, teaching him the importance of keeping things in order.",
+  "fieldLog": "Pepper patrols the Golden Acropolis, ensuring the marble steps are clean and the sacred grounds are respected. His vigilant presence is a comforting sight to visitors.",
+  "motto": "No rug pulls here.",
+  "tags": [
+    "justice",
+    "patrol",
+    "marble"
+  ],
+  "tokenId": 333,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 333,
+    "name": "Pepper",
+    "tier": "Common",
+    "points": 2,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Maple",
+    "eyes": "Green",
+    "collar": "None",
+    "accessory": "Flower",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Scoopmarshal",
+      "role": "the block-by-block keeper who keeps every scoop honest",
+      "mood": "no rug pulls in the dog park",
+      "line": "Scoopmarshal knows: the block-by-block keeper who keeps every scoop honest. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "a85c37c4c5443e0e779d78b845e10706d4fcbc794bf07fee3416b1f9411b8da5",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:54:52.692Z"
+}

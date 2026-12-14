@@ -1,0 +1,38 @@
+{
+  "title": "Opal",
+  "epithet": "Liquidity Pooch",
+  "domain": "Moonlit Pond",
+  "temperament": "playful",
+  "origin": "Opal is a rare Golden Dog with a lilac coat, born under the watchful gaze of the Moonlit Pond. Her green eyes sparkle with mischief as she guides lost wags back to their owners.",
+  "fieldLog": "Spot Opal near the pond’s edge, where she often plays fetch with wayward wags, ensuring they find their way home. Her playful demeanor and keen sense of direction make her a beloved figure in the pond’s lore.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "moonlit",
+    "guidance"
+  ],
+  "tokenId": 1973,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1973,
+    "name": "Opal",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "95342bb4b67750e066e7009f53e792912307ae7205297814aa3cbbcf0e562b24",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:34:29.057Z"
+}

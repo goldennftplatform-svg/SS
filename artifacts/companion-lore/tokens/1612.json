@@ -1,0 +1,38 @@
+{
+  "title": "Jasper",
+  "epithet": "Bark-Whisperer",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Jasper hails from the sun-drenched terraces of the Golden Acropolis, where his keen senses and playful nature make him the perfect pack scout.",
+  "fieldLog": "Wanders the Golden Acropolis, turning a single bark into a chorus of echoes, guiding the pack through the labyrinthine alleys and sunlit courts.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "scout",
+    "fox",
+    "epic"
+  ],
+  "tokenId": 1612,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1612,
+    "name": "Jasper",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "meme first, mess last",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "38048b7f7483f2cee1bf1f5e6fa082268240a7afb962fabed7076d67610fca27",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:25:53.937Z"
+}

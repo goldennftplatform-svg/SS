@@ -1,0 +1,38 @@
+{
+  "title": "Maple Hound",
+  "epithet": "Pork the Pooch",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Hazel, a corgi with a maple coat, was found wandering the Golden Acropolis by the gods themselves. They took her in and trained her to be a guardian of the realm, though her playful spirit often gets the better of her.",
+  "fieldLog": "Hazel, known as Pork, is a common dog with a special talent for sniffing out trouble. Her keen sense of smell helps keep the Golden Acropolis safe from hidden dangers, though she often chases after her own tales of mischief.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "dog",
+    "corgi",
+    "sniffer"
+  ],
+  "tokenId": 1006,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1006,
+    "name": "Hazel",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Maple",
+    "eyes": "Amber",
+    "collar": "None",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "bb7e32946977a68be68fb887172d43b466e38b1304419730393a41430cfc5fd3",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:58.506Z"
+}

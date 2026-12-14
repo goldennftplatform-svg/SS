@@ -1,0 +1,38 @@
+{
+  "title": "Thyme",
+  "epithet": "Silver Courier",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "In the frost-kissed realms of the Arctic Fox, Thyme was born under the watchful gaze of the Sun, learning the art of swift and silent courier work. Her coat, as pure as the morning snow, and her eyes, a piercing blue, are said to guide her with unerring precision.",
+  "fieldLog": "Thyme, the Arctic Fox courier, navigates the Golden Acropolis with unwavering determination, delivering messages swiftly and securely. Her presence brings a sense of calm and reliability to the bustling hub of communication.",
+  "motto": "Proof of scoop, proof of heart.",
+  "tags": [
+    "courier",
+    "swift",
+    "reliable"
+  ],
+  "tokenId": 161,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 161,
+    "name": "Thyme",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Fox",
+    "breed": "Arctic Fox",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "e7df96ea25346228ba805647d11a8598124b1d01e347641ce89cec716543c301",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:50:46.761Z"
+}

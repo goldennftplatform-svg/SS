@@ -1,0 +1,38 @@
+{
+  "title": "Truffle",
+  "epithet": "Mapmaster",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Truffle, a golden retriever with snow-white fur, roamed the meadows of Olympus, often leading the gods and heroes to hidden treasures. His green eyes held the secrets of the land, and his keen nose never missed a trail.",
+  "fieldLog": "Truffle's keen senses and curious nature led him to uncover ancient maps hidden in the heart of the meadows, guiding adventurers to lost treasures. A true mapmaster, his loyalty and intelligence are unmatched in the domain of Olympus.",
+  "motto": "No rug pulls in the meadow.",
+  "tags": [
+    "map",
+    "treasure",
+    "curiosity"
+  ],
+  "tokenId": 1388,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1388,
+    "name": "Truffle",
+    "tier": "Common",
+    "points": 1,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Snow",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "61ff620343d9fca85b6cd723b6bcd5119c3f1856871021ed8d7dd00023e52086",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:22.472Z"
+}

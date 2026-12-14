@@ -1,0 +1,38 @@
+{
+  "title": "Cedar, the Pug",
+  "epithet": "The Oinker",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Cedar was born under the shadow of the marble temple, where the echoes of Olympus' history whisper tales of mischief and valor. His playful spirit and sharp nose make him a beloved guardian of the sacred grounds.",
+  "fieldLog": "Cedar, the pug with onyx fur and amber eyes, prowls the Golden Acropolis, sniffing out the truth and bringing good cheer to all who cross his path. His golden collar glints in the sunlight, a symbol of his noble heritage.",
+  "motto": "Pork knows: play and protect.",
+  "tags": [
+    "mischief",
+    "guardian",
+    "pug"
+  ],
+  "tokenId": 1820,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1820,
+    "name": "Cedar",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Pug",
+    "coat": "Onyx",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Pork",
+      "role": "the oinker of the mempool who sniffs out bad transactions",
+      "mood": "clean hands, loud paws",
+      "line": "Pork knows: the oinker of the mempool who sniffs out bad transactions. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "1a7f9cdacd95a9652c7912b188b38e8f499c8408f068808868f06a84db5d11f0",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:30:53.003Z"
+}

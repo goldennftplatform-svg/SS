@@ -1,0 +1,38 @@
+{
+  "title": "Sage",
+  "epithet": "Mapkeeper",
+  "domain": "Marble Steps",
+  "temperament": "steadfast",
+  "origin": "Sage, a common corgi with a cream coat and blue eyes, was found near the marble steps of Olympus. Known for his calm demeanor, he was discovered with a map hidden beneath his collar, leading to his role as the mapkeeper of the gods.",
+  "fieldLog": "Sage, the mapkeeper, is often seen pacing the Marble Steps, always vigilant and steady. His presence is a comfort to travelers seeking directions to the hidden sanctuaries of Olympus.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "map",
+    "guardian",
+    "calm"
+  ],
+  "tokenId": 277,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 277,
+    "name": "Sage",
+    "tier": "Common",
+    "points": 0,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Cream",
+    "eyes": "Blue",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "meme first, mess last",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "5897dceb1dc9d3418644f66c16ef76e9569d5e3a26a8bbbf216a534eb36a0285",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:32.634Z"
+}

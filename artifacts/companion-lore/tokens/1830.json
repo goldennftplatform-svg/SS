@@ -1,0 +1,38 @@
+{
+  "title": "Saffron",
+  "epithet": "Pawed Messenger",
+  "domain": "Mythic Aura",
+  "temperament": "playful",
+  "origin": "Saffron roamed the mythic lands, her tabby coat and sage fur blending with the shadows. Her amber eyes, a beacon of wisdom, guided lost souls and curious travelers alike.",
+  "fieldLog": "Saffron’s playful nature and keen senses have led her to the heart of the Mythic Aura, where she assists those in need with her gentle paws and sage advice.",
+  "motto": "Pawed with purpose, paws for thought.",
+  "tags": [
+    "feline",
+    "shadow",
+    "guidance"
+  ],
+  "tokenId": 1830,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1830,
+    "name": "Saffron",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "clean hands, loud paws",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "a82fb50c1e6371e88d330a63c64c0d8aa1130c9443f6da2cdf9033b320ddadf4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:31:06.835Z"
+}

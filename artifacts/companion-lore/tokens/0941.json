@@ -1,0 +1,38 @@
+{
+  "title": "Shib",
+  "epithet": "Pack Scout",
+  "domain": "Mythic Aura",
+  "temperament": "curious",
+  "origin": "Hazel, a rare Shiba with sage coat and amber eyes, was born under the Mythic Aura, destined to become the pack scout of Olympus. Her gold collar, a gift from the gods, signifies her special role.",
+  "fieldLog": "Hazel, known as Shib, has been spotted in the heart of the Golden Acropolis, her barks echoing through the marble steps, guiding the companions with her sharp instincts and unwavering loyalty.",
+  "motto": "proof of scoop, proof of heart",
+  "tags": [
+    "pack",
+    "scout",
+    "faithful"
+  ],
+  "tokenId": 941,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 941,
+    "name": "Hazel",
+    "tier": "Rare",
+    "points": 11,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Sage",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "proof of scoop, proof of heart",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “proof of scoop, proof of heart.”"
+    }
+  },
+  "traitHash": "2a393ca9a7cfbb09615f343542fc29254c5ac9438568a5434dc21e733ac51f26",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:09:24.744Z"
+}

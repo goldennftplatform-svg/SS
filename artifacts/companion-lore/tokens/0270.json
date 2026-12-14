@@ -1,0 +1,38 @@
+{
+  "title": "Poppy",
+  "epithet": "Pack Scout Shib",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Poppy, a Bandit Raccoon, roamed the Golden Acropolis, learning the secrets of the ancient ruins and turning her single bark into a chorus of lights that guided the companions.",
+  "fieldLog": "Poppy, the pack scout, navigates the Golden Acropolis, using her keen senses to uncover hidden paths and illuminate the way for fellow adventurers.",
+  "motto": "Clean hands, loud paws.",
+  "tags": [
+    "scout",
+    "raccoon",
+    "adventure"
+  ],
+  "tokenId": 270,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 270,
+    "name": "Poppy",
+    "tier": "Epic",
+    "points": 13,
+    "species": "Raccoon",
+    "breed": "Bandit",
+    "coat": "Cream",
+    "eyes": "Green",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Shib",
+      "role": "the pack scout who turns one bark into a thousand headlights",
+      "mood": "clean hands, loud paws",
+      "line": "Shib knows: the pack scout who turns one bark into a thousand headlights. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "ee443cde248ea47467eba3b4123b24c8de6d3e08976af61c972540fce7501c3a",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:53:22.619Z"
+}

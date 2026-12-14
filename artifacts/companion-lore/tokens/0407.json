@@ -1,0 +1,38 @@
+{
+  "title": "River Runner",
+  "epithet": "XRP",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Yarrow, a rare tuxedo cat with odd eyes, roams the Golden Acropolis, delivering timely news and memes from the marble temples to the bustling streets below.",
+  "fieldLog": "Yarrow, the maplemarked cat, is often spotted racing through the Acropolis, leaving a trail of laughter and information in his wake.",
+  "motto": "meme first, mess last",
+  "tags": [
+    "news",
+    "cat",
+    "meme"
+  ],
+  "tokenId": 407,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 407,
+    "name": "Yarrow",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Maple",
+    "eyes": "Odd Eyes",
+    "collar": "Leather",
+    "accessory": "Goggles",
+    "background": "Marble Temple",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "meme first, mess last",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "9acb603ede8b98f569b9ddef79bacbd958a76756c610ad8a99699340c754788e",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:56:43.461Z"
+}

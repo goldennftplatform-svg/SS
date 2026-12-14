@@ -1,0 +1,38 @@
+{
+  "title": "Mochi",
+  "epithet": "Good-Boy Governor",
+  "domain": "Moonlit Pond",
+  "temperament": "serene",
+  "origin": "Mochi, a serene Corgi with a ginger coat and green eyes, was found basking under the moonlight by the governor of the Moonlit Pond. Recognizing his regal demeanor, the governor adopted him as his loyal companion.",
+  "fieldLog": "Mochi, the good-boy governor, is often seen pacing the banks of the Moonlit Pond, his gold collar gleaming in the moonlight. He is known to approve every quest, his presence a calming presence in the midst of chaos.",
+  "motto": "Doge knows: peace in the chaos.",
+  "tags": [
+    "serene",
+    "governor",
+    "corgi"
+  ],
+  "tokenId": 1242,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1242,
+    "name": "Mochi",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Ginger",
+    "eyes": "Green",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Moonlit Pond",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "meme first, mess last",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “meme first, mess last.”"
+    }
+  },
+  "traitHash": "bbb4cb7a59dab8704b939a2f022b7239b7eb0d345800ac4d93336cb3b56c24b4",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:43.970Z"
+}

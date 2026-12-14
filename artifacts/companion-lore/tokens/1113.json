@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Map-Master",
+  "domain": "Golden Acropolis",
+  "temperament": "curious",
+  "origin": "Hazel was born under the golden light of the Acropolis, where ancient maps whispered secrets. Her eyes, amber like the setting sun, hold the world’s mysteries.",
+  "fieldLog": "In the labyrinthine streets of the Golden Acropolis, Hazel’s golden coat and sharp instincts make her the perfect guide through hidden paths and forgotten ruins.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "maps",
+    "adventure",
+    "curiosity"
+  ],
+  "tokenId": 1113,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1113,
+    "name": "Hazel",
+    "tier": "Rare",
+    "points": 12,
+    "species": "Dog",
+    "breed": "Husky",
+    "coat": "Golden",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "Bandana",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Nakamoto",
+      "role": "the quiet cartographer who hid the first map inside a block",
+      "mood": "no rug pulls in the dog park",
+      "line": "Nakamoto knows: the quiet cartographer who hid the first map inside a block. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "b8c8e8e128abb019f9307c043963a04717f0b1b117c0e33dd32f5fef8c0b18f2",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:13:32.593Z"
+}

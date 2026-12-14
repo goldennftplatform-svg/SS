@@ -1,0 +1,38 @@
+{
+  "title": "Wren",
+  "epithet": "River Runner",
+  "domain": "Gardens",
+  "temperament": "curious",
+  "origin": "Wren, a rare black cat with lilac coat and green eyes, was born in the lush gardens of Olympus Meadow. Known for her sharp senses and agility, she roams the meadows, delivering vital information before the gods.",
+  "fieldLog": "Witnessed Wren's agility and curiosity as she navigated through the meadows, swiftly delivering messages to the gods with her impeccable timing and keen senses.",
+  "motto": "clean hands, loud paws",
+  "tags": [
+    "garden",
+    "curious",
+    "messanger"
+  ],
+  "tokenId": 1375,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1375,
+    "name": "Wren",
+    "tier": "Rare",
+    "points": 7,
+    "species": "Cat",
+    "breed": "Black Cat",
+    "coat": "Lilac",
+    "eyes": "Green",
+    "collar": "Teal",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "clean hands, loud paws",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “clean hands, loud paws.”"
+    }
+  },
+  "traitHash": "9b7519059a5d75a383d17583c0d86a6b4d751bc2d015559b4d0779efae315168",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:20:02.967Z"
+}

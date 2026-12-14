@@ -1,0 +1,38 @@
+{
+  "title": "Hazel",
+  "epithet": "Silver Courier",
+  "domain": "Golden Acropolis",
+  "temperament": "steadfast",
+  "origin": "Hazel was born under the golden rays of dawn, destined to carry the morning's dispatches across the Acropolis. Her ginger coat shimmers like the first light of sunrise.",
+  "fieldLog": "Spotter of early morning deliveries, Hazel ensures the silver courier's task is completed with unmatched speed and precision.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "Courier",
+    "Sunrise",
+    "Precision"
+  ],
+  "tokenId": 194,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 194,
+    "name": "Hazel",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Cat",
+    "breed": "Tabby",
+    "coat": "Ginger",
+    "eyes": "Copper",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Cascade Sunset",
+    "existingMemeCanon": {
+      "legend": "Litecoin",
+      "role": "the silver courier who never misses the morning dispatch",
+      "mood": "fast paws, final settlement",
+      "line": "Litecoin knows: the silver courier who never misses the morning dispatch. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "fd4c0241e5d4cdd048ff449d65f753d7a1737e652c66a536d072cad278e53079",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:51:33.557Z"
+}

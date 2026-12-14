@@ -1,0 +1,38 @@
+{
+  "title": "Cedar",
+  "epithet": "Green Keeper",
+  "domain": "Gardens",
+  "temperament": "playful",
+  "origin": "Cedar, a ginger corgi, was born in the heart of Olympus Meadow. He is the green signal keeper, teaching the gods and goddesses to find joy in simple pleasures.",
+  "fieldLog": "Cedar, the playful keeper of the green signal, often frolics in the meadow, ensuring the path is always bright and open for all. His presence brings laughter and light to the realm.",
+  "motto": "No rug pulls in the dog park.",
+  "tags": [
+    "dog",
+    "corgi",
+    "meadow"
+  ],
+  "tokenId": 1013,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1013,
+    "name": "Cedar",
+    "tier": "Uncommon",
+    "points": 3,
+    "species": "Dog",
+    "breed": "Corgi",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Lime",
+    "accessory": "None",
+    "background": "Olympus Meadow",
+    "existingMemeCanon": {
+      "legend": "Pepe",
+      "role": "the green signal keeper who taught Olympus to laugh at the dip",
+      "mood": "no rug pulls in the dog park",
+      "line": "Pepe knows: the green signal keeper who taught Olympus to laugh at the dip. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "e7b54b47f197728ba3d8dad58724d7f80cb7cc3b4f61c4426f72cfac479660c8",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:11:08.190Z"
+}

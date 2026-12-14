@@ -1,0 +1,38 @@
+{
+  "title": "Zinnia",
+  "epithet": "Amber-Eyed Governor",
+  "domain": "Starry Grove",
+  "temperament": "serene",
+  "origin": "Born under the watchful gaze of the stars, Zinnia inherited the calm demeanor of her ancestors, guiding the peaceful gardens with a steady hand.",
+  "fieldLog": "Found lounging beneath a blooming oak, Zinnia's presence brings serenity to the garden, her charcoal coat blending seamlessly with the night's shadows.",
+  "motto": "fast paws, final settlement",
+  "tags": [
+    "Starry",
+    "Grove",
+    "Governor"
+  ],
+  "tokenId": 494,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 494,
+    "name": "Zinnia",
+    "tier": "Rare",
+    "points": 8,
+    "species": "Cat",
+    "breed": "Tuxedo",
+    "coat": "Charcoal",
+    "eyes": "Amber",
+    "collar": "Teal",
+    "accessory": "Flower",
+    "background": "Starry Grove",
+    "existingMemeCanon": {
+      "legend": "Doge",
+      "role": "the good-boy governor who approves every ridiculous quest",
+      "mood": "fast paws, final settlement",
+      "line": "Doge knows: the good-boy governor who approves every ridiculous quest. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "c751eb6aa4ab20c8ba9f6b2ef6d5f8b5e71036d2b67ed7cb7fd5442df6ffd434",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T02:58:49.384Z"
+}

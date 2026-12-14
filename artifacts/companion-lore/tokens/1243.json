@@ -1,0 +1,38 @@
+{
+  "title": "River Runner",
+  "epithet": "Scoop Swift",
+  "domain": "Mythic Aura",
+  "temperament": "playful",
+  "origin": "In the whispering groves of the Mythic Aura, Fig, a rare Shiba with a ginger coat and amber eyes, was born. His playful nature and keen senses made him the ideal messenger for the gods.",
+  "fieldLog": "Witness the agility and speed of Fig, the Shiba delivering crucial news across the domains. His golden collar gleams as he dashes through the groves.",
+  "motto": "Scoop swift, no rug pulls.",
+  "tags": [
+    "messager",
+    "swift",
+    "playful"
+  ],
+  "tokenId": 1243,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 1243,
+    "name": "Fig",
+    "tier": "Rare",
+    "points": 9,
+    "species": "Dog",
+    "breed": "Shiba",
+    "coat": "Ginger",
+    "eyes": "Amber",
+    "collar": "Gold",
+    "accessory": "None",
+    "background": "Mythic Aura",
+    "existingMemeCanon": {
+      "legend": "XRP",
+      "role": "the river runner who delivers the scoop before the bell rings",
+      "mood": "no rug pulls in the dog park",
+      "line": "XRP knows: the river runner who delivers the scoop before the bell rings. Motto: “no rug pulls in the dog park.”"
+    }
+  },
+  "traitHash": "d0c702775a7ea6727d1bdac3f9a2cc4658e1fbdd67a2c230f74020d65ff00483",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:16:45.457Z"
+}

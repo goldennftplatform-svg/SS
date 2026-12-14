@@ -1,0 +1,38 @@
+{
+  "title": "Honey",
+  "epithet": "Liquidity Paws",
+  "domain": "Golden Acropolis",
+  "temperament": "playful",
+  "origin": "Honey, a golden dog with a snow-white coat, roams the Golden Acropolis, where he ensures that every wag finds its way back home. His amber eyes and leather collar make him a loyal companion in the bustling city of gods and heroes.",
+  "fieldLog": "In the heart of the Golden Acropolis, Honey the golden dog guides lost souls and wagging tails to their rightful destinations, ensuring the harmony of the city's bustling life.",
+  "motto": "Fast paws, final settlement.",
+  "tags": [
+    "dog",
+    "guidance",
+    "harmony"
+  ],
+  "tokenId": 994,
+  "collection": "Olympus Companions",
+  "verifiedTraits": {
+    "tokenId": 994,
+    "name": "Honey",
+    "tier": "Uncommon",
+    "points": 5,
+    "species": "Dog",
+    "breed": "Golden",
+    "coat": "Snow",
+    "eyes": "Amber",
+    "collar": "Leather",
+    "accessory": "None",
+    "background": "Golden Acropolis",
+    "existingMemeCanon": {
+      "legend": "Pond",
+      "role": "the liquidity frog who routes every lost wag back home",
+      "mood": "fast paws, final settlement",
+      "line": "Pond knows: the liquidity frog who routes every lost wag back home. Motto: “fast paws, final settlement.”"
+    }
+  },
+  "traitHash": "97587f7fa5db0249da066492c705a0bdbcd0c20ef461f122e98ccfb3d3956082",
+  "model": "qwen2.5:7b-instruct",
+  "generatedAt": "2026-12-14T03:10:41.319Z"
+}
