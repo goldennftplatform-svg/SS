@@ -5,6 +5,10 @@ import './companionFieldLog.css'
 
 const BASE = import.meta.env.BASE_URL
 const LIVE_BASE = String(import.meta.env.VITE_LORE_API_URL || `${BASE}api/lore`).replace(/\/+$/, '')
+// Only probe for a live uplink when one is configured (or during dev, where the
+// Vite proxy points at scripts/lore-server.mjs). A static deploy answers from
+// canon immediately instead of requesting a route that cannot exist.
+const LIVE_ENABLED = Boolean(import.meta.env.VITE_LORE_API_URL) || import.meta.env.DEV
 const tokenUrl = id => `${BASE}data/companion-lore/shards/${String(Math.floor((id - 1) / 100) + 1).padStart(2, '0')}.json`
 const manifestUrl = `${BASE}data/companion-lore/manifest.json`
 
@@ -71,6 +75,10 @@ export default function CompanionFieldLog({ pet, onClose }) {
   // the sealed canon, so the feature still works on a static host.
   useEffect(() => {
     let active = true
+    if (!LIVE_ENABLED) {
+      setUplink('oracle')
+      return undefined
+    }
     setUplink('checking')
     const timer = window.setTimeout(() => { if (active) setUplink('oracle') }, 2500)
     fetch(`${LIVE_BASE}/health`, { cache: 'no-store' })
