@@ -4,19 +4,22 @@ The Field Log is the "Ask Your Companion" feature on the Olympus Companions
 preview. It renders sealed lore for any of the 2,222 tokens and answers
 questions about that token.
 
-## Why there is no server
+## Where each layer runs
 
-The public build is a **static site** (GitHub Pages). A static host cannot reach
-a home Ollama instance, so the deployed site never calls one:
+The site is deployed on Netlify. A Netlify Function calls the **Netlify AI
+Gateway**, so live chat works on the public URL with no Ollama, no local
+machine, and no API key in the browser:
 
 | Layer | Runs where | Purpose |
 | --- | --- | --- |
-| Ollama (`qwen2.5:7b-instruct`) | build time / your PC | Writes canon once |
-| Sealed canon (JSON shards) | static host | Source of truth shown in the log |
-| Canon oracle (`src/game/fieldLogOracle.js`) | the visitor's browser | Answers questions from canon |
-| Optional live uplink | any server you control | Streams free-form model replies |
+| Ollama (`qwen2.5:7b-instruct`) | build time only | Writes canon once |
+| Sealed canon (JSON shards) | Netlify static host | Source of truth shown in the log |
+| `netlify/functions/lore-chat.mjs` | Netlify Function | Streams grounded model replies |
+| Netlify AI Gateway | Netlify | Provides model credentials and billing |
+| Canon oracle (`src/game/fieldLogOracle.js`) | the visitor's browser | Fallback if the function is unavailable |
 
-The game, the lore, and the Q&A all work with **no model running anywhere**.
+The static canon and the oracle still work with **no model running anywhere**.
+The live function is an enhancement, never a dependency.
 
 ## Canon pipeline
 
@@ -59,28 +62,34 @@ verified traits.
   testable.
 - The UI announces it as **Canon oracle**, so nobody thinks a model is running.
 
-## Optional live uplink
+## Hosted live uplink
 
-If you later want free-form replies, point the client at any endpoint that
-implements the same contract:
+`netlify.toml` sets `VITE_LORE_API_URL=/api/lore` for Netlify builds, so the
+deployed client talks to the same-origin function:
 
-```bash
-VITE_LORE_API_URL=https://lore.example.com/api/lore npm run build
-```
-
-`scripts/lore-server.mjs` is a reference implementation:
-
-- `GET  /api/lore/health`
+- `GET  /api/lore/health` → `{ ok, live, provider, model }`
 - `POST /api/lore/:tokenId/chat` → NDJSON stream of `{ "delta": "..." }`
 
-It uses Ollama on `127.0.0.1:5175`, caps history at 12 messages / 600 chars,
-`num_predict` at 220, temperature 0.7, and returns `503 ollama_offline` when no
-model is available. When the health check or stream fails, the UI silently
-falls back to the canon oracle and says so — there is never a dead chat bubble.
+The function (`netlify/functions/lore-chat.mjs`) bundles the sealed shards and:
 
-A hosted implementation only needs to (a) verify the token id, (b) build the
-same grounded system prompt from the sealed canon, and (c) stream deltas. Never
-let the model see or emit prices, ownership, or rarity changes.
+- answers only from the selected token's canon,
+- refuses money / ownership / reward questions **before** calling the model,
+- caps history at 12 messages and 600 characters per message,
+- limits each visitor to 12 requests per minute and 60 per hour,
+- streams with `gpt-4.1-mini` (override with `LORE_MODEL`),
+- returns `503 model_unavailable` if the gateway is not configured.
+
+Netlify injects `OPENAI_BASE_URL` and `OPENAI_API_KEY` at runtime through the
+AI Gateway. No secret is committed, and the browser never sees a key. When the
+health check or stream fails, the UI falls back to the canon oracle and says
+so — there is never a dead chat bubble.
+
+`npm run test:lore` exercises the real handlers against a fake SSE server,
+including the money firewall and rate limit.
+
+For local development only, `npm run lore:server` still offers an Ollama-backed
+reference endpoint on `127.0.0.1:5175`; the Vite dev proxy points at it. It is
+not used by the deployed site.
 
 ## Tests
 

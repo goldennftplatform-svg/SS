@@ -6,6 +6,7 @@
   "description": "SCUPH SAFARI - Paperboy meets poop-scooping service empire builder",
   "scripts": {
     "test:e2e": "playwright test",
+    "test:lore": "node tests/lore-function.mjs",
     "dev": "vite --host 0.0.0.0",
     "build": "vite build && node scripts/build-worker.mjs && node scripts/pack-offline.mjs",
     "lore:generate": "node scripts/generate-companion-lore.mjs",

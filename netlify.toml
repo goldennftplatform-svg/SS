@@ -1,0 +1,14 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # Point the Field Log at the same-origin Netlify Function. The function uses
+  # Netlify AI Gateway credentials that Netlify injects at runtime, so no API
+  # key is ever shipped to the browser.
+  VITE_LORE_API_URL = "/api/lore"
+
+[functions]
+  node_bundler = "esbuild"

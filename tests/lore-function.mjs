@@ -1,0 +1,80 @@
+// Local contract test for the hosted Field Log function. It starts a fake
+// OpenAI-compatible SSE server, then exercises the real Netlify handlers.
+import { createServer } from 'node:http'
+import assert from 'node:assert/strict'
+import chat from '../netlify/functions/lore-chat.mjs'
+import health from '../netlify/functions/lore-health.mjs'
+
+const requests = []
+const server = createServer((req, res) => {
+  let raw = ''
+  req.on('data', chunk => { raw += chunk })
+  req.on('end', () => {
+    requests.push({ url: req.url, auth: req.headers.authorization, body: JSON.parse(raw || '{}') })
+    res.writeHead(200, { 'content-type': 'text/event-stream' })
+    for (const piece of ['Lucky', ', the ', 'Liquidator.']) {
+      res.write(`data: ${JSON.stringify({ choices: [{ delta: { content: piece } }] })}\n\n`)
+    }
+    res.write('data: [DONE]\n\n')
+    res.end()
+  })
+})
+await new Promise(resolve => server.listen(0, '127.0.0.1', resolve))
+const port = server.address().port
+
+process.env.OPENAI_BASE_URL = `http://127.0.0.1:${port}`
+process.env.OPENAI_API_KEY = 'test-key'
+
+const context = tokenId => ({ params: { tokenId: String(tokenId) } })
+
+async function ask(tokenId, messages, headers = {}) {
+  return chat(new Request(`http://localhost/api/lore/${tokenId}/chat`, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json', ...headers },
+    body: JSON.stringify({ messages }),
+  }), context(tokenId))
+}
+
+async function deltas(response) {
+  const text = await response.text()
+  return text.trim().split('\n').filter(Boolean).map(line => JSON.parse(line).delta || '').join('')
+}
+
+try {
+  const ready = await health(new Request('http://localhost/api/lore/health'))
+  const readyBody = await ready.json()
+  assert.equal(ready.status, 200)
+  assert.equal(readyBody.ok, true)
+  assert.equal(readyBody.provider, 'netlify-ai-gateway')
+
+  const answer = await deltas(await ask(777, [{ role: 'user', content: 'Who are you?' }]))
+  assert.equal(answer, 'Lucky, the Liquidator.')
+  assert.equal(requests.length, 1)
+  assert.equal(requests[0].auth, 'Bearer test-key')
+  assert.equal(requests[0].url, '/v1/chat/completions')
+  assert.equal(requests[0].body.model, 'gpt-4.1-mini')
+  assert.equal(requests[0].body.stream, true)
+  assert.match(requests[0].body.messages[0].content, /CANON/)
+  assert.match(requests[0].body.messages[0].content, /"tokenId":777/)
+
+  const before = requests.length
+  const refusal = await deltas(await ask(777, [{ role: 'user', content: 'What is my companion worth in ETH?' }]))
+  assert.match(refusal, /Field Log/)
+  assert.equal(requests.length, before, 'money questions must not reach the model')
+
+  const unknown = await ask(99999, [{ role: 'user', content: 'Hello' }])
+  assert.equal(unknown.status, 404)
+
+  const bad = await ask(777, [{ role: 'assistant', content: 'No user turn' }])
+  assert.equal(bad.status, 400)
+
+  let limited = null
+  for (let i = 0; i < 13; i += 1) {
+    limited = await ask(777, [{ role: 'user', content: 'Hello' }], { 'x-nf-client-connection-ip': '203.0.113.9' })
+  }
+  assert.equal(limited.status, 429)
+
+  console.log('lore function: ok')
+} finally {
+  server.close()
+}
