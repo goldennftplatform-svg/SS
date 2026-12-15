@@ -86,11 +86,12 @@ export default function PackWalk({level,market,cityId=0,trial=false,onFinish,onQ
   },[started,r,duration,bridgeHalfWidth,required,course,plan,trial])
   const [kind,at]=course[Math.min(r.leg,course.length-1)],dir=kind==='bridge'?(at<50?'LEFT':'RIGHT'):(at<50?'RIGHT':'LEFT')
   const y=8+59*Math.min(1,r.elapsed/duration)
+  const heelNow=!r.used && (trial||r.whistles>0) && duration-r.elapsed<=1.3 && duration-r.elapsed>=.45
   return <section className={`mow-mode pack-walk realm-bg ${getRealmForCity(cityId)?.bgClass || "realm-valley-gods"}`}><div className="realm-overlay" aria-hidden="true"/><header><button onClick={onQuit}>← Map</button><b>SCUPH · PACK WALK</b></header><main>
     <small>{market} / {trial?'OLYMPUS TRIAL':'DOG WALKING'}</small><h1>Lead the pack through Olympus.</h1>
     <div className="mow-stats"><b>🐾 {r.x.length}/4 dogs</b><b>{r.clear}/9 clean passes</b></div>
     {!trial&&<p className="dispatch-budget">Whistles {r.whistles}/{WHISTLES} · Bridges {r.bridgesClear}/3 · ${WALK_PACK_PREMIUM} premium for all bridges and 8 clean passes</p>}
-    <p className="pack-order">{!started?'Guide Maple home. Three more dogs join along the trail.':`${icons[kind]} ${kind==='bridge'?'Narrow bridge':kind==='squirrel'?'Squirrel ahead':'Puddle ahead'} · move ${dir}${kind==='bridge'&&r.x.length>1?' · call heel just before crossing':''}`}</p>
+    <p className="pack-order">{!started?'Guide Maple home. Three more dogs join along the trail.':`${icons[kind]} ${kind==='bridge'?'Narrow bridge':kind==='squirrel'?'Squirrel ahead':'Puddle ahead'} · move ${dir}${kind==='bridge'&&r.x.length>1&&!r.used&&(trial||r.whistles>0)?(heelNow?' · HEEL NOW!':duration-r.elapsed>1.3?' · wait to whistle':''):''}`}</p>
     {started&&<progress className="pack-timing" aria-label="Time until the obstacle" value={Math.max(0,duration-r.elapsed)} max={duration}/>}
     <svg className="pack-trail" viewBox="0 0 100 90" role="img" aria-label={`Trail with ${r.x.length} leashed dogs. ${kind} ahead.`}
       onPointerDown={e=>{if(!started||r.finished)return;const box=e.currentTarget.getBoundingClientRect();r.lane=Math.max(0,Math.min(2,Math.floor((e.clientX-box.left)/box.width*3)));draw()}}>

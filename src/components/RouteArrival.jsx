@@ -84,7 +84,7 @@ export default function RouteArrival({ city, character, gear, gearMarks, ride, u
         </div>
       </div>
       <div className="arrival-brief">
-        <small>{trial?'OLYMPUS TRIAL':'DISPATCH'} · LEG 1 COMPLETE</small>
+        <small>{trial?'OLYMPUS TRIAL':'DISPATCH'} · {ride.bestChain===9?'PERFECT RUN':`BEST STREAK ${ride.bestChain}/9`} · {ride.skims} SKIMS</small>
         <h2 id="arrival-title">At the customer’s gate</h2>
         <p>{refresh?'Inspect, scoop, mow, and rake. Unload at your parked bike.':'Collect five piles and unload them at your parked bike.'}</p>
         <div className="arrival-stats"><span>{ride.points} ride pts</span><span>{ride.delay<0?`+${-ride.delay}s on the service clock`:ride.delay>0?`${ride.delay}s off the service clock`:'Full service time'}</span></div>

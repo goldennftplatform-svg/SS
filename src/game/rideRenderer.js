@@ -159,7 +159,10 @@ export function rideRenderer(canvas, {market,night, gaps, paws, fences, opening,
         stroke(g,'#592f42',9*s,left,top,end,top)
         stroke(g,'#cc674f',6*s,left,top,end,top)
         for(let j=0;j<10;j++){const u=left+(end-left)*(j+.2)/10;stroke(g,'#ffe0a2',3*s,u,top+2*s,u+2*s,top-2*s)}
-        const pass=cx+o.side*.82*w*(.012+.248*p)
+        const edge=cx+o.side*(opening+.14)*w*(.012+.248*p)
+        stroke(g,'#49263a',5*s,end,cy,edge,cy)
+        stroke(g,'#ffdf52',3*s,end,cy,edge,cy)
+        const pass=cx+o.side*Math.max(.82,opening+.17)*w*(.012+.248*p)
         stroke(g,'#a5e7be',2*s,pass-4*s,cy+2*s,pass,cy-2*s,pass+4*s,cy+2*s)
       }else{
         poly(g,'#20292c',cx-rw,cy-2*s,cx+rw,cy-2*s,cx+rw,cy+3*s,cx-rw,cy+3*s)
@@ -172,8 +175,20 @@ export function rideRenderer(canvas, {market,night, gaps, paws, fences, opening,
     }
     // Pedals stay animated independently of the drawn rider.
     const j=lift(r.t-r.jump),rx=w*(.5+.26*r.x),scale=Math.min(w*.0028,h*.0025,1.8)
+    if(r.t<r.assistUntil && !motion.matches){
+      for(const side of [-1,1]){
+        for(let i=0;i<8;i++){
+          const p=((r.distance*.11+i*.137)%1)
+          const lane=side*(1.16+(i%3)*.38)
+          stroke(g,'#c5fff499',1+2*p,point(p,lane),y(p),point(p+.13,lane),y(p+.13))
+        }
+        const x=rx+side*7*scale
+        poly(g,'#35f9dfaa',x-3*scale,foot,x+3*scale,foot,x+side*9*scale,foot+scale*(26+6*Math.sin(r.t*30)))
+      }
+    }
     oval(g,'#24303380',rx,foot,18*scale,4*scale)
     g.save();g.translate(rx,foot-j*44*scale);g.scale(scale,scale)
+    if(!motion.matches)g.rotate(r.lean*.14)
     const pedal=Math.sin(r.t*11)*4
     oval(g,'#212b2d',0,-12,4,14);stroke(g,'#99aaa1',1,0,-23,0,0)
     stroke(g,'#d9ad68',2,-8,-26,0,-8,9,-28,-8,-26)

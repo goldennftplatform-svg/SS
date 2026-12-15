@@ -48,6 +48,7 @@ test('a profitable dispatch celebrates the receipt, new customer and HQ', async 
   const errors = []
   page.on('pageerror', error => errors.push(error.message))
   await startDispatch(page, isMobile)
+  await expect(page.locator('.dispatch-budget')).toContainText('16 prepaid · 4 reserve')
   const sprite = await request.get('/assets/brand/olympus-burst.png')
   expect(sprite.headers()['content-type']).toContain('image/png')
   await mow(page, isMobile, grove)
@@ -78,6 +79,49 @@ test('a loss shows its receipt without celebratory effects', async ({ page, isMo
   await expect(page.getByRole('region', { name: 'Simulated job receipt' }).locator('.business-loss')).toBeVisible()
   await expect(page.getByText(/Fuel over budget.*\$12 to profit/)).toBeVisible()
   await expect(page.locator('.olympus-burst')).toHaveCount(0)
+})
+
+test('a skim, jump and clean pass recharge the bike; a hit breaks the streak', async ({ page, isMobile }) => {
+  const now = new Date('2026-12-01T12:00:00Z')
+  await page.clock.install({ time: now })
+  await startCampaign(page, isMobile)
+  await page.getByRole('button', { name: /play ebike route/i }).click()
+  await page.clock.pauseAt(new Date(+now + 60000))
+  await page.getByRole('button', { name: /main road/i }).click()
+  const hud = page.locator('.ride-hud-right')
+  await page.keyboard.down('ArrowRight')
+  await page.clock.runFor(240)
+  await page.keyboard.up('ArrowRight')
+  await page.clock.runFor(880)
+  await expect(page.locator('.ride-banner')).toContainText('Fence skim')
+  await page.keyboard.down('ArrowLeft')
+  await page.clock.runFor(784)
+  await page.keyboard.up('ArrowLeft')
+  await expect(page.locator('.stop-order')).toContainText('Jump now!')
+  await page.keyboard.press('Space')
+  await page.clock.runFor(1650)
+  await expect(hud).toContainText('3/9 clean')
+  await expect(page.getByRole('button', { name: /Boost ×3/ })).toBeEnabled()
+  await page.keyboard.press('Shift')
+  await page.clock.runFor(1300)
+  await expect(hud).toContainText('0/9 clean')
+})
+
+test('one thumb swipe reaches the shortcut opening', async ({ page, isMobile }) => {
+  test.skip(!isMobile, 'Touch device')
+  await page.clock.install()
+  await startCampaign(page, isMobile)
+  await page.getByRole('button', { name: /play ebike route/i }).tap()
+  await page.getByRole('button', { name: /ridge shortcut/i }).tap()
+  const { x, y, width, height } = await page.locator('.ride-viewport').boundingBox()
+  const touch = await page.context().newCDPSession(page)
+  for (const [type, fraction] of [['touchStart', .3], ['touchMove', .7], ['touchEnd', null]]) {
+    await touch.send('Input.dispatchTouchEvent', {
+      type, touchPoints: fraction ? [{ x: x + width*fraction, y: y + height/2 }] : [],
+    })
+  }
+  await page.clock.runFor(1000)
+  await expect(page.locator('.ride-hud-right')).toContainText('1/9 clean')
 })
 
 test('the ridge shortcut changes the course, service clock, and receipt', async ({ page, isMobile }) => {
@@ -111,6 +155,7 @@ test('a steady walk earns the pack premium with a five-whistle budget', async ({
     }
     if ([3, 4, 5, 7, 8].includes(leg)) {
       await page.clock.runFor(Math.max(0, (await remaining()) - 900))
+      if ([3, 5, 8].includes(leg)) await expect(page.locator('.pack-order')).toContainText('HEEL NOW!')
       await page.getByRole('button', { name: /heel!/i }).click()
       await expect(page.getByRole('button', { name: /pack at heel/i })).toBeDisabled()
     }
@@ -119,6 +164,15 @@ test('a steady walk earns the pack premium with a five-whistle budget', async ({
   }
   await expect(page.getByText(/Steady-pace labor.*\$9 to profit/)).toBeVisible()
   await expect(page.getByText(/Pack cohesion premium.*\+\$12 to profit/)).toBeVisible()
+})
+
+test('relay clock stops showing the tip threshold once it is missed', async ({ page, isMobile }) => {
+  await page.clock.install()
+  await startCampaign(page, isMobile)
+  await page.getByRole('button', { name: /play fetch relay/i }).click()
+  await page.getByRole('button', { name: 'Relic 1, Field' }).click()
+  await page.clock.runFor(23400)
+  await expect(page.locator('.relay-hud')).toContainText('11s left')
 })
 
 test('the $SCUPH page previews the pet collection behind a locked mint', async ({ page, isMobile }) => {

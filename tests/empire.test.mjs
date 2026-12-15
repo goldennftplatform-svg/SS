@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { dailyDispatch, mowPath } from '../src/game/dailyDispatch.js'
-import { migrateSave } from '../src/game/engine.js'
+import { applyRewards, migrateSave, scoreYardJob } from '../src/game/engine.js'
 import { updateRecurringContract } from '../src/game/contracts.js'
 import { businessReceipt, businessTotals, businessWeek, recordBusinessJob } from '../src/game/business.js'
 import { campaignLawn } from '../src/game/campaignLawns.js'
@@ -12,6 +12,18 @@ import {
   createMintOrder, paymentSeen, confirmPayment, authorizeMint, recordMint,
   mintFailed, requestRefund, recordRefund, expireOrder, cancelOrder, mintAuthorization,
 } from '../src/game/mintOrders.js'
+
+test('three stars must come from one run and Perfect Yard requires a refresh', () => {
+  let save = migrateSave({})
+  for(let i=0;i<3;i++) save=applyRewards(save,scoreYardJob({performance:.5}))
+  assert.ok(!save.achievements.includes('clean-sweep'))
+  const perfect=scoreYardJob({performance:1})
+  save=applyRewards(save,{...perfect,yardRefresh:false})
+  assert.ok(save.achievements.includes('clean-sweep'))
+  assert.ok(!save.achievements.includes('perfect-yard'))
+  save=applyRewards(save,{...perfect,yardRefresh:true})
+  assert.ok(save.achievements.includes('perfect-yard'))
+})
 
 test('every companion has a continuous neck and solid pointed ear bases', () => {
   for (let id = 1; id <= SUPPLY; id++) {

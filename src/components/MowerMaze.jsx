@@ -72,7 +72,9 @@ export default function MowerMaze({city,cityId,level,trial=false,daily,onFinish,
   return <section className={`mow-mode realm-bg ${getRealmForCity(cityId??city)?.bgClass || "realm-gardens-olympus"}`}><div className="realm-overlay" aria-hidden="true"/><header><button onClick={onQuit}>← Map</button><b>SCUPH · MOWER MAZE</b></header>
     <main><small>{daily?`DAILY DISPATCH · ${daily.day} UTC`:trial?'OLYMPUS TRIAL · 17 STRIPES TOTAL':`LAWN PUZZLE · ${MOWER_PAR}-STRIPE FUEL BUDGET`}</small><h1>Clear the sacred grove.</h1>
     <div className="mow-stats"><b>🌱 {cut.size}/{total} cut</b><b>⚡ {fuel-moves} stripes left</b></div>
-    {planning && <p className="dispatch-budget">Fuel: {moves}/{MOWER_PAR} budgeted stripes · {moves>MOWER_PAR?`$${(moves-MOWER_PAR)*MOWER_EXTRA_FUEL} extra fuel`:`$${MOWER_EXTRA_FUEL} per extra stripe`}</p>}
+    {planning && <p className="dispatch-budget">{moves<MOWER_PAR
+      ? `${MOWER_PAR-moves} prepaid · ${fuel-MOWER_PAR} reserve at $${MOWER_EXTRA_FUEL} each`
+      : `Reserve · $${(moves-MOWER_PAR)*MOWER_EXTRA_FUEL} spent · $${MOWER_EXTRA_FUEL} per stripe`}</p>}
     <div className="mow-board" aria-label="Grove puzzle" onPointerDown={e=>{if(!e.isPrimary)return;e.currentTarget.setPointerCapture(e.pointerId);gesture.current=[e.clientX,e.clientY]}}
       onPointerCancel={()=>{gesture.current=null}} onPointerMove={e=>{if(!e.isPrimary||!gesture.current)return;const dx=e.clientX-gesture.current[0],dy=e.clientY-gesture.current[1];if(Math.max(Math.abs(dx),Math.abs(dy))<16)return;gesture.current=null;act.current(...(Math.abs(dx)>Math.abs(dy)?[Math.sign(dx),0]:[0,Math.sign(dy)]))}} onPointerUp={()=>{gesture.current=null}}>
       {rows.join('').split('').map((ch,i)=><div key={i} className={`${ch==='#'?'hedge':cut.has(i)?'trim':'tall'}${previewPath.includes(i)?i===previewPath.at(-1)?' mow-preview mow-stop':' mow-preview':''}`}>

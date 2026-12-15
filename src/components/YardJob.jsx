@@ -359,6 +359,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
         points = (hasPerk('golden-scoop') ? 50 : 25) * hits.length + hits.reduce((sum, hit) => sum + (hit.bonus ? 100 : 0), 0)
         gain = hits.length
         if (hits.some((hit) => hit.bonus)) flashBanner('🦴 GOLDEN TREAT! +100 · keep the chain alive', 2200)
+        else if (hauled.current+carriedRef.current>=BUSHES) flashBanner('Last pickup! Return to the bike to unload.')
         else if (carriedRef.current >= capacity) flashBanner('🎒 Bag full! Unload at the bike.')
       }
     } else if (phase === 2) {
@@ -588,6 +589,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
   const tool = { find: '🔍', scoop: '🧹', mow: '🚜', rake: '🍂' }[phase.id]
   const urgent = timeLeft <= 8
   const full = carried >= capacity
+  const returnToBike = full || (phase.id==='scoop' && carried>0 && hauled.current+carried>=BUSHES)
   const equippedTool = !full && phase.id==='scoop' && gearForSlot(gear?.tool,'tool',level)
 
   return (
@@ -595,7 +597,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
       <div className="yard-hud">
         <button className="hud-quit" onClick={onQuit}>← Map</button><strong>{market}</strong>
         <div className="phase-track">
-          {scoopOnly ? <b>🚲 PARKED · SCOOP {hauled.current}/5</b> : YARD_PHASES.map((p, i) => <div key={p.id} className={`phase-pill ${i < phaseIndex ? 'done' : i === phaseIndex ? 'active' : ''}`}><span>{p.icon}</span><small>{p.label}</small></div>)}
+          {scoopOnly ? <b>🚲 DELIVERED {hauled.current}/{BUSHES}</b> : YARD_PHASES.map((p, i) => <div key={p.id} className={`phase-pill ${i < phaseIndex ? 'done' : i === phaseIndex ? 'active' : ''}`}><span>{p.icon}</span><small>{p.label}</small></div>)}
         </div>
         <div className="yard-hud-right">
           <span className="yard-score" aria-label="SCUPH Bonus progress">{ridePoints+hauled.current*200}/{SCUPH_ROUTE_TARGET} pts</span>
@@ -606,14 +608,14 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
       <div className="departure-bar"><i style={{ width: `${(timeLeft / SHIFT) * 100}%` }} /><span>{urgent ? '⏰ DEPARTURE IMMINENT!' : `${trial?'OLYMPUS TRIAL':'NEXT CHARIOT'} · ${timeLeft}s LEFT`}</span></div>
       <div className="pressure-bar">
         <div className="combo-meter"><span>🔥 CHAIN {combo}</span><i style={{ width: `${comboClock * 100}%` }} /></div>
-        <div className={`bag-meter ${full ? 'full' : ''} ${bagFlash ? 'flash' : ''}`}><span>🎒 {carried}/{capacity}</span><small>{full ? 'UNLOAD AT CHARIOT!' : 'carry limit'}</small></div>
+        <div className={`bag-meter ${returnToBike ? 'full' : ''} ${bagFlash ? 'flash' : ''}`}><span>🎒 {carried}/{capacity}</span><small>{returnToBike ? 'UNLOAD AT BIKE!' : 'carry limit'}</small></div>
         <div className="mistake-meter">⚠ {mistakes} mistakes</div>
       </div>
 
        <div className="yard-arena" onPointerDown={beginSwipe} onPointerMove={moveSwipe} onPointerUp={endSwipe} onPointerCancel={endSwipe}>
         <YardScenery realm={market} night={rush} />
         <div className="yard-target-field">
-          <div className={`yard-truck ${full ? 'calling' : ''}`} style={{ left: `${TRUCK.x}%`, top: `${TRUCK.y}%` }}><BlockArt kind="bike"/><small>BIKE · UNLOAD</small></div>
+          <div className={`yard-truck ${returnToBike ? 'calling' : ''}`} style={{ left: `${TRUCK.x}%`, top: `${TRUCK.y}%` }}><BlockArt kind="bike"/><small>BIKE · UNLOAD</small></div>
            {!companionMode && objects.obstacles?.map((obstacle) => (
              <div key={obstacle.id} className={`yard-obstacle ${obstacle.kind}`} style={{ left: `${obstacle.x}%`, top: `${obstacle.y}%` }} aria-label="Yard obstacle">{obstacle.kind === 'rock' ? '🪨' : obstacle.kind === 'bench' ? '🪑' : '🌿'}</div>
            ))}

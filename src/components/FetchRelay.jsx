@@ -71,6 +71,7 @@ export default function FetchRelay({cityId=0,trial=false,onQuit,onFinish}){
   const readyDog=game.jobs[dog]?game.jobs.findIndex(j=>!j):dog
   const chainTime=Math.max(0,chainWindow-(game.time-game.lastDelivery))
   const activeDogs=game.jobs.filter(Boolean).length
+  const remaining=Math.max(0,limit-game.time)
   function send(n){
     const runner=game.jobs[dog]?game.jobs.findIndex(j=>!j):dog
     if(!park.current||runner<0||game.bank.has(n)||game.jobs.some(j=>j?.toy===n))return
@@ -82,7 +83,7 @@ export default function FetchRelay({cityId=0,trial=false,onQuit,onFinish}){
   }
   return <section className={`mow-mode pack-walk relay-mode realm-bg ${getRealmForCity(cityId)?.bgClass || "realm-roman-colosseum"}`}><div className="realm-overlay" aria-hidden="true"/><header><button onClick={onQuit}>← Map</button><b>SCUPH · DOG PARK</b></header><main>
     <small>{trial?'OLYMPUS TRIAL':'TEAM DISPATCH'}</small><h1>Relic Relay</h1>
-    <div className="mow-stats relay-hud"><b>{game.bank.size}/{toys.length} home</b><b>{activeDogs}/3 running</b><b className={limit-game.time<=8?'relay-low':''}>{Math.max(0,Math.ceil(limit-game.time))}s left</b></div>
+    <div className="mow-stats relay-hud"><b>{game.bank.size}/{toys.length} home</b><b>{activeDogs}/3 running</b><b className={remaining<=8?'relay-low':''}>{remaining>0&&remaining<1?'<1':Math.floor(remaining)}s left</b></div>
     <div className="relay-chain"><span>{chainTime>0?`${game.chain}× chain`:'Relay chain'}</span>
       <progress aria-label="Time left to chain a delivery" value={chainTime} max={chainWindow}/>
       <span>+{game.chainBonus} pts</span>

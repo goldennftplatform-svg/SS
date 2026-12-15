@@ -223,7 +223,7 @@ export function applyRewards(save, rewards) {
   next.franchiseRevenue += rewards.revenue
   next.reputation = Math.max(0, Math.min(5, +(next.reputation + rewards.repDelta).toFixed(2)))
   next.achievementStats.bestStars = Math.max(next.achievementStats.bestStars||0, rewards.stars||0)
-  if(rewards.yard && rewards.stars===3) next.achievementStats.perfectYards = (next.achievementStats.perfectYards||0)+1
+  if((rewards.yardRefresh ?? rewards.yard) && rewards.stars===3) next.achievementStats.perfectYards = (next.achievementStats.perfectYards||0)+1
 
   return unlockAchievements(advanceXp(next,rewards.xp))
 }

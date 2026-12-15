@@ -165,6 +165,8 @@ export default function App() {
 
   const completeJob = (result, scorer) => {
     const rewards = scorer(result)
+    // Several modes share the yard scoring formula, but only a refresh counts as a perfect yard.
+    rewards.yardRefresh = jobConfig.type==='yard' && !result.late
     if (!result.late && rewards.stars >= 2) {
       const offers = {
         yard: { service: 'Waste Care add-on', prompt: 'The customer asks: “Could you add a weekly waste-care visit while you are already here?”', offer: 'Offer the recurring add-on', decline: 'Keep today’s job focused', coins: 35, xp: 45 },
