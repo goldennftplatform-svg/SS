@@ -1,0 +1,10 @@
+{
+  "tokenId": 2,
+  "sourceHash": "c115299848bf04c93ff38475cc8098b8f2a773dad58eb967cfdac0e08a4a1d41",
+  "model": "qwen2.5:7b-instruct + editorial rewrite",
+  "chapters": [
+    "The oldest oak in the Starry Grove used to tell me the same joke every night. I'd ask where the stars went at sunrise, and a dry little voice above my head would say, ‘Look down.’ I'd look. Acorns. Sometimes an ant. I grew up under those branches and fell for it every time.",
+    "Then a low branch cracked in a gale. Something under the bark made that familiar papery sound. I dug out a scrap of an ancient map, sneezed, and sent it sailing into a heap of leaves. I could hear the other pups starting our favorite chase beyond the trees. I let them go. It took until dawn to nose through that pile, leaf by leaf, without tearing the scrap. There, pricked through the paper, were the very stars that had just faded overhead.",
+    "I collect those fragments now. Some fit together at the edges. Others only make sense when I lay one over another and let the light through. On patrol I tell the smallest pups the oak's joke before we start searching. They laugh hardest when I get to the ant. Then every nose goes straight to the ground, and we get to work."
+  ]
+}

@@ -8,17 +8,15 @@
 import { createServer } from 'node:http'
 import { readFile } from 'node:fs/promises'
 import { join } from 'node:path'
+import { buildLiveMessages, normalizeHistory, replyBudget, isMoneyQuestion, moneyRefusal } from '../src/game/fieldLogPrompt.js'
 
 const PORT = Number(process.env.LORE_PORT || 5175)
 const HOST = process.env.LORE_HOST || '127.0.0.1'
 const OLLAMA = process.env.OLLAMA_URL || 'http://127.0.0.1:11434/api/chat'
-const MODEL = process.env.OLLAMA_MODEL || 'qwen2.5:3b-instruct'
+const MODEL = process.env.OLLAMA_MODEL || 'qwen2.5:7b-instruct'
 const ROOT = process.cwd()
 const CANON = join(ROOT, 'public', 'data', 'companion-lore', 'shards')
 const SHARD_SIZE = 100
-const MAX_MESSAGES = 12
-const MAX_CHARS = 600
-const MAX_NEW_TOKENS = 220
 const REQUEST_TIMEOUT_MS = 60_000
 
 const ALLOWED_ORIGINS = new Set([
@@ -54,48 +52,6 @@ async function loadCanon(tokenId) {
   return canon
 }
 
-function systemPrompt(canon) {
-  const t = canon.traits || {}
-  const traits = [t.species, t.breed, t.coat, t.eyes, t.collar, t.accessory, t.background]
-    .filter(Boolean)
-    .join(', ')
-  const name = t.name || canon.title
-  return [
-    `You are ${name}, an Olympus Companion in the SCŪPH SAFARI collection.`,
-    `Your field title is "${canon.title}" and your epithet is "${canon.epithet}". Your name is ${name}.`,
-    `You speak in the first person, in a ${canon.temperament} voice, rooted in the ${canon.domain}.`,
-    '',
-    'VERIFIED CANON — this is the only truth you may build on:',
-    `- Title: ${canon.title}`,
-    `- Epithet: ${canon.epithet}`,
-    `- Domain: ${canon.domain}`,
-    `- Temperament: ${canon.temperament}`,
-    `- Origin: ${canon.origin}`,
-    `- Field Log: ${canon.fieldLog}`,
-    `- Motto: ${canon.motto}`,
-    `- Verified traits: ${traits || 'none recorded'}`,
-    '',
-    'RULES:',
-    '- Answer in 2 to 4 short sentences. Plain prose only, no markdown, no lists.',
-    '- Never invent traits, rarity, prices, ownership, wallets, rewards, dates, or real-world facts.',
-    '- Never claim to be an AI, a model, or a brand ambassador; you are a Companion writing a trail log.',
-    '- If asked about money, markets, or ownership, say the Field Log only records the trail and its keeper.',
-    '- If asked something outside the canon, answer with what you would notice on patrol, then return to the trail.',
-  ].join('\n')
-}
-
-function sanitizeHistory(messages) {
-  if (!Array.isArray(messages)) return []
-  return messages
-    .filter(message => message && (message.role === 'user' || message.role === 'assistant'))
-    .slice(-MAX_MESSAGES)
-    .map(message => ({
-      role: message.role,
-      content: String(message.content || '').slice(0, MAX_CHARS),
-    }))
-    .filter(message => message.content.trim().length > 0)
-}
-
 async function postChat(req, res, tokenId) {
   let canon
   try {
@@ -115,12 +71,17 @@ async function postChat(req, res, tokenId) {
   } catch {
     return json(res, 400, { error: 'invalid_json' })
   }
-  const history = sanitizeHistory(parsed.messages)
-  if (!history.length || history.at(-1).role !== 'user') return json(res, 400, { error: 'question_required' })
+  const history = normalizeHistory(parsed?.messages)
+  if (!history) return json(res, 400, { error: 'question_required' })
+  const question=history.at(-1).content
+  if(isMoneyQuestion(question)){
+    res.writeHead(200,{'content-type':'application/x-ndjson'})
+    return res.end(JSON.stringify({delta:moneyRefusal(canon)})+'\n')
+  }
 
   const controller = new AbortController()
   const timer = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS)
-  req.on('close', () => controller.abort())
+  res.on('close', () => controller.abort())
 
   let upstream
   try {
@@ -131,11 +92,8 @@ async function postChat(req, res, tokenId) {
       body: JSON.stringify({
         model: MODEL,
         stream: true,
-        options: { temperature: 0.7, top_p: 0.9, num_predict: MAX_NEW_TOKENS, seed: canon.tokenId },
-        messages: [
-          { role: 'system', content: systemPrompt(canon) },
-          ...history,
-        ],
+        options: { temperature: 0.7, top_p: 0.9, num_ctx: 6144, num_predict: replyBudget(question), seed: canon.tokenId },
+        messages: buildLiveMessages(canon,history),
       }),
     })
   } catch {

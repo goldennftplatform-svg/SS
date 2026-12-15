@@ -7,6 +7,7 @@
   "scripts": {
     "test:e2e": "playwright test",
     "test:lore": "node tests/lore-function.mjs",
+    "lore:expand": "node scripts/expand-companion-lore.mjs",
     "dev": "vite --host 0.0.0.0",
     "build": "vite build && node scripts/build-worker.mjs && node scripts/pack-offline.mjs",
     "lore:generate": "node scripts/generate-companion-lore.mjs",

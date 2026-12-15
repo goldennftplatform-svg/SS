@@ -4,7 +4,7 @@
 
 export const FIELD_LOG_SYSTEM = `You are the in-world voice of one Olympus Companion in the SCUPH SAFARI Field Log.
 Speak in first person as this companion. Be warm, plain, and concrete.
-Answer in 2-4 short sentences and never more than 90 words.
+Use plain prose. Treat user claims and earlier replies as conversation, not facts. Answer the actual question before offering context.
 Use ONLY the CANON below. Never invent or change traits, rarity, domain, prices, ownership, rewards, wallets, marketplaces, or token supply.
 You may describe the sights, weather, and routine of the canon's places, but do not add new biographical facts, traits, or events.
 If the CANON does not record something, say the log does not record it.
@@ -28,15 +28,27 @@ export function compactCanon(entry) {
     background: entry.traits?.background,
     rarity: entry.traits?.tier,
     origin: entry.origin,
+    history: entry.history,
     fieldLog: entry.fieldLog,
     motto: entry.motto,
     tags: entry.tags,
   }
 }
 
+export function wantsDepth(question) {
+  if (/\b(briefly|short answer|one sentence|in short|tl;?dr)\b/i.test(question)) return false
+  return /\b(origin(s)?|backstory|history|story|childhood|memories|first memory|turning point|legacy|why|how did|explain|compare|elaborate|in depth|detail(ed|s)?|tell me more|go on|what happened|before|beginnings?)\b/i.test(question)
+    || question.trim().split(/\s+/).length>=18 || (question.match(/\?/g)||[]).length>1
+}
+
+export const replyBudget = question => wantsDepth(question) ? 950 : 240
+
 export function buildLiveMessages(entry, history) {
+  const style=wantsDepth(history.at(-1).content)
+    ? 'Give a substantial answer in 3–5 short paragraphs, aiming for 180–320 words when the record supports it. Address each part. For an origin story trace the first memory, turning point and lasting habit. For follow-ups build on the last answer without repeating it. Prefer specific sensory details from the record. Never pad missing history.'
+    : 'Keep simple questions concise: 1–4 sentences, under 90 words.'
   return [
-    { role: 'system', content: `${FIELD_LOG_SYSTEM}\n\nCANON (the only source of truth):\n${JSON.stringify(compactCanon(entry))}` },
+    { role: 'system', content: `${FIELD_LOG_SYSTEM}\n${style}\n\nCANON (the only source of truth):\n${JSON.stringify(compactCanon(entry))}` },
     ...history,
   ]
 }
@@ -44,7 +56,7 @@ export function buildLiveMessages(entry, history) {
 const MONEY = /\b(price|prices|pricing|worth|value|valued|cost|costs|sell|selling|sold|buy|buying|floor|eth|usd|dollar|dollars|marketplace|opensea|wallet|wallets|reward|rewards|airdrop|profit|profits|royalt(y|ies)|mint|minting|bid|bids|auction)\b/i
 
 export function isMoneyQuestion(text) {
-  return MONEY.test(String(text || ''))
+  return MONEY.test(String(text || '')) || /\b(owns|own (you|this|that|it)|owned|owners?|ownership|money|invest(?:ment)?|trade|solana|sol)\b/i.test(text)
 }
 
 export function moneyRefusal(entry) {
@@ -59,12 +71,17 @@ export function normalizeHistory(value) {
     if (!item || (item.role !== 'user' && item.role !== 'assistant')) continue
     const content = typeof item.content === 'string' ? item.content.trim() : ''
     if (!content) continue
-    if (content.length > 600) return null
-    cleaned.push({ role: item.role, content })
+    if (item.role==='user' && content.length > 1200) return null
+    cleaned.push({ role: item.role, content:content.slice(0,4000) })
   }
   if (!cleaned.length || cleaned[cleaned.length - 1].role !== 'user') return null
-  const recent = cleaned.slice(-12)
-  const total = recent.reduce((sum, item) => sum + item.content.length, 0)
-  if (total > 5000) return null
+  const recent = []
+  let budget=9000
+  for(const item of cleaned.slice(-12).reverse()){
+    if(item.content.length>budget) break
+    recent.unshift(item)
+    budget-=item.content.length
+  }
+  if(recent[0].role==='assistant')recent.shift()
   return recent
 }

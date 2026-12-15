@@ -1,4 +1,5 @@
 node_modules/
+/artifacts/history-drafts/
 dist/
 test-results/
 playwright-report/

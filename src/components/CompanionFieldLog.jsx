@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import PetPortrait from './PetPortrait.jsx'
 import { oracleReply, oracleSuggestions } from '../game/fieldLogOracle.js'
-import { buildLiveMessages, isMoneyQuestion } from '../game/fieldLogPrompt.js'
+import { buildLiveMessages, isMoneyQuestion, normalizeHistory, wantsDepth } from '../game/fieldLogPrompt.js'
 import { checkPublicUplink, streamPublicReply } from '../game/fieldLogUplink.js'
 import './companionFieldLog.css'
 
@@ -139,7 +139,7 @@ export default function CompanionFieldLog({ pet, onClose }) {
     let shown = 0
     const start = () => {
       revealRef.current = window.setInterval(() => {
-        shown = Math.min(words.length, shown + 3)
+        shown = Math.min(words.length, shown + Math.max(3,Math.ceil(words.length/35)))
         const partial = words.slice(0, shown).join(' ')
         if (!mountedRef.current) {
           window.clearInterval(revealRef.current)
@@ -191,7 +191,7 @@ export default function CompanionFieldLog({ pet, onClose }) {
     const deadline = window.setTimeout(() => {
       timedOut = true
       controller.abort()
-    }, 28000)
+    }, wantsDepth(question) ? 48000 : 28000)
 
     const applyDelta = delta => {
       answer += delta
@@ -203,13 +203,15 @@ export default function CompanionFieldLog({ pet, onClose }) {
     }
 
     try {
+      const recent=normalizeHistory(history)
+      if (!recent) throw new Error('Invalid conversation')
       if (PUBLIC_LIVE) {
-        answer = await streamPublicReply(buildLiveMessages(activeCanon, history), applyDelta, controller.signal)
+        answer = await streamPublicReply(buildLiveMessages(activeCanon, recent), applyDelta, controller.signal)
       } else {
         const response = await fetch(`${LIVE_BASE}/${pet.id}/chat`, {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
-          body: JSON.stringify({ messages: history }),
+          body: JSON.stringify({ messages: recent }),
           signal: controller.signal,
         })
         if (!response.ok || !response.body) throw new Error(`uplink ${response.status}`)
@@ -258,6 +260,7 @@ export default function CompanionFieldLog({ pet, onClose }) {
       `Temperament: ${canon.temperament}`,
       '',
       canon.origin,
+      ...(canon.history || []).map(chapter=>`\n${chapter}`),
       '',
       canon.fieldLog,
       '',
@@ -306,6 +309,13 @@ export default function CompanionFieldLog({ pet, onClose }) {
               <div><dt>Traits</dt><dd>{[canon.traits?.species, canon.traits?.breed, canon.traits?.coat].filter(Boolean).join(' · ')}</dd></div>
             </dl>
             <blockquote className="fieldlog-quote">{canon.origin}</blockquote>
+            {canon.history?.length>0 && <details className="fieldlog-history">
+              <summary>Read {pet.name}’s origin story</summary>
+              {canon.history.map((chapter,i)=><section key={i}>
+                <h4>{['First memory','The turning point','What stayed with me'][i]}</h4>
+                <p className="fieldlog-entry">{chapter}</p>
+              </section>)}
+            </details>}
             <p className="fieldlog-entry">{canon.fieldLog}</p>
             <p className="fieldlog-motto">“{canon.motto}”</p>
             {!!canon.tags?.length && <ul className="fieldlog-tags">
@@ -344,7 +354,7 @@ export default function CompanionFieldLog({ pet, onClose }) {
           <form className="fieldlog-compose" onSubmit={event => { event.preventDefault(); send(draft) }}>
             <label htmlFor="fieldlog-input">Your question</label>
             <div>
-              <input id="fieldlog-input" value={draft} maxLength={300}
+              <input id="fieldlog-input" value={draft} maxLength={1200}
                 placeholder="Ask about the trail…"
                 onChange={event => setDraft(event.target.value)} disabled={sending || canonState !== 'ready'} />
               <button className="primary-btn" disabled={sending || !draft.trim() || canonState !== 'ready'}>{sending ? 'Reading…' : 'Send'}</button>
@@ -352,7 +362,7 @@ export default function CompanionFieldLog({ pet, onClose }) {
           </form>
           <p className="fieldlog-note fieldlog-disclaimer">
             {uplink === 'live'
-              ? 'Live replies use a hosted model and the sealed canon. Do not share personal information.'
+              ? PUBLIC_LIVE ? 'Live chat sends recent messages to OVHcloud or AI Horde volunteers. Keep personal details private.' : 'Live replies use a hosted model and the sealed canon. Do not share personal information.'
               : 'Composed from verified traits and the sealed canon. It cannot change rarity, traits, prices, or ownership.'}
           </p>
         </div>

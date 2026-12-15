@@ -56,6 +56,15 @@ try {
   assert.equal(requests[0].body.stream, true)
   assert.match(requests[0].body.messages[0].content, /CANON/)
   assert.match(requests[0].body.messages[0].content, /"tokenId":777/)
+  assert.match(requests[0].body.messages[0].content, /seven ripples to reach the bank/)
+  const story = [{ role: 'user', content: 'Tell me your origin story in your own words.' }]
+  await deltas(await ask(777, story))
+  assert.ok(requests[1].body.max_tokens > requests[0].body.max_tokens)
+  assert.match(requests[1].body.messages[0].content, /180–320 words/)
+  const followUp = [...story, {role:'assistant',content:'I swam beside the reeds. '.repeat(70)},
+    {role:'user',content:'Why did that change your daily patrol?'}]
+  await deltas(await ask(777, followUp))
+  assert.equal(requests[2].body.messages.at(-2).content,followUp[1].content.trim())
 
   const before = requests.length
   const refusal = await deltas(await ask(777, [{ role: 'user', content: 'What is my companion worth in ETH?' }]))

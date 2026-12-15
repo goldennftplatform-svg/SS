@@ -2,7 +2,7 @@
 // Companion's Field Log without a server. Chat is layered on top separately and
 // is always optional, so canon viewing never depends on Ollama being online.
 import { createHash } from 'node:crypto'
-import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises'
+import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
 import { COLLECTION_NAME, SUPPLY } from '../src/data/petCollection.js'
 
@@ -14,10 +14,11 @@ const SHARD_SIZE = 100
 
 const PUBLIC_FIELDS = ['tokenId', 'title', 'epithet', 'domain', 'temperament', 'origin', 'fieldLog', 'motto', 'tags', 'model', 'traitHash', 'generatedAt']
 
-await rm(target, { recursive: true, force: true })
+let historyCount=0
 await mkdir(shardTarget, { recursive: true })
 
 const files = (await readdir(join(source, 'tokens'))).filter(name => /^\d{4}\.json$/.test(name)).sort()
+if(files.length!==SUPPLY)throw Error('Incomplete token set; refusing to replace published lore')
 const domains = {}
 const species = {}
 const tokens = []
@@ -51,6 +52,16 @@ for (const file of files) {
       background: traits.background,
     },
   }
+  const draft=await readFile(join(root,'artifacts','companion-histories',file),'utf8').then(JSON.parse).catch(error=>{
+    if(error.code!=='ENOENT')throw error
+  })
+  if(draft){
+    const hash=createHash('sha256').update(JSON.stringify(entry)).digest('hex')
+    if(draft.tokenId!==entry.tokenId || draft.sourceHash!==hash || draft.chapters?.length!==3 ||
+       !draft.chapters.every(text=>typeof text==='string' && text.trim())) throw Error(`Invalid or stale history: ${file}`)
+    entry.history=draft.chapters
+    historyCount++
+  }
   const shard = Math.floor((entry.tokenId - 1) / SHARD_SIZE) + 1
   if (!shards[shard]) shards[shard] = []
   shards[shard].push(entry)
@@ -73,7 +84,8 @@ await writeFile(join(target, 'manifest.json'), JSON.stringify({
   manifestHash,
   domains,
   species,
-  fields: PUBLIC_FIELDS,
+  fields: historyCount?[...PUBLIC_FIELDS,'history']:PUBLIC_FIELDS,
+  historyCount,
 }, null, 2) + '\n')
 
 console.log(`Published ${files.length}/${SUPPLY} Field Logs in ${Object.keys(shards).length} shards · ${manifestHash}`)

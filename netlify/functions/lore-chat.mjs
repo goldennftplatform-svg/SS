@@ -1,4 +1,5 @@
 import { buildMessages, canonFor, isMoneyQuestion, MODEL, moneyRefusal, normalizeHistory } from './_lore.mjs'
+import { replyBudget } from '../../src/game/fieldLogPrompt.js'
 
 const MINUTE_MS = 60_000
 const MINUTE_LIMIT = 12
@@ -107,7 +108,7 @@ export default async (req, context) => {
         model: MODEL,
         stream: true,
         temperature: 0.6,
-        max_tokens: 220,
+        max_tokens: replyBudget(question),
         messages: buildMessages(entry, history),
       }),
       signal: AbortSignal.timeout(45_000),

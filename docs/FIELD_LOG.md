@@ -51,6 +51,28 @@ npm run lore:export     # publish shards into public/data
 npm run lore:server     # optional local uplink for development only
 ```
 
+## Longer origins and answers
+
+The original `origin` stays intact. An optional `history` contains three first-person
+memories: a beginning, a consequential choice, and its echo in today's patrol.
+The client, Netlify handler, and optional development server use the same record.
+Simple questions get a 240-token budget; complex or story questions get 950
+tokens and a target of 180–320 words **when supported by the record**.
+
+```powershell
+npm run lore:expand -- 11 12 13  # draft selected IDs using Ollama
+npm run lore:expand -- --all     # resume all missing drafts, one at a time
+```
+
+`qwen2.5:7b-instruct` writes structured drafts, followed by format checks and
+a second Ollama continuity check. `OLLAMA_MODEL` overrides the model. Drafts
+stay in ignored `artifacts/history-drafts/`. Failed IDs are reported and skipped.
+Read drafts against the original entries before moving approved JSON files to
+`artifacts/companion-histories/`. The automated checks are not proof of accuracy.
+Run `npm run lore:export` to verify the base hashes, merge approved stories,
+and reseal the shards. Commit approved files, changed shards and manifest together.
+The existing trait hashes are independent of the new story seal.
+
 ## The oracle
 
 `oracleReply(canon, question, turn)` classifies the question into an intent
@@ -76,7 +98,7 @@ The function (`netlify/functions/lore-chat.mjs`) bundles the sealed shards and:
 
 - answers only from the selected token's canon,
 - refuses money / ownership / reward questions **before** calling the model,
-- caps history at 12 messages and 600 characters per message,
+- keeps up to 12 recent messages within 9,000 characters (1,200 per question),
 - limits each visitor to 12 requests per minute and 60 per hour,
 - streams with `gpt-4.1-mini` (override with `LORE_MODEL`),
 - returns `503 model_unavailable` if the gateway is not configured.
@@ -99,7 +121,8 @@ Endpoints API directly from the visitor's browser:
 - `POST /v1/chat/completions` streams the answer,
 - it rotates across several open models (DeepSeek, Llama 3.3 70B, Mistral
   Small, GPT-OSS) because the free allowance is per IP **and per model**,
-- if every model is busy it falls back to the canon oracle and says so.
+- if OVHcloud is busy it tries AI Horde, a volunteer inference network, then
+  falls back to the canon oracle and says so.
 
 No account, key, Ollama, or machine of ours is involved. The anonymous lane is
 rate-limited by OVHcloud (roughly two requests per minute per model per IP), so

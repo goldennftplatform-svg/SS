@@ -1,0 +1,10 @@
+{
+  "tokenId": 777,
+  "sourceHash": "a9ad98c3e85c2fdbc23348364904c6b2faaaec0380bc3fa0c507b279c06cc960",
+  "model": "qwen2.5:7b-instruct + editorial rewrite",
+  "chapters": [
+    "I was hunting tiny insects among the reeds at Moonlit Pond when I felt a tapping through the water. Three quick taps, a pause, then a muddle of splashes. A pup on a sliver of mud was testing the depth with one paw. The lights of home were close enough to see between the stems. The deep channel was closer.",
+    "I swam out to show the way around. The pup followed my wake straight toward the channel. I'd forgotten how different a pond looks from above. I doubled back, let the insects drift away, and waited for the surface to go still. Then I nudged the first reed on the shallow shelf. One ring spread out. The pup stepped into it. I moved to the next reed and did it again. It took seven ripples to reach the bank.",
+    "That was the first trail I ever laid that a lost wag could read. I keep the same slow pace now, even when I know the crossing by heart. Some nights the pup comes back and taps the water from the safe side. Three taps, a pause, and then a fourth. I wait for the last little ring to reach me before I send one back."
+  ]
+}

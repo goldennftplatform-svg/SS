@@ -8,6 +8,7 @@
 //   2. AI Horde's OpenAI-compatible front — slower and queue-based, but it is
 //      a volunteer network designed for anonymous use, so it catches the case
 //      where every OVH model is rate-limited at once.
+import { replyBudget } from './fieldLogPrompt.js'
 const PUBLIC_BASE = 'https://oai.endpoints.kepler.ai.cloud.ovh.net/v1'
 const PUBLIC_MODELS = [
   'DeepSeek-V4.1-Flash-1017',
@@ -58,7 +59,7 @@ async function streamModel(model, messages, onDelta, signal) {
       model,
       stream: true,
       temperature: 0.6,
-      max_tokens: 240,
+      max_tokens: replyBudget(messages.at(-1).content),
       messages,
     }),
     signal,
@@ -102,7 +103,7 @@ async function readModel(base, model, messages, signal) {
     body: JSON.stringify({
       model,
       temperature: 0.6,
-      max_tokens: 240,
+      max_tokens: replyBudget(messages.at(-1).content),
       messages,
     }),
     signal,

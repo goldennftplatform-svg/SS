@@ -46,6 +46,14 @@ test('a prompt is answered on-device from the canon', async ({ page }) => {
   await expect(dialog.locator('.fieldlog-msg.user')).toHaveCount(1)
 })
 
+test('the full origin is readable and available to chat offline', async ({ page }) => {
+  const dialog = await openFieldLog(page)
+  await dialog.locator('.fieldlog-history summary').click()
+  await expect(dialog.locator('.fieldlog-history section')).toHaveCount(3)
+  await dialog.getByRole('button', {name:/tell me your origin story/i}).click()
+  await expect(dialog.locator('.fieldlog-msg.assistant p')).toContainText('wait for the second moon')
+})
+
 test('money questions stay inside the Field Log rules', async ({ page }) => {
   const dialog = await openFieldLog(page)
   const input = dialog.getByLabel(/your question/i)

@@ -4,7 +4,7 @@
   "tokenCount": 2222,
   "shardSize": 100,
   "shardCount": 23,
-  "manifestHash": "b15b9a8dd1d2fe8a57b1b57c1315a589ad0564ae0d03eac5f123c1aef219177f",
+  "manifestHash": "cdeca0f861d35a706ef685b479affc8ed050a1fb0b28f7783bf6bab3cfe86b30",
   "domains": {
     "Moonlit Pond": 192,
     "Starry Grove": 256,
@@ -37,6 +37,8 @@
     "tags",
     "model",
     "traitHash",
-    "generatedAt"
-  ]
+    "generatedAt",
+    "history"
+  ],
+  "historyCount": 5
 }

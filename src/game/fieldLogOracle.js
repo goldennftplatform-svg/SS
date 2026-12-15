@@ -3,11 +3,9 @@
 // Nothing is invented: every sentence is built out of verified lore fields and
 // traits, which keeps the token's identity intact and costs nothing to serve.
 
+import { isMoneyQuestion, wantsDepth } from './fieldLogPrompt.js'
+
 const INTENTS = [
-  {
-    id: 'money',
-    words: ['price', 'cost', 'buy', 'mint', 'worth', 'value', 'wallet', 'own', 'owner', 'invest', 'eth ', 'sol ', 'money', 'market', 'floor', 'sell', 'trade'],
-  },
   {
     id: 'identity',
     words: ['who are you', 'your name', 'what are you', 'introduce', 'hello', 'hi ', 'hey', 'greetings', 'good morning', 'good evening'],
@@ -57,6 +55,7 @@ function pick(list, seed) {
 }
 
 export function oracleIntent(question) {
+  if(isMoneyQuestion(question))return 'money'
   const text = ` ${String(question || '').toLowerCase()} `
   for (const intent of INTENTS) {
     if (intent.words.some(word => text.includes(` ${word}`) || text.includes(`${word} `))) return intent.id
@@ -90,7 +89,12 @@ export function oracleReply(canon, question, turn = 0) {
   const domain = clean(canon.domain)
   const mood = clean(canon.temperament)
 
-  if (intent === 'money') return pick(MONEY_LINES, seed)
+  if (intent==='money') return pick(MONEY_LINES, seed)
+  if (canon.history?.length && wantsDepth(question)) {
+    if (/\b(first memory|earliest memory)\b/i.test(question) && !/and|whole|full/i.test(question)) return canon.history[0]
+    if (intent==='origin' || /\b(backstory|memories|legacy|turning point|tell me more|go on|what happened|beginnings?)\b/i.test(question)) return canon.history.join('\n\n')
+    return [origin,canon.history[2],entry,`“${motto}”`].join('\n\n')
+  }
 
   if (intent === 'identity') {
     return pick([
@@ -151,6 +155,7 @@ export function oracleSuggestions(canon) {
   if (!canon) return []
   return [
     'What did you find on patrol today?',
+    'Tell me your origin story. What changed you?',
     `What is it like in the ${canon.domain}?`,
     'What does your motto mean to you?',
     'Who else in the pack do you trust most?',

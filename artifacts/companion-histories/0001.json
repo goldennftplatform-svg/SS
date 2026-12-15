@@ -1,0 +1,10 @@
+{
+  "tokenId": 1,
+  "sourceHash": "c5cdacdef6e2eb9d38de9b27f3a150138b635f182bfcb61c120b49da34ad3e94",
+  "model": "qwen2.5:7b-instruct + editorial rewrite",
+  "chapters": [
+    "Back when I slept wherever the rain couldn't reach me, I had a trick for finding supper. Wait downwind of the last kitchen to put out its lamp. One night the lamp went dark, but a little square of light kept trembling on the underside of the leaves. I followed it all the way into the lunar grove. By the time I smelled pond water, I'd missed supper.",
+    "There was a moon in the water and a smaller one beside it. Each time I put a paw in to fetch the little one, both broke into pieces. I spent half the night getting wet. Then I heard a second set of splashes. A pup on the far bank was trying the very same thing, only the bank was giving way. I ran around the shallows, barking until the pup turned to follow me onto solid ground.",
+    "We sat there dripping until the water settled. A gap between two branches had framed a bright star so neatly it looked round. I still check that spot on my rounds at Moonlit Pond. The little light comes back a bit farther along the bank each night. When someone asks how I came to guard the grove, I show them where the bank crumbled. Then we lie down together and wait for the second moon."
+  ]
+}
