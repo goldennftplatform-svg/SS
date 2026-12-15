@@ -39,6 +39,7 @@ export default function Results({ rewards, save, leveledUp, needsPerk, celebrate
           </div>
         </section>}
          {rewards.routeCard && <p className="route-receipt">{rewards.routeCard}</p>}
+         {rewards.bond && <p className="route-receipt">🐾 {rewards.bond}</p>}
          {rewards.upsell && !upsellChoice && <section className="upsell-card" aria-label="Customer upsell opportunity">
            <div className="eyebrow">CUSTOMER OPPORTUNITY · {rewards.upsell.service}</div>
            <h3>{rewards.upsell.prompt}</h3>

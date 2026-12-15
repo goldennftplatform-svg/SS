@@ -1,6 +1,8 @@
 import React from 'react'
 import RewardDisclosure, { GAME_REWARD_NOTICE } from '../RewardDisclosure.jsx'
 import PetCollection from '../PetCollection.jsx'
+import { activeCompanion, bondStatus } from '../../game/companionBond.js'
+import { petFor } from '../../data/petCollection.js'
 import WalletLinkPanel from '../WalletLinkPanel.jsx'
 import '../companionLevel.css'
 
@@ -11,7 +13,10 @@ const COIN = {
   trix: 'https://trix.market/coin/5CtD6uGSjSXj4jmGZZ3eBjymfvekinm2ksinCtaXTRiX',
 }
 
-export default function TokenScreen({ save, onPlayWorld }){
+export default function TokenScreen({ save, onPlayWorld, onEquip, onSaveNotes }){
+  const token=activeCompanion(save)
+  const mastery=save.companionMastery[token]
+  const bond=bondStatus(mastery)
   const copy = async () => { try { await navigator.clipboard.writeText(COIN.mint) } catch {} }
   return <div className="token-screen">
     <div className="section-title"><h2>Game Rewards &amp; $SCUPH</h2></div>
@@ -53,7 +58,8 @@ export default function TokenScreen({ save, onPlayWorld }){
           <div className="eyebrow">Playable companion world · free sample</div>
           <h3>Gardens Dog Park</h3>
           <p>Classic Fetch is the main Companion Play level: pull the frisbee, release, and watch your pet chase it through a living dog park. No NFT or wallet required.</p>
-          <p className="small">Best score: <strong>{save?.companionPlay?.bestScore || 0}</strong> · Rounds: <strong>{save?.companionPlay?.rounds || 0}</strong> · Mastery: <strong>Lv {save?.companionMastery?.[String(save?.companionPfp || 2)]?.level || 1}</strong></p>
+          <p className="small"><strong>{petFor(token).name} #{token} · {bond.rank}</strong> · {bond.next}</p>
+          <p className="small">Personal best: <strong>{mastery?.bestScore || 0}</strong> · Park rounds: <strong>{mastery?.rounds || 0}</strong> · Mastery: <strong>Lv {mastery?.level || 1}</strong></p>
         </div>
         <div className="companion-level-buttons">
           <button className="primary-btn" onClick={() => onPlayWorld('classic')}>Play classic fetch →</button>
@@ -61,6 +67,6 @@ export default function TokenScreen({ save, onPlayWorld }){
           <button className="ghost-btn" onClick={() => onPlayWorld('power')}>Power-up mode</button>
         </div>
       </section>
-      <PetCollection />
+      <PetCollection save={save} active={token} onEquip={onEquip} onPlayWorld={onPlayWorld} onSaveNotes={onSaveNotes} />
   </div>
 }

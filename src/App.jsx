@@ -18,6 +18,8 @@ import CommunityScreen from './components/screens/CommunityScreen.jsx'
 import FameScreen from './components/screens/FameScreen.jsx'
 import TokenScreen from './components/screens/TokenScreen.jsx'
 import CompanionPlay from './components/CompanionPlay.jsx'
+import { activeCompanion, bondStatus, rememberGame } from './game/companionBond.js'
+import { petFor } from './data/petCollection.js'
 import {BUSINESS_BOARD,challenge,recordScore,syncBoard,profile,onlineRanks} from './game/riders.js'
 import YardJob from './components/YardJob.jsx'
 import Results from './components/Results.jsx'
@@ -135,6 +137,10 @@ export default function App() {
     setSave(current => ({ ...current, companionPfp: id }))
   }
 
+  const saveNotes=(id,notes)=>setSave(current=>({
+    ...current,companionMastery:{...current.companionMastery,[id]:{...current.companionMastery[id],notes}},
+  }))
+
   const openGearPack = (itemId, packId, currency) => {
     audio.coin()
     setSave(current=>buyGearPack(current,itemId,packId,currency))
@@ -152,7 +158,11 @@ export default function App() {
     setScreen('empire')
     if(result.late){setDailyResult('Dispatch incomplete. Try again for a recorded finish.');return}
     const moves=result.directions.length
-    setSave(current=>({...current,dailyRecords:{...current.dailyRecords,[daily.day]:Math.min(moves,current.dailyRecords[daily.day]??moves)}}))
+    setSave(current=>{
+      const token=activeCompanion(current)
+      return {...current,companionMastery:{...current.companionMastery,[token]:rememberGame(current.companionMastery[token],{mode:'daily'})},
+        dailyRecords:{...current.dailyRecords,[daily.day]:Math.min(moves,current.dailyRecords[daily.day]??moves)}}
+    })
     setDailyResult(`Grove cleared in ${moves} stripes. Local result saved.`)
     setDailyPending(true)
     try {
@@ -235,6 +245,13 @@ export default function App() {
 
     const quality = !late && result.performance >= 0.3
     let next = expand(applyRewards(contract.save, rewards), id, quality ? rewards.stars + Number(market.special === jobConfig.type) : 0)
+    if(!late){
+      const token=activeCompanion(next)
+      const mastery=rememberGame(next.companionMastery[token],{mode:jobConfig.type,stars:rewards.stars,score:result.points})
+      next.companionMastery={...next.companionMastery,[token]:mastery}
+      const bond=bondStatus(mastery)
+      rewards.bond=`${petFor(token).name} · ${bond.rank} · ${bond.announcement?`New Field Log chapter: ${bond.announcement}`:bond.next}`
+    }
     next.business = businessUpdate.business
     next.recurringCustomers = { ...next.recurringCustomers, [id]:recurring.account }
     const lesson=FIELDWORK[jobConfig.lessonId]
@@ -339,10 +356,11 @@ export default function App() {
         <>
       {screen==='daily'&&daily&&<MowerMaze city={daily.city} level={1} daily={daily} onFinish={finishDaily} onQuit={()=>setScreen('empire')}/>}
       {screen === 'companion-world' && <CompanionPlay
-        tokenId={save.companionPfp || 2}
+        tokenId={activeCompanion(save)}
+        bond={bondStatus(save.companionMastery[activeCompanion(save)])}
         level={companionLevel}
         bestScore={save.companionPlay?.bestScore || 0}
-        masteryLevel={save.companionMastery?.[String(save.companionPfp || 2)]?.level || 1}
+        masteryLevel={save.companionMastery[activeCompanion(save)]?.level || 1}
         parkPerks={save.parkPerks}
         onQuit={() => setScreen('token')}
         onFinish={result => setSave(current => {
@@ -362,7 +380,7 @@ export default function App() {
               claimed,
             },
           }, Number(perkReward.xp) || 0)
-          const token = String(current.companionPfp || 2)
+          const token = activeCompanion(current)
           const previous = rewarded.companionPlay || {}
           const oldMastery = rewarded.companionMastery?.[token] || {}
           const catches = (oldMastery.catches || 0) + result.catches
@@ -380,7 +398,7 @@ export default function App() {
             companionMastery: {
               ...(rewarded.companionMastery || {}),
               [token]: {
-                rounds: (oldMastery.rounds || 0) + 1,
+                ...rememberGame(oldMastery,{mode:companionLevel,score:result.score,catches:result.catches,perfect:result.perfectCatches}),
                 catches,
                 bestScore: Math.max(oldMastery.bestScore || 0, result.score),
                 level,
@@ -438,7 +456,7 @@ export default function App() {
         </>
       ) : (
         <Shell save={save} screen={screen} setScreen={setScreen} onToggleSound={()=>audio.toggleMute()} muted={muted}>
-          {screen==='home' && <HomeScreen save={save} cityId={city} onPlay={(mode)=>{ if(open(save,city)) briefJob(mode); else setScreen('map') }} onNavigate={setScreen} onTrialChange={setTrials} />}
+          {screen==='home' && <HomeScreen save={save} onSaveNotes={saveNotes} cityId={city} onPlay={(mode)=>{ if(open(save,city)) briefJob(mode); else setScreen('map') }} onNavigate={setScreen} onTrialChange={setTrials} />}
           {screen==='empire' && <EmpireScreen save={save} onDaily={playDaily} dailyResult={dailyResult} dailyPending={dailyPending}
             onRestore={backup=>{const restored=migrateSave(backup);setSave(restored);setCity(cities[restored.lastCity]?.id??0)}}
             onLedger={()=>setScreen('business')} onMap={()=>setScreen('map')} onForge={()=>setScreen('locker')} onCrew={()=>setScreen('hub')}/>}
@@ -449,7 +467,7 @@ export default function App() {
           {screen==='academy' && <AcademyScreen save={save} onSave={saveLesson} onMap={()=>setScreen('map')} onPractice={briefJob} />}
           {screen==='community' && <CommunityScreen save={save} onFame={()=>setScreen('fame')} />}
           {screen==='fame' && <FameScreen save={save} onPlay={playMode} onBusiness={()=>setScreen('business')} onRanked={()=>setScreen('empire')} />}
-            {screen==='token' && <TokenScreen save={save} onPlayWorld={level => { setCompanionLevel(level); setScreen('companion-world') }} />}
+            {screen==='token' && <TokenScreen save={save} onSaveNotes={saveNotes} onEquip={equipCompanion} onPlayWorld={level => { setCompanionLevel(level); setScreen('companion-world') }} />}
            {screen==='hub' && <Hub save={save} onMap={()=>setScreen('home')} onBuyUpgrade={buy} onSelectCharacter={(id)=>{audio.select(); setSave(s=>({...s,activeCharacter:id}))}} onEquipCompanion={equipCompanion} onReset={reset} />}
           {screen==='board' && <RiderBoard records={save.routeRecords} business={businessTotals(save.business)} onBusiness={()=>setScreen('business')} back={()=>setScreen('fame')} play={playMode} />}
         </Shell>

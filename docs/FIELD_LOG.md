@@ -73,6 +73,20 @@ Run `npm run lore:export` to verify the base hashes, merge approved stories,
 and reseal the shards. Commit approved files, changed shards and manifest together.
 The existing trait hashes are independent of the new story seal.
 
+## Personal journals
+
+The active companion travels on dispatches and plays in the park. The campaign
+save keeps each token's own rounds, on-time jobs, latest four results and
+milestone events in `companionMastery`. Existing park rounds count. Games
+1, 3, 6 and 10 unlock personal story pages. These are gameplay stories,
+separate from the sealed origin, and never change collectible traits.
+
+“Remember that…” saves up to three short notes per companion. “What did I
+tell you?” recalls them. Forget removes a note from the current save. Notes
+are included in campaign backups. The chat client excludes note exchanges
+from subsequent requests and sends only structured game progress for the
+selected pet. Chat history itself is not persisted.
+
 ## The oracle
 
 `oracleReply(canon, question, turn)` classifies the question into an intent

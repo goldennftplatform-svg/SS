@@ -6,6 +6,7 @@ import { MAX_LEVEL, xpForLevel } from '../data/career.js'
 import { initialPackPoints, normalizeGearMarks } from './gearPacks.js'
 import { normalizeBusiness } from './business.js'
 import { normalizeRecurring } from './contracts.js'
+import { normalizeBond } from './companionBond.js'
 
 const SAVE_KEY = 'scuph-safari-save-v1'
 export const SAVE_VERSION = 4
@@ -106,6 +107,7 @@ export function migrateSave(raw){
     claimed: [...new Set(Array.isArray(merged.parkPerks.claimed) ? merged.parkPerks.claimed.filter(value => typeof value === 'string') : [])],
   }
   merged.companionMastery = Object.fromEntries(Object.entries(merged.companionMastery).map(([id, value]) => [id, {
+    ...normalizeBond(value),
     rounds: Math.max(0, Math.floor(Number(value?.rounds) || 0)),
     catches: Math.max(0, Math.floor(Number(value?.catches) || 0)),
     bestScore: Math.max(0, Math.floor(Number(value?.bestScore) || 0)),

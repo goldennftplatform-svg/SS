@@ -93,7 +93,7 @@ async function postChat(req, res, tokenId) {
         model: MODEL,
         stream: true,
         options: { temperature: 0.7, top_p: 0.9, num_ctx: 6144, num_predict: replyBudget(question), seed: canon.tokenId },
-        messages: buildLiveMessages(canon,history),
+        messages: buildLiveMessages(canon,history,parsed.mastery),
       }),
     })
   } catch {

@@ -109,7 +109,7 @@ export default async (req, context) => {
         stream: true,
         temperature: 0.6,
         max_tokens: replyBudget(question),
-        messages: buildMessages(entry, history),
+        messages: buildMessages(entry, history, body.mastery),
       }),
       signal: AbortSignal.timeout(45_000),
     })

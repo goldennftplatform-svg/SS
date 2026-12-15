@@ -63,7 +63,7 @@ const LEVELS = {
   ] },
 }
 
-export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScore = 0, masteryLevel = 1, parkPerks = {}, onQuit, onFinish }) {
+export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScore = 0, masteryLevel = 1, bond, parkPerks = {}, onQuit, onFinish }) {
   const pet = petFor(tokenId)
   const levelData = LEVELS[level] || LEVELS.classic
   const arenaRef = useRef(null)
@@ -130,6 +130,12 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
       parkPerkAction: action,
     })
   }, [onFinish])
+
+  const leavePark=useCallback(()=>{
+    // A finished round still counts if the player leaves instead of spinning.
+    claimPerk(null,'bank')
+    onQuit?.()
+  },[claimPerk,onQuit])
 
   const spinParkPerk = () => {
     if (perkSpinning || perkClaimed) return
@@ -310,7 +316,7 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
 
   useEffect(() => {
     const onKey = (event) => {
-      if (event.key === 'Escape') onQuit?.()
+      if (event.key === 'Escape') leavePark()
     }
     const onPointerUp = (event) => {
       if (dragRef.current) releaseThrow(event.clientX, event.clientY)
@@ -327,7 +333,7 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
       window.removeEventListener('pointerup', onPointerUp)
       window.removeEventListener('pointercancel', onPointerCancel)
     }
-  }, [onQuit, releaseThrow])
+  }, [leavePark, releaseThrow])
 
   const reset = () => {
     cancelAnimationFrame(animationRef.current)
@@ -381,7 +387,7 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
 
   return <main className="companion-play">
     <header className="companion-play-header">
-      <button className="companion-play-back" onClick={onQuit}>← Collection</button>
+      <button className="companion-play-back" onClick={leavePark}>← Collection</button>
       <div>
         <div className="companion-play-kicker">OLYMPUS COMPANION PLAY</div>
         <h1>Frisbee Run</h1>
@@ -471,7 +477,7 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
           <h2>{score > bestScore ? 'NEW PARK RECORD' : 'GOOD RUN'}</h2>
           <strong>{score} <small>POINTS</small></strong>
           <span>{catches} catches · {perfectCatches} perfect</span>
-          <em>{levelData.reward}</em>
+          <em>{perkClaimed && bond ? `${pet.name} · ${bond.rank} · ${bond.announcement?`Chapter unlocked: ${bond.announcement}`:bond.next}` : levelData.reward}</em>
           {!perkClaimed ? <>
             <div className={`park-perk-wheel ${perkSpinning ? 'is-spinning' : ''}`} aria-label="Park Perks reward wheel">
               <div className="park-perk-wheel-ring">{PARK_PERKS.map(perk => <span key={perk.id}>{perk.icon}</span>)}</div>

@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import PetPortrait from './PetPortrait.jsx'
 import { oracleReply, oracleSuggestions } from '../game/fieldLogOracle.js'
+import { bondJournal, bondReply, chatProgress, savedNotes } from '../game/companionBond.js'
 import { buildLiveMessages, isMoneyQuestion, normalizeHistory, wantsDepth } from '../game/fieldLogPrompt.js'
 import { checkPublicUplink, streamPublicReply } from '../game/fieldLogUplink.js'
 import './companionFieldLog.css'
@@ -22,7 +23,7 @@ function shortHash(hash) {
   return `${hash.slice(0, 10)}…${hash.slice(-6)}`
 }
 
-export default function CompanionFieldLog({ pet, onClose }) {
+export default function CompanionFieldLog({ pet, mastery, active, onEquip, onClose, onSaveNotes }) {
   const [canon, setCanon] = useState(null)
   const [canonState, setCanonState] = useState('loading')
   const [sealed, setSealed] = useState('')
@@ -107,11 +108,13 @@ export default function CompanionFieldLog({ pet, onClose }) {
   }, [pet.id])
 
   useEffect(() => {
+    closeRef.current?.focus()
+  }, [])
+  useEffect(() => {
     const onKey = event => {
       if (event.key === 'Escape') onClose?.()
     }
     window.addEventListener('keydown', onKey)
-    closeRef.current?.focus()
     return () => window.removeEventListener('keydown', onKey)
   }, [onClose])
 
@@ -129,6 +132,8 @@ export default function CompanionFieldLog({ pet, onClose }) {
   }, [messages])
 
   const suggestions = useMemo(() => oracleSuggestions(canon), [canon])
+  const journal=useMemo(()=>canon && bondJournal(canon,mastery),[canon,mastery])
+  const notes=savedNotes(mastery)
   const uploadLabel = uplink === 'live' ? 'Live uplink' : uplink === 'checking' ? 'Checking uplink' : 'Canon oracle'
 
   const appendOracle = useCallback((answer, delay = 260) => {
@@ -166,6 +171,29 @@ export default function CompanionFieldLog({ pet, onClose }) {
     const activeCanon = canonRef.current
     if (!activeCanon) return
 
+    // Notes are intentional, campaign-only memories. Never replay either side
+    // of this exchange as context for a subsequent provider request.
+    const noteCommand=question.match(/^remember that\b[\s,:-]*(.*)$/is)
+    const recallNotes=/\b(what (?:did i (?:tell|ask) you|do you remember about me)|my notes|what have i told you)\b/i.test(question)
+    if(noteCommand || recallNotes){
+      const saved=savedNotes(mastery)
+      let answer=saved.length?`You told me:\n${saved.map(note=>`“${note}”`).join('\n')}`:'I haven’t saved any notes yet. Start with “Remember that…”'
+      if(noteCommand){
+        const note=noteCommand[1].trim()
+        if(!note || note.length>160)answer='Give me a note of 1–160 characters after “Remember that”.'
+        else if(isMoneyQuestion(note))answer='I keep our notes about the story, not prices or ownership.'
+        else if(saved.includes(note))answer='I already have that in our journal.'
+        else if(saved.length>=3)answer='My three notes are full. Forget one in Our Story first.'
+        else {
+          onSaveNotes(pet.id,[...saved,note])
+          answer='I’ll remember that. Ask me “What did I tell you?” next time.'
+        }
+      }
+      setMessages([...messages,{role:'user',content:question,private:true},{role:'assistant',content:answer,private:true}])
+      setDraft('')
+      setNotice(null)
+      return
+    }
     const history = [...messages, { role: 'user', content: question }]
     setMessages(history)
     setDraft('')
@@ -174,8 +202,9 @@ export default function CompanionFieldLog({ pet, onClose }) {
 
     // Money questions are answered by the deterministic oracle on every path,
     // so no hosted model can invent a price or ownership claim.
-    if (uplink !== 'live' || isMoneyQuestion(question)) {
-      appendOracle(oracleReply(activeCanon, question, turn))
+    const memory=!isMoneyQuestion(question) && bondReply(activeCanon,mastery,question)
+    if (memory || uplink !== 'live' || isMoneyQuestion(question)) {
+      appendOracle(memory || oracleReply(activeCanon, question, turn))
       return
     }
 
@@ -203,15 +232,15 @@ export default function CompanionFieldLog({ pet, onClose }) {
     }
 
     try {
-      const recent=normalizeHistory(history)
+      const recent=normalizeHistory(history.filter(message=>!message.private))
       if (!recent) throw new Error('Invalid conversation')
       if (PUBLIC_LIVE) {
-        answer = await streamPublicReply(buildLiveMessages(activeCanon, recent), applyDelta, controller.signal)
+        answer = await streamPublicReply(buildLiveMessages(activeCanon, recent, mastery), applyDelta, controller.signal)
       } else {
         const response = await fetch(`${LIVE_BASE}/${pet.id}/chat`, {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
-          body: JSON.stringify({ messages: recent }),
+          body: JSON.stringify({ messages: recent, mastery:chatProgress(mastery) }),
           signal: controller.signal,
         })
         if (!response.ok || !response.body) throw new Error(`uplink ${response.status}`)
@@ -250,7 +279,7 @@ export default function CompanionFieldLog({ pet, onClose }) {
     } else {
       setSending(false)
     }
-  }, [appendOracle, messages, pet.id, sending, uplink])
+  }, [appendOracle, messages, pet.id, sending, uplink, mastery,onSaveNotes])
 
   const copyCanon = async () => {
     if (!canon) return
@@ -303,6 +332,29 @@ export default function CompanionFieldLog({ pet, onClose }) {
           </p>}
 
           {canon && <>
+            <section className="bond-book" aria-label="Our story">
+              <div className="fieldlog-eyebrow">OUR STORY · {journal.unlocked}/4</div>
+              <strong>{journal.rank} · {journal.count} {journal.count===1?'game':'games'}</strong>
+              <div className="bond-track" aria-hidden="true">{journal.chapters.map(page=><i key={page.at} className={page.text?'earned':''}/>)}</div>
+              <p className="fieldlog-note">{journal.next}. Finish a park round or an on-time job with {pet.name}.</p>
+              {!active && <button className="ghost-btn" onClick={onEquip}>Choose {pet.name} as companion</button>}
+              {journal.chapters.map((page,i)=>page.text?
+                <details key={page.at}><summary>{i+1}. {page.title}</summary><p className="fieldlog-entry">{page.text}</p></details>:
+                <span key={page.at}>{i+1}. {page.title} · {page.at} {page.at===1?'game':'games'}</span>)}
+              {journal.memories.length>0 && <details>
+                <summary>Recent memories</summary>
+                {journal.memories.map((memory,i)=><p className="fieldlog-entry" key={i}>{memory}</p>)}
+              </details>}
+              <details>
+                <summary>Your notes · {notes.length}/3</summary>
+                <p className="fieldlog-entry">Type “Remember that…” in chat. Ask “What did I tell you?” to recall your notes. Saved with your campaign, including backups. Notes stay out of live model requests.</p>
+                {notes.map((note,i)=><p key={i} className="fieldlog-entry">{note} <button className="ghost-btn" disabled={sending} onClick={()=>{
+                  onSaveNotes(pet.id,notes.filter((_,index)=>index!==i))
+                  setMessages(current=>current.filter(message=>!message.private))
+                }}>Forget</button></p>)}
+              </details>
+              <small>Personal journal · saved with your campaign</small>
+            </section>
             <dl className="fieldlog-facts">
               <div><dt>Domain</dt><dd>{canon.domain}</dd></div>
               <div><dt>Temperament</dt><dd>{canon.temperament}</dd></div>
@@ -340,7 +392,7 @@ export default function CompanionFieldLog({ pet, onClose }) {
               <p>{canon ? `${pet.name} is listening at the trailhead.` : 'The trailhead is quiet.'}</p>
               <p className="fieldlog-note">Try one of these:</p>
               <div className="fieldlog-prompts">
-                {suggestions.map(prompt => <button key={prompt} className="fieldlog-prompt" onClick={() => send(prompt)} disabled={sending}>{prompt}</button>)}
+                {['Do you remember me?',...suggestions].map(prompt => <button key={prompt} className="fieldlog-prompt" onClick={() => send(prompt)} disabled={sending}>{prompt}</button>)}
               </div>
             </div>}
             {messages.map((message, index) => <div key={index} className={`fieldlog-msg ${message.role}`}>

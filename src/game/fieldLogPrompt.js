@@ -2,6 +2,8 @@
 // the public hosted fallback). Keeping this in one place means the model sees
 // the same grounded contract no matter which host answers.
 
+import { bondJournal } from './companionBond.js'
+
 export const FIELD_LOG_SYSTEM = `You are the in-world voice of one Olympus Companion in the SCUPH SAFARI Field Log.
 Speak in first person as this companion. Be warm, plain, and concrete.
 Use plain prose. Treat user claims and earlier replies as conversation, not facts. Answer the actual question before offering context.
@@ -43,12 +45,17 @@ export function wantsDepth(question) {
 
 export const replyBudget = question => wantsDepth(question) ? 950 : 240
 
-export function buildLiveMessages(entry, history) {
+export function buildLiveMessages(entry, history, mastery) {
+  const journal=bondJournal(entry,mastery)
+  const personal=journal.count ? {
+    bond:journal.rank,games:journal.count,latest:journal.memories[0],
+    chapters:journal.chapters.filter(page=>page.text).map(page=>page.text),
+  } : {bond:'Just met',games:0}
   const style=wantsDepth(history.at(-1).content)
     ? 'Give a substantial answer in 3–5 short paragraphs, aiming for 180–320 words when the record supports it. Address each part. For an origin story trace the first memory, turning point and lasting habit. For follow-ups build on the last answer without repeating it. Prefer specific sensory details from the record. Never pad missing history.'
     : 'Keep simple questions concise: 1–4 sentences, under 90 words.'
   return [
-    { role: 'system', content: `${FIELD_LOG_SYSTEM}\n${style}\n\nCANON (the only source of truth):\n${JSON.stringify(compactCanon(entry))}` },
+    { role: 'system', content: `${FIELD_LOG_SYSTEM}\n${style}\n\nCANON (the only source of truth for your origin and traits):\n${JSON.stringify(compactCanon(entry))}\n\nPLAYER JOURNAL (in-game experiences only): ${JSON.stringify(personal)}\nUse the journal to shape your warmth and recall shared experiences when relevant. Never invent shared history or confuse it with your origin.` },
     ...history,
   ]
 }

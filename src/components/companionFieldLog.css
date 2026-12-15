@@ -38,6 +38,18 @@
 .fieldlog-entry { margin: 0; color: #e7dccd; font: 500 13px/1.55 system-ui, sans-serif; }
 .fieldlog-history { padding: 10px; border: 1px solid #655035; background: #241d2e; }
 .fieldlog-history summary { cursor: pointer; color: #ffe08a; font: 800 13px/1.5 system-ui,sans-serif; }
+.bond-book { display:grid; gap:8px; padding:12px; background:#182a2c; border:1px solid #47766b; color:#ceffe7; font:600 13px/1.4 system-ui,sans-serif; }
+.bond-book summary { cursor:pointer; color:#ffe08a; font-weight:800; }
+.bond-book span,.bond-book small { color:#b3c6c4; font-size:11px; }
+.bond-book .fieldlog-entry { margin-top:6px; overflow-wrap:anywhere; }
+.bond-track { display:flex; gap:4px; }
+.bond-track i { flex:1; height:5px; background:#385054; }
+.bond-track i.earned { background:#7ce9b8; }
+.camp-bond { display:flex; align-items:center; gap:10px; flex-wrap:wrap; padding:10px; background:#182a2c; border:2px solid #47766b; color:#ceffe7; }
+.camp-bond .pet-portrait { width:46px; height:46px; }
+.camp-bond div { flex:1 1 160px; }
+.camp-bond small { display:block; color:#ffe08a; margin-top:4px; }
+.camp-bond button { flex:1 0 auto; font-size:12px; }
 .fieldlog-history h4 { margin: 14px 0 4px; color: #ffe08a; font: 800 11px/1.4 monospace; text-transform: uppercase; }
 .fieldlog-motto { margin: 0; color: #ffe08a; font: 700 12px/1.45 system-ui, sans-serif; }
 .fieldlog-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 5px; margin: 0; padding: 0; }

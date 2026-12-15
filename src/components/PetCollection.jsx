@@ -4,6 +4,7 @@ import { SEASON_STAGES, SEASON_GATE_NOTICE } from '../data/seasonStages.js'
 import { COLLECTION_NAME, SUPPLY, collectionSummary, petFor, rarityBands } from '../data/petCollection.js'
 import PetPortrait from './PetPortrait.jsx'
 import CompanionFieldLog from './CompanionFieldLog.jsx'
+import { bondStatus } from '../game/companionBond.js'
 import MintFlowPreview from './MintFlowPreview.jsx'
 import './petCollection.css'
 
@@ -13,8 +14,8 @@ const SPECIES_COLORS = {
   Capybara:'#a58a6a', Axolotl:'#e79ab5', Parrot:'#6fae73', Otter:'#7c9a8a', Mythic:'#f0c35c',
 }
 
-export default function PetCollection() {
-  const [selected, setSelected] = useState(1)
+export default function PetCollection({save,active,onEquip,onPlayWorld,onSaveNotes}) {
+  const [selected, setSelected] = useState(active)
   const [preview, setPreview] = useState(false)
   const [logOpen, setLogOpen] = useState(false)
   const logTriggerRef = useRef(null)
@@ -25,6 +26,8 @@ export default function PetCollection() {
   const [currency, setCurrency] = useState('SCUPH')
   const [jump, setJump] = useState('')
   const pet = petFor(selected)
+  const mastery=save.companionMastery[selected]
+  const bond=bondStatus(mastery)
   const summary = collectionSummary()
   const species = Object.entries(summary.species).sort((a, b) => b[1] - a[1])
   const tiers = rarityBands()
@@ -85,7 +88,10 @@ export default function PetCollection() {
           <label>Jump to token <input type="number" min="1" max={SUPPLY} value={jump} placeholder={String(selected)} onChange={event => setJump(event.target.value)} /></label>
           <button className="ghost-btn">Go</button>
         </form>
-        <button className="primary-btn" onClick={() => setPreview(value => !value)} aria-expanded={preview}>
+        <div className="pet-small">{selected===active?'Active companion · ':''}{bond.rank} · {bond.unlocked}/4 chapters</div>
+        {selected!==active && <button className="ghost-btn" onClick={()=>onEquip(selected)}>Choose {pet.name} as companion</button>}
+        <button className="primary-btn" onClick={()=>{onEquip(selected);onPlayWorld('classic')}}>Play fetch with {pet.name} →</button>
+        <button className="ghost-btn" onClick={() => setPreview(value => !value)} aria-expanded={preview}>
           {preview ? 'Hide mint preview' : 'Preview the mint →'}
         </button>
         <button className="ghost-btn fieldlog-open" ref={logTriggerRef} onClick={() => setLogOpen(true)} aria-haspopup="dialog">
@@ -161,6 +167,6 @@ export default function PetCollection() {
 
     <p className="pet-disclosure">Olympus Companions are planned digital collectibles. They have no promised value, no cash redemption, and no gameplay effect. This preview is not an offer, a sale, or investment advice.</p>
 
-    {logOpen && <CompanionFieldLog pet={pet} onClose={closeLog} />}
+    {logOpen && <CompanionFieldLog pet={pet} mastery={mastery} onSaveNotes={onSaveNotes} active={selected===active} onEquip={()=>onEquip(selected)} onClose={closeLog} />}
   </section>
 }
