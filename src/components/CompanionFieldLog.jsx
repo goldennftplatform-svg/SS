@@ -14,7 +14,9 @@ const LIVE_BASE = String(import.meta.env.VITE_LORE_API_URL || `${BASE}api/lore`)
 const CONFIGURED_LIVE = Boolean(import.meta.env.VITE_LORE_API_URL)
 const PUBLIC_LIVE = !CONFIGURED_LIVE && import.meta.env.PROD
 const FUNCTION_LIVE = CONFIGURED_LIVE || import.meta.env.DEV
-const LIVE_ENABLED = FUNCTION_LIVE || PUBLIC_LIVE
+const offlineLore = document.getElementById('offline-lore')
+let bundled
+const LIVE_ENABLED = !offlineLore && (FUNCTION_LIVE || PUBLIC_LIVE)
 const tokenUrl = id => `${BASE}data/companion-lore/shards/${String(Math.floor((id - 1) / 100) + 1).padStart(2, '0')}.json`
 const manifestUrl = `${BASE}data/companion-lore/manifest.json`
 
@@ -52,6 +54,15 @@ export default function CompanionFieldLog({ pet, mastery, active, onEquip, onClo
     setNotice(null)
     setSending(false)
 
+    if(offlineLore){
+      bundled ??= JSON.parse(offlineLore.textContent)
+      const entry=bundled.entries.find(item=>item.tokenId===pet.id)
+      canonRef.current=entry
+      setCanon(entry)
+      setCanonState(entry?'ready':'unavailable')
+      setSealed(bundled.manifest.manifestHash)
+      return
+    }
     fetch(tokenUrl(pet.id), { cache: 'no-store' })
       .then(response => {
         if (!response.ok) throw new Error(`HTTP ${response.status}`)

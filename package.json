@@ -5,6 +5,9 @@
   "type": "module",
   "description": "SCUPH SAFARI - Paperboy meets poop-scooping service empire builder",
   "scripts": {
+    "test:core": "node --test tests/bonds.test.mjs tests/canon.test.mjs tests/empire.test.mjs && npm run test:lore",
+    "test:release": "node tests/release.mjs",
+    "test:launch": "npm run test:core && npm run build && npm run test:release && npm run test:e2e -- --workers=2",
     "test:e2e": "playwright test",
     "test:lore": "node tests/lore-function.mjs",
     "lore:expand": "node scripts/expand-companion-lore.mjs",

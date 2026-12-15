@@ -1,10 +1,13 @@
 import {readFile,writeFile,readdir} from 'node:fs/promises'
 import {createHash} from 'node:crypto'
 const html=await readFile('dist/index.html','utf8')
-const files=['./','./index.html','./manifest.webmanifest','./assets/brand/olympus-crest.svg',
+const files=['./','./index.html','./manifest.webmanifest','./assets/brand/olympus-crest.svg','./assets/brand/olympus-burst.png',
   ...['apple','192','512','maskable'].map(i=>`./icons/${i}.png`),
   ...[...html.matchAll(/(?:src|href)="(\.\/assets\/[^"]+\.(?:js|css))"/g)].map(m=>m[1])]
 const hash=createHash('sha256')
+const lore='data/companion-lore'
+files.push(`./${lore}/manifest.json`)
+for(const name of (await readdir(`dist/${lore}/shards`)).sort())files.push(`./${lore}/shards/${name}`)
 for(const name of await readdir('dist/assets')){
   const url='./assets/'+name
   if(name.endsWith('.js')&&!files.includes(url))files.push(url)
@@ -18,6 +21,7 @@ await writeFile('dist/sw.js',`
 const prefix='scuph-safari:'+self.registration.scope+':'
 const cache=prefix+'${hash.digest('hex').slice(0,16)}'
 const urls=${JSON.stringify(files)}
+const precached=new Set(urls.map(url=>new URL(url,self.registration.scope).href))
 self.addEventListener('install',e=>e.waitUntil((async()=>{
   const c=await caches.open(cache)
   await c.addAll(urls)
@@ -36,6 +40,7 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{
 self.addEventListener('message',e=>{if(e.data?.type==='scuph-update-check')e.waitUntil(self.registration.update())})
 self.addEventListener('fetch',e=>{
  if(e.request.method!=='GET'||!e.request.url.startsWith(self.registration.scope))return
+ if(e.request.url.startsWith(self.registration.scope+'api/'))return
  e.respondWith((async()=>{
    const c=await caches.open(cache)
    const key=e.request.mode==='navigate'?'./index.html':e.request
@@ -44,7 +49,9 @@ self.addEventListener('fetch',e=>{
      if(fresh.ok)await c.put(key,fresh.clone())
      return fresh
    }catch{
-     return await c.match(key)||new Response('Offline asset unavailable',{status:503,statusText:'Offline asset unavailable'})
+      // Module requests can send Origin where cache.addAll did not. Only
+      // immutable public build files may ignore that Vary header offline.
+      return await c.match(key,{ignoreVary:precached.has(e.request.url)})||new Response('Offline asset unavailable',{status:503,statusText:'Offline asset unavailable'})
    }
  })())
 })
