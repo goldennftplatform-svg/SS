@@ -1,21 +1,34 @@
 # SCŪPH SAFARI — ecosystem infographic prompt
 
-Attach the transparent crest (`public/assets/brand/olympus-crest-transparent.png`), the portrait backdrop (`public/assets/brand/olympus-dusk-tall.png`) and finalized companion portraits. Use this prompt:
+Attach `public/assets/brand/olympus-crest-transparent.png`, `public/assets/brand/olympus-dusk-tall.png` and the finalized companion portraits.
 
-> Design a single, polished 4:5 portrait infographic, 2160 × 2700 px, titled **SCŪPH SAFARI — THE AGE OF OLYMPUS**. Use the supplied crest exactly once, intact and pixel-sharp. Make it feel like an illustrated arcade world map at sunset. Deep indigo sky, peach horizon, golden Greek temple, violet mountains, lake reflections and glowing mint accents. Frame the scene with broken columns and tiny wildflowers. Keep the official companion art intact. Use crisp pixel lettering for headlines, a bold, highly legible sans serif for body copy, cream on deep navy. Readable on a phone.
+> Create a single 2160 × 2700 px portrait infographic for **SCŪPH SAFARI — THE AGE OF OLYMPUS**. Use the supplied crest and authentic pixel artwork. Make the message readable in three seconds on a phone. Use an indigo Olympus sunset, warm gold type, mint accents and a clear winding trail. Keep the following hierarchy and copy.
 >
-> At the top, put the crest above **Race the trails. Build your pack.** Lead the eye down a winding trail past four landmarks. Keep the game and companion together on the main path. Put collectibles and the Solana token on separate side paths. Use the exact text below. Do not invent additional claims.
+> **TOP — COIN + GAME = PLAYERS**
 >
-> **01 / THE GAME** — Illustrate an eBike racing past a golden paw marker.  
-> “Take on six dispatch modes. Finish jobs, upgrade your gear and grow your cleanup crew.”
+> Make this equation the largest text. Put **$SCUPH · SOLANA** first, as the hub of a golden wheel. Pair it with a vivid eBike race labeled **PLAY FREE**. Show both bringing players into Olympus. Complete the loop with players inviting friends back to the game. Arrows represent people joining and sharing, never money transfers.
 >
-> **02 / YOUR COMPANION** — Show a companion beside an open Field Log, with four illuminated page tabs.  
-> “Choose a companion. Play together to unlock story chapters at 1, 3, 6 and 10 games. Your memories stay in your campaign save.”
+> “Discover $SCUPH. Jump into the game. Bring your friends.”
 >
-> **03 / OLYMPUS COMPANIONS** — Display three authentic portraits in collectible frames. Add a visible **MINT LOCKED** ribbon.  
-> “2,222 ERC-721 collectibles. You can play and build a bond without owning an NFT.”
+> **MIDDLE — MEET THE ONE YOU KEEP COMING BACK FOR**
 >
-> **04 / $SCUPH** — A separate Solana signpost, visually distinct from the gold game coins.  
-> “$SCUPH is a Solana token. Playing does not earn $SCUPH. Game coins have no cash value and cannot be exchanged for it.”
+> Zoom in from the crowd to one player and one companion. Show the same companion catching a disc, then opening a Field Log to a sketch of that first catch. Keep its markings identical. Give this moment space.
 >
-> Finish with a large gold **PLAY FREE** button, **No wallet required**, and the readable URL **goldennftplatform-svg.github.io/SS/**. Leave a clean square for a real QR code to be added in layout. No generated QR pattern, invented contract addresses, price charts, earnings promises or arrows implying currency conversion. No extra logos. Preserve the macron in SCŪPH and the spelling of $SCUPH. Deliver one flat poster, no mockup or device frame.
+> “Your first game becomes a memory. Play together to unlock four chapters of your story.”
+>
+> **BOTTOM — YOUR COMPANION. YOUR CHOICE.**
+>
+> Show two choices side by side with the same companion visible in both. The free path continues; the optional purchase adds collectible ownership.
+>
+> **KEEP PLAYING FREE**  
+> “Keep building your bond. No wallet or purchase required.”
+>
+> **OWN THE COMPANION NFT**  
+> “When minting opens, choose to buy the collectible of a companion you love.”  
+> **2,222 Olympus Companions · ERC-721 · Mint locked**
+>
+> Finish with **PLAY FREE NOW** and **goldennftplatform-svg.github.io/SS/**.
+>
+> Readable footer: “Game coins have no cash value. Playing does not earn $SCUPH. Memories stay in your campaign save.”
+>
+> Use the official crest once. Preserve SCŪPH and $SCUPH exactly. Keep the token at the center of discovery. Do not depict token ownership as required to play, a token-to-NFT payment route, a live mint, or exclusive features that have not launched.
