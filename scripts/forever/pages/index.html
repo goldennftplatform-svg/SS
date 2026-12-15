@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SCŪPH SAFARI · Sepolia test</title>
+<style>
+  body{margin:0;min-height:100svh;display:grid;place-items:center;text-align:center;background:#100f33;color:#fff;font:17px/1.5 system-ui}
+  main{padding:24px} h1{margin:0;color:#ffda78} a{color:#a5eaff}
+</style>
+<main>
+  <h1>SCŪPH SAFARI</h1>
+  <p id="status">Verifying the Sepolia release…</p>
+  <a href="https://sepolia.etherscan.io/address/0xFA2117C635E428FC45E7d991FE4530129581fe21">View the archive on Sepolia</a>
+</main>
+<script>
+;(async()=>{
+  const digest='26c65dbb0637057d6ce31cb27135e630b36ba3c7e9861aab2bfc8421d83e58a9'
+  try {
+    const response=await fetch('./release.bin')
+    if(!response.ok)throw Error('Release unavailable')
+    const bytes=await response.arrayBuffer()
+    const hash=new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))
+    if(Array.from(hash,x=>x.toString(16).padStart(2,'0')).join('')!==digest)throw Error('Integrity check failed')
+    // GitHub Pages shares storage across paths. Keep the archived code intact
+    // on disk, but scope all its browser storage operations to the test page.
+    const html=new TextDecoder().decode(bytes)
+      .replaceAll(/\b(?:window\.)?localStorage\b/g,'window.sepoliaStorage')
+      .replaceAll('navigator.serviceWorker.getRegistrations()', 'navigator.serviceWorker.getRegistrations().then(list=>list.filter(r=>r.scope===new URL("./",location.href).href))')
+      .replaceAll("key.startsWith('scuph-safari:')","key.startsWith('scuph-sepolia:')")
+    const prefix='scuph-sepolia:'
+    window.sepoliaStorage={
+      getItem:key=>localStorage.getItem(prefix+key),
+      setItem:(key,value)=>localStorage.setItem(prefix+key,value),
+      removeItem:key=>localStorage.removeItem(prefix+key)
+    }
+    document.open()
+    document.write(html)
+    document.close()
+  } catch(error) {
+    document.querySelector('#status').textContent=error.message+'. Reload to try again.'
+  }
+})()
+</script>
+</html>

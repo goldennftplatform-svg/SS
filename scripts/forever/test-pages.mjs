@@ -1,0 +1,31 @@
+import {chromium,expect} from '@playwright/test'
+import {preview} from 'vite'
+
+const server=process.argv[2]?null:await preview({configFile:false,base:'/SS/',preview:{host:'127.0.0.1',port:18742,strictPort:true}})
+const url=process.argv[2]||'http://127.0.0.1:18742/SS/forever/'
+const browser=await chromium.launch()
+try{
+  const page=await browser.newPage({reducedMotion:'reduce'})
+  page.on('pageerror',error=>console.error(error.message))
+  await page.addInitScript(()=>{
+    if(localStorage.getItem('scuph-rider-v1'))return
+    localStorage.setItem('scuph-rider-v1','production')
+    localStorage.setItem('scuph-safari-save-v1','production')
+    localStorage.setItem('scuph-sepolia:scuph-rider-v1',JSON.stringify({name:'Test Rider'}))
+    localStorage.setItem('scuph-sepolia:scuph-safari-save-v1',JSON.stringify({dialogueSeen:['intro','dispatch'],companionPfp:2222}))
+  })
+  await page.goto(url,{waitUntil:'domcontentloaded'})
+  const play=page.getByRole('button',{name:/start game/i})
+  await expect(play).toBeVisible({timeout:30000})
+  await page.waitForFunction(()=>navigator.serviceWorker.controller?.scriptURL===new URL('sw.js',location.href).href,null,{timeout:30000})
+  await page.context().setOffline(true)
+  await page.reload({waitUntil:'domcontentloaded'})
+  await play.click({timeout:15000})
+  await page.locator('.camp-bond').getByText(/Field Log/).click({timeout:10000})
+  await expect(page.locator('.fieldlog-head')).toContainText('#2222')
+  expect(await page.evaluate(()=>['scuph-rider-v1','scuph-safari-save-v1'].map(k=>localStorage.getItem(k)))).toEqual(['production','production'])
+  console.log(url,'verified launch, offline reload, companion #2222 and isolated saves')
+}finally{
+  await browser.close()
+  server?.httpServer.close()
+}

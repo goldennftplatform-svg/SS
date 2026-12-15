@@ -33,6 +33,11 @@ jobs:
           VITE_TEST_CHECKOUT_URL: ${{ vars.VITE_TEST_CHECKOUT_URL }}
       - run: npm run test:release
       - run: node scripts/testnet-metadata.mjs
+      - name: Recover verified Sepolia test page
+        run: |
+          node scripts/forever/pages.mjs
+          node scripts/forever/test-pages.mjs
+        timeout-minutes: 3
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
