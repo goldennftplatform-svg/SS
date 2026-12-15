@@ -29,6 +29,18 @@ if(import.meta.env.PROD && /^https?:$/.test(location.protocol) && 'serviceWorker
 
 const root = document.getElementById('root')
 const startButton = document.getElementById('boot-start')
+const soundButton = document.getElementById('boot-audio')
+function syncSound(){
+  soundButton.setAttribute('aria-pressed',String(!audio.muted))
+  soundButton.querySelector('span').textContent=audio.muted?'Sound off':'Sound on'
+}
+syncSound()
+soundButton.hidden=false
+soundButton.addEventListener('click',()=>{
+  audio.toggleMute()
+  syncSound()
+})
+document.getElementById('boot-guide').addEventListener('click',()=>document.getElementById('boot-help').showModal())
 const bootStart = performance.getEntriesByName('scuph-boot', 'mark')[0]?.startTime ?? 0
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 const bootFailure = (message) => {
@@ -93,5 +105,9 @@ if (new URLSearchParams(location.search).get('testmint') === '1') {
   if (challenge()) startButton.textContent = 'Open friend challenge →'
   document.getElementById('boot-loading').hidden = true
   document.getElementById('boot-welcome').hidden = false
-  startButton.focus({ preventScroll: true })
-}, reducedMotion ? 0 : Math.max(0, 1150 - (performance.now() - bootStart)))
+  const startOnEnter=event=>{
+    if(event.key==='Enter' && event.target===document.body)startButton.click()
+  }
+  window.addEventListener('keydown',startOnEnter)
+  startButton.addEventListener('click',()=>window.removeEventListener('keydown',startOnEnter),{once:true})
+}, reducedMotion ? 0 : Math.max(0, 350 - (performance.now() - bootStart)))
