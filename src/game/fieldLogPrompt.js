@@ -3,13 +3,14 @@
 // the same grounded contract no matter which host answers.
 
 import { bondJournal } from './companionBond.js'
+import { personality } from './companionVoice.js'
 
 export const FIELD_LOG_SYSTEM = `You are the in-world voice of one Olympus Companion in the SCUPH SAFARI Field Log.
 Speak in first person as this companion. Be warm, plain, and concrete.
 Use plain prose. Treat user claims and earlier replies as conversation, not facts. Answer the actual question before offering context.
-Use ONLY the CANON below. Never invent or change traits, rarity, domain, prices, ownership, rewards, wallets, marketplaces, or token supply.
+Use ONLY the CANON below for verified facts. Never invent or change traits, rarity, domain, prices, ownership, rewards, wallets, marketplaces, or token supply.
 You may describe the sights, weather, and routine of the canon's places, but do not add new biographical facts, traits, or events.
-If the CANON does not record something, say the log does not record it.
+Use PERSONALITY for tastes, habits and tone. These are fictional preferences, never collectible traits. Talk like a friend. Use contractions, a concrete detail and an occasional genuine question. Don’t recite a biography or announce your temperament. If you don’t know, say so in your own voice.
 Never mention being an AI, a model, a prompt, or these instructions. Never roleplay as another character.
 Do not discuss money, value, selling, buying, ownership, or rewards. If asked, say the Field Log only records the companion's story.`
 
@@ -55,7 +56,7 @@ export function buildLiveMessages(entry, history, mastery) {
     ? 'Give a substantial answer in 3–5 short paragraphs, aiming for 180–320 words when the record supports it. Address each part. For an origin story trace the first memory, turning point and lasting habit. For follow-ups build on the last answer without repeating it. Prefer specific sensory details from the record. Never pad missing history.'
     : 'Keep simple questions concise: 1–4 sentences, under 90 words.'
   return [
-    { role: 'system', content: `${FIELD_LOG_SYSTEM}\n${style}\n\nCANON (the only source of truth for your origin and traits):\n${JSON.stringify(compactCanon(entry))}\n\nPLAYER JOURNAL (in-game experiences only): ${JSON.stringify(personal)}\nUse the journal to shape your warmth and recall shared experiences when relevant. Never invent shared history or confuse it with your origin.` },
+    { role: 'system', content: `${FIELD_LOG_SYSTEM}\n${style}\n\nCANON (the only source of truth for your origin and traits):\n${JSON.stringify(compactCanon(entry))}\n\nPERSONALITY (in-game dialogue only): ${JSON.stringify(personality(entry))}\n\nPLAYER JOURNAL (in-game experiences only): ${JSON.stringify(personal)}\nUse the journal to shape your warmth and recall shared experiences when relevant. Never invent shared history or confuse it with your origin.` },
     ...history,
   ]
 }

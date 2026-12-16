@@ -24,10 +24,23 @@
     if(Array.from(hash,x=>x.toString(16).padStart(2,'0')).join('')!==digest)throw Error('Integrity check failed')
     // GitHub Pages shares storage across paths. Keep the archived code intact
     // on disk, but scope all its browser storage operations to the test page.
-    const html=new TextDecoder().decode(bytes)
+    let html=new TextDecoder().decode(bytes)
       .replaceAll(/\b(?:window\.)?localStorage\b/g,'window.sepoliaStorage')
       .replaceAll('navigator.serviceWorker.getRegistrations()', 'navigator.serviceWorker.getRegistrations().then(list=>list.filter(r=>r.scope===new URL("./",location.href).href))')
       .replaceAll("key.startsWith('scuph-safari:')","key.startsWith('scuph-sepolia:')")
+    // This adapter only targets the SHA-pinned Sepolia edition. Keep the raw
+    // release downloadable and allow comparison with its original dialogue.
+    if(!new URLSearchParams(location.search).has('original')){
+      const {personalReply}=await import('./voice.js')
+      window.sepoliaVoice=personalReply
+      const hook='ze=!Ui(Y)&&Ox(J,t,Y)'
+      if(html.split(hook).length!==2)throw Error('Unexpected Field Log version')
+      html=html.replace(hook,'ze=!Ui(Y)&&(Ox(J,t,Y)||window.sepoliaVoice(J,Y,f))')
+        .replace('`${e.name} is listening at the trailhead.`','window.sepoliaVoice(l,"hello")')
+        .replace('"What did you find on patrol today?"','"What’s your favorite food?","What do you do for fun?","What did you find on patrol today?"')
+        .replace('Composed from the sealed canon.','Sepolia + companion voice preview')
+        .replace('Composed from verified traits and the sealed canon.','Favorites are in-game dialogue added by this test page.')
+    }
     const prefix='scuph-sepolia:'
     window.sepoliaStorage={
       getItem:key=>localStorage.getItem(prefix+key),

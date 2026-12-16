@@ -4,6 +4,9 @@ import { createServer } from 'node:http'
 import assert from 'node:assert/strict'
 import chat from '../netlify/functions/lore-chat.mjs'
 import health from '../netlify/functions/lore-health.mjs'
+import { CANON } from '../netlify/functions/_lore.mjs'
+import { oracleReply } from '../src/game/fieldLogOracle.js'
+import { personalReply, personality } from '../src/game/companionVoice.js'
 
 const requests = []
 const server = createServer((req, res) => {
@@ -41,6 +44,19 @@ async function deltas(response) {
 }
 
 try {
+  const foods=new Set()
+  for(const companion of CANON.values()){
+    const {food,habit}=personality(companion)
+    foods.add(food)
+    for(const q of ['your fav food?', 'What’s your favourite treat?', 'what do u like to eat?']){
+      const answer=oracleReply(companion,q,9)
+      assert.ok(answer.toLowerCase().includes(food),`#${companion.tokenId}: ${answer}`)
+      assert.equal(personalReply(companion,'Why?',[{role:'user',content:q},{role:'assistant',content:answer}]),habit)
+    }
+    assert.ok(!oracleReply(companion,'How much does your favorite food cost?').toLowerCase().includes(food))
+  }
+  assert.ok(foods.size>=30)
+  console.log(`${CANON.size} companions: ${foods.size} distinct foods, follow-up and financial checks passed`)
   const ready = await health(new Request('http://localhost/api/lore/health'))
   const readyBody = await ready.json()
   assert.equal(ready.status, 200)
@@ -57,6 +73,7 @@ try {
   assert.match(requests[0].body.messages[0].content, /CANON/)
   assert.match(requests[0].body.messages[0].content, /"tokenId":777/)
   assert.match(requests[0].body.messages[0].content, /seven ripples to reach the bank/)
+  assert.match(requests[0].body.messages[0].content, /"food":"tiny water bugs"/)
   const story = [{ role: 'user', content: 'Tell me your origin story in your own words.' }]
   await deltas(await ask(777, story))
   assert.ok(requests[1].body.max_tokens > requests[0].body.max_tokens)

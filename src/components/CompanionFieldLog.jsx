@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import PetPortrait from './PetPortrait.jsx'
 import { oracleReply, oracleSuggestions } from '../game/fieldLogOracle.js'
+import { personalReply } from '../game/companionVoice.js'
 import { bondJournal, bondReply, chatProgress, savedNotes } from '../game/companionBond.js'
 import { buildLiveMessages, isMoneyQuestion, normalizeHistory, wantsDepth } from '../game/fieldLogPrompt.js'
 import { checkPublicUplink, streamPublicReply } from '../game/fieldLogUplink.js'
@@ -213,7 +214,7 @@ export default function CompanionFieldLog({ pet, mastery, active, onEquip, onClo
 
     // Money questions are answered by the deterministic oracle on every path,
     // so no hosted model can invent a price or ownership claim.
-    const memory=!isMoneyQuestion(question) && bondReply(activeCanon,mastery,question)
+    const memory=!isMoneyQuestion(question) && (bondReply(activeCanon,mastery,question) || personalReply(activeCanon,question,messages))
     if (memory || uplink !== 'live' || isMoneyQuestion(question)) {
       appendOracle(memory || oracleReply(activeCanon, question, turn))
       return
@@ -395,12 +396,12 @@ export default function CompanionFieldLog({ pet, mastery, active, onEquip, onClo
         <div className="fieldlog-chat">
           <div className="fieldlog-chat-head">
             <span className="fieldlog-eyebrow">ASK YOUR COMPANION</span>
-            <small>{uplink === 'live' ? 'Sealed canon + live model.' : 'Composed from the sealed canon.'}</small>
+            <small>{uplink === 'live' ? 'Companion voice + live chat.' : 'Companion voice · offline'}</small>
           </div>
 
           <div className="fieldlog-log" ref={logRef} role="log" aria-live="polite">
             {!messages.length && <div className="fieldlog-empty">
-              <p>{canon ? `${pet.name} is listening at the trailhead.` : 'The trailhead is quiet.'}</p>
+              <p>{canon ? personalReply(canon,'hello') : 'The trailhead is quiet.'}</p>
               <p className="fieldlog-note">Try one of these:</p>
               <div className="fieldlog-prompts">
                 {['Do you remember me?',...suggestions].map(prompt => <button key={prompt} className="fieldlog-prompt" onClick={() => send(prompt)} disabled={sending}>{prompt}</button>)}
@@ -426,7 +427,7 @@ export default function CompanionFieldLog({ pet, mastery, active, onEquip, onClo
           <p className="fieldlog-note fieldlog-disclaimer">
             {uplink === 'live'
               ? PUBLIC_LIVE ? 'Live chat sends recent messages to OVHcloud or AI Horde volunteers. Keep personal details private.' : 'Live replies use a hosted model and the sealed canon. Do not share personal information.'
-              : 'Composed from verified traits and the sealed canon. It cannot change rarity, traits, prices, or ownership.'}
+              : 'Favorites are part of the game, separate from verified collectible traits.'}
           </p>
         </div>
       </div>

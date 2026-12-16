@@ -37,6 +37,20 @@ test('the sealed canon renders without a model server', async ({ page }) => {
   await expect(dialog.getByText(/guardian of the ancient lunar grove/i)).toBeVisible()
 })
 
+test('Maple has a consistent favorite, follows the topic and responds to the player', async ({page})=>{
+  const dialog=await openFieldLog(page)
+  const ask=async (question,expected)=>{
+    await dialog.getByLabel(/your question/i).fill(question)
+    await dialog.getByRole('button',{name:'Send',exact:true}).click()
+    await expect(dialog.locator('.fieldlog-msg.assistant p').last()).toContainText(expected)
+  }
+  await ask("what's ur fav food?",/warm chicken/i)
+  await ask('Why?',/my tail/i)
+  await ask('Mine is pizza',/pizza/i)
+  await ask('What is your favourite snack?',/warm chicken/i)
+  await ask('What is your favorite food worth in ETH?',/Field Log|ledger/i)
+})
+
 test('a prompt is answered on-device from the canon', async ({ page }) => {
   const dialog = await openFieldLog(page)
   await dialog.getByRole('button', { name: 'What did you find on patrol today?' }).click()

@@ -1,9 +1,9 @@
 // The runtime Field Log voice. A public static site cannot reach a home Ollama
 // server, so answers are composed on the device from the sealed canon instead.
-// Nothing is invented: every sentence is built out of verified lore fields and
-// traits, which keeps the token's identity intact and costs nothing to serve.
+// Fictional preferences are separate from verified collectible traits.
 
 import { isMoneyQuestion, wantsDepth } from './fieldLogPrompt.js'
+import { personalReply, personality } from './companionVoice.js'
 
 const INTENTS = [
   {
@@ -90,6 +90,8 @@ export function oracleReply(canon, question, turn = 0) {
   const mood = clean(canon.temperament)
 
   if (intent==='money') return pick(MONEY_LINES, seed)
+  const personal=personalReply(canon,question)
+  if(personal)return personal
   if (canon.history?.length && wantsDepth(question)) {
     if (/\b(first memory|earliest memory)\b/i.test(question) && !/and|whole|full/i.test(question)) return canon.history[0]
     if (intent==='origin' || /\b(backstory|memories|legacy|turning point|tell me more|go on|what happened|beginnings?)\b/i.test(question)) return canon.history.join('\n\n')
@@ -146,14 +148,17 @@ export function oracleReply(canon, question, turn = 0) {
   }
 
   return pick([
-    `${origin} Ask me about the ${domain}, my motto, or the pack, and I will tell you what the trail allows.`,
-    `${entry} That is the honest entry. The rest of the page is still out on the ${domain}.`,
-  ], seed)
+    'I’m not sure I followed that. Can you put it another way?',
+    `I don’t know that one. ${personality(canon).company}`,
+    'You’ve got me there. What do you think?',
+  ],seed)
 }
 
 export function oracleSuggestions(canon) {
   if (!canon) return []
   return [
+    'What’s your favorite food?',
+    'What do you do for fun?',
     'What did you find on patrol today?',
     'Tell me your origin story. What changed you?',
     `What is it like in the ${canon.domain}?`,
