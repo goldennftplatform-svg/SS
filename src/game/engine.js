@@ -1,4 +1,4 @@
-﻿import { CHARACTERS, SERVICES, pickPerkChoices } from '../data/gameData.js'
+﻿import { CHARACTERS, SERVICES, PERKS, pickPerkChoices } from '../data/gameData.js'
 import { open } from './region.js'
 import { evaluateAchievements, ACHIEVEMENTS } from '../data/achievements.js'
 import { gearForSlot } from '../data/gear.js'
@@ -28,6 +28,7 @@ export const defaultSave = () => ({
   unlockedServices: ['waste-removal'],
   upgrades: { bike: 0, scoop: 0, bag: 0, crew: 1, service: 0 },
   perks: [],
+  perkChoices: [],
   routesCompleted: 0,
   yardJobsCompleted: 0,
   totalStars: 0,
@@ -118,6 +119,8 @@ export function migrateSave(raw){
   merged.unlockedServices = Array.isArray(merged.unlockedServices)?merged.unlockedServices.filter(id=>SERVICES.some(sv=>sv.id===id)):base.unlockedServices
   if(!merged.unlockedServices.includes('waste-removal')) merged.unlockedServices.unshift('waste-removal')
   merged.perks = Array.isArray(merged.perks)?merged.perks.filter(Boolean):[]
+  merged.perkChoices = [...new Set(Array.isArray(s.perkChoices) ? s.perkChoices : [])]
+    .filter(id => PERKS.some(p => p.id === id) && !merged.perks.includes(id)).slice(0, 3)
   merged.storySeen = Array.isArray(merged.storySeen)?merged.storySeen:[]
   merged.dialogueSeen = Array.isArray(merged.dialogueSeen)?merged.dialogueSeen:[]
   merged.eventLog = Array.isArray(merged.eventLog)?merged.eventLog.slice(0,6):[]

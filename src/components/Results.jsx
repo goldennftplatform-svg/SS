@@ -4,7 +4,7 @@ import { characterById } from '../game/engine.js'
 import { GearArt } from './GearArt.jsx'
 import RewardDisclosure, { GAME_REWARD_NOTICE } from './RewardDisclosure.jsx'
 import CareerBadge from './CareerBadge.jsx'
-import { MAX_LEVEL } from '../data/career.js'
+import { MAX_LEVEL, xpForLevel } from '../data/career.js'
 import { progressToNextLevel } from '../game/engine.js'
 import { businessMargin, businessMoney } from '../game/business.js'
 import './rewardEffects.css'
@@ -15,6 +15,13 @@ export default function Results({ rewards, save, leveledUp, needsPerk, celebrate
   const receipt = rewards.businessReceipt
   const milestone = rewards.customerSigned || rewards.headquartersUpgrade
   const [upsellChoice, setUpsellChoice] = useState(null)
+  function acceptOffer() {
+    const remaining = save.level >= MAX_LEVEL ? 0
+      : save.level === MAX_LEVEL - 1 ? Math.max(0, xpForLevel(save.level) - save.xp) : Infinity
+    const choice = { accepted: true, coins: rewards.upsell.coins, xp: Math.min(rewards.upsell.xp, remaining) }
+    setUpsellChoice(choice)
+    onUpsell?.(choice)
+  }
   return (
     <div className="screen results-screen dispatch-results realm-bg realm-golden-acropolis">
       <div className="results-card">
@@ -45,11 +52,11 @@ export default function Results({ rewards, save, leveledUp, needsPerk, celebrate
            <h3>{rewards.upsell.prompt}</h3>
            <p>Strong work created trust. Grow the account—or protect the relationship by not pushing today.</p>
            <div className="upsell-actions">
-             <button className="btn btn-primary" onClick={() => { const choice={accepted:true,coins:rewards.upsell.coins,xp:rewards.upsell.xp}; setUpsellChoice(choice); onUpsell?.(choice) }}>{rewards.upsell.offer}</button>
+              <button className="btn btn-primary" onClick={acceptOffer}>{rewards.upsell.offer}</button>
              <button className="ghost-btn" onClick={() => setUpsellChoice({accepted:false})}>{rewards.upsell.decline}</button>
            </div>
          </section>}
-         {rewards.upsell && upsellChoice && <p className="upsell-result">{upsellChoice.accepted ? `✅ Opportunity opened · +${upsellChoice.coins} coins · +${upsellChoice.xp} XP` : '✅ Relationship protected · no hard sell today.'}</p>}
+          {rewards.upsell && upsellChoice && <p className="upsell-result">{upsellChoice.accepted ? `✅ Opportunity opened · +${upsellChoice.coins} coins${upsellChoice.xp ? ` · +${upsellChoice.xp} XP` : ''}` : '✅ Relationship protected · no hard sell today.'}</p>}
         {rewards.scuphBonus > 0 && <p className="scuph-bonus-prompt"><strong>SCUPH BONUS!</strong> <span>+{rewards.scuphBonus} game coins</span></p>}
         {rewards.trial && <p className="scuph-bonus-prompt"><strong>TRIAL BONUS</strong> <span>{rewards.trialBonus ? `+${rewards.trialBonus} game coins` : 'Finish on time with 2 stars or more to earn it.'}</span></p>}
         {receipt&&<section className="job-receipt" aria-label="Simulated job receipt">

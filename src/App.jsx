@@ -27,7 +27,7 @@ import PerkScreen from './components/PerkScreen.jsx'
 import { Dialogue, Callout } from './components/Dialogue.jsx'
 import { audio } from './audio/chiptune.js'
 import { buildLines } from './data/dialogue.js'
-import { OLYMPUS_TRIAL_BONUS, SCUPH_ROUTE_BONUS, SCUPH_ROUTE_TARGET } from './data/gameData.js'
+import { PERKS, OLYMPUS_TRIAL_BONUS, SCUPH_ROUTE_BONUS, SCUPH_ROUTE_TARGET } from './data/gameData.js'
 import { GEAR, gearForSlot } from './data/gear.js'
 import { MAX_LEVEL, careerRank } from './data/career.js'
 import { buyGearPack } from './game/gearPacks.js'
@@ -43,13 +43,19 @@ import {
   grantPerk, rollPerkChoices, makeContract, updateContract, logEvent, markDialogue, advanceXp,
 } from './game/engine.js'
 
+function withPerkOffer(next) {
+  if (next.perkChoices?.length) return next
+  return { ...next, perkChoices: rollPerkChoices(next).map(p => p.id) }
+}
+
 export default function App() {
-  const [screen, setScreen] = useState(()=>challenge()?'fame':'home')
   const [companionLevel, setCompanionLevel] = useState('classic')
   const [save, setSave] = useState(() => {
     const s = loadSave()
     return s.contract ? s : { ...s, contract: makeContract(s, cities) }
   })
+  const perkChoices = save.perkChoices.map(id => PERKS.find(p => p.id === id))
+  const [screen, setScreen] = useState(()=>perkChoices.length?'perk':challenge()?'fame':'home')
   const [city, setCity] = useState(() => cities[save.lastCity]?.id ?? 0)
   const [jobConfig, setJobConfig] = useState(null)
   const [lastRewards, setLastRewards] = useState(null)
@@ -57,8 +63,7 @@ export default function App() {
   const [dailyResult,setDailyResult] = useState('')
   const [dailyPending,setDailyPending] = useState(false)
   const [leveledUp, setLeveledUp] = useState(false)
-  const [perkChoices, setPerkChoices] = useState([])
-  const [perkReturn, setPerkReturn] = useState('map')
+  const [perkReturn, setPerkReturn] = useState(()=>challenge()?'fame':'map')
   const [dialogue, setDialogue] = useState(null)
   const [callout, setCallout] = useState(null)
   const [muted, setMuted] = useState(audio.muted)
@@ -90,7 +95,7 @@ export default function App() {
   }, [])
 
   useEffect(() => {
-    if (challenge() || save.dialogueSeen?.includes('intro')) return
+    if (perkChoices.length || challenge() || save.dialogueSeen?.includes('intro')) return
     showDialogue('intro', {}, () => {
       setSave((s) => markDialogue(s, 'intro'))
       setScreen('map')
@@ -270,7 +275,9 @@ export default function App() {
     next.streak = !late && rewards.stars >= 2 ? (save.streak || 1) + 1 : 1
     const won = !owned(save, id) && owned(next, id)
     const newMarkets = neighbors(id).filter((i) => !open(save, i) && open(next, i)).map((i) => cities[i].name)
-    rewards.dispatch = `${market.name}: +${count(next, id) - count(save, id)} regulars. ${won ? (id === 19 ? 'Olympia secured! Campaign won. ' : 'Branch established! ') : ''}${newMarkets.length ? 'Roads opened: ' + newMarkets.join(', ') + '. ' : ''}${bonus ? 'Network bonus: +' + bonus + ' game coins. ' : ''}${streakBonus ? 'Streak bonus: +' + streakBonus + ' game coins. ' : ''}${late ? ' LATE: lost a regular, game rewards and reputation reduced. ' : ''}${!quality && !late ? ' More completed work earns referrals.' : ''}`
+    const delta = count(next, id) - count(save, id)
+    const regulars = delta < 0 ? 'Lost a regular' : `+${delta} regular${delta === 1 ? '' : 's'}`
+    rewards.dispatch = `${market.name}: ${regulars}. ${won ? (id === 19 ? 'Olympia secured! Campaign won. ' : 'Branch established! ') : ''}${newMarkets.length ? 'Roads opened: ' + newMarkets.join(', ') + '. ' : ''}${bonus ? 'Network bonus: +' + bonus + ' game coins. ' : ''}${streakBonus ? 'Streak bonus: +' + streakBonus + ' game coins. ' : ''}${late ? ' LATE: game rewards and reputation reduced. ' : ''}${!quality && !late ? ' More completed work earns referrals.' : ''}`
     next = logEvent(next, `${late ? '⏰' : won ? '🏁' : '🧹'} ${market.name} ${jobConfig.type} · ${rewards.stars}★ · +${rewards.coins}🪙${late ? ' · LATE' : ''}`)
 
     const didLevel = next.level > save.level
@@ -278,8 +285,7 @@ export default function App() {
     const promotedRank = careerRank(next.level)
     rewards.promotion = promotedRank !== careerRank(save.level) ? promotedRank : null
     setLeveledUp(didLevel)
-    if (didLevel) setPerkChoices(rollPerkChoices(next))
-    else setPerkChoices([])
+    if (didLevel) next = withPerkOffer(next)
     setLastRewards(rewards)
     setSave(next)
     audio.coin()
@@ -314,10 +320,9 @@ export default function App() {
   }
 
   const saveLesson = (next) => {
-    setSave(next)
-    if (next.level <= save.level) { audio.coin(); return }
+    if (next.level <= save.level) { setSave(next); audio.coin(); return }
+    setSave(withPerkOffer(next))
     audio.fanfare()
-    setPerkChoices(rollPerkChoices(next))
     setPerkReturn('academy')
     setScreen('perk')
   }
@@ -330,7 +335,6 @@ export default function App() {
       setCity(0)
       setScreen('map')
       setLeveledUp(false)
-      setPerkChoices([])
       setDialogue(null)
     }
   }
@@ -413,16 +417,16 @@ export default function App() {
           record={(jobConfig.trial?save.trialRecords:save.routeRecords)?.[`${jobConfig.city}:${jobConfig.type}`]}
           upgrades={save.upgrades} level={save.level} onCallout={calloutLine}
           onFinish={(ride) => { setJobConfig({...jobConfig, ride}); setScreen('gate') }}
-          onQuit={() => setScreen('home')} />
+          onQuit={() => setScreen('map')} />
       )}
       {screen === 'gate' && jobConfig && <RouteArrival city={cities[jobConfig.city]}
         character={characterById(save.activeCharacter)} gear={save.gear} gearMarks={save.gearMarks} ride={jobConfig.ride}
         urgency={jobConfig.urgency} refresh={jobConfig.type==='yard'} trial={jobConfig.trial} onStart={()=>setScreen('yard')}/>}
-      {screen==='mower' && <MowerMaze city={jobConfig.city} cityId={jobConfig.city} level={save.level} trial={jobConfig.trial} onQuit={()=>setScreen('home')} onFinish={result=>{
+      {screen==='mower' && <MowerMaze city={jobConfig.city} cityId={jobConfig.city} level={save.level} trial={jobConfig.trial} onQuit={()=>setScreen('map')} onFinish={result=>{
         completeJob({...result,points:result.servicePoints,tip:!result.late && result.servicePoints>=1200?25:0},scoreYardJob)
       }}/>}
-      {screen==='walk' && <PackWalk level={save.level} cityId={jobConfig.city} market={cities[jobConfig.city].name} trial={jobConfig.trial} onQuit={()=>setScreen('home')} onFinish={r=>completeJob(r,scoreRoute)}/>}
-      {screen==='fetch' && <FetchRelay cityId={jobConfig.city} trial={jobConfig.trial} onQuit={()=>setScreen('home')} onFinish={r=>completeJob(r,scoreRoute)}/>}
+      {screen==='walk' && <PackWalk level={save.level} cityId={jobConfig.city} market={cities[jobConfig.city].name} trial={jobConfig.trial} onQuit={()=>setScreen('map')} onFinish={r=>completeJob(r,scoreRoute)}/>}
+      {screen==='fetch' && <FetchRelay cityId={jobConfig.city} trial={jobConfig.trial} onQuit={()=>setScreen('map')} onFinish={r=>completeJob(r,scoreRoute)}/>}
       {screen === 'yard' && jobConfig && (
         <YardJob market={cities[jobConfig.city].name} cityId={jobConfig.city} characterId={save.activeCharacter} gear={save.gear} gearMarks={save.gearMarks} perks={save.perks} upgrades={save.upgrades} level={save.level}
           scoopOnly={jobConfig.type !== 'yard'} rush={jobConfig.urgency} trial={jobConfig.trial} delay={jobConfig.ride.delay} ridePoints={jobConfig.ride.points} onCallout={calloutLine}
@@ -431,21 +435,17 @@ export default function App() {
             completeJob({...result, points, badges:ride.badges, urgency:jobConfig.urgency, tip:!result.late && points>=SCUPH_ROUTE_TARGET?SCUPH_ROUTE_BONUS:0,
               performance:Math.min(1,result.performance*.85+.15*Math.max(0,1-ride.mistakes*.15))},jobConfig.type==='yard'?scoreYardJob:scoreRoute)
           }}
-          onQuit={() => setScreen('home')} />
+          onQuit={() => setScreen('map')} />
       )}
       {screen === 'results' && lastRewards && (
         <Results rewards={lastRewards} save={save} leveledUp={leveledUp} needsPerk={leveledUp&&perkChoices.length>0} celebrate={!dialogue}
           onUpsell={(choice) => {
             if (!choice.accepted) return
             setLastRewards(current => ({ ...current, coins: current.coins + choice.coins, xp: current.xp + choice.xp }))
-            setSave(current => {
-              const next = advanceXp({ ...current, coins: current.coins + choice.coins }, choice.xp)
-              if (next.level > current.level) {
-                setLeveledUp(true)
-                setPerkChoices(rollPerkChoices(next))
-              }
-              return next
-            })
+            const next = advanceXp({ ...save, coins: save.coins + choice.coins }, choice.xp)
+            const promoted = next.level > save.level
+            if (promoted) setLeveledUp(true)
+            setSave(promoted ? withPerkOffer(next) : next)
           }}
           onContinue={afterResults} onLocker={()=>setScreen('locker')} onBusiness={()=>setScreen('business')} onHeadquarters={()=>setScreen('empire')}
           onReplay={leveledUp&&perkChoices.length>0?undefined:()=>briefJob(jobConfig.type,jobConfig.lessonId)} />
@@ -458,7 +458,7 @@ export default function App() {
         <Shell save={save} screen={screen} setScreen={setScreen} onToggleSound={()=>audio.toggleMute()} muted={muted}>
           {screen==='home' && <HomeScreen save={save} onSaveNotes={saveNotes} cityId={city} onPlay={(mode)=>{ if(open(save,city)) briefJob(mode); else setScreen('map') }} onNavigate={setScreen} onTrialChange={setTrials} />}
           {screen==='empire' && <EmpireScreen save={save} onDaily={playDaily} dailyResult={dailyResult} dailyPending={dailyPending}
-            onRestore={backup=>{const restored=migrateSave(backup);setSave(restored);setCity(cities[restored.lastCity]?.id??0)}}
+            onRestore={backup=>{const restored=migrateSave(backup);setSave(restored);setCity(cities[restored.lastCity]?.id??0);if(restored.perkChoices.length){setPerkReturn('empire');setScreen('perk')}}}
             onLedger={()=>setScreen('business')} onMap={()=>setScreen('map')} onForge={()=>setScreen('locker')} onCrew={()=>setScreen('hub')}/>}
           {screen==='career' && <CareerScreen save={save} onLocker={()=>setScreen('locker')} onMap={()=>setScreen('map')} onBusiness={()=>setScreen('business')}/>}
           {screen==='business' && <BusinessScreen save={save} onMap={()=>setScreen('map')} onFame={()=>setScreen('fame')}/>}
