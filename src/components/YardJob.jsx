@@ -122,7 +122,10 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
   const difficulty = 1 + Math.min(0.6, (level - 1) * 0.08)
   const speed = (34 + (upgrades.bike || 0) * 2.5 + (char.perkEffect.speed || 1) * 4) * (1 + Math.min(.20, (level - 1) * .015))
   const comboWindow = companionMode ? 6000 : COMBO_WINDOW
-  const capacity = (companionMode ? BUSHES : 3) + (hasPerk('magnet-bag') ? 2 : 0) + Math.min(2, upgrades.bag || 0)
+  const bag = Math.max(0, Math.min(5, Math.trunc(upgrades.bag) || 0))
+  const capacity = (companionMode ? BUSHES : 3) + (hasPerk('magnet-bag') ? 2 : 0) + bag
+  // Short routes have only five piles, so higher tiers also shorten the return trip.
+  const unloadRadius = 8 + Math.max(0, bag - 2) * 2
   const trialTime = trial ? (scoopOnly ? 2 : 4) : 0
   const SHIFT = Math.round(((companionMode ? 75 : scoopOnly ? (rush ? 16 : 20) : 46) + (hasPerk('rally-timer') ? 7 : 0)) / (1 + Math.min(0.25, (level - 1) * 0.04))) - delay - trialTime
 
@@ -451,7 +454,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
         }
       }
 
-      if (carriedRef.current > 0 && near(playerRef.current, TRUCK, 8)) dumpRef.current()
+      if (carriedRef.current > 0 && near(playerRef.current, TRUCK, unloadRadius)) dumpRef.current()
 
       if (comboRef.current > 0) {
         const left = 1 - (Date.now() - comboTimeRef.current) / comboWindow
@@ -482,7 +485,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
     }
     frame = requestAnimationFrame(loop)
     return () => cancelAnimationFrame(frame)
-  }, [addScore, breakCombo, chaos, comboWindow, ended, flashBanner, hasPerk, speed, specialActive])
+  }, [addScore, breakCombo, chaos, comboWindow, ended, flashBanner, hasPerk, speed, specialActive, unloadRadius])
 
   // departure clock
   useEffect(() => {
@@ -589,7 +592,8 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
   const tool = { find: '🔍', scoop: '🧹', mow: '🚜', rake: '🍂' }[phase.id]
   const urgent = timeLeft <= 8
   const full = carried >= capacity
-  const returnToBike = full || (phase.id==='scoop' && carried>0 && hauled.current+carried>=BUSHES)
+  const returnToBike = full || (carried>0 && ((phase.id==='scoop' && hauled.current+carried>=BUSHES) ||
+    (phaseIndex===3 && objects.leaves.every(leaf=>leaf.raked))))
   const equippedTool = !full && phase.id==='scoop' && gearForSlot(gear?.tool,'tool',level)
 
   return (

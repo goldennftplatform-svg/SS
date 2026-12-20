@@ -33,8 +33,9 @@ function Pup({dog,x,y}){
   </g>
 }
 export default function PackWalk({level,market,cityId=0,trial=false,upgrades={},onFinish,onQuit}){
-  const crewBonus=Math.max(0, (upgrades.crew || 1) - 1) // purchased crew slots give score bonus; base game always has full 4-dog pack
-  const r=useRef({time:0,leg:0,elapsed:0,lane:1,x:[50],clear:0,bridgesClear:0,whistles:WHISTLES,heel:false,used:false,feedback:'',finished:false,crewBonus}).current
+  const crewPoints=useRef(Math.max(0,Math.min(3,(Math.trunc(upgrades.crew)||1)-1))*25).current
+  const perPass=150+crewPoints
+  const r=useRef({time:0,leg:0,elapsed:0,lane:1,x:[50],clear:0,bridgesClear:0,whistles:WHISTLES,heel:false,used:false,feedback:'',finished:false}).current
   const [plan,start]=useState(null),[,paint]=useState(0)
   const started=plan!==null
   const finish=useRef(onFinish);finish.current=onFinish
@@ -68,13 +69,13 @@ export default function PackWalk({level,market,cityId=0,trial=false,upgrades={},
         if(bad===-1){
           r.clear++
           if(kind==='bridge')r.bridgesClear++
-          r.feedback=r.heel&&kind==='bridge'?'Tight formation! Every paw on the boards · +150 pts':'Clean pass · +150 pts';audio.coin()
+          r.feedback=`${r.heel&&kind==='bridge'?'Tight formation! Every paw on the boards':'Clean pass'} · +${perPass} pts${crewPoints?` (includes +${crewPoints} crew)`:''}`;audio.coin()
         }
         else {r.feedback=`${dogs[bad].name} ${kind==='bridge'?'stepped off the boards':kind==='squirrel'?'chased a squirrel':'splashed a puddle'} · no points`;audio.hurt()}
         r.elapsed=0;r.leg++;r.used=false;r.heel=false
         if(r.leg===course.length){
           r.finished=true;const late=r.clear<required
-          finish.current({late,points:r.clear*150 + (r.crewBonus*25*r.clear),mistakes:course.length-r.clear,performance:r.clear/course.length,
+          finish.current({late,points:r.clear*perPass,mistakes:course.length-r.clear,performance:r.clear/course.length,
             packPlan:trial?null:plan,cleanPasses:r.clear,bridgesClear:r.bridgesClear,
             serviceLabel:`${r.x.length} dogs walked · ${r.clear}/${course.length} clean passes`,tip:r.clear>=8?25:0});return
         }
@@ -84,7 +85,7 @@ export default function PackWalk({level,market,cityId=0,trial=false,upgrades={},
     }
     id=requestAnimationFrame(tick)
     return()=>{cancelAnimationFrame(id);window.removeEventListener('keydown',down)}
-  },[started,r,duration,bridgeHalfWidth,required,course,plan,trial])
+  },[started,r,duration,bridgeHalfWidth,required,course,plan,trial,perPass,crewPoints])
   const [kind,at]=course[Math.min(r.leg,course.length-1)],dir=kind==='bridge'?(at<50?'LEFT':'RIGHT'):(at<50?'RIGHT':'LEFT')
   const y=8+59*Math.min(1,r.elapsed/duration)
   const heelNow=!r.used && (trial||r.whistles>0) && duration-r.elapsed<=1.3 && duration-r.elapsed>=.45

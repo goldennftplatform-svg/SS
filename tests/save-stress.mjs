@@ -47,10 +47,10 @@ try{
   check('depot map opens Atlas',await b.locator('.atlas').isVisible(),await b.locator('.dispatch-home').isVisible()?'Home':'other')
   const c=await shop()
   await c.evaluate(k=>{
-    const real=localStorage.setItem.bind(localStorage)
-    localStorage.setItem=(name,value)=>{
+    const real=Storage.prototype.setItem
+    Storage.prototype.setItem=function(name,value){
       if(name===k)throw new DOMException('Simulated full disk','QuotaExceededError')
-      return real(name,value)
+      return real.call(this,name,value)
     }
   },key)
   await buy(c,'Bike Speed')
@@ -59,7 +59,7 @@ try{
   await c.close()
   const d=await shop()
   const restored=await read(d)
-  check('failed write warns or rolls back',warning || balance.includes(`${restored.coins} game coins`),{balance,restored:restored.coins,warning})
+  check('failed write warns and rolls back',warning && restored.coins===max.coins && balance.includes(`${restored.coins} game coins`),{balance,restored:restored.coins,warning})
 }finally{
   await browser.close()
   server.httpServer.close()

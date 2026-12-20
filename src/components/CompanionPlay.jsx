@@ -92,6 +92,7 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
   const [perkSpinning, setPerkSpinning] = useState(false)
   const [parkPerk, setParkPerk] = useState(null)
   const [perkClaimed, setPerkClaimed] = useState(false)
+  const [pendingClaim, setPendingClaim] = useState(null)
   const roundCompleteRef = useRef(false)
   const finalRoundRef = useRef(null)
   const perkTimerRef = useRef(null)
@@ -128,22 +129,30 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
   const perkPool = unclaimedPerks.length ? unclaimedPerks : PARK_PERKS
   const claimPerk = useCallback((perk, action = 'spin') => {
     if (roundCompleteRef.current || !finalRoundRef.current) return
-    roundCompleteRef.current = true
-    setParkPerk(perk)
-    setPerkClaimed(true)
-    onFinish?.({
+    const saved = onFinish?.({
       ...finalRoundRef.current,
       parkPerk: perk?.id || null,
       parkPerkReward: perk?.reward || {},
       parkPerkAction: action,
     })
+    if(saved === false){
+      setPendingClaim({perk,action})
+      return false
+    }
+    roundCompleteRef.current = true
+    setPendingClaim(null)
+    setParkPerk(perk)
+    setPerkClaimed(true)
+    if(perk) audio.coin()
   }, [onFinish])
 
   const leavePark=useCallback(()=>{
     // A finished round still counts if the player leaves instead of spinning.
-    claimPerk(null,'bank')
+    if(pendingClaim){
+      if(!window.confirm('Leave without saving this round?')) return
+    } else if(claimPerk(null,'bank')===false) return
     onQuit?.()
-  },[claimPerk,onQuit])
+  },[claimPerk,onQuit,pendingClaim])
 
   const spinParkPerk = () => {
     if (perkSpinning || perkClaimed) return
@@ -155,7 +164,6 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
       const pool = guaranteed && guaranteedPool.length ? guaranteedPool : perkPool
       const winner = pool[Math.floor(Math.random() * pool.length)]
       setPerkSpinning(false)
-      audio.coin()
       claimPerk(winner)
     }, 950)
   }
@@ -469,7 +477,7 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
           <strong>{score} <small>POINTS</small></strong>
           <span>{catches} catches · {perfectCatches} perfect</span>
           <em>{perkClaimed && bond ? `${pet.name} · ${bond.rank} · ${bond.announcement?`Chapter unlocked: ${bond.announcement}`:bond.next}` : levelData.reward}</em>
-          {!perkClaimed ? <>
+          {pendingClaim ? <button onClick={()=>claimPerk(pendingClaim.perk,pendingClaim.action)}>Retry save</button> : !perkClaimed ? <>
             <div className={`park-perk-wheel ${perkSpinning ? 'is-spinning' : ''}`} aria-label="Park Perks reward wheel">
               <div className="park-perk-wheel-ring">{PARK_PERKS.map(perk => <span key={perk.id}>{perk.icon}</span>)}</div>
               <b>{perkSpinning ? 'SPINNING…' : 'PARK PERKS'}</b>

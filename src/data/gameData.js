@@ -97,8 +97,8 @@ export const NEIGHBORHOODS = [
 export const UPGRADES = [
   { id: 'bike', name: 'Bike Speed', icon: '🚲', max: 5, baseCost: 60, desc: 'Ride faster through the route.' },
   { id: 'scoop', name: 'Scooper Pro', icon: '🥄', max: 5, baseCost: 75, desc: 'Bigger scoop radius, faster pops.' },
-  { id: 'bag', name: 'Bag Capacity', icon: '🎒', max: 5, baseCost: 50, desc: 'Carry more before heading home.' },
-  { id: 'crew', name: 'Crew Slots', icon: '👥', max: 4, baseCost: 120, desc: 'Bring more Scuphrs on group routes.' },
+  { id: 'bag', name: 'Bag Capacity', icon: '🎒', max: 5, baseCost: 50, desc: '+1 carry slot per level. Levels 3–5 also let you unload farther from the bike.' },
+  { id: 'crew', name: 'Crew Slots', icon: '👥', max: 4, baseCost: 120, desc: 'Each extra slot adds 25 points per clean walk pass and 15 per relic brought home.' },
   { id: 'service', name: 'Service Level', icon: '⭐', max: 5, baseCost: 100, desc: 'Level up services for bigger tips.' },
 ]
 

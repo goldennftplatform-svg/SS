@@ -9,7 +9,7 @@ import { progressToNextLevel } from '../game/engine.js'
 import { businessMargin, businessMoney } from '../game/business.js'
 import './rewardEffects.css'
 
-export default function Results({ rewards, save, leveledUp, needsPerk, celebrate, onContinue, onReplay, onLocker, onBusiness, onHeadquarters, onUpsell }) {
+export default function Results({ rewards, save, saveNotice, leveledUp, needsPerk, celebrate, onContinue, onReplay, onLocker, onBusiness, onHeadquarters, onUpsell }) {
   const { stars, coins, bones, xp, repDelta } = rewards
   const progress = progressToNextLevel(save.xp,save.level)
   const receipt = rewards.businessReceipt
@@ -19,8 +19,7 @@ export default function Results({ rewards, save, leveledUp, needsPerk, celebrate
     const remaining = save.level >= MAX_LEVEL ? 0
       : save.level === MAX_LEVEL - 1 ? Math.max(0, xpForLevel(save.level) - save.xp) : Infinity
     const choice = { accepted: true, coins: rewards.upsell.coins, xp: Math.min(rewards.upsell.xp, remaining) }
-    setUpsellChoice(choice)
-    onUpsell?.(choice)
+    if(onUpsell?.(choice) !== false) setUpsellChoice(choice)
   }
   return (
     <div className="screen results-screen dispatch-results realm-bg realm-golden-acropolis">
@@ -47,7 +46,8 @@ export default function Results({ rewards, save, leveledUp, needsPerk, celebrate
         </section>}
          {rewards.routeCard && <p className="route-receipt">{rewards.routeCard}</p>}
          {rewards.bond && <p className="route-receipt">🐾 {rewards.bond}</p>}
-         {rewards.upsell && !upsellChoice && <section className="upsell-card" aria-label="Customer upsell opportunity">
+          {saveNotice && <p role="alert">{saveNotice}</p>}
+          {rewards.upsell && !upsellChoice && <section className="upsell-card" aria-label="Customer upsell opportunity">
            <div className="eyebrow">CUSTOMER OPPORTUNITY · {rewards.upsell.service}</div>
            <h3>{rewards.upsell.prompt}</h3>
            <p>Strong work created trust. Grow the account—or protect the relationship by not pushing today.</p>

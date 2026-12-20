@@ -18,8 +18,12 @@ test.beforeEach(async ({ page }) => {
   })
 })
 
-async function startCampaign(page, isMobile) {
+async function startCampaign(page, isMobile, upgrades) {
   await page.goto('/')
+  if(upgrades) await page.evaluate(upgrades=>{
+    const key='scuph-safari-save-v1'
+    localStorage.setItem(key,JSON.stringify({...JSON.parse(localStorage.getItem(key)),upgrades}))
+  },upgrades)
   await expect(page.getByRole('heading', { name: 'Hello, House of Cedar Fox.' })).toBeVisible()
   await expect(page.locator('.scuph-shell')).toHaveCount(0)
   const start = page.getByRole('button', { name: /start game/i })
@@ -71,6 +75,45 @@ test('a profitable dispatch celebrates the receipt, new customer and HQ', async 
   const fits = await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)
   expect(fits).toBe(true)
   expect(errors).toEqual([])
+})
+
+test('a failed dispatch write and upsell can each be retried exactly once', async ({page,isMobile})=>{
+  await startDispatch(page,isMobile)
+  const read=()=>page.evaluate(()=>JSON.parse(localStorage.getItem('scuph-safari-save-v1')))
+  const before=await read()
+  await page.evaluate(()=>{
+    const write=Storage.prototype.setItem
+    window.blockSave=true
+    Storage.prototype.setItem=function(k,v){
+      if(window.blockSave && k==='scuph-safari-save-v1') throw new DOMException('Full','QuotaExceededError')
+      return write.call(this,k,v)
+    }
+  })
+  await mow(page,isMobile,grove)
+  await expect(page.getByRole('alert')).toContainText('Could not save')
+  await expect(page.locator('.rewards-grid')).toHaveCount(0)
+  expect(await read()).toEqual(before)
+  const retry=page.getByRole('button',{name:'Retry save'})
+  await retry.click()
+  expect(await read()).toEqual(before)
+  await page.evaluate(()=>window.blockSave=false)
+  await retry.click()
+  await expect(page.locator('.rewards-grid')).toBeVisible()
+  const saved=await read()
+  expect(saved.routesCompleted).toBe(1)
+  const dialog=page.getByRole('dialog')
+  await expect(dialog).toBeVisible()
+  for(let i=0;i<40 && await dialog.isVisible();i++)await dialog.getByRole('button').click()
+  await expect(dialog).toBeHidden()
+  const offer=page.getByRole('button',{name:/offer the seasonal plan/i})
+  await page.evaluate(()=>window.blockSave=true)
+  await offer.click()
+  await expect(page.locator('.upsell-result')).toHaveCount(0)
+  expect(await read()).toEqual(saved)
+  await page.evaluate(()=>window.blockSave=false)
+  await offer.click()
+  await expect(page.locator('.upsell-result')).toContainText('+30 coins')
+  expect((await read()).coins).toBe(saved.coins+30)
 })
 
 test('a loss shows its receipt without celebratory effects', async ({ page, isMobile }) => {
@@ -126,7 +169,7 @@ test('one thumb swipe reaches the shortcut opening', async ({ page, isMobile }) 
 
 test('the ridge shortcut changes the course, service clock, and receipt', async ({ page, isMobile }) => {
   await page.clock.install()
-  await startCampaign(page, isMobile)
+  await startCampaign(page, isMobile,{bag:5})
   await page.getByRole('button', { name: /play ebike route/i }).click()
   await expect(page.getByRole('button', { name: /main road/i })).toBeVisible()
   await page.getByRole('button', { name: /ridge shortcut/i }).click()
@@ -134,14 +177,16 @@ test('the ridge shortcut changes the course, service clock, and receipt', async 
   await page.clock.runFor(11000)
   await expect(page.getByText('4s off the service clock')).toBeVisible()
   await page.getByRole('button', { name: /open gate/i }).click()
-  await page.clock.runFor(24000)
+  await page.clock.runFor(800)
+  await expect(page.locator('.bag-meter')).toContainText('/8')
+  await page.clock.runFor(23200)
   await expect(page.getByText(/Shortcut travel savings.*\+\$4 to profit/)).toBeVisible()
   await expect(page.getByText(/Shortcut repairs.*\$27 to profit/)).toBeVisible()
 })
 
 test('a steady walk earns the pack premium with a five-whistle budget', async ({ page, isMobile }) => {
   await page.clock.install()
-  await startCampaign(page, isMobile)
+  await startCampaign(page, isMobile,{crew:4})
   await page.getByRole('button', { name: /play pack walk/i }).click()
   await page.getByRole('button', { name: /steady walk/i }).click()
   const course = [0, 2, 2, 2, 0, 0, 0, 2, 2]
@@ -161,18 +206,24 @@ test('a steady walk earns the pack premium with a five-whistle budget', async ({
     }
     await page.clock.runFor((await remaining()) + 60)
     if (leg < course.length - 1) await expect(page.getByText(`${leg+1}/9 clean passes`)).toBeVisible()
+    if (leg===0 || leg===3) await expect(page.locator('.pack-walk [role=status]')).toContainText('+225 pts (includes +75 crew)')
   }
+  await expect(page.getByText(/2025 walk pts/)).toBeVisible()
   await expect(page.getByText(/Steady-pace labor.*\$9 to profit/)).toBeVisible()
   await expect(page.getByText(/Pack cohesion premium.*\+\$12 to profit/)).toBeVisible()
 })
 
 test('relay clock stops showing the tip threshold once it is missed', async ({ page, isMobile }) => {
   await page.clock.install()
-  await startCampaign(page, isMobile)
+  await startCampaign(page, isMobile,{crew:4})
   await page.getByRole('button', { name: /play fetch relay/i }).click()
   await page.getByRole('button', { name: 'Relic 1, Field' }).click()
   await page.clock.runFor(23400)
   await expect(page.locator('.relay-hud')).toContainText('11s left')
+  await expect(page.locator('.relay-hud')).toContainText('1/6 home')
+  await expect(page.getByText(/195 pts per relic/)).toBeVisible()
+  await page.clock.runFor(12500)
+  await expect(page.getByText(/195 relay pts/)).toBeVisible()
 })
 
 test('the $SCUPH page previews the pet collection behind a locked mint', async ({ page, isMobile }) => {

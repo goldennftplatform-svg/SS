@@ -70,8 +70,12 @@ export default function App() {
   const [saveNotice, setSaveNotice] = useState(null)
   const afterDialogue = useRef(null)
   const lastCallout = useRef(0)
-  const saveRev = useRef(save.rev || 0)
-  useEffect(()=>{ saveRev.current = Math.max(0, Number(save.rev)||0) },[save.rev])
+  const currentSave = useRef(save)
+  const [retryJob,setRetryJob] = useState(null)
+  const adoptSave = useCallback(latest => {
+    currentSave.current = latest
+    setSaveState(latest)
+  }, [])
 
   useEffect(() => audio.onChange(setMuted), [])
   useEffect(() => { audio.setLevel(save.level) }, [save.level])
@@ -80,39 +84,34 @@ export default function App() {
       if (e.key !== saveStorageKey()) return
       const latest = readSavedGame()
       if (!latest) return
-      if ((latest.rev || 0) > (saveRev.current || 0)) {
-        saveRev.current = latest.rev || 0
-        setSaveSafe(latest)
+      if (latest.rev > currentSave.current.rev) {
+        adoptSave(latest)
         setCity(cities[latest.lastCity]?.id ?? 0)
         setSaveNotice('Another tab updated this save. Loaded the latest save.')
       }
     }
     window.addEventListener('storage', onStorage)
     return () => window.removeEventListener('storage', onStorage)
-  }, [])
+  }, [adoptSave])
 
-  const setSaveSafe = useCallback((updater, opts = {}) => {
-    setSaveState(prev => {
-      const next = typeof updater === 'function' ? updater(prev) : updater
-      const expected = opts.force ? null : (prev.rev || 0)
-      const res = persistSave(next, { expectedRev: expected, force: !!opts.force })
-      if (!res.ok) {
-        if (res.stale && res.save) {
-          queueMicrotask(() => {
-            saveRev.current = res.save.rev || 0
-            setCity(cities[res.save.lastCity]?.id ?? 0)
-            setSaveNotice('Another tab updated this save. Reloaded the latest save; please retry your last action.')
-          })
-          return res.save
-        }
-        queueMicrotask(() => setSaveNotice('Could not save (storage full or blocked). Your last change was not saved.'))
-        return prev
-      }
-      queueMicrotask(() => setSaveNotice(null))
-      saveRev.current = res.save.rev || 0
-      return res.save
-    })
-  }, [])
+  // Commit outside React state updaters, which React may replay. Callers can
+  // now wait for a successful write before showing a receipt or promotion.
+  const setSaveSafe = useCallback((updater, expectedRev = currentSave.current.rev) => {
+    const prev = currentSave.current
+    const next = typeof updater === 'function' ? updater(prev) : updater
+    const res = persistSave({...next,rev:expectedRev}, {expectedRev})
+    if (res.ok) {
+      adoptSave(res.save)
+      setSaveNotice(null)
+      return true
+    }
+    if (res.stale) {
+      adoptSave(res.save)
+      setCity(cities[res.save.lastCity]?.id ?? 0)
+      setSaveNotice('Another tab changed this save. Your last action was not applied.')
+    } else setSaveNotice('Could not save. Storage is full or blocked. Free some space or allow storage and try again.')
+    return false
+  }, [adoptSave])
   useEffect(() => {
     const track = screen === 'route' ? (jobConfig?.urgency ? 'urgent' : 'route')
       : ['yard','mower','walk'].includes(screen) ? 'yard' : 'main'
@@ -203,11 +202,12 @@ export default function App() {
     setScreen('empire')
     if(result.late){setDailyResult('Dispatch incomplete. Try again for a recorded finish.');return}
     const moves=result.directions.length
-    setSaveSafe(current=>{
+    const saved = setSaveSafe(current=>{
       const token=activeCompanion(current)
       return {...current,companionMastery:{...current.companionMastery,[token]:rememberGame(current.companionMastery[token],{mode:'daily'})},
         dailyRecords:{...current.dailyRecords,[daily.day]:Math.min(moves,current.dailyRecords[daily.day]??moves)}}
     })
+    if(!saved){setDailyResult('Dispatch not saved. No result submitted.');return}
     setDailyResult(`Grove cleared in ${moves} stripes. Local result saved.`)
     setDailyPending(true)
     try {
@@ -251,10 +251,6 @@ export default function App() {
     }
     const late = !!result.late
     rewards.packPoints = !late && Number.isSafeInteger(result.points) && result.points > 0 ? result.points : 0
-    if(!late && !jobConfig.trial){
-      recordScore(jobConfig.type,result.points)
-      if(onlineRanks && profile().name)syncBoard(jobConfig.type,save.routeRecords).catch(()=>{})
-    }
     if (late) {
       rewards.coins = Math.round(rewards.coins * 0.5)
       rewards.xp = Math.round(rewards.xp * 0.6)
@@ -274,7 +270,6 @@ export default function App() {
     rewards.businessReceipt.collected+=recurring.bonus
     rewards.businessReceipt.profit+=recurring.bonus
     const businessUpdate = recordBusinessJob(save.business,id,rewards.businessReceipt)
-    if (onlineRanks && profile().name) syncBoard(BUSINESS_BOARD,undefined,businessTotals(businessUpdate.business).profit).catch(()=>{})
     rewards.revenue = rewards.businessReceipt.collected
     rewards.businessMilestones = businessUpdate.reached
     const bonus = dividend(save)
@@ -324,44 +319,40 @@ export default function App() {
     rewards.gearUnlocks = GEAR.filter(item=>item.level>save.level && item.level<=next.level)
     const promotedRank = careerRank(next.level)
     rewards.promotion = promotedRank !== careerRank(save.level) ? promotedRank : null
-    setLeveledUp(didLevel)
     if (didLevel) next = withPerkOffer(next)
-    setLastRewards(rewards)
-    setSaveSafe(next)
-    audio.coin()
-
-    const lines = [
-      ...(won ? buildLines(id === 19 ? 'olympia' : 'branch', { city: market.name }) : []),
-      ...(contract.completed ? buildLines('contract', { goal: contract.label, reward: contract.reward }) : []),
-    ]
-    if (won) audio.fanfare()
-    setScreen('results')
-    if (lines.length) setDialogue({ lines, key: 'dispatch' })
+    const commitJob = () => {
+      if (!setSaveSafe(next,save.rev)) {
+        setRetryJob(()=>currentSave.current.rev===save.rev ? commitJob : null)
+        setScreen('unsaved')
+        return
+      }
+      setRetryJob(null)
+      if(!late && !jobConfig.trial){
+        try { recordScore(jobConfig.type,result.points) }
+        catch { setSaveNotice('Dispatch saved. The local leaderboard could not be updated.') }
+        if(onlineRanks && profile().name)syncBoard(jobConfig.type,next.routeRecords).catch(()=>{})
+      }
+      if (onlineRanks && profile().name) syncBoard(BUSINESS_BOARD,undefined,businessTotals(businessUpdate.business).profit).catch(()=>{})
+      setLeveledUp(didLevel)
+      setLastRewards(rewards)
+      audio.coin()
+      const lines = [
+        ...(won ? buildLines(id === 19 ? 'olympia' : 'branch', { city: market.name }) : []),
+        ...(contract.completed ? buildLines('contract', { goal: contract.label, reward: contract.reward }) : []),
+      ]
+      if (won) audio.fanfare()
+      setScreen('results')
+      if (lines.length) setDialogue({ lines, key: 'dispatch' })
+    }
+    commitJob()
   }
 
   const buy = (id, def) => {
     const price = upgradeCost(def, save.upgrades[id] || 0)
-    const currentRev = save.rev || 0
     const res = buyUpgrade(save, id, def)
     if (res.ok) {
-      audio.coin()
-      setSaveState(prev => {
-        if ((prev.rev || 0) !== currentRev) {
-          setSaveNotice('Save changed in another tab. Reloaded latest save; please retry the upgrade.')
-          return readSavedGame() || prev
-        }
-        const fresh = buyUpgrade(prev, id, def)
-        if (!fresh.ok) { setSaveNotice('Upgrade could not be applied to the latest save.'); return prev }
-        const saved = persistSave(fresh.save, { expectedRev: prev.rev || 0 })
-        if (!saved.ok) {
-          if (saved.stale && saved.save) { setSaveNotice('Save changed in another tab. Reloaded latest save; please retry the upgrade.'); return saved.save }
-          setSaveNotice('Could not save upgrade (storage full or blocked). Coins were not spent.')
-          return prev
-        }
-        saveRev.current = saved.save.rev || 0
-        setSaveNotice(null)
-        return saved.save
-      })
+      if (setSaveSafe(res.save,save.rev)) audio.coin()
+      else audio.hurt()
     }
     else { audio.hurt(); setSaveNotice(res.reason === 'maxed' ? 'That upgrade is already maxed.' : res.reason === 'locked' ? 'That upgrade is locked.' : `Not enough coins (${price} needed).`) }
   }
@@ -376,13 +367,13 @@ export default function App() {
 
   const pickPerk = (id) => {
     audio.select()
-    if (id) setSaveSafe((s) => grantPerk(s, id))
+    if (id && !setSaveSafe((s) => grantPerk(s, id))) return
     setScreen(perkReturn)
   }
 
   const saveLesson = (next) => {
-    if (next.level <= save.level) { setSaveSafe(next); audio.coin(); return }
-    setSaveSafe(withPerkOffer(next))
+    if (next.level <= save.level) { if(setSaveSafe(next,save.rev)) audio.coin(); return }
+    if(!setSaveSafe(withPerkOffer(next),save.rev)) return
     audio.fanfare()
     setPerkReturn('academy')
     setScreen('perk')
@@ -390,9 +381,8 @@ export default function App() {
 
   const reset = () => {
     if (window.confirm('Reset all SCUPH SAFARI progress? This cannot be undone.')) {
-      localStorage.removeItem('scuph-safari-save-v1')
-      const fresh = loadSave()
-      setSaveSafe({ ...fresh, contract: makeContract(fresh, cities) })
+      const fresh = migrateSave({})
+      if(!setSaveSafe({ ...fresh, contract: makeContract(fresh, cities) },save.rev)) return
       setCity(0)
       setScreen('map')
       setLeveledUp(false)
@@ -414,11 +404,21 @@ export default function App() {
   }
 
   const playMode = (mode)=>{ setScreen('map'); if(open(save,city)) briefJob(mode) }
-  const screenIsGame = ['route','gate','yard','mower','walk','fetch','daily','results','perk','board-old','companion-world'].includes(screen)
+  const screenIsGame = ['route','gate','yard','mower','walk','fetch','daily','results','unsaved','perk','board-old','companion-world'].includes(screen)
   return (
     <div className="app">
       {screenIsGame ? (
         <>
+      {screen==='unsaved' && <div className="screen results-screen dispatch-results realm-bg realm-golden-acropolis">
+        <div className="results-card">
+          <h2>Dispatch not saved</h2>
+          <p role="alert">{saveNotice}</p>
+          <p>No rewards or penalties were applied.</p>
+          {retryJob && <button className="btn btn-primary" onClick={retryJob}>Retry save</button>}
+          <button className="ghost-btn" onClick={()=>{setRetryJob(null);setScreen('map')}}>Discard result &amp; return to Atlas</button>
+        </div>
+      </div>}
+      {saveNotice && ['perk','companion-world'].includes(screen) && <p role="alert" style={{position:'fixed',top:0,zIndex:9999,background:'#291d32',color:'white',padding:10,pointerEvents:'none'}}>{saveNotice}</p>}
       {screen==='daily'&&daily&&<MowerMaze city={daily.city} level={1} daily={daily} onFinish={finishDaily} onQuit={()=>setScreen('empire')}/>}
       {screen === 'companion-world' && <CompanionPlay
         tokenId={activeCompanion(save)}
@@ -499,14 +499,15 @@ export default function App() {
           onQuit={() => setScreen('map')} />
       )}
       {screen === 'results' && lastRewards && (
-        <Results rewards={lastRewards} save={save} leveledUp={leveledUp} needsPerk={leveledUp&&perkChoices.length>0} celebrate={!dialogue}
+        <Results rewards={lastRewards} save={save} saveNotice={saveNotice} leveledUp={leveledUp} needsPerk={leveledUp&&perkChoices.length>0} celebrate={!dialogue}
           onUpsell={(choice) => {
             if (!choice.accepted) return
-            setLastRewards(current => ({ ...current, coins: current.coins + choice.coins, xp: current.xp + choice.xp }))
             const next = advanceXp({ ...save, coins: save.coins + choice.coins }, choice.xp)
             const promoted = next.level > save.level
+            if(!setSaveSafe(promoted ? withPerkOffer(next) : next,save.rev)) return false
+            setLastRewards(current => ({ ...current, coins: current.coins + choice.coins, xp: current.xp + choice.xp }))
             if (promoted) setLeveledUp(true)
-            setSaveSafe(promoted ? withPerkOffer(next) : next)
+            return true
           }}
           onContinue={afterResults} onLocker={()=>setScreen('locker')} onBusiness={()=>setScreen('business')} onHeadquarters={()=>setScreen('empire')}
           onReplay={leveledUp&&perkChoices.length>0?undefined:()=>briefJob(jobConfig.type,jobConfig.lessonId)} />
@@ -519,7 +520,7 @@ export default function App() {
         <Shell save={save} screen={screen} setScreen={setScreen} onToggleSound={()=>audio.toggleMute()} muted={muted} notice={saveNotice}>
           {screen==='home' && <HomeScreen save={save} onSaveNotes={saveNotes} cityId={city} onPlay={(mode)=>{ if(open(save,city)) briefJob(mode); else setScreen('map') }} onNavigate={setScreen} onTrialChange={setTrials} />}
           {screen==='empire' && <EmpireScreen save={save} onDaily={playDaily} dailyResult={dailyResult} dailyPending={dailyPending}
-            onRestore={backup=>{const restored=migrateSave(backup);setSaveSafe(restored);setCity(cities[restored.lastCity]?.id??0);if(restored.perkChoices.length){setPerkReturn('empire');setScreen('perk')}}}
+            onRestore={backup=>{const restored=migrateSave(backup);if(!setSaveSafe(restored,save.rev))return;setCity(cities[restored.lastCity]?.id??0);if(restored.perkChoices.length){setPerkReturn('empire');setScreen('perk')}}}
             onLedger={()=>setScreen('business')} onMap={()=>setScreen('map')} onForge={()=>setScreen('locker')} onCrew={()=>setScreen('hub')}/>}
           {screen==='career' && <CareerScreen save={save} onLocker={()=>setScreen('locker')} onMap={()=>setScreen('map')} onBusiness={()=>setScreen('business')}/>}
           {screen==='business' && <BusinessScreen save={save} onMap={()=>setScreen('map')} onFame={()=>setScreen('fame')}/>}

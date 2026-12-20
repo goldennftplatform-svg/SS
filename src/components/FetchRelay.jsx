@@ -19,7 +19,9 @@ function Relic({ number, color = '#f5db65' }) {
   </g>
 }
 
-export default function FetchRelay({cityId=0,trial=false,onQuit,onFinish}){
+export default function FetchRelay({cityId=0,trial=false,upgrades={},onQuit,onFinish}){
+  const crewPoints = useRef(Math.max(0, Math.min(3, (Math.trunc(upgrades.crew) || 1) - 1)) * 15).current
+  const perRelic = 150 + crewPoints
   const limit=trial?TRIAL_RELAY_LIMIT:RELAY_LIMIT
   const chainWindow=trial?2.25:CHAIN_WINDOW
   const tipThreshold=trial?8:TIP_AT
@@ -45,7 +47,7 @@ export default function FetchRelay({cityId=0,trial=false,onQuit,onFinish}){
               game.lastDelivery=game.time
               if(linked) game.chainBonus+=CHAIN_POINTS
               audio.coin()
-              say(linked?`${game.chain}× relay chain! +${CHAIN_POINTS} pts`:`${names[i]} banked relic ${job.toy+1}. Chain window open!`)
+              say(linked?`${game.chain}× relay chain! +${perRelic + CHAIN_POINTS} pts`:`${names[i]} banked relic ${job.toy+1}. +${perRelic} pts. Chain window open!`)
             } else if(p.send(i,kennels[i])){
               job.back=true
               audio.select()
@@ -57,7 +59,7 @@ export default function FetchRelay({cityId=0,trial=false,onQuit,onFinish}){
           })
           if(game.bank.size===toys.length||game.time>=limit){
             const count=game.bank.size,late=count<toys.length,bonus=late?0:Math.max(0,Math.floor(limit-game.time))
-            finish.current({points:count*150+bonus*10+game.chainBonus + (game.crewBonus||0)*count*15,late,tip:bonus>=tipThreshold?25:0,performance:count/toys.length,mistakes:toys.length-count,serviceLabel:`${count}/${toys.length} relics fetched · ${Math.ceil(game.time)}s`});return
+            finish.current({points:count*perRelic+bonus*10+game.chainBonus,late,tip:bonus>=tipThreshold?25:0,performance:count/toys.length,mistakes:toys.length-count,serviceLabel:`${count}/${toys.length} relics fetched · ${Math.ceil(game.time)}s`});return
           }
         }
         if(game.started){game.elapsed+=dt;if(game.elapsed>=1/30){game.elapsed=0;paint(v=>v+1)}}
@@ -66,7 +68,7 @@ export default function FetchRelay({cityId=0,trial=false,onQuit,onFinish}){
       id=requestAnimationFrame(frame)
     }).catch(()=>{if(active)say('The park could not open. Return to the map and try again.')})
     return()=>{active=false;cancelAnimationFrame(id);park.current?.close();park.current=null}
-  },[game,limit,tipThreshold,chainWindow])
+  },[game,limit,tipThreshold,chainWindow,perRelic])
   const assigned=toys.map((_,n)=>game.jobs.findIndex(j=>j?.toy===n))
   const readyDog=game.jobs[dog]?game.jobs.findIndex(j=>!j):dog
   const chainTime=Math.max(0,chainWindow-(game.time-game.lastDelivery))
@@ -117,6 +119,6 @@ export default function FetchRelay({cityId=0,trial=false,onQuit,onFinish}){
       const state=banked?'Home':runner<0?'Field':game.jobs[runner].back?'Carried':'Marked'
       return <button key={i} disabled={!park.current||state!=='Field'||readyDog<0} data-state={state} aria-label={`Relic ${i+1}, ${state}`} onClick={()=>send(i)}><strong>{i+1}</strong><small>{state}</small></button>
     })}</div>
-    <p role="status">{status}</p><small>Bring six relics home in {limit}s. Link returns within {chainWindow}s for +{CHAIN_POINTS} points. Finish with {tipThreshold}s left for a tip.</small>
+    <p role="status">{status}</p><small>{perRelic} pts per relic{crewPoints>0?` (includes +${crewPoints} crew)`:''}. Bring six relics home in {limit}s. Link returns within {chainWindow}s for +{CHAIN_POINTS} points. Finish with {tipThreshold}s left for a tip.</small>
   </main></section>
 }
