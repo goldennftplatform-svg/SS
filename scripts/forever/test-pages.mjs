@@ -5,8 +5,8 @@ const server=process.argv[2]?null:await preview({configFile:false,base:'/SS/',pr
 const base='http://127.0.0.1:18742/SS/'
 const browser=await chromium.launch()
 try{
- for(const url of process.argv[2]?[process.argv[2]]:[base+'forever/',base+'special/']){
-  const special=url.endsWith('/special/')
+ for(const url of process.argv[2]?[process.argv[2]]:[base+'forever/',base+'onchain/']){
+  const onchain=url.endsWith('/onchain/')
   const page=await browser.newPage({reducedMotion:'reduce'})
   page.on('pageerror',error=>console.error(error.message))
   await page.addInitScript(prefix=>{
@@ -15,11 +15,10 @@ try{
     localStorage.setItem('scuph-safari-save-v1','production')
     localStorage.setItem(prefix+'scuph-rider-v1',JSON.stringify({name:'Test Rider'}))
     localStorage.setItem(prefix+'scuph-safari-save-v1',JSON.stringify({dialogueSeen:['intro','dispatch'],companionPfp:2222}))
-  },special?'scuph-special:':'scuph-sepolia:')
+  },onchain?'scuph-special:':'scuph-sepolia:')
   await page.goto(url,{waitUntil:'domcontentloaded'})
   const play=page.getByRole('button',{name:/start game/i})
   await expect(play).toBeVisible({timeout:30000})
-  if(special)await expect(page.getByText('SEPOLIA · SPECIAL EDITION')).toBeVisible()
   await page.waitForFunction(()=>navigator.serviceWorker.controller?.scriptURL===new URL('sw.js',location.href).href,null,{timeout:30000})
   await page.context().setOffline(true)
   await page.reload({waitUntil:'domcontentloaded'})

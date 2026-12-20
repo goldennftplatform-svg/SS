@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SC?PH SAFARI ? On-chain Edition</title>
+<style>
+  body{margin:0;min-height:100svh;display:grid;place-items:center;background:#15102e;color:#fff5df;text-align:center;font:17px/1.5 system-ui}
+  main{padding:24px;max-width:40rem} a,h1{color:#ffce81} .sub{opacity:.85;font-size:14px}
+</style>
+<main>
+  <h1>SC?PH SAFARI</h1>
+  <p><strong>On-chain Edition</strong></p>
+  <p id="status">Checking the verified on-chain release?</p>
+  <p class="sub">This is the latest sealed game cart recovered from Ethereum Sepolia. The live game is at <a href="../">SC?PH SAFARI</a>.</p>
+  <a href="https://sepolia.etherscan.io/address/0xe04443854EA853a21cdCBD0CD120B9289e798838">View the archive on Sepolia</a>
+</main>
+<script>
+;(async()=>{
+  try {
+    const response=await fetch('./release.bin')
+    if(!response.ok)throw Error('Release unavailable')
+    const bytes=await response.arrayBuffer()
+    const hash=new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))
+    const digest=Array.from(hash,x=>x.toString(16).padStart(2,'0')).join('')
+    if(digest!=='c765b79969c73a7d3fa9596b7f5159a1a6d3a48befe69a61b05d5b830973d7d6')throw Error('Integrity check failed')
+    const html=new TextDecoder().decode(bytes)
+    document.open()
+    document.write(html)
+    document.close()
+  }catch(error){
+    document.querySelector('#status').textContent=error.message+'. Reload to try again.'
+  }
+})()
+</script>
+</html>

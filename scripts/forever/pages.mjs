@@ -9,6 +9,10 @@ await copyFile(new URL('../../src/game/companionVoice.js',import.meta.url),new U
 await writeFile(new URL('release.bin',output),game)
 
 const snapshot=await readSepolia(process.env.SEPOLIA_READ_RPC,special)
-const destination=new URL('../../dist/special/',import.meta.url)
-await cp(new URL('./special/',import.meta.url),destination,{recursive:true})
+const destination=new URL('../../dist/onchain/',import.meta.url)
+await cp(new URL('./onchain/',import.meta.url),destination,{recursive:true})
 await writeFile(new URL('release.bin',destination),snapshot)
+
+// Back-compat: old "special" URL redirects to the single On-chain Edition.
+const specialDest=new URL('../../dist/special/',import.meta.url)
+await cp(new URL('./special/',import.meta.url),specialDest,{recursive:true})
