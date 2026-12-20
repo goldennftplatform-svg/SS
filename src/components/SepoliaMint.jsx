@@ -44,7 +44,8 @@ export default function SepoliaMint() {
   const tokenId = Number(number)
   const validId = Number.isInteger(tokenId) && tokenId >= 1 && tokenId <= SUPPLY
   const pet = petFor(validId ? tokenId : 1)
-  const provider = (options.find(entry => entry.id === chosen) ?? options[0])?.provider
+  const selected = options.find(entry => entry.id === chosen) ?? options[0]
+  const provider = selected?.provider
 
   useEffect(() => {
     function add(id, name, wallet) {
@@ -55,7 +56,8 @@ export default function SepoliaMint() {
     window.addEventListener('eip6963:announceProvider', announce)
     window.dispatchEvent(new Event('eip6963:requestProvider'))
     for (const [index, wallet] of (window.ethereum?.providers ?? [window.ethereum]).entries()) {
-      add(`extension-${index}`, `Browser wallet ${index + 1}`, wallet)
+      const name = walletKind(wallet)
+      add(`extension-${index}`, name === 'Ethereum wallet' ? `Browser wallet ${index + 1}` : name, wallet)
     }
     return () => window.removeEventListener('eip6963:announceProvider', announce)
   }, [])
@@ -76,7 +78,7 @@ export default function SepoliaMint() {
   }
 
   async function connect() {
-    if (!provider) throw Error('No Ethereum wallet detected. Open this page in MetaMask (or another Ethereum wallet browser) with the extension enabled. Phantom?s Solana wallet cannot pay Sepolia gas ? use an Ethereum wallet here.')
+    if (!provider) throw Error('Enable an Ethereum wallet extension or open this page in the MetaMask browser. Sepolia gas requires test ETH.')
     const address = await globalThis.TrixSepoliaWallet.connect(provider, undefined, report)
     setAccount(address); setRecipient(address); setPlan(null); setRow(null)
     report('Connected on Sepolia. Your connected wallet pays test gas.')
@@ -147,19 +149,20 @@ export default function SepoliaMint() {
     <p><strong>{pet.name}</strong> · {pet.breed.name}</p>
     <label>Companion # <input disabled={busy} type="number" min="1" max={SUPPLY} value={number} onChange={e=>{setNumber(e.target.value);setPlan(null);setRow(null);report('')}}/></label>
     <DepositCheckout petId={tokenId}/>
-    <h2>Operator wallet diagnostic</h2>
-    <p>This diagnostic sends a portrait inscription using Sepolia test gas. It does not mint an ERC-721 or grant ownership.</p>
+    <h2>Test a portrait on Ethereum Sepolia</h2>
+    <p><strong>SOL in Phantom and Sepolia test ETH in MetaMask?</strong> Choose MetaMask below. This test uses only Sepolia test ETH. Leave your SOL in Phantom.</p>
+    <p>The portrait inscription does not mint an ERC-721 or grant ownership.</p>
     <fieldset disabled={busy} style={{display:'grid', gap:12}}>
       <label>Simulated checkout <select value={currency} onChange={e=>{setCurrency(e.target.value);setPlan(null);setRow(null);report('')}}>
         <option value="SCUPH">{COMPANION_PRICE_LABEL} directly</option>
         <option value="SOL">Buy {COMPANION_PRICE_LABEL} with SOL</option>
       </select></label>
-      {options.length > 1 && <label>Wallet <select value={chosen || options[0].id} onChange={e=>{choose(e.target.value);setAccount('');setPlan(null);setRow(null);report('')}}>
+      {options.length > 1 && <label>Ethereum wallet for Sepolia gas <select value={chosen || options[0].id} onChange={e=>{choose(e.target.value);setAccount('');setRecipient('');setPlan(null);setRow(null);report('')}}>
         {options.map(item=><option key={item.id} value={item.id}>{item.name}</option>)}</select></label>}
+      {(provider?.isPhantom || /phantom/i.test(selected?.name)) && <p role="note"><strong>Phantom selected.</strong> This connects your Phantom Ethereum address (0x…). Your Solana account stays separate.</p>}
       <button className="primary-btn" onClick={()=>run(connect)}>Connect Ethereum gas wallet (Sepolia)</button>
       {account && <><small>Connected Ethereum wallet (Sepolia gas / 0x address): {account}</small>
-        {globalThis.ethereum?.isPhantom && <p role="alert" style={{color:'#ffb3a7'}}><strong>Phantom Ethereum mode detected.</strong> This is Phantom?s <strong>Ethereum 0x address</strong>, NOT your Phantom Solana address. If your Sepolia test ETH is in MetaMask, disconnect and connect MetaMask instead. Only continue here if you meant to use Phantom?s Ethereum address.</p>}
-        <label>Ethereum recipient (0x address that receives the art ? NOT a Solana address) <input style={{width:'100%'}} placeholder="0x... Ethereum address only" value={recipient} onChange={e=>{setRecipient(e.target.value);setPlan(null);setRow(null);report('')}}/></label>
+        <label>Ethereum recipient (0x address that receives the art) <input style={{width:'100%'}} placeholder="0x... Ethereum address only" value={recipient} onChange={e=>{setRecipient(e.target.value);setPlan(null);setRow(null);report('')}}/></label>
         <button className="ghost-btn" disabled={!validId} onClick={()=>run(review)}>Review gas &amp; recipient</button></>}
       {plan && <div><p>Simulated settlement: {plan.settlement.inputCurrency === 'SOL' ? 'SOL → ' : ''}{COMPANION_PRICE_LABEL} credited to treasury.</p>
         <p>#{pet.id} → {plan.tx.to}<br/>Gas tank: {ether(plan.balance)} Sepolia ETH<br/>Requested gas allowance: {ether(plan.maxCost)} Sepolia ETH</p>

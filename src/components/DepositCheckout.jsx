@@ -84,10 +84,10 @@ export default function DepositCheckout({ petId }) {
     finally { setBusy(false) }
   }
   return <section className="mint-panel" aria-label="Sponsored deposit checkout">
-    <h2>Deposit SOL · backend pays gas</h2>
-    <p>One devnet SOL transfer. No memo, swap screen, or ETH required from the buyer.</p>
+    <h2>Optional SOL deposit · Solana devnet</h2>
+    <p>Use Phantom’s Solana account only for a devnet SOL deposit. The sponsor pays Ethereum gas. Never send SOL to the Ethereum recipient.</p>
     {!endpoint ? <p>The deposit service isn’t connected to this site yet. No deposit address is being issued. You can still test the inscription below.</p>
-      : !order ? <><label>Ethereum recipient (0x address for delivery/receipt ? NOT your Solana address) <input value={recipient} onChange={e=>setRecipient(e.target.value)} placeholder="0x... Ethereum address"/></label>
+      : !order ? <><label>Ethereum recipient for delivery (0x address) <input value={recipient} onChange={e=>setRecipient(e.target.value)} placeholder="0x... Ethereum address"/></label>
         <button className="primary-btn" disabled={busy} onClick={open}>Get devnet SOL deposit address</button></>
       : <><p>Companion #{order.pet} → {order.recipient}</p><strong>{phases[order.state]}</strong>
         {order.state === 'awaiting_sol' && Date.now() < order.expires && <div>

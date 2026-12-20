@@ -4,7 +4,7 @@ import {writeFile,mkdir} from 'node:fs/promises'
 import {resolve} from 'node:path'
 import assert from 'node:assert/strict'
 
-const url=process.argv[3]||'https://goldennftplatform-svg.github.io/SS/special/?testmint=1'
+const url=process.argv[3]||'https://goldennftplatform-svg.github.io/SS/onchain/?testmint=1'
 const out=resolve(process.argv[2] || 'artifacts/portrait-rehearsal')
 await mkdir(out,{recursive:true})
 const browser=await chromium.launch()
@@ -101,7 +101,7 @@ try {
     rows.push({id,label,frame,...stats,reference,payload:'data:image/png;base64,'+png})
   }
   assert.equal(await page.evaluate(()=>mock.sent.length),ids.length)
-  const special=new URL(url).pathname.endsWith('/special/')
+  const special=new URL(url).pathname.endsWith('/onchain/')
   if(special){
     await page.evaluate(()=>{
       localStorage.setItem('scuph-special:scuph-rider-v1',JSON.stringify({name:'Cedar Fox'}))
@@ -110,7 +110,7 @@ try {
     await page.goto(new URL('./',url).href)
     await page.getByText('SEPOLIA · SPECIAL EDITION').waitFor()
     await click(/start game/i)
-    await click(/play mower maze/i)
+    await click(/mower maze/i)
     for(let step=0;step<20;step++){
       const move=page.getByRole('button',{name:step%2?/mow left/i:/mow right/i})
       if(i%2)await move.tap()
@@ -124,7 +124,7 @@ try {
     await click(/start game/i)
     assert.deepEqual(await read(),earned)
     assert.equal(await page.evaluate(()=>localStorage.getItem('scuph-safari-save-v1')),null)
-    await click(/play fetch relay/i)
+    await click(/fetch relay/i)
     await page.getByText(/195 pts per relic/).waitFor()
   }
   assert.deepEqual(errors,[])

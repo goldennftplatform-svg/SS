@@ -1,5 +1,31 @@
 import { test, expect } from '@playwright/test'
 
+test('Phantom guidance follows the chosen Ethereum provider and switching clears the old recipient', async ({ page }) => {
+  await page.addInitScript(() => {
+    const wallet = (flag, digit) => ({
+      [flag]: true,
+      async request({method}) {
+        if (method === 'eth_chainId') return '0xaa36a7'
+        if (['eth_requestAccounts','eth_accounts'].includes(method)) return ['0x'+digit.repeat(40)]
+        throw Error(method)
+      },
+    })
+    window.ethereum = {isPhantom:true, providers:[wallet('isPhantom','1'),wallet('isMetaMask','2')]}
+  })
+  await page.goto('/?testmint=1')
+  const connect = page.getByRole('button',{name:/Connect Ethereum gas wallet/})
+  const warning = page.getByText('Phantom selected.')
+  const recipient = page.getByLabel(/Ethereum recipient.*receives the art/)
+  await expect(warning).toBeVisible()
+  await connect.click()
+  await expect(recipient).toHaveValue('0x'+'1'.repeat(40))
+  await page.getByLabel('Ethereum wallet for Sepolia gas').selectOption({label:'MetaMask'})
+  await expect(warning).toHaveCount(0)
+  await expect(recipient).toHaveCount(0)
+  await connect.click()
+  await expect(recipient).toHaveValue('0x'+'2'.repeat(40))
+})
+
 test('TRIXmoji connects, switches to Sepolia and inscribes the selected art for a simulated SOL buy', async ({ page }) => {
   await page.addInitScript(() => {
     const address = '0x1111111111111111111111111111111111111111'

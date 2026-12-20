@@ -1,5 +1,5 @@
 const home=self.registration.scope
-const cacheName='scuph-safari:'+home+':c765b79969c73a7d'
+const cacheName='scuph-safari:'+home+':4d7cb074fd644bf1'
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache=await caches.open(cacheName)
   await cache.addAll([home,home+'release.bin'])
