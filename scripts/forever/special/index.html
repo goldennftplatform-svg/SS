@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCŪPH SAFARI · Sepolia Special Edition</title>
+<style>
+  body{margin:0;min-height:100svh;display:grid;place-items:center;background:#15102e;color:#fff5df;text-align:center;font:17px/1.5 system-ui}
+  main{padding:24px} a,h1{color:#ffce81}
+</style>
+<main>
+  <h1>SCŪPH SAFARI</h1>
+  <p id="status">Checking the Sepolia Special Edition…</p>
+  <a href="https://sepolia.etherscan.io/address/0x73ED74e09028F851C0C92513C646f422bA2c1Fc9">View the archive on Sepolia</a>
+</main>
+<script>
+;(async()=>{
+  try {
+    const response=await fetch('./release.bin')
+    if(!response.ok)throw Error('Release unavailable')
+    const bytes=await response.arrayBuffer()
+    const hash=new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))
+    const digest=Array.from(hash,x=>x.toString(16).padStart(2,'0')).join('')
+    if(digest!=='af6c0d8e02f38f371f9c1ff489ef32193620d94c0d2e5295d1b99241d5d263a8')throw Error('Integrity check failed')
+    const html=new TextDecoder().decode(bytes)
+    document.open()
+    document.write(html)
+    document.close()
+  }catch(error){
+    document.querySelector('#status').textContent=error.message+'. Reload to try again.'
+  }
+})()
+</script>
+</html>

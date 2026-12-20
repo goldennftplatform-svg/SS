@@ -81,7 +81,7 @@ export default function App() {
   useEffect(() => { audio.setLevel(save.level) }, [save.level])
   useEffect(() => {
     const onStorage = (e) => {
-      if (e.key !== saveStorageKey()) return
+      if (e.key !== (window.specialStorage?.prefix ?? '') + saveStorageKey()) return
       const latest = readSavedGame()
       if (!latest) return
       if (latest.rev > currentSave.current.rev) {

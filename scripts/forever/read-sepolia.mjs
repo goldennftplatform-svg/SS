@@ -1,17 +1,25 @@
 // Standalone recovery: Node built-ins only, no Git, wallet or local game files.
-// node scripts/forever/read-sepolia.mjs [--play | --stdout]
+// node scripts/forever/read-sepolia.mjs [--special] [--play | --stdout]
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
 import { createServer } from 'node:http'
 import { brotliDecompressSync } from 'node:zlib'
 import { pathToFileURL } from 'node:url'
 
-const root='0xFA2117C635E428FC45E7d991FE4530129581fe21'
-const seal='cff21947368b8c7a90e315422eb3f4b78bde752683609999753b4f41eb1ffe86'
-const release='26c65dbb0637057d6ce31cb27135e630b36ba3c7e9861aab2bfc8421d83e58a9'
+const original={
+  root:'0xFA2117C635E428FC45E7d991FE4530129581fe21',
+  seal:'cff21947368b8c7a90e315422eb3f4b78bde752683609999753b4f41eb1ffe86',
+  release:'26c65dbb0637057d6ce31cb27135e630b36ba3c7e9861aab2bfc8421d83e58a9',size:4062243
+}
+export const special={
+  root:'0x73ED74e09028F851C0C92513C646f422bA2c1Fc9',
+  seal:'70fda0cff9dcbd8b1414b024887c8ffa441b03ff8f1ad778ab9e8bca928d9f52',
+  release:'af6c0d8e02f38f371f9c1ff489ef32193620d94c0d2e5295d1b99241d5d263a8',size:4076907
+}
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex')
 
-export async function readSepolia(endpoint='https://sepolia.drpc.org'){
+export async function readSepolia(endpoint='https://sepolia.drpc.org',edition=original){
+  const {root,seal,release,size}=edition
   let id=0
   async function rpc(method,params=[]){
     const requestId=++id
@@ -38,7 +46,7 @@ export async function readSepolia(endpoint='https://sepolia.drpc.org'){
   assert.equal(version,1)
   assert.equal(codec,'br')
   assert.equal(sha256,release)
-  assert.equal(bytes,4062243)
+  assert.equal(bytes,size)
   assert.equal(chunks.length,39)
   assert.equal(new Set(chunks.map(c=>c.address.toLowerCase())).size,39)
   const parts=[]
@@ -55,7 +63,7 @@ export async function readSepolia(endpoint='https://sepolia.drpc.org'){
 }
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
-  const html=await readSepolia(process.env.SEPOLIA_READ_RPC)
+  const html=await readSepolia(process.env.SEPOLIA_READ_RPC,process.argv.includes('--special')?special:original)
   if(process.argv.includes('--stdout'))process.stdout.write(html)
   if(process.argv.includes('--play')){
     // Stable loopback origin keeps campaign saves across restarts.

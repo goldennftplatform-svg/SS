@@ -41,7 +41,7 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{
 self.addEventListener('message',e=>{if(e.data?.type==='scuph-update-check')e.waitUntil(self.registration.update())})
 self.addEventListener('fetch',e=>{
  if(e.request.method!=='GET'||!e.request.url.startsWith(self.registration.scope))return
-  if(e.request.url.startsWith(self.registration.scope+'api/')||e.request.url.startsWith(self.registration.scope+'forever/'))return
+  if(['api/','forever/','special/'].some(path=>e.request.url.startsWith(self.registration.scope+path)))return
  e.respondWith((async()=>{
    const c=await caches.open(cache)
    const key=e.request.mode==='navigate'?'./index.html':e.request

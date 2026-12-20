@@ -1,5 +1,6 @@
 node_modules/
 /artifacts/history-drafts/
+/artifacts/sepolia-special/
 dist/
 test-results/
 playwright-report/

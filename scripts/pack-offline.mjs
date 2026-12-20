@@ -34,6 +34,23 @@ page = page.replace(js[0], '').replace(css[0], () => `<style>${style}</style>`)
   .replace(/<link[^>]+https:\/\/fonts\.[^>]+>/g, '')
   .replace(/<link rel="(?:manifest|apple-touch-icon)"[^>]*>/g, '')
   .replace('</body>', () => `<!-- pixelfx reward artwork\n${effectsLicense}-->\n<script type="module">${code}</script></body>`)
-await mkdir('release', { recursive: true })
-await writeFile('release/SCUPH-SAFARI.html', page)
-console.log('Offline edition: release/SCUPH-SAFARI.html')
+const special=process.argv.includes('--special')
+const folder=special?'artifacts/sepolia-special':'release'
+if(special){
+  if(/https?:\/\/[^"'\s]+\.supabase\.co|eyJhbGciOi/.test(page))throw Error('Review embedded backend settings before sealing')
+  page=page.replace('<h2 id="boot-greeting">','<div style="color:#ffe0a2;font:700 13px system-ui;letter-spacing:2px;text-shadow:0 2px 3px #160d30">SEPOLIA · SPECIAL EDITION</div><h2 id="boot-greeting">')
+    .replaceAll(/\b(?:window\.)?localStorage\b/g,'window.specialStorage')
+    .replace('<head>',`<head><script>
+      const specialPrefix='scuph-special:'
+      window.specialStorage={
+        prefix:specialPrefix,
+        getItem:key=>localStorage.getItem(specialPrefix+key),
+        setItem:(key,value)=>localStorage.setItem(specialPrefix+key,value),
+        removeItem:key=>localStorage.removeItem(specialPrefix+key)
+      }
+    </script>`)
+  if(!page.includes('window.specialStorage=')||!page.includes('SPECIAL EDITION'))throw Error('Missing edition markers')
+}
+await mkdir(folder, { recursive: true })
+await writeFile(`${folder}/SCUPH-SAFARI.html`, page)
+console.log(`Offline edition: ${folder}/SCUPH-SAFARI.html`)

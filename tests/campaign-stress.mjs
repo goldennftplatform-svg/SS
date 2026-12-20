@@ -26,8 +26,10 @@ function solve({rows,initial}){
 
 const server=await preview({preview:{host:'127.0.0.1',port:4377,strictPort:true}})
 const browser=await chromium.launch()
-const url='http://127.0.0.1:4377/'
-const key='scuph-safari-save-v1'
+const special=process.argv.includes('--special')
+const url='http://127.0.0.1:4377/'+(special?'special/':'')
+const prefix=special?'scuph-special:':''
+const key=prefix+'scuph-safari-save-v1'
 async function run(mobile){
   const context=await browser.newContext(mobile?devices['Pixel 7']:{})
   const page=await context.newPage()
@@ -44,11 +46,11 @@ async function run(mobile){
     await page.locator('.dispatch-home').waitFor()
   }
   for(const {id,name} of cities){
-    await page.evaluate(({key,id})=>{
+    await page.evaluate(({key,id,prefix})=>{
       const save=id?JSON.parse(localStorage.getItem(key)):{level:50,dialogueSeen:['intro','dispatch']}
-      localStorage.setItem('scuph-rider-v1',JSON.stringify({name:'Test Fox'}))
+      localStorage.setItem(prefix+'scuph-rider-v1',JSON.stringify({name:'Test Fox'}))
       localStorage.setItem(key,JSON.stringify({...save,lastCity:id,companionPfp:id%2?2222:1}))
-    },{key,id})
+    },{key,id,prefix})
     await start()
     await page.getByRole('button',{name:/play mower maze/i}).click()
     const path=solve(campaignLawn(id))
