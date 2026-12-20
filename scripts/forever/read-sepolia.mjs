@@ -12,9 +12,9 @@ const original={
   release:'26c65dbb0637057d6ce31cb27135e630b36ba3c7e9861aab2bfc8421d83e58a9',size:4062243
 }
 export const special={
-  root:'0x73ED74e09028F851C0C92513C646f422bA2c1Fc9',
-  seal:'70fda0cff9dcbd8b1414b024887c8ffa441b03ff8f1ad778ab9e8bca928d9f52',
-  release:'af6c0d8e02f38f371f9c1ff489ef32193620d94c0d2e5295d1b99241d5d263a8',size:4076907
+  root:'0xe04443854EA853a21cdCBD0CD120B9289e798838',
+  seal:'d5a0a4109e89b59c964eba7c45cf41fd7be1c4d6575aabf05bb42a21eb45624a',
+  release:'c765b79969c73a7d3fa9596b7f5159a1a6d3a48befe69a61b05d5b830973d7d6',size:4077254
 }
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex')
 

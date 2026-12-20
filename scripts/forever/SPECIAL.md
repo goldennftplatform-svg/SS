@@ -8,10 +8,10 @@ The archive includes the corrected dusk cliff, all five bag tiers, crew scoring,
 
 From the game directory, run `node scripts/forever/read-sepolia.mjs --special --play` with Node 22. This reads the manifest and 39 chunks at a single block, verifies their digests, decompresses and verifies the HTML, then serves it on loopback. Set `SEPOLIA_READ_RPC` for another Sepolia endpoint. Omit `--special` for the original release.
 
-- [Manifest](https://sepolia.etherscan.io/address/0x73ED74e09028F851C0C92513C646f422bA2c1Fc9)
-- Manifest SHA-256: `70fda0cff9dcbd8b1414b024887c8ffa441b03ff8f1ad778ab9e8bca928d9f52`
-- [Standalone HTML bytes](https://goldennftplatform-svg.github.io/SS/special/release.bin): 4,076,907 bytes; SHA-256 `af6c0d8e02f38f371f9c1ff489ef32193620d94c0d2e5295d1b99241d5d263a8`
-- Brotli: 924,329 bytes; SHA-256 `2bcfa64428cd1c69829fcc11e6709a0cc76d966df73323a40f09253a9db4b467`
+- [Manifest](https://sepolia.etherscan.io/address/0xe04443854EA853a21cdCBD0CD120B9289e798838)
+- Manifest SHA-256: `d5a0a4109e89b59c964eba7c45cf41fd7be1c4d6575aabf05bb42a21eb45624a`
+- [Standalone HTML bytes](https://goldennftplatform-svg.github.io/SS/special/release.bin): 4,077,254 bytes; SHA-256 `c765b79969c73a7d3fa9596b7f5159a1a6d3a48befe69a61b05d5b830973d7d6`
+- Brotli: 925,506 bytes; SHA-256 `02f9f62153300bfa732b72930db7dd864e46fa97658cfcdf516513996f0f438a`
 
 ## Repeat the browser rehearsal
 
