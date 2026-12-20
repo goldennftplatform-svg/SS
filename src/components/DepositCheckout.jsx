@@ -87,11 +87,11 @@ export default function DepositCheckout({ petId }) {
     <h2>Deposit SOL · backend pays gas</h2>
     <p>One devnet SOL transfer. No memo, swap screen, or ETH required from the buyer.</p>
     {!endpoint ? <p>The deposit service isn’t connected to this site yet. No deposit address is being issued. You can still test the inscription below.</p>
-      : !order ? <><label>Ethereum recipient <input value={recipient} onChange={e=>setRecipient(e.target.value)}/></label>
-        <button className="primary-btn" disabled={busy} onClick={open}>Get devnet deposit address</button></>
+      : !order ? <><label>Ethereum recipient (0x address for delivery/receipt ? NOT your Solana address) <input value={recipient} onChange={e=>setRecipient(e.target.value)} placeholder="0x... Ethereum address"/></label>
+        <button className="primary-btn" disabled={busy} onClick={open}>Get devnet SOL deposit address</button></>
       : <><p>Companion #{order.pet} → {order.recipient}</p><strong>{phases[order.state]}</strong>
         {order.state === 'awaiting_sol' && Date.now() < order.expires && <div>
-          <p>Send exactly <b>{order.lamports / 1e9} SOL on Solana devnet only</b> before {new Date(order.expires).toLocaleTimeString()}.</p>
+          <p>Send exactly <b>{order.lamports / 1e9} SOL on Solana devnet only</b> (from Phantom/Solflare Solana wallet) before {new Date(order.expires).toLocaleTimeString()}. <strong>Do NOT send SOL to an 0x address. Do NOT send ETH here.</strong></p>
           <code>{order.deposit}</code> <button onClick={()=>navigator.clipboard.writeText(order.deposit).then(()=>setMessage('Address copied.'),()=>setMessage('Select and copy the address above.'))}>Copy address</button>
         </div>}
         {order.hash && <a href={`https://sepolia.etherscan.io/tx/${order.hash}`}> View Sepolia transaction</a>}

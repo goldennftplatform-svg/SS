@@ -49,7 +49,7 @@ try {
   await page.goto(url)
   if(wallets>1)await page.getByLabel('Simulated checkout').selectOption(i%2?'SOL':'SCUPH')
   const click=name=>page.getByRole('button',{name}).click()
-  await click(/connect test gas wallet/i)
+  await click(/connect ethereum gas wallet/i)
   const rows=[]
   const ids=Array.from({length:wallets===1?4:10},(_,j)=>[1,501,502,2222][i*10+j]??(i*10+j-2))
   for(const id of ids){
