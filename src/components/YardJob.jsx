@@ -313,7 +313,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
     if (phaseLockRef.current || finishedRef.current) return
     const p = playerRef.current
     const cur = objectsRef.current
-    const radius = PICKUP_RADIUS + (companionMode ? 2.5 : 0) + (specialActive ? 4 : 0) + (hasPerk('magnet-bag') ? 1.5 : 0)
+    const radius = PICKUP_RADIUS + (companionMode ? 2.5 : 0) + (specialActive ? 4 : 0) + (hasPerk('magnet-bag') ? 1.5 : 0) + (upgrades.scoop || 0) * 0.7
     const phase = phaseRef.current
     let changed = false
     let points = 0

@@ -13,6 +13,8 @@ export const SAVE_VERSION = 4
 
 export const defaultSave = () => ({
   saveVersion: SAVE_VERSION,
+  rev: 0,
+  updatedAt: 0,
   coins: 120,
   bones: 0,
   xp: 0,
@@ -79,6 +81,8 @@ export function migrateSave(raw){
     fieldwork: { ...base.fieldwork, ...s.fieldwork },
   }
   // normalize known fields
+  merged.rev = Math.max(0, Math.floor(Number(s.rev ?? merged.rev) || 0))
+  merged.updatedAt = Math.max(0, Math.floor(Number(s.updatedAt ?? merged.updatedAt) || 0))
   merged.level = Math.min(MAX_LEVEL, Math.max(1, Math.floor(Number(merged.level))||1))
   merged.gearMarks = normalizeGearMarks(s.gearMarks)
   merged.packPoints = initialPackPoints(s)
@@ -140,10 +144,45 @@ export function loadSave() {
   }
 }
 
-export function persistSave(save) {
+export function stampSave(save) {
+  const next = migrateSave(save)
+  next.rev = Math.max(0, Math.floor(Number(next.rev) || 0)) + 1
+  next.updatedAt = Date.now()
+  return next
+}
+
+export function persistSave(save, { expectedRev = null, force = false } = {}) {
+  const next = stampSave(save)
   try {
-    localStorage.setItem(SAVE_KEY, JSON.stringify(migrateSave(save)))
-  } catch { /* storage disabled - game still works in memory */ }
+    const raw = localStorage.getItem(SAVE_KEY)
+    if (raw && !force) {
+      const stored = migrateSave(JSON.parse(raw))
+      const storedRev = Math.max(0, Math.floor(Number(stored.rev) || 0))
+      if (expectedRev != null && storedRev !== expectedRev) {
+        return { ok: false, stale: true, save: stored, error: new Error('stale-save') }
+      }
+      // If caller didn't pass expectedRev (legacy), still block obvious regressions.
+      if (expectedRev == null && storedRev > 0 && Math.max(0, Number(next.rev) || 0) <= storedRev) {
+        next.rev = storedRev + 1
+      }
+    }
+    localStorage.setItem(SAVE_KEY, JSON.stringify(next))
+    return { ok: true, save: next }
+  } catch (error) {
+    return { ok: false, save: next, error }
+  }
+}
+
+export function saveStorageKey() { return SAVE_KEY }
+
+export function readSavedGame() {
+  try {
+    const raw = localStorage.getItem(SAVE_KEY)
+    if (!raw) return null
+    return migrateSave(JSON.parse(raw))
+  } catch {
+    return null
+  }
 }
 
 export function characterById(id) {
@@ -181,26 +220,28 @@ export function advanceXp(next, amount) {
   return next
 }
 
-export function scoreRoute({ performance, urgency = false, character, mistakes = 0 }) {
+export function scoreRoute({ performance, urgency = false, character, mistakes = 0, upgrades = {} }) {
   const stars = performance >= 0.93 ? 3 : performance >= 0.68 ? 2 : 1
   const baseCoins = Math.round(35 + performance * 70)
   const coinMult = urgency ? 2 : 1
-  const coins = Math.round(baseCoins * coinMult + (character?.perkEffect?.waveTips ? 10 : 0))
+  const serviceBonus = 1 + Math.min(0.20, Math.max(0, upgrades.service || 0) * 0.04)
+  const coins = Math.round((baseCoins * coinMult + (character?.perkEffect?.waveTips ? 10 : 0)) * serviceBonus)
   const xp = Math.round(30 + performance * 55)
   const bones = stars === 3 ? 1 : 0
   const repDelta = +((stars - 2) * 0.12 - Math.min(0.15, mistakes * 0.03)).toFixed(2)
-  const revenue = urgency ? 90 : Math.round(35 + performance * 50)
+  const revenue = Math.round((urgency ? 90 : Math.round(35 + performance * 50)) * serviceBonus)
   return { stars, coins, xp, bones, repDelta, revenue }
 }
 
-export function scoreYardJob({ performance, character, perks = [], mistakes = 0 }) {
+export function scoreYardJob({ performance, character, perks = [], mistakes = 0, upgrades = {} }) {
   const stars = performance >= 0.93 ? 3 : performance >= 0.68 ? 2 : 1
   const perkBonus = perks.length * 0.05
-  const coins = Math.round((50 + performance * 85) * (1 + perkBonus))
+  const serviceBonus = 1 + Math.min(0.20, Math.max(0, upgrades.service || 0) * 0.04)
+  const coins = Math.round((50 + performance * 85) * (1 + perkBonus) * serviceBonus)
   const xp = Math.round(45 + performance * 70)
   const bones = stars === 3 ? 2 : stars === 2 ? 1 : 0
   const repDelta = +((stars - 2) * 0.15 - Math.min(0.15, mistakes * 0.03)).toFixed(2)
-  const revenue = Math.round(60 + performance * 95)
+  const revenue = Math.round((60 + performance * 95) * serviceBonus)
   return { stars, coins, xp, bones, repDelta, revenue, yard: true }
 }
 

@@ -49,7 +49,7 @@ async function run(mobile) {
   for(let i=0;i<20;i++)await click(i%2?/mow left/i:/mow right/i)
   await page.locator('.rewards-grid').waitFor()
   const earned=await read()
-  check('one receipt',earned.routesCompleted===before.routesCompleted+1)
+  check('one receipt', (earned.routesCompleted||0) === ((before.routesCompleted||0)+1), {before:before.routesCompleted, after:earned.routesCompleted})
   const loss=await page.locator('.results-sub').innerText()
   check('loss text matches zero regulars',!/lost a regular/i.test(loss) && /\+0 regulars/i.test(loss) && earned.territories[0]===0)
   const dialog=page.getByRole('dialog')

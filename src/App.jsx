@@ -39,7 +39,7 @@ import { updateRecurringContract } from './game/contracts.js'
 import { FIELDWORK } from './data/fieldwork.js'
 import { cities, open, owned, count, expand, dividend, canvass, neighbors } from './game/region.js'
 import {
-  loadSave, migrateSave, persistSave, applyRewards, buyUpgrade, scoreRoute, scoreYardJob, characterById,
+  loadSave, migrateSave, persistSave, readSavedGame, saveStorageKey, applyRewards, buyUpgrade, upgradeCost, scoreRoute, scoreYardJob, characterById,
   grantPerk, rollPerkChoices, makeContract, updateContract, logEvent, markDialogue, advanceXp,
 } from './game/engine.js'
 
@@ -50,7 +50,7 @@ function withPerkOffer(next) {
 
 export default function App() {
   const [companionLevel, setCompanionLevel] = useState('classic')
-  const [save, setSave] = useState(() => {
+  const [save, setSaveState] = useState(() => {
     const s = loadSave()
     return s.contract ? s : { ...s, contract: makeContract(s, cities) }
   })
@@ -67,12 +67,52 @@ export default function App() {
   const [dialogue, setDialogue] = useState(null)
   const [callout, setCallout] = useState(null)
   const [muted, setMuted] = useState(audio.muted)
+  const [saveNotice, setSaveNotice] = useState(null)
   const afterDialogue = useRef(null)
   const lastCallout = useRef(0)
+  const saveRev = useRef(save.rev || 0)
+  useEffect(()=>{ saveRev.current = Math.max(0, Number(save.rev)||0) },[save.rev])
 
-  useEffect(() => { persistSave(save) }, [save])
   useEffect(() => audio.onChange(setMuted), [])
   useEffect(() => { audio.setLevel(save.level) }, [save.level])
+  useEffect(() => {
+    const onStorage = (e) => {
+      if (e.key !== saveStorageKey()) return
+      const latest = readSavedGame()
+      if (!latest) return
+      if ((latest.rev || 0) > (saveRev.current || 0)) {
+        saveRev.current = latest.rev || 0
+        setSaveSafe(latest)
+        setCity(cities[latest.lastCity]?.id ?? 0)
+        setSaveNotice('Another tab updated this save. Loaded the latest save.')
+      }
+    }
+    window.addEventListener('storage', onStorage)
+    return () => window.removeEventListener('storage', onStorage)
+  }, [])
+
+  const setSaveSafe = useCallback((updater, opts = {}) => {
+    setSaveState(prev => {
+      const next = typeof updater === 'function' ? updater(prev) : updater
+      const expected = opts.force ? null : (prev.rev || 0)
+      const res = persistSave(next, { expectedRev: expected, force: !!opts.force })
+      if (!res.ok) {
+        if (res.stale && res.save) {
+          queueMicrotask(() => {
+            saveRev.current = res.save.rev || 0
+            setCity(cities[res.save.lastCity]?.id ?? 0)
+            setSaveNotice('Another tab updated this save. Reloaded the latest save; please retry your last action.')
+          })
+          return res.save
+        }
+        queueMicrotask(() => setSaveNotice('Could not save (storage full or blocked). Your last change was not saved.'))
+        return prev
+      }
+      queueMicrotask(() => setSaveNotice(null))
+      saveRev.current = res.save.rev || 0
+      return res.save
+    })
+  }, [])
   useEffect(() => {
     const track = screen === 'route' ? (jobConfig?.urgency ? 'urgent' : 'route')
       : ['yard','mower','walk'].includes(screen) ? 'yard' : 'main'
@@ -97,7 +137,7 @@ export default function App() {
   useEffect(() => {
     if (perkChoices.length || challenge() || save.dialogueSeen?.includes('intro')) return
     showDialogue('intro', {}, () => {
-      setSave((s) => markDialogue(s, 'intro'))
+      setSaveSafe((s) => markDialogue(s, 'intro'))
       setScreen('map')
     })
   }, []) // eslint-disable-line react-hooks/exhaustive-deps
@@ -116,20 +156,20 @@ export default function App() {
       ...buildLines('routeStart', {}),
     ]
     afterDialogue.current = () => {
-      setSave((s) => markDialogue(s, 'dispatch'))
+      setSaveSafe((s) => markDialogue(s, 'dispatch'))
       setScreen('route')
     }
     setDialogue({ lines, key: 'dispatch' })
   }
 
-  const setTrials = (enabled) => setSave(current => ({
+  const setTrials = (enabled) => setSaveSafe(current => ({
     ...current, settings: { ...current.settings, trials: enabled },
   }))
 
   const equipGear = (slot, id) => {
     if (slot !== 'hat' && slot !== 'tool') return
     audio.select()
-    setSave(current => {
+    setSaveSafe(current => {
       const item = gearForSlot(id, slot, current.level)
       if (id !== null && !item) return current
       return { ...current, gear: { ...current.gear, [slot]: item?.id ?? null } }
@@ -139,16 +179,16 @@ export default function App() {
   const equipCompanion = (tokenId) => {
     const id = Math.max(1, Math.min(2222, Math.trunc(Number(tokenId) || 1)))
     audio.select()
-    setSave(current => ({ ...current, companionPfp: id }))
+    setSaveSafe(current => ({ ...current, companionPfp: id }))
   }
 
-  const saveNotes=(id,notes)=>setSave(current=>({
+  const saveNotes=(id,notes)=>setSaveSafe(current=>({
     ...current,companionMastery:{...current.companionMastery,[id]:{...current.companionMastery[id],notes}},
   }))
 
   const openGearPack = (itemId, packId, currency) => {
     audio.coin()
-    setSave(current=>buyGearPack(current,itemId,packId,currency))
+    setSaveSafe(current=>buyGearPack(current,itemId,packId,currency))
   }
 
   const playDaily = (dispatch) => {
@@ -163,7 +203,7 @@ export default function App() {
     setScreen('empire')
     if(result.late){setDailyResult('Dispatch incomplete. Try again for a recorded finish.');return}
     const moves=result.directions.length
-    setSave(current=>{
+    setSaveSafe(current=>{
       const token=activeCompanion(current)
       return {...current,companionMastery:{...current.companionMastery,[token]:rememberGame(current.companionMastery[token],{mode:'daily'})},
         dailyRecords:{...current.dailyRecords,[daily.day]:Math.min(moves,current.dailyRecords[daily.day]??moves)}}
@@ -179,7 +219,7 @@ export default function App() {
   }
 
   const completeJob = (result, scorer) => {
-    const rewards = scorer(result)
+    const rewards = scorer({ ...result, upgrades: save.upgrades })
     // Several modes share the yard scoring formula, but only a refresh counts as a perfect yard.
     rewards.yardRefresh = jobConfig.type==='yard' && !result.late
     if (!result.late && rewards.stars >= 2) {
@@ -287,7 +327,7 @@ export default function App() {
     setLeveledUp(didLevel)
     if (didLevel) next = withPerkOffer(next)
     setLastRewards(rewards)
-    setSave(next)
+    setSaveSafe(next)
     audio.coin()
 
     const lines = [
@@ -300,9 +340,30 @@ export default function App() {
   }
 
   const buy = (id, def) => {
+    const price = upgradeCost(def, save.upgrades[id] || 0)
+    const currentRev = save.rev || 0
     const res = buyUpgrade(save, id, def)
-    if (res.ok) { audio.coin(); setSave(res.save) }
-    else audio.hurt()
+    if (res.ok) {
+      audio.coin()
+      setSaveState(prev => {
+        if ((prev.rev || 0) !== currentRev) {
+          setSaveNotice('Save changed in another tab. Reloaded latest save; please retry the upgrade.')
+          return readSavedGame() || prev
+        }
+        const fresh = buyUpgrade(prev, id, def)
+        if (!fresh.ok) { setSaveNotice('Upgrade could not be applied to the latest save.'); return prev }
+        const saved = persistSave(fresh.save, { expectedRev: prev.rev || 0 })
+        if (!saved.ok) {
+          if (saved.stale && saved.save) { setSaveNotice('Save changed in another tab. Reloaded latest save; please retry the upgrade.'); return saved.save }
+          setSaveNotice('Could not save upgrade (storage full or blocked). Coins were not spent.')
+          return prev
+        }
+        saveRev.current = saved.save.rev || 0
+        setSaveNotice(null)
+        return saved.save
+      })
+    }
+    else { audio.hurt(); setSaveNotice(res.reason === 'maxed' ? 'That upgrade is already maxed.' : res.reason === 'locked' ? 'That upgrade is locked.' : `Not enough coins (${price} needed).`) }
   }
 
   const afterResults = () => {
@@ -315,13 +376,13 @@ export default function App() {
 
   const pickPerk = (id) => {
     audio.select()
-    if (id) setSave((s) => grantPerk(s, id))
+    if (id) setSaveSafe((s) => grantPerk(s, id))
     setScreen(perkReturn)
   }
 
   const saveLesson = (next) => {
-    if (next.level <= save.level) { setSave(next); audio.coin(); return }
-    setSave(withPerkOffer(next))
+    if (next.level <= save.level) { setSaveSafe(next); audio.coin(); return }
+    setSaveSafe(withPerkOffer(next))
     audio.fanfare()
     setPerkReturn('academy')
     setScreen('perk')
@@ -331,7 +392,7 @@ export default function App() {
     if (window.confirm('Reset all SCUPH SAFARI progress? This cannot be undone.')) {
       localStorage.removeItem('scuph-safari-save-v1')
       const fresh = loadSave()
-      setSave({ ...fresh, contract: makeContract(fresh, cities) })
+      setSaveSafe({ ...fresh, contract: makeContract(fresh, cities) })
       setCity(0)
       setScreen('map')
       setLeveledUp(false)
@@ -367,7 +428,7 @@ export default function App() {
         masteryLevel={save.companionMastery[activeCompanion(save)]?.level || 1}
         parkPerks={save.parkPerks}
         onQuit={() => setScreen('token')}
-        onFinish={result => setSave(current => {
+        onFinish={result => setSaveSafe(current => {
           const perkReward = result.parkPerkReward || {}
           const previousPerks = current.parkPerks || { spins: 0, pity: 0, claimed: [] }
           const wonPerk = result.parkPerk
@@ -425,8 +486,8 @@ export default function App() {
       {screen==='mower' && <MowerMaze city={jobConfig.city} cityId={jobConfig.city} level={save.level} trial={jobConfig.trial} onQuit={()=>setScreen('map')} onFinish={result=>{
         completeJob({...result,points:result.servicePoints,tip:!result.late && result.servicePoints>=1200?25:0},scoreYardJob)
       }}/>}
-      {screen==='walk' && <PackWalk level={save.level} cityId={jobConfig.city} market={cities[jobConfig.city].name} trial={jobConfig.trial} onQuit={()=>setScreen('map')} onFinish={r=>completeJob(r,scoreRoute)}/>}
-      {screen==='fetch' && <FetchRelay cityId={jobConfig.city} trial={jobConfig.trial} onQuit={()=>setScreen('map')} onFinish={r=>completeJob(r,scoreRoute)}/>}
+      {screen==='walk' && <PackWalk level={save.level} cityId={jobConfig.city} market={cities[jobConfig.city].name} trial={jobConfig.trial} upgrades={save.upgrades} onQuit={()=>setScreen('map')} onFinish={r=>completeJob(r,scoreRoute)}/>}
+      {screen==='fetch' && <FetchRelay market={cities[jobConfig.city].name} cityId={jobConfig.city} trial={jobConfig.trial} upgrades={save.upgrades} onQuit={()=>setScreen('map')} onFinish={r=>completeJob(r,scoreRoute)}/>}
       {screen === 'yard' && jobConfig && (
         <YardJob market={cities[jobConfig.city].name} cityId={jobConfig.city} characterId={save.activeCharacter} gear={save.gear} gearMarks={save.gearMarks} perks={save.perks} upgrades={save.upgrades} level={save.level}
           scoopOnly={jobConfig.type !== 'yard'} rush={jobConfig.urgency} trial={jobConfig.trial} delay={jobConfig.ride.delay} ridePoints={jobConfig.ride.points} onCallout={calloutLine}
@@ -445,7 +506,7 @@ export default function App() {
             const next = advanceXp({ ...save, coins: save.coins + choice.coins }, choice.xp)
             const promoted = next.level > save.level
             if (promoted) setLeveledUp(true)
-            setSave(promoted ? withPerkOffer(next) : next)
+            setSaveSafe(promoted ? withPerkOffer(next) : next)
           }}
           onContinue={afterResults} onLocker={()=>setScreen('locker')} onBusiness={()=>setScreen('business')} onHeadquarters={()=>setScreen('empire')}
           onReplay={leveledUp&&perkChoices.length>0?undefined:()=>briefJob(jobConfig.type,jobConfig.lessonId)} />
@@ -455,20 +516,20 @@ export default function App() {
       )}
         </>
       ) : (
-        <Shell save={save} screen={screen} setScreen={setScreen} onToggleSound={()=>audio.toggleMute()} muted={muted}>
+        <Shell save={save} screen={screen} setScreen={setScreen} onToggleSound={()=>audio.toggleMute()} muted={muted} notice={saveNotice}>
           {screen==='home' && <HomeScreen save={save} onSaveNotes={saveNotes} cityId={city} onPlay={(mode)=>{ if(open(save,city)) briefJob(mode); else setScreen('map') }} onNavigate={setScreen} onTrialChange={setTrials} />}
           {screen==='empire' && <EmpireScreen save={save} onDaily={playDaily} dailyResult={dailyResult} dailyPending={dailyPending}
-            onRestore={backup=>{const restored=migrateSave(backup);setSave(restored);setCity(cities[restored.lastCity]?.id??0);if(restored.perkChoices.length){setPerkReturn('empire');setScreen('perk')}}}
+            onRestore={backup=>{const restored=migrateSave(backup);setSaveSafe(restored);setCity(cities[restored.lastCity]?.id??0);if(restored.perkChoices.length){setPerkReturn('empire');setScreen('perk')}}}
             onLedger={()=>setScreen('business')} onMap={()=>setScreen('map')} onForge={()=>setScreen('locker')} onCrew={()=>setScreen('hub')}/>}
           {screen==='career' && <CareerScreen save={save} onLocker={()=>setScreen('locker')} onMap={()=>setScreen('map')} onBusiness={()=>setScreen('business')}/>}
           {screen==='business' && <BusinessScreen save={save} onMap={()=>setScreen('map')} onFame={()=>setScreen('fame')}/>}
-          {screen==='map' && <Region save={save} id={city} select={(i)=>{audio.tap(); setCity(i)}} onHQ={()=>setScreen('empire')} onBoard={()=>setScreen('fame')} onAcademy={()=>setScreen('academy')} onBusiness={()=>setScreen('business')} onFlyer={()=>{audio.tap(); setSave(s=>canvass(s,city))}} onJob={briefJob} onShowDialogue={showDialogue} onTrialChange={setTrials} {...gameProps} />}
-           {(screen==='characters'||screen==='locker') && <CharactersScreen save={save} lockerFirst={screen==='locker'} onEquip={equipGear} onBuyPack={openGearPack} onEquipCompanion={equipCompanion} onSelect={(id)=>{audio.select(); setSave(s=>({...s,activeCharacter:id}))}} />}
+          {screen==='map' && <Region save={save} id={city} select={(i)=>{audio.tap(); setCity(i)}} onHQ={()=>setScreen('empire')} onBoard={()=>setScreen('fame')} onAcademy={()=>setScreen('academy')} onBusiness={()=>setScreen('business')} onFlyer={()=>{audio.tap(); setSaveSafe(s=>canvass(s,city))}} onJob={briefJob} onShowDialogue={showDialogue} onTrialChange={setTrials} {...gameProps} />}
+           {(screen==='characters'||screen==='locker') && <CharactersScreen save={save} lockerFirst={screen==='locker'} onEquip={equipGear} onBuyPack={openGearPack} onEquipCompanion={equipCompanion} onSelect={(id)=>{audio.select(); setSaveSafe(s=>({...s,activeCharacter:id}))}} />}
           {screen==='academy' && <AcademyScreen save={save} onSave={saveLesson} onMap={()=>setScreen('map')} onPractice={briefJob} />}
           {screen==='community' && <CommunityScreen save={save} onFame={()=>setScreen('fame')} />}
           {screen==='fame' && <FameScreen save={save} onPlay={playMode} onBusiness={()=>setScreen('business')} onRanked={()=>setScreen('empire')} />}
             {screen==='token' && <TokenScreen save={save} onSaveNotes={saveNotes} onEquip={equipCompanion} onPlayWorld={level => { setCompanionLevel(level); setScreen('companion-world') }} />}
-           {screen==='hub' && <Hub save={save} onMap={()=>setScreen('home')} onBuyUpgrade={buy} onSelectCharacter={(id)=>{audio.select(); setSave(s=>({...s,activeCharacter:id}))}} onEquipCompanion={equipCompanion} onReset={reset} />}
+           {screen==='hub' && <Hub save={save} onMap={()=>setScreen('map')} onBuyUpgrade={buy} onSelectCharacter={(id)=>{audio.select(); setSaveSafe(s=>({...s,activeCharacter:id}))}} onEquipCompanion={equipCompanion} onReset={reset} />}
           {screen==='board' && <RiderBoard records={save.routeRecords} business={businessTotals(save.business)} onBusiness={()=>setScreen('business')} back={()=>setScreen('fame')} play={playMode} />}
         </Shell>
       )}

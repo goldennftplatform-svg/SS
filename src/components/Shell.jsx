@@ -9,7 +9,7 @@ const NAV = [
   ['home','Play'],['empire','Empire HQ'],['map','Campaign Map'],['characters','Characters'],['academy','Academy'],['community','Community'],['fame','Hall of Fame'],['token','$SCUPH']
 ]
 
-export default function Shell({save,screen,setScreen,children,onToggleSound,muted}){
+export default function Shell({save,screen,setScreen,children,onToggleSound,muted,notice}){
   const active = CHARACTERS.find(c=>c.id===save.activeCharacter) || CHARACTERS[0]
   const xp = progressToNextLevel(save.xp, save.level)
   const ach = achievementProgress(save).filter(a=>a.unlocked).length
@@ -30,6 +30,7 @@ export default function Shell({save,screen,setScreen,children,onToggleSound,mute
         {NAV.map(([id,label])=> <button key={id} aria-label={label.toUpperCase()} className={(screen===id || (screen==='locker'&&id==='characters'))?'active':''} onClick={()=>setScreen(id)}>{label}</button>)}
       </nav>
       <div style={{display:'grid',gap:8}}>
+        {notice ? <div className="result-toast" role="status" style={{margin:0,fontSize:12}}>{notice}</div> : null}
         <button className="ghost-btn" onClick={onToggleSound}>{muted?'🔇 Sound off':'🔊 Sound on'}</button>
         <div className="reward-nav-note">Game rewards have no cash value.</div>
         <button className="reward-policy-link" onClick={()=>{setScreen('token');window.scrollTo(0,0)}}>Game rewards &amp; $SCUPH disclosure</button>

@@ -57,7 +57,7 @@ export default function FetchRelay({cityId=0,trial=false,onQuit,onFinish}){
           })
           if(game.bank.size===toys.length||game.time>=limit){
             const count=game.bank.size,late=count<toys.length,bonus=late?0:Math.max(0,Math.floor(limit-game.time))
-            finish.current({points:count*150+bonus*10+game.chainBonus,late,tip:bonus>=tipThreshold?25:0,performance:count/toys.length,mistakes:toys.length-count,serviceLabel:`${count}/${toys.length} relics fetched · ${Math.ceil(game.time)}s`});return
+            finish.current({points:count*150+bonus*10+game.chainBonus + (game.crewBonus||0)*count*15,late,tip:bonus>=tipThreshold?25:0,performance:count/toys.length,mistakes:toys.length-count,serviceLabel:`${count}/${toys.length} relics fetched · ${Math.ceil(game.time)}s`});return
           }
         }
         if(game.started){game.elapsed+=dt;if(game.elapsed>=1/30){game.elapsed=0;paint(v=>v+1)}}
