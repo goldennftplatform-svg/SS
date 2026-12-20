@@ -27,7 +27,7 @@ export default function FetchRelay({cityId=0,trial=false,upgrades={},onQuit,onFi
   const tipThreshold=trial?8:TIP_AT
   const park=useRef(),finish=useRef(onFinish);finish.current=onFinish
   const game=useRef({jobs:[null,null,null],bank:new Set(),time:0,started:false,elapsed:0,lastDelivery:-Infinity,chain:0,chainBonus:0}).current
-  const [dog,pick]=useState(0),[status,say]=useState('Opening the park…'),[,paint]=useState(0)
+  const [dog,pick]=useState(0),[status,say]=useState('Opening the park...'),[,paint]=useState(0)
   useEffect(()=>{
     let active=true,id,last
     openPark().then(p=>{
@@ -39,22 +39,38 @@ export default function FetchRelay({cityId=0,trial=false,upgrades={},onQuit,onFi
           game.jobs.forEach((job,i)=>{
             if(!job)return
             const pos=p.agents[i].position(),[x,z]=job.back?kennels[i]:toys[job.toy]
-            if(Math.hypot(pos.x-x,pos.z-z)>.85)return
-            if(job.back){
-              game.bank.add(job.toy);game.jobs[i]=null
-              const linked=game.time-game.lastDelivery<=chainWindow
-              game.chain=linked?game.chain+1:1
-              game.lastDelivery=game.time
-              if(linked) game.chainBonus+=CHAIN_POINTS
-              audio.coin()
-              say(linked?`${game.chain}× relay chain! +${perRelic + CHAIN_POINTS} pts`:`${names[i]} banked relic ${job.toy+1}. +${perRelic} pts. Chain window open!`)
-            } else if(p.send(i,kennels[i])){
-              job.back=true
-              audio.select()
-              say(`${names[i]} grabbed relic ${job.toy+1}.`)
-            } else {
-              game.jobs[i]=null
-              say(`Relic ${job.toy+1} is available again. Try another dog.`)
+            const dist=Math.hypot(pos.x-x,pos.z-z)
+            if(dist<=.85){
+              if(job.back){
+                game.bank.add(job.toy);game.jobs[i]=null
+                const linked=game.time-game.lastDelivery<=chainWindow
+                game.chain=linked?game.chain+1:1
+                game.lastDelivery=game.time
+                if(linked) game.chainBonus+=CHAIN_POINTS
+                audio.coin()
+                say(linked?`${game.chain}x relay chain! +${perRelic + CHAIN_POINTS} pts`:`${names[i]} banked relic ${job.toy+1}. +${perRelic} pts. Chain window open!`)
+                paint(v=>v+1)
+              } else if(p.send(i,kennels[i])){
+                job.back=true; job.retryAt=0; job.stuck=0; job.lastDist=Infinity
+                audio.select()
+                say(`${names[i]} grabbed relic ${job.toy+1}.`)
+                paint(v=>v+1)
+              } else {
+                job.retryAt = (job.retryAt||0) + dt
+                if(job.retryAt>1.5){ game.jobs[i]=null; say(`Relic ${job.toy+1} is available again. Try another dog.`); paint(v=>v+1) }
+              }
+              return
+            }
+            // If crowd path stalls, re-request the target before giving up.
+            const progress = (job.lastDist ?? Infinity) - dist
+            if(progress > 0.02){ job.stuck=0; job.lastDist=dist }
+            else {
+              job.stuck=(job.stuck||0)+dt
+              if(job.stuck>0.9){
+                job.stuck=0; job.lastDist=dist
+                const ok=p.send(i,[x,z])
+                if(!ok && job.back){ job.retryAt=(job.retryAt||0)+dt; if(job.retryAt>2){ game.jobs[i]=null; say(`Relic ${job.toy+1} is available again. Try another dog.`); paint(v=>v+1) } }
+              }
             }
           })
           if(game.bank.size===toys.length||game.time>=limit){
@@ -62,7 +78,7 @@ export default function FetchRelay({cityId=0,trial=false,upgrades={},onQuit,onFi
             finish.current({points:count*perRelic+bonus*10+game.chainBonus,late,tip:bonus>=tipThreshold?25:0,performance:count/toys.length,mistakes:toys.length-count,serviceLabel:`${count}/${toys.length} relics fetched · ${Math.ceil(game.time)}s`});return
           }
         }
-        if(game.started){game.elapsed+=dt;if(game.elapsed>=1/30){game.elapsed=0;paint(v=>v+1)}}
+        if(game.started) paint(v=>v+1)
         id=requestAnimationFrame(frame)
       }
       id=requestAnimationFrame(frame)
