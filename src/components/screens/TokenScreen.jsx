@@ -13,7 +13,7 @@ const COIN = {
   trix: 'https://trix.market/coin/5CtD6uGSjSXj4jmGZZ3eBjymfvekinm2ksinCtaXTRiX',
 }
 
-export default function TokenScreen({ save, onPlayWorld, onEquip, onSaveNotes }){
+export default function TokenScreen({ save, onPlayWorld, onEquip, onSaveNotes, ltcvmAdapter = globalThis.scuphLtcvmPreview }){
   const token=activeCompanion(save)
   const mastery=save.companionMastery[token]
   const bond=bondStatus(mastery)
@@ -31,7 +31,7 @@ export default function TokenScreen({ save, onPlayWorld, onEquip, onSaveNotes })
       <div className="grid-2">
       <div className="panel-card">
         <h3>$SCUPH Community Collectable</h3>
-        <p>$SCUPH is a separate community meme token on Solana. This page is informational. The game does not sell it, process purchases, or connect to wallets.</p>
+        <p>$SCUPH is a community token on Solana. Wallet linking is optional. The game does not sell tokens or process purchases.</p>
         <ul className="list-clean">
           <li><strong>Name / Symbol:</strong> {COIN.name}</li>
           <li><strong>Network:</strong> {COIN.network}</li>
@@ -52,7 +52,7 @@ export default function TokenScreen({ save, onPlayWorld, onEquip, onSaveNotes })
       </div>
       </div>
 
-      <WalletLinkPanel />
+      <WalletLinkPanel ltcvmAdapter={ltcvmAdapter} mint={COIN.mint} />
       <section className="panel-card companion-world-launch">
         <div>
           <div className="eyebrow">Playable companion world · free sample</div>

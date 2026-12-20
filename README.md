@@ -129,7 +129,7 @@ The architecture keeps game logic pure (`src/game/engine.js`) so your other proj
 |---|---|
 | **Hopcity multiplayer rails** | Co-op routes, neighborhood leaderboards, crew clubs. Reuse room/matchmaking/state-sync behind a `IMultiplayerProvider`. |
 | **29 Cribbage** | "Cribbage Corner" at HQ — cross-promote, win coins/bones. Wrap as a mini-game component. |
-| **Desktop Folder / ltcVM wallet** | Optional `IWalletProvider` for tokenized outfits/upgrades. Free players never need it. |
+| **LTCvm basic wallet** | Optional read-only preview under $SCUPH → Wallet options. Free players never need it. |
 | **Skullbond FPS server mechanics** | Authoritative netcode + anti-cheat for route leaderboards and urgent-route races. |
 
 **Token guiding principles (future):** earn-first, cosmetic-first, no pay-to-win, no real-money gambling, kids-first compliance review before any launch. The prototype has zero token/wallet code — that's intentional.

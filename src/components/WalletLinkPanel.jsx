@@ -1,9 +1,50 @@
 import React, { useState } from 'react'
+import { previewLtcvm } from '../game/ltcvm.js'
 import { clearLinkedWallets, linkedWallets, linkEthereum, linkSolana, verifyOwnedToken } from '../game/walletLink.js'
 
 const PFP_CONTRACT = import.meta.env.VITE_PFP_VERIFY_CONTRACT || '0x79fC9E0eFed1908F72053c2C395384a51319EaCB'
 
-export default function WalletLinkPanel() {
+const walletChoice = 'scuph-wallet-choice-v1'
+const previewMessages = {
+  unavailable: 'LTCvm support is pending. This preview uses no wallet connection.',
+  'no-ltc': 'This wallet cannot send Litecoin.',
+  'no-token': 'This wallet cannot receive Solana $SCUPH. A Litecoin address alone cannot receive it.',
+  supported: 'Wallet support reported. Quotes and exchanges are still disabled.',
+  error: 'Could not check wallet support. No funds moved.',
+}
+
+function BasicWallet({ adapter, mint }) {
+  const [result, setResult] = useState('')
+  async function check() {
+    setResult('checking')
+    try { setResult(await previewLtcvm(adapter, mint)) }
+    catch { setResult('error') }
+  }
+  return <section aria-label="LTCvm preview">
+    <h4>LTC → $SCUPH · Preview only</h4>
+    <p>Keep your basic LTCvm wallet. No Phantom or MetaMask connection is needed for this preview.</p>
+    <ol>
+      <li>Start with LTC on Litecoin in LTCvm.</li>
+      <li>Review the exchange rate, fees and minimum $SCUPH you would receive.</li>
+      <li>Receive $SCUPH in the Solana account of that same LTCvm wallet, if supported.</li>
+    </ol>
+    <p><strong>Do not send funds.</strong> Exchanges are disabled. This preview grants no game coins or Ethereum Companion.</p>
+    <button className="ghost-btn" disabled={result === 'checking'} onClick={check}>Check wallet support</button>
+    <p role="status">{result === 'checking' ? 'Checking…' : previewMessages[result]}</p>
+  </section>
+}
+
+export default function WalletLinkPanel({ ltcvmAdapter, mint }) {
+  const [basic, setBasic] = useState(() => {
+    try { return localStorage.getItem(walletChoice) === 'ltcvm' } catch { return false }
+  })
+  function selectBasic(value) {
+    setBasic(value)
+    try {
+      if (value) localStorage.setItem(walletChoice, 'ltcvm')
+      else localStorage.removeItem(walletChoice)
+    } catch { /* Keep the choice for this visit when storage is blocked. */ }
+  }
   const [links, setLinks] = useState(linkedWallets)
   const [tokenId, setTokenId] = useState('1')
   const [status, setStatus] = useState('')
@@ -32,9 +73,14 @@ export default function WalletLinkPanel() {
   const ready = ethereumSynced
 
   return <section className="panel-card wallet-link-panel" aria-labelledby="wallet-link-title">
-    <div className="eyebrow">COMPANION SYNC · TESTNET</div>
-    <h3 id="wallet-link-title">Sync your wallets</h3>
-    <p>Connect the wallet you use for SOL and the wallet that holds your Ethereum Companion. Nothing moves.</p>
+    <div className="eyebrow">OPTIONAL · FREE TO PLAY</div>
+    <h3 id="wallet-link-title">Wallet options</h3>
+    <div className="wallet-link-actions" role="group" aria-label="Wallet preference">
+      <button className={basic ? 'primary-btn' : 'ghost-btn'} disabled={busy} aria-pressed={basic} onClick={()=>selectBasic(true)}>LTCvm basic · Preview</button>
+      <button className={basic ? 'ghost-btn' : 'primary-btn'} disabled={busy} aria-pressed={!basic} onClick={()=>selectBasic(false)}>External wallets</button>
+    </div>
+    {basic ? <BasicWallet adapter={ltcvmAdapter} mint={mint}/> : <>
+    <p>Use Solana for payments and Ethereum Sepolia to check Companion ownership. Linking moves no funds.</p>
     <div className="wallet-link-actions">
       <button className={`wallet-sync-card ${solanaSynced ? 'synced' : ''}`} disabled={busy} onClick={() => run(linkSolana)}>
         <span className="wallet-sync-icon">🟣</span><span><strong>Phantom</strong><small>{solanaSynced ? '✓ Synced' : 'Optional payment wallet'}</small></span>
@@ -65,5 +111,6 @@ export default function WalletLinkPanel() {
       <small>Signatures authorize linking only. Production will verify them server-side.</small>
     </details>
     <p role="status">{status}</p>
+    </>}
   </section>
 }
