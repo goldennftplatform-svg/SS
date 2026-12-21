@@ -12,7 +12,7 @@
   <p><strong>On-chain Edition</strong></p>
   <p id="status">Checking the on-chain release…</p>
   <p class="sub">Recovered from Ethereum Sepolia. <a href="../">Play the live game</a></p>
-  <a href="https://sepolia.etherscan.io/address/0x5887030F56F8d0613d3d9238793439B6214A4F0e">View the archive on Sepolia</a>
+  <a href="https://sepolia.etherscan.io/address/0xBA0814AbB212cB706aBefcdD970e353F90C00915">View the archive on Sepolia</a>
 </main>
 <script>
 ;(async()=>{
@@ -22,7 +22,7 @@
     const bytes=await response.arrayBuffer()
     const hash=new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))
     const digest=Array.from(hash,x=>x.toString(16).padStart(2,'0')).join('')
-    if(digest!=='4d7cb074fd644bf13acc8b8aaaa9844cfe56cac1f86285a60a8bbe9f03252a75')throw Error('Integrity check failed')
+    if(digest!=='cad1b3de9386f5e7196de2dd533f20d6a9744ff22f87c535bb9d499a861f3bf8')throw Error('Integrity check failed')
     const html=new TextDecoder().decode(bytes)
     document.open()
     document.write(html)

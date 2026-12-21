@@ -258,8 +258,9 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
 
   const getThrow = useCallback((clientX, clientY) => {
     const rect = arenaRef.current.getBoundingClientRect()
-    const pointerX = ((clientX - rect.left) / rect.width) * 100
-    const pointerY = ((clientY - rect.top) / rect.height) * 100
+    const arena = arenaRef.current
+    const pointerX = ((clientX - rect.left - arena.clientLeft) / arena.clientWidth) * 100
+    const pointerY = ((clientY - rect.top - arena.clientTop) / arena.clientHeight) * 100
     // The player throws for the dog: drag direction, distance, and loft all matter.
     const endX = clamp(pointerX, 30, 92)
     const endY = clamp(pointerY, 38, 86)
@@ -309,47 +310,54 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
   }, [animateThrow, finished, flight, getThrow, level, obstacles, parkPets])
 
   const beginPull = (event) => {
-    if (flight || finished) return
+    if (flight || finished || dragRef.current || event.button !== 0) return
     try {
       event.currentTarget.setPointerCapture?.(event.pointerId)
     } catch {
       // Some mobile browsers and synthetic pointer events have no capturable pointer.
     }
-    dragRef.current = { pointerId: event.pointerId }
+    dragRef.current = { pointerId: event.pointerId, x:event.clientX, y:event.clientY }
     setLastResult(null)
     setMessage('Drag to aim. Release to throw.')
   }
 
+  const moved = (drag, event) => Math.hypot(event.clientX - drag.x, event.clientY - drag.y) >= 5
   const movePull = (event) => {
-    if (!dragRef.current || flight || !arenaRef.current) return
+    const drag = dragRef.current
+    if (!drag || drag.pointerId !== event.pointerId || flight || !arenaRef.current) return
+    if (!moved(drag,event)) return setAim(null)
     setAim(getThrow(event.clientX, event.clientY))
   }
 
-  const endPull = (event) => {
-    if (!dragRef.current) return
+  const cancelPull = useCallback((event) => {
+    if (event.type !== 'blur' && dragRef.current?.pointerId !== event.pointerId) return
+    dragRef.current = null
+    setAim(null)
+  }, [])
+  const endPull = useCallback((event) => {
+    const drag = dragRef.current
+    if (!drag || drag.pointerId !== event.pointerId) return
+    if (!moved(drag,event)) return cancelPull(event)
     releaseThrow(event.clientX, event.clientY)
-  }
+  }, [cancelPull, releaseThrow])
 
   useEffect(() => {
     const onKey = (event) => {
       if (event.key === 'Escape') leavePark()
     }
-    const onPointerUp = (event) => {
-      if (dragRef.current) releaseThrow(event.clientX, event.clientY)
-    }
-    const onPointerCancel = () => {
-      dragRef.current = null
-      setAim(null)
-    }
+    const onPointerUp = endPull
+    const onPointerCancel = cancelPull
+    window.addEventListener('blur', cancelPull)
     window.addEventListener('keydown', onKey)
     window.addEventListener('pointerup', onPointerUp)
     window.addEventListener('pointercancel', onPointerCancel)
     return () => {
       window.removeEventListener('keydown', onKey)
+      window.removeEventListener('blur', cancelPull)
       window.removeEventListener('pointerup', onPointerUp)
       window.removeEventListener('pointercancel', onPointerCancel)
     }
-  }, [leavePark, releaseThrow])
+  }, [leavePark, endPull, cancelPull])
 
   const reset = () => {
     cancelAnimationFrame(animationRef.current)
@@ -411,7 +419,8 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
         className={`frisbee-arena ${flight ? 'is-flying' : ''} ${aim ? 'is-aiming' : ''} ${flight?.slowMo ? 'is-slow-mo' : ''}`}
         onPointerMove={movePull}
         onPointerUp={endPull}
-        onPointerCancel={() => { dragRef.current = null; setAim(null) }}
+        onPointerCancel={cancelPull}
+        onLostPointerCapture={cancelPull}
         role="application"
         aria-label="Frisbee launcher. Drag to aim at the landing spot and release to throw."
       >

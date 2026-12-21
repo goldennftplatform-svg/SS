@@ -8,12 +8,12 @@ The archive includes the corrected dusk cliff, all five bag tiers, crew scoring,
 
 From the game directory, run `node scripts/forever/read-sepolia.mjs --special --play` with Node 22. This reads the manifest and 39 chunks at a single block, verifies their digests, decompresses and verifies the HTML, then serves it on loopback. Set `SEPOLIA_READ_RPC` for another Sepolia endpoint. Omit `--special` for the original release.
 
-- [Manifest](https://sepolia.etherscan.io/address/0x5887030F56F8d0613d3d9238793439B6214A4F0e)
-- Manifest SHA-256: `45ef7ea92f883c159edacddefc8b4b7f15276764c984b7591fc2d7bf38f5cf48`
-- [Standalone HTML bytes](https://goldennftplatform-svg.github.io/SS/onchain/release.bin): 4,078,137 bytes; SHA-256 `4d7cb074fd644bf13acc8b8aaaa9844cfe56cac1f86285a60a8bbe9f03252a75`
-- Brotli: 925,053 bytes; SHA-256 `e6369e135fedc7f0e00f109f55fee093868f8a503adea2675a5a1e290e28a87a`
+- [Manifest](https://sepolia.etherscan.io/address/0xBA0814AbB212cB706aBefcdD970e353F90C00915)
+- Manifest SHA-256: `4dfee5f341d9be5068eccf9c3671689701cd40dbca69a801e33608dadd0760fa`
+- [Standalone HTML bytes](https://goldennftplatform-svg.github.io/SS/onchain/release.bin): 4,081,046 bytes; SHA-256 `cad1b3de9386f5e7196de2dd533f20d6a9744ff22f87c535bb9d499a861f3bf8`
+- Brotli: 925,591 bytes; SHA-256 `4016644b87327b248ec63e881745355217bf1258ded806f7bf262315add94a57`
 
-This snapshot contains the Ethereum wallet selector and Phantom guidance. The LTCvm preview was added to the web game afterward. The earlier manifest `0x55e830ebbd49b8b002E8033868485aC0E7Ba4849` captured a stale build. Always finish the Vite build before running the offline packer and test the packed HTML before sealing.
+This snapshot includes the frisbee pointer fixes, LTCvm preview and Phantom guidance. Finish the Vite build before packing and test the packed HTML before sealing.
 
 ## Repeat the browser rehearsal
 

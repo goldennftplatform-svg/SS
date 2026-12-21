@@ -56,7 +56,7 @@ test('a park round unlocks a personal chapter that survives reload and switching
   await button(/view lucky, token 777/i).click()
   await button(/play fetch with lucky/i).click()
   for(let n=0;n<6;n++){
-    await button(/pull frisbee/i).click()
+    await button(/pull frisbee/i).dragTo(page.locator('.catch-zone'))
     await page.clock.runFor(1850)
   }
   await button(/bank the spin/i).click()
