@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test'
+﻿import { test, expect } from '@playwright/test'
 
 test('Phantom guidance follows the chosen Ethereum provider and switching clears the old recipient', async ({ page }) => {
   await page.addInitScript(() => {
@@ -13,20 +13,20 @@ test('Phantom guidance follows the chosen Ethereum provider and switching clears
     window.ethereum = {isPhantom:true, providers:[wallet('isPhantom','1'),wallet('isMetaMask','2')]}
   })
   await page.goto('/?testmint=1')
-  const connect = page.getByRole('button',{name:/Connect Ethereum gas wallet/})
+  const connect = page.getByRole('button',{name:/Connect Sepolia wallet|Reconnect wallet/})
   const warning = page.getByText('Phantom selected.')
-  const recipient = page.getByLabel(/Ethereum recipient.*receives the art/)
+  const recipient = page.getByLabel(/Recipient address/)
   await expect(warning).toBeVisible()
   await connect.click()
   await expect(recipient).toHaveValue('0x'+'1'.repeat(40))
-  await page.getByLabel('Ethereum wallet for Sepolia gas').selectOption({label:'MetaMask'})
+  await page.getByLabel('Ethereum wallet').selectOption({label:'MetaMask'})
   await expect(warning).toHaveCount(0)
   await expect(recipient).toHaveCount(0)
   await connect.click()
   await expect(recipient).toHaveValue('0x'+'2'.repeat(40))
 })
 
-test('TRIXmoji connects, switches to Sepolia and inscribes the selected art for a simulated SOL buy', async ({ page }) => {
+test('TRIXmoji connects, switches to Sepolia and inscribes the selected art', async ({ page }) => {
   await page.addInitScript(() => {
     const address = '0x1111111111111111111111111111111111111111'
     const hash = '0x' + 'a'.repeat(64)
@@ -49,12 +49,11 @@ test('TRIXmoji connects, switches to Sepolia and inscribes the selected art for 
     } }
   })
   await page.goto('/?testmint=1&pet=3')
-  await page.getByLabel('Simulated checkout').selectOption('SOL')
-  await page.getByRole('button', { name: 'Connect Ethereum gas wallet (Sepolia)' }).click()
-  await expect(page.getByText(/Connected Ethereum wallet/)).toBeVisible()
-  await page.getByLabel(/Ethereum recipient.*receives the art/).fill('0x2222222222222222222222222222222222222222')
-  await page.getByRole('button', { name: /Review gas/ }).click()
-  await expect(page.getByText(/Simulated settlement/)).toBeVisible()
+  await page.getByRole('button', { name: /Connect Sepolia wallet/ }).click()
+  await expect(page.getByText(/Connected wallet \(Sepolia\)/)).toBeVisible()
+  await page.getByLabel(/Recipient address/).fill('0x2222222222222222222222222222222222222222')
+  await page.getByRole('button', { name: /Review inscription/ }).click()
+  await expect(page.getByText(/Ready to inscribe/)).toBeVisible()
   await page.getByRole('button', { name: 'Inscribe test portrait' }).click()
   await page.getByRole('button', { name: 'Check receipt' }).click()
   await expect(page.getByText('Confirmed on Sepolia.', { exact: false })).toBeVisible()
@@ -67,6 +66,6 @@ test('TRIXmoji connects, switches to Sepolia and inscribes the selected art for 
   const png = Buffer.from(uri.split(',')[1], 'base64')
   expect(png.readUInt32BE(16)).toBe(40)
   expect(png.readUInt32BE(20)).toBe(40)
-  await page.getByRole('button', { name: /Review gas/ }).click()
+  await page.getByRole('button', { name: /Review inscription/ }).click()
   await expect(page.getByRole('button', { name: 'Inscribe test portrait' })).toHaveCount(0)
 })
