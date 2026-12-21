@@ -5,6 +5,8 @@ import { personalReply } from '../game/companionVoice.js'
 import { bondJournal, bondReply, chatProgress, savedNotes } from '../game/companionBond.js'
 import { buildLiveMessages, isMoneyQuestion, normalizeHistory, wantsDepth } from '../game/fieldLogPrompt.js'
 import { checkPublicUplink, streamPublicReply } from '../game/fieldLogUplink.js'
+import { petChatter } from '../audio/petChatter.js'
+import { audio } from '../audio/chiptune.js'
 import './companionFieldLog.css'
 
 const BASE = import.meta.env.BASE_URL
@@ -31,6 +33,21 @@ export default function CompanionFieldLog({ pet, mastery, active, onEquip, onClo
   const [canonState, setCanonState] = useState('loading')
   const [sealed, setSealed] = useState('')
   const [messages, setMessages] = useState([])
+  const voice = useMemo(()=>petChatter(pet.id, pet.species.name), [pet.id, pet.species.name])
+  const spoken = useRef({turn:0, text:''})
+  useEffect(()=>{
+    const unsubscribe = audio.onChange(muted=>{ if (muted) voice.stop() })
+    return ()=>{ unsubscribe(); voice.stop() }
+  }, [voice])
+  useEffect(()=>{
+    const reply = messages.at(-1)
+    const text = reply?.role === 'assistant' ? reply.content : ''
+    const previous = spoken.current
+    const continuing = previous.turn === messages.length && text.startsWith(previous.text)
+    if (!continuing) voice.stop()
+    spoken.current = {turn:messages.length, text}
+    if (text) voice.speak(text.slice(continuing ? previous.text.length : 0))
+  }, [messages, voice])
   const [draft, setDraft] = useState('')
   const [sending, setSending] = useState(false)
   const [uplink, setUplink] = useState('checking')
@@ -182,6 +199,7 @@ export default function CompanionFieldLog({ pet, mastery, active, onEquip, onClo
     if (!question || sending) return
     const activeCanon = canonRef.current
     if (!activeCanon) return
+    audio.wake()
 
     // Notes are intentional, campaign-only memories. Never replay either side
     // of this exchange as context for a subsequent provider request.

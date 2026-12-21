@@ -8,12 +8,14 @@ const dir='artifacts/sepolia-special/'
 const source=readFileSync(dir+'SCUPH-SAFARI.html')
 const sha=b=>createHash('sha256').update(b).digest('hex')
 const v5=process.argv.includes('--v5')
-assert.equal(sha(source),v5?'cad1b3de9386f5e7196de2dd533f20d6a9744ff22f87c535bb9d499a861f3bf8':'4d7cb074fd644bf13acc8b8aaaa9844cfe56cac1f86285a60a8bbe9f03252a75')
+const v6=process.argv.includes('--v6')
+assert.ok(!(v5 && v6))
+assert.equal(sha(source),v6?'9599c5c8047b0d52d644eef078c862054ba0f22c4dd392fda0a17deef22d49f0':v5?'cad1b3de9386f5e7196de2dd533f20d6a9744ff22f87c535bb9d499a861f3bf8':'4d7cb074fd644bf13acc8b8aaaa9844cfe56cac1f86285a60a8bbe9f03252a75')
 assert.ok(source.includes('Phantom selected.') && source.includes('Connect Ethereum gas wallet (Sepolia)'))
 const packed=brotliCompressSync(source)
-assert.equal(sha(packed),v5?'4016644b87327b248ec63e881745355217bf1258ded806f7bf262315add94a57':'e6369e135fedc7f0e00f109f55fee093868f8a503adea2675a5a1e290e28a87a')
+assert.equal(sha(packed),v6?'bda0d0eb740e2ee74eef76ed2d8125b489592b37d1c9e8e6f1572a2d3d9fa369':v5?'4016644b87327b248ec63e881745355217bf1258ded806f7bf262315add94a57':'e6369e135fedc7f0e00f109f55fee093868f8a503adea2675a5a1e290e28a87a')
 const from='0xc4009C9ad20d7B56a7Ac9753E3014B65Cc8fbaf2',chainId=11155111n
-const startNonce=v5?40:0
+const startNonce=v6?80:v5?40:0
 const plan=[],chunks=[]
 function add(bytes){
   assert.ok(bytes.length>0&&bytes.length<=24000)
@@ -39,7 +41,7 @@ async function rpc(method,params=[]){
     await new Promise(done=>setTimeout(done,1000*2**i))
   }
 }
-const gasLimit=42000000n,maxFeePerGas=v5?34000n:120000n,maxPriorityFeePerGas=v5?20000n:100000n
+const gasLimit=42000000n,maxFeePerGas=v6?17000n:v5?34000n:120000n,maxPriorityFeePerGas=v6?8000n:v5?20000n:100000n
 const gas='0x'+gasLimit.toString(16)
 async function check(nonce){
   assert.equal(BigInt(await rpc('eth_chainId')),chainId)
@@ -75,7 +77,7 @@ if(process.argv[2]==='--send'&&remaining.length){
       assert.equal(r.contractAddress.toLowerCase(),item.address.toLowerCase())
       await verify(item,r.blockNumber)
       const record={nonce:item.nonce,address:item.address,hash,block:Number(r.blockNumber),feeWei:String(BigInt(r.gasUsed)*BigInt(r.effectiveGasPrice))}
-      appendFileSync(dir+(v5?'receipts-v5.jsonl':'receipts-v4.jsonl'),JSON.stringify(record)+'\n')
+      appendFileSync(dir+(v6?'receipts-v6.jsonl':v5?'receipts-v5.jsonl':'receipts-v4.jsonl'),JSON.stringify(record)+'\n')
       console.log('Verified',item.nonce,hash)
       return
     }
