@@ -12,6 +12,9 @@ await writeFile(new URL('release.bin',output),game)
 const snapshot=await readSepolia(process.env.SEPOLIA_READ_RPC,special)
 const destination=new URL('../../dist/onchain/',import.meta.url)
 await writeLauncher(special,snapshot,destination)
+for (const name of ['index.html','sw.js']) {
+  await copyFile(new URL(name,destination),new URL('../'+name,destination))
+}
 // Preserve the old download URL for independent byte comparisons.
 await writeFile(new URL('release.bin',destination),snapshot)
 
