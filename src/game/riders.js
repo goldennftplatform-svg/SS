@@ -22,6 +22,7 @@ export function saveName(name,records){
   if(!validName(name))throw Error('Use 2–16 letters, numbers, spaces, dashes or underscores.')
   const next={name,best:riderBests(records)}
   localStorage.setItem(KEY,JSON.stringify(next))
+  window.dispatchEvent(new Event('safari-house'))
   return next
 }
 export function recordScore(mode,points){

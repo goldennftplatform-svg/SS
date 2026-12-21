@@ -76,7 +76,7 @@ export default function EmpireScreen({ save, onDaily, onLedger, onMap, onForge, 
         <p>No verified runs in this category yet.</p>}
     </section>
     {onlineRanks&&<section className="empire-panel">
-      <h2>Empire profile</h2>
+      <h2 id="empire-account">Empire profile</h2>
       <p>Back up this browser’s campaign and restore it on another device. Backup data never contributes to verified scores.</p>
       {!account?<form className="empire-account" onSubmit={event=>{
         event.preventDefault()

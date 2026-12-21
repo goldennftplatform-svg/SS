@@ -431,7 +431,7 @@ export default function App({bootTime}) {
       onEquip={()=>equipCompanion(visitor)} onSaveNotes={saveNotes} onClose={()=>{
         const url=new URL(location.href)
         url.searchParams.delete('companion')
-        if (location.protocol!=='file:') history.replaceState(null,'',url)
+        if (location.protocol!=='file:') history.replaceState(history.state,'',url)
         setVisitor(null)
       }}/>
     {saveNotice && <p role="alert" style={{position:'fixed',top:0,zIndex:102,background:'#291d32'}}>{saveNotice}</p>}

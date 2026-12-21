@@ -1,4 +1,6 @@
-﻿import React from 'react'
+﻿import React, {useEffect,useRef,useState} from 'react'
+import {onlineRanks,profile} from '../game/riders.js'
+import './playerMenu.css'
 import { progressToNextLevel } from '../game/engine.js'
 import { BRAND_ART, CHARACTERS } from '../data/gameData.js'
 import { getOlympusPortrait } from '../data/olympusAssets.js'
@@ -9,6 +11,65 @@ import { isUnlocked } from '../game/firstRun.js'
 const NAV = [
   ['home','Play'],['empire','Empire HQ'],['map','Campaign Map'],['characters','Characters'],['academy','Academy'],['community','Community'],['fame','Hall of Fame'],['token','$SCUPH']
 ]
+
+function PlayerMenu({active,save,setScreen,screen,muted,onToggleSound}){
+  const [opened,setOpened]=useState(false)
+  const [house,setHouse]=useState(()=>profile().name)
+  const root=useRef(null)
+  const trigger=useRef(null)
+  useEffect(()=>{
+    const refresh=()=>setHouse(profile().name)
+    window.addEventListener('storage',refresh)
+    window.addEventListener('safari-house',refresh)
+    return ()=>{
+      window.removeEventListener('storage',refresh)
+      window.removeEventListener('safari-house',refresh)
+    }
+  },[])
+  useEffect(()=>setOpened(false),[screen])
+  useEffect(()=>{
+    if(!opened)return
+    const outside=e=>{if(!root.current?.contains(e.target))setOpened(false)}
+    const escape=e=>{
+      if(e.key==='Escape'){setOpened(false);trigger.current?.focus()}
+    }
+    document.addEventListener('pointerdown',outside)
+    document.addEventListener('focusin',outside)
+    document.addEventListener('keydown',escape)
+    return ()=>{
+      document.removeEventListener('pointerdown',outside)
+      document.removeEventListener('focusin',outside)
+      document.removeEventListener('keydown',escape)
+    }
+  },[opened])
+  function go(id,anchor){
+    setOpened(false)
+    setScreen(id)
+    requestAnimationFrame(()=>{
+      const target=document.getElementById(anchor) || document.querySelector('.shell-main')
+      if(!target)return
+      target.tabIndex=-1
+      target.focus({preventScroll:true})
+      target.scrollIntoView({block:'start'})
+    })
+  }
+  return <div className="player-menu" ref={root}>
+    <button ref={trigger} className="player-toggle" aria-label={`Player account: ${house||active.name}`} aria-expanded={opened} aria-controls="player-options" onClick={()=>setOpened(!opened)}>
+      <img src={getOlympusPortrait(active.id)} alt="" width="42" height="42"/>
+      <span><strong>{house?`House of ${house}`:active.name}</strong><small>Lv {save.level} · Profile</small></span>
+      <span aria-hidden="true">{opened?'▴':'▾'}</span>
+    </button>
+    <div id="player-options" hidden={!opened}>
+      <small>Local profile · This browser</small>
+      <button onClick={()=>go('empire','house-title')}>{house?'Edit house name':'Name your house'}</button>
+      <button onClick={()=>go('characters')}>Switch rider</button>
+      <button onClick={()=>go('locker')}>Gear locker</button>
+      <button onClick={()=>go('career')}>My career</button>
+      {onlineRanks&&<button onClick={()=>go('empire','empire-account')}>Account &amp; cloud backup</button>}
+      <button onClick={onToggleSound}>{muted?'Turn sound on':'Turn sound off'}</button>
+    </div>
+  </div>
+}
 
 export default function Shell({save,screen,setScreen,children,onToggleSound,muted,notice}){
   const active = CHARACTERS.find(c=>c.id===save.activeCharacter) || CHARACTERS[0]
@@ -21,7 +82,7 @@ export default function Shell({save,screen,setScreen,children,onToggleSound,mute
         <h1><img src={BRAND_ART.logo} alt="SCŪPH SAFARI — The Age of Olympus" width="240" height="96"/></h1>
       </div>
       <div className="profile-mini">
-        <div className="row"><strong style={{display:"flex",alignItems:"center",gap:8}}><img src={getOlympusPortrait(active.id)} alt="" width="28" height="28" style={{imageRendering:"pixelated"}}/> {active.name}</strong><span>Lv {save.level}</span></div>
+        <PlayerMenu {...{active,save,setScreen,screen,muted,onToggleSound}}/>
         <button className="rank-nav" onClick={()=>{setScreen('career');window.scrollTo(0,0)}} aria-label={`Career ranks: ${careerRank(save.level).title}`}>{careerRank(save.level).title} ↗</button>
         <div className="xpbar" aria-label={xp.label}><i style={{width:`${xp.pct}%`}}/></div>
         <div className="row" style={{marginTop:8}}><span>{save.coins.toLocaleString()} game coins</span><span>🦴 {save.bones}</span><span>🏆 {ach}</span></div>

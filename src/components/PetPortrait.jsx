@@ -1,11 +1,11 @@
 import React, { memo, useMemo, useEffect, useState } from 'react'
 import { GRID, petMotion, petPixels, pixelPaths, portraitSky, portraitTimings } from '../game/petArt.js'
 
-function PetPortrait({ pet, className = '', showBackground = true }) {
+function PetPortrait({ pet, className = '', showBackground = true, paused = false }) {
   const [frame,setFrame]=useState(0)
   useEffect(()=>{
     setFrame(0)
-    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return
+    if(paused || window.matchMedia('(prefers-reduced-motion: reduce)').matches)return
     const holds=portraitTimings(pet)
     let timer, index=0
     const next=()=>{
@@ -17,7 +17,7 @@ function PetPortrait({ pet, className = '', showBackground = true }) {
     }
     next()
     return ()=>clearTimeout(timer)
-  },[pet.id])
+  },[pet.id,paused])
   const paths = useMemo(() => [...pixelPaths(petPixels(pet, frame, showBackground))], [pet.id, frame, showBackground])
   return <svg xmlns="http://www.w3.org/2000/svg" className={`pet-portrait ${className}`.trim()} viewBox={`0 0 ${GRID} ${GRID}`}
     shapeRendering="crispEdges" role="img" aria-label={`${pet.name}, ${pet.species.name}, ${pet.breed.name}, ${pet.tier.name} rarity`}

@@ -45,9 +45,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
   const [motionEnabled, setMotionEnabled] = useState(() => {
     if (typeof window === 'undefined') return true
     const saved = window.localStorage.getItem('scuph-motion')
-    // Ambient motion is part of the PLAY experience. Users who prefer less
-    // motion can turn it off with the visible control beside the launchers.
-    return saved ? saved === 'on' : true
+    return saved ? saved === 'on' : !window.matchMedia('(prefers-reduced-motion: reduce)').matches
   })
   const active = CHARACTERS.find(c=>c.id===save.activeCharacter)||CHARACTERS[0]
   const xp = progressToNextLevel(save.xp, save.level)
@@ -79,7 +77,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
   })
   return <div className={`dispatch-home ${motionEnabled ? 'motion-enabled' : 'motion-paused'}`}>
     <section className="camp-banner" aria-labelledby="camp-title">
-      <OlympusCamp heroId={active.id} gear={save.gear} gearMarks={save.gearMarks}/>
+      <OlympusCamp heroId={active.id} gear={save.gear} gearMarks={save.gearMarks} pet={pet} guest={guest} motion={motionEnabled}/>
       <div className="camp-copy">
         <div className="eyebrow">MAPLE VALLEY TO OLYMPIA</div>
         <h2 id="camp-title">AGE OF <em>OLYMPUS</em></h2>

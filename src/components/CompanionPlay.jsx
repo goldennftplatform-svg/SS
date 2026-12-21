@@ -297,8 +297,8 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
     return { anchor, endX, endY, dx, dy, distance, accuracy, arc, curve, duration, catchRadius, dogLag, catchType, label: labels[catchType], reachable, perfect: catchType === 'perfect', multiplier: nextMultiplier, points }
   }, [activeTarget, anchor, combo, level, intro])
 
-  const releaseThrow = useCallback((clientX, clientY) => {
-    if (flight || finished || !arenaRef.current) return
+  // Preview and release share collision rules, including the moving park visitors.
+  const checkThrow = useCallback((clientX, clientY) => {
     const t = getThrow(clientX, clientY)
     const pathHitsPoint = (left, top, radius) => {
       for (let step = 0; step <= 16; step += 1) {
@@ -313,12 +313,20 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
       const radius = obstacle.type === 'log' ? 4.2 : obstacle.type === 'rock' ? 3.8 : 3.2
       return pathHitsPoint(obstacle.left, obstacle.top, radius)
     }))
-    const parkPetHit = parkPets.some(({ left, top }) => pathHitsPoint(left, top, 5))
+    const parkPetHit = level==='obstacle' && Array.from(arenaRef.current.querySelectorAll('.park-pet-hazard')).some(node=>{
+      const arena=arenaRef.current, bounds=arena.getBoundingClientRect(), box=node.getBoundingClientRect()
+      return pathHitsPoint((box.left+box.width/2-bounds.left-arena.clientLeft)*100/arena.clientWidth,
+        (box.top+box.height/2-bounds.top-arena.clientTop)*100/arena.clientHeight,5)
+    })
+    return {...t,obstacleHit:obstacleHit||parkPetHit,parkPetHit}
+  },[getThrow,level,obstacles])
+  const releaseThrow = useCallback((clientX, clientY) => {
+    if (flight || finished || !arenaRef.current) return
     dragRef.current = null
     setAim(null)
     audio.tap()
-    animateThrow({ ...t, obstacleHit: obstacleHit || parkPetHit, parkPetHit })
-  }, [animateThrow, finished, flight, getThrow, level, obstacles, parkPets])
+    animateThrow(checkThrow(clientX,clientY))
+  }, [animateThrow, finished, flight, checkThrow])
 
   const beginPull = (event) => {
     if (flight || finished || dragRef.current || event.button !== 0) return
@@ -343,9 +351,30 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
     const drag = dragRef.current
     if (!drag || drag.pointerId !== event.pointerId || flight || !arenaRef.current) return
     if (!moved(drag,event)) return setAim(null)
-    setAim(getThrow(event.clientX, event.clientY))
+    setAim(checkThrow(event.clientX, event.clientY))
   }
 
+  const aimKeys = event => {
+    if(intro||flight||finished||dragRef.current)return
+    const direction = {ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[event.key]
+    if(event.key==='Enter'||event.key===' '){
+      event.preventDefault()
+      if(event.repeat)return
+      if(aim){
+        const arena=arenaRef.current, rect=arena.getBoundingClientRect()
+        releaseThrow(rect.left+arena.clientLeft+arena.clientWidth*aim.endX/100,rect.top+arena.clientTop+arena.clientHeight*aim.endY/100)
+      }
+      else throwToRing()
+      return
+    }
+    if(!direction)return
+    event.preventDefault()
+    const arena=arenaRef.current, rect=arena.getBoundingClientRect()
+    const x=(aim?.endX??activeTarget.x)+direction[0]*2
+    const y=(aim?.endY??activeTarget.y)+direction[1]*2
+    setLastResult(null)
+    setAim(checkThrow(rect.left+arena.clientLeft+arena.clientWidth*x/100,rect.top+arena.clientTop+arena.clientHeight*y/100))
+  }
   const cancelPull = useCallback((event) => {
     if (event.type !== 'blur' && dragRef.current?.pointerId !== event.pointerId) return
     dragRef.current = null
@@ -471,11 +500,11 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
         </div>)}
         {intro ? <button type="button" className="catch-zone" disabled={!!flight} onClick={throwToRing} style={{left:`${activeTarget.x}%`,top:`${activeTarget.y}%`}}>Tap here</button>
           : <div className={`catch-zone ${level === 'obstacle' ? 'gate-target' : ''}`} style={{ left: `${activeTarget.x}%`, top: `${activeTarget.y}%` }}><i /><b>{level === 'obstacle' ? `GATE ${MAX_THROWS - throwsLeft + 1}` : 'DROP HERE'}</b></div>}
-        {aim && <div className="landing-preview" style={{ left: `${aim.endX}%`, top: `${aim.endY}%` }} aria-hidden="true">LAND</div>}
+        {aim && <div className="landing-preview" style={{ left: `${aim.endX}%`, top: `${aim.endY}%` }} aria-hidden="true">{aim.obstacleHit?'BLOCKED':aim.reachable?'✓':'+'}</div>}
         {level === 'power' && <div className="park-powerups" aria-label="Power up mode bonuses"><i>⚡</i><i>2×</i><i>✚</i></div>}
-        {!intro && !flight && !aim && <div className="throw-tutorial" aria-label="How to throw">
+        {!intro && !flight && !aim && !finished && throwsLeft===MAX_THROWS && <div className="throw-tutorial" aria-label="How to throw">
           <div className="ghost-throw-disc">●</div>
-          <div><b>GRAB THE DISC</b><strong>DRAG TO AIM</strong><small>RELEASE TO THROW</small></div>
+          <div><b>GRAB THE DISC</b><strong>DRAG TO AIM</strong><small>Release to throw · Or arrows + Enter</small></div>
         </div>}
         <div className="trajectory" aria-hidden="true">
           {Array.from({ length: 8 }, (_, index) => {
@@ -494,10 +523,13 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
           transform: `translate(-50%, -50%) rotate(${Math.atan2(flight.endY - anchor.y, flight.endX - anchor.x) * 180 / Math.PI}deg)`,
         }} aria-hidden="true"><i /><i /><i /></div>}
         <div className="launch-spot" aria-hidden="true"><i>START</i></div>
-        <button className={`frisbee-disc ${aim ? 'being-pulled' : ''}`} style={frisbee} onPointerDown={beginPull} onClick={intro?throwToRing:undefined} aria-label={intro?'Throw frisbee':'Pull frisbee to aim'}>
+        <button className={`frisbee-disc ${aim ? 'being-pulled' : ''}`} style={frisbee} onPointerDown={beginPull} onKeyDown={aimKeys} onClick={intro?throwToRing:undefined} aria-label={intro?'Throw frisbee':'Pull frisbee to aim, or use arrows and Enter'}>
           ◉
         </button>
-        {aim && <div className="aim-readout"><b>AIMING</b> <span>release to throw</span></div>}
+        {aim && <div className="aim-readout" role="status" data-clear={aim.reachable&&!aim.obstacleHit}>
+          {aim.obstacleHit?'Blocked · adjust your arc':aim.reachable?`${aim.label} · ${aim.points} pts`:
+            Math.abs(aim.endX-activeTarget.x)>Math.abs(aim.endY-activeTarget.y)?aim.endX<activeTarget.x?'Aim right →':'← Aim left':aim.endY<activeTarget.y?'Aim lower ↓':'Aim higher ↑'}
+        </div>}
         {parkEvent && !flight && <div className="park-event">{parkEvent}</div>}
         {lastResult?.hit && !flight && <div className="catch-impact" aria-hidden="true"><i /><i /><i /><b>✦</b></div>}
         {lastResult && !flight && <div className={`throw-result ${lastResult.hit ? 'hit' : 'miss'}`}>{lastResult.obstacleHit ? 'CRASH' : lastResult.hit ? `+${lastResult.points}` : 'MISS'}</div>}
@@ -526,11 +558,11 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
 
       {intro ? <p className="companion-play-message" role="status">{flight?`${pet.name} is chasing the disc…`:lastResult?message:'Tap the ring or drag the disc to it.'}</p> : <>
       <p className="companion-play-message" role="status">{message}</p>
-      <div className="dog-status" aria-live="polite">DOG: <b>{flight?.dogState || dogState}</b>{lastResult?.hit && lastResult.multiplier > 1 ? ` · ${lastResult.multiplier}× COMBO` : ''}</div>
+        <div className="dog-status" aria-live="polite">{pet.name}: <b>{flight?.dogState || dogState}</b>{lastResult?.hit && lastResult.multiplier > 1 ? ` · ${lastResult.multiplier}× COMBO` : ''}</div>
       <div className="companion-play-actions">
         {!finished && <span className="drag-only-note">{flight ? 'COMPANION CHASING…' : 'TOUCH DISC · DRAG IT · RELEASE'}</span>}
       </div>
-      <small className="companion-play-help">{level === 'obstacle' ? 'Aim past obstacles toward the green gate. The LAND marker shows where it will land.' : `Mastery Lv ${masteryLevel} · Drag to aim, release to throw. Each round has different targets.`}</small></>}
+      <small className="companion-play-help">{level === 'obstacle' ? 'Aim past obstacles toward the gate. Watch for a clear path before you release.' : `Mastery Lv ${masteryLevel} · Drag to aim, release to throw. Or use arrows and Enter.`}</small></>}
     </section>
   </main>
 }

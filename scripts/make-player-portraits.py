@@ -7,7 +7,7 @@ nearest-scaled 2x to match the hand-made 96x96 cast portraits.
 Run: python scripts/make-player-portraits.py
 """
 from pathlib import Path
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
 
 OUT = Path(__file__).resolve().parent.parent / 'public' / 'assets' / 'olympus' / 'characters'
 OUT.mkdir(parents=True, exist_ok=True)
@@ -100,139 +100,124 @@ def render(pid, gender, skin_i, hair_i, style, beard, laurel, earrings, shades, 
         for x, y in [(22, 37), (23, 38), (24, 39), (25, 39), (26, 38), (27, 37)]:
             d.point((x, y), fill=GOLD)
 
-    # ---- neck ---------------------------------------------------------
-    rect(22, 27, 26, 32, skin)
-    rect(22, 27, 26, 29, shadow)
-    rect(25, 30, 26, 32, shadow)
-
-    # ---- head ---------------------------------------------------------
-    rect(17, 10, 30, 21, skin)      # skull
-    rect(18, 22, 29, 25, skin)      # cheeks
-    rect(20, 26, 27, 26, skin)      # chin
-    rect(29, 12, 30, 24, shadow)    # shaded right edge
-    rect(20, 25, 27, 25, shadow)    # jaw shade
-    d.point((28, 22), fill=shadow)  # cheek contour
-    rect(16, 17, 16, 21, skin)      # left ear
-    rect(31, 17, 31, 21, shadow)    # right ear
-    d.point((16, 19), fill=shadow)
-    d.point((31, 19), fill=shadow)
-
-    # ---- face ---------------------------------------------------------
-    eye_y = 19
-    if shades:
-        rect(19, eye_y - 1, 22, eye_y + 1, INK)
-        rect(25, eye_y - 1, 28, eye_y + 1, INK)
-        rect(23, eye_y, 24, eye_y, INK)
-        d.point((20, eye_y - 1), fill='#6b6b8a')
-        d.point((26, eye_y - 1), fill='#6b6b8a')
-        rect(19, eye_y + 2, 28, eye_y + 2, GOLD_DARK)
-    else:
-        for ex in (19, 25):
-            rect(ex, eye_y, ex + 2, eye_y + 1, IVORY)
-            rect(ex + 1, eye_y, ex + 1, eye_y + 1, INK)
-            d.point((ex, eye_y), fill=shadow)
+    def draw_head():
+        if style == 'long':
+            rect(13, 10, 34, 31, hair)
+            rect(12, 19, 14, 33, hair)
+            rect(33, 19, 35, 33, hair)
+            rect(13, 14, 14, 21, hair_hi)
+        if style == 'ponytail':
+            rect(31, 9, 35, 13, accent)
+            rect(34, 10, 37, 22, hair)
+            rect(35, 13, 38, 26, hair)
+            rect(36, 15, 36, 21, hair_hi)
+        if style == 'bun':
+            d.ellipse([19, 1, 28, 9], fill=hair)
+            rect(21, 3, 24, 3, hair_hi)
+            rect(19, 6, 28, 6, GOLD)
+        rect(20, 25, 27, 32, shadow)
+        rect(21, 29, 25, 32, skin)
+        rect(16, 10, 31, 24, skin)
+        rect(17, 24, 30, 25, skin)
+        rect(19, 26, 28, 27, shadow)
+        rect(19, 26, 27, 26, skin)
+        rect(30, 12, 31, 23, shadow)
+        rect(29, 22, 30, 24, shadow)
+        rect(14, 17, 15, 21, skin)
+        rect(32, 17, 33, 21, shadow)
+        rect(15, 19, 15, 20, shadow)
+        # A dark upper lash, paired highlights and a raised brow.
+        for x in (18, 26):
+            rect(x, 17, x+3, 19, IVORY)
+            rect(x, 16, x+3, 16, INK)
+            rect(x+1, 17, x+2, 19, INK)
+            d.point((x+1, 17), fill='#ffffff')
+            y = 13 if x == 18 and pid in ('cyrus-vale', 'felix-briar', 'julius-quinn') else 14
+            rect(x, y, x+3, y, shade(hair))
+            d.point((x-1 if x == 18 else x+4, y+1), fill=shade(hair))
+        rect(24, 19, 24, 21, shadow)
+        rect(23, 21, 24, 21, shadow)
+        if beard == 'beard':
+            for x in (16, 30):
+                rect(x, 20, x+1, 24, hair)
+            rect(17, 23, 30, 26, hair)
+            rect(19, 26, 28, 28, hair)
+            rect(20, 22, 27, 22, hair)
+            rect(21, 23, 26, 24, skin)
+            rect(21, 27, 24, 27, hair_hi)
+        if beard == 'mustache':
+            rect(20, 22, 27, 22, hair)
+            rect(19, 23, 20, 23, hair)
+            rect(27, 23, 28, 23, hair)
+        rect(21, 24, 26, 24, '#542739')
+        d.point((27, 23), fill='#542739')
+        if pid in ('cyrus-vale', 'cato-sunbeam', 'bruno-stone'):
+            rect(21, 23, 26, 23, IVORY)
+            d.point((20, 23), fill='#542739')
+        rect(15, 9, 32, 11, hair)
+        rect(16, 7, 31, 10, hair)
+        for x in (15, 31):
+            rect(x, 10, x+1, 16, hair)
+        if style=='fade':
+            rect(17, 5, 29, 8, hair)
+            rect(19, 4, 25, 6, hair)
+            rect(17, 6, 23, 6, hair_hi)
+            rect(25, 7, 29, 7, hair_hi)
+            rect(17, 12, 19, 12, hair)
+        if style=='buzz':
+            rect(17, 8, 29, 8, hair_hi)
+            rect(28, 10, 31, 10, shadow)
         if gender == 'f':
-            d.point((18, eye_y), fill=INK)
-            d.point((24, eye_y), fill=INK)
-            d.point((28, eye_y), fill=INK)
-            d.point((29, eye_y), fill=INK)
-        d.point((21, eye_y + 2), fill=shadow)  # under-eye
-        d.point((27, eye_y + 2), fill=shadow)
-    # brows
-    brow = hair if not (hair_i >= 4 and gender == 'm') else shadow
-    d.line([(19, eye_y - 2), (22, eye_y - 2)], fill=brow)
-    d.line([(25, eye_y - 2), (28, eye_y - 2)], fill=brow)
-    if gender == 'f':
-        d.line([(19, eye_y - 3), (22, eye_y - 3)], fill=brow)
-        d.line([(25, eye_y - 3), (28, eye_y - 3)], fill=brow)
-    # nose
-    rect(23, 21, 24, 22, shadow)
-    d.point((24, 22), fill=shadow)
-    # lips
-    if gender == 'f':
-        rect(21, 24, 26, 24, LIP_F)
-        rect(22, 25, 25, 25, '#a94f55')
-    else:
-        rect(22, 24, 25, 24, LIP_M)
-    # blush
-    if gender == 'f':
-        d.point((18, 22), fill='#e08a8a')
-        d.point((29, 22), fill='#e08a8a')
-
-    # ---- hair ---------------------------------------------------------
-    if style != 'bald':
-        rect(17, 7, 30, 9, hair)          # top
-        rect(17, 10, 17, 12, hair)        # left sideburn
-        rect(30, 10, 30, 12, hair)        # right sideburn
-        d.line([(19, 7), (26, 7)], fill=hair_hi)  # highlight
-    if style == 'fade':
-        rect(18, 6, 29, 7, hair)
-        rect(17, 10, 17, 11, hair_hi)
-        rect(30, 10, 30, 11, hair_hi)
-    if style == 'buzz':
-        rect(18, 7, 29, 8, hair)
-        rect(17, 10, 17, 10, shadow)
-        rect(30, 10, 30, 10, shadow)
-    if style == 'curls':
-        rect(16, 8, 31, 10, hair)
-        for x, y in [(15, 8), (17, 5), (20, 4), (23, 3), (26, 4), (29, 5), (31, 8), (15, 11), (32, 11), (16, 13), (31, 14), (18, 6), (21, 5), (24, 4), (27, 5), (30, 7)]:
-            d.ellipse([x, y, x + 2, y + 2], fill=hair)
-        d.point((21, 5), fill=hair_hi)
-        d.point((26, 5), fill=hair_hi)
-        d.point((18, 7), fill=hair_hi)
-    if style == 'long':
-        rect(14, 10, 17, 30, hair)
-        rect(30, 10, 33, 30, hair)
-        rect(14, 10, 15, 26, hair_hi)
-        rect(32, 10, 33, 24, hair)
-        d.point((15, 16), fill=hair_hi)
-        d.point((32, 14), fill=hair_hi)
-    if style == 'bun':
-        d.ellipse([21, 2, 26, 6], fill=hair)
-        d.point((23, 3), fill=hair_hi)
-        rect(17, 7, 30, 9, hair)
-    if style == 'ponytail':
-        rect(31, 10, 33, 12, hair)
-        rect(32, 12, 34, 22, hair)
-        d.point((33, 15), fill=hair_hi)
-        rect(17, 7, 30, 9, hair)
-
-    # ---- facial hair --------------------------------------------------
-    if beard == 'beard':
-        rect(18, 22, 29, 25, hair)
-        rect(21, 24, 26, 24, skin)
-        rect(22, 24, 25, 24, LIP_M)
-        rect(20, 21, 27, 21, hair)
-        d.point((19, 24), fill=hair_hi)
-        d.point((28, 24), fill=hair_hi)
-    if beard == 'mustache':
-        rect(21, 23, 26, 23, hair)
-
-    # ---- laurel -------------------------------------------------------
-    if laurel:
-        for x, y in [(16, 13), (15, 15), (16, 17), (31, 13), (32, 15), (31, 17), (17, 11), (30, 11)]:
-            d.point((x, y), fill=GOLD)
-            d.point((x + (1 if x < 24 else -1), y + 1), fill=GOLD_DARK)
-
-    # ---- earrings -----------------------------------------------------
-    if earrings:
-        rect(16, 21, 16, 22, GOLD)
-        rect(31, 21, 31, 22, GOLD)
-
-    # ---- fun extras ---------------------------------------------------
-    if hat == 'bucket':
-        rect(14, 7, 33, 8, '#28633B')
-        rect(18, 3, 29, 6, '#28633B')
-        d.line([(18, 6), (28, 6)], fill='#365f48')
-    if hat == 'headband':
-        rect(17, 8, 30, 9, accent)
-        d.point((23, 8), fill=GOLD)
-    if hat == 'headphones':
-        rect(15, 7, 32, 8, INK)
-        rect(14, 9, 16, 18, INK)
-        rect(31, 9, 33, 18, INK)
-        rect(15, 12, 15, 15, GOLD)
-        rect(32, 12, 32, 15, GOLD)
+            rect(18, 5, 29, 8, hair)
+            rect(19, 6, 24, 6, hair_hi)
+            rect(17, 11, 20, 12, hair)
+            rect(17, 15, 18, 16, INK)
+            rect(29, 15, 30, 16, INK)
+            rect(22, 25, 25, 25, LIP_F)
+            for x in (17, 29):
+                rect(x, 21, x+1, 21, LIP_F)
+        if earrings:
+            for x in (14,32):
+                rect(x, 21, x+1, 23, GOLD)
+                d.point((x,21),fill=IVORY)
+        if style=='curls':
+            for x,y in [(14,7),(16,5),(20,4),(23,3),(26,5),(29,7),(19,8),(25,8)]:
+                d.ellipse([x,y,x+4,y+4],fill=hair)
+                rect(x+1,y+1,x+2,y+1,hair_hi)
+        if laurel:
+            for x,y in [(14,13),(15,10),(17,8),(20,7)]:
+                for left in (x,46-x):
+                    rect(left,y,left+1,y+1,GOLD)
+                    d.point((left,y+2),fill=GOLD_DARK)
+        if shades:
+            rect(15, 16, 32, 17, INK)
+            for x in (17,25):
+                rect(x, 16, x+5, 19, INK)
+                rect(x+1, 20, x+4, 20, INK)
+                d.line([(x+1,18),(x+3,16)],fill='#83d3eb')
+        if hat=='headphones':
+            rect(16,4,31,5,INK)
+            for x in (13,31):
+                rect(x+1,6,x+2,20,INK)
+                rect(x,13,x+3,20,INK)
+                rect(x+1,14,x+2,18,GOLD)
+        if hat=='headband':
+            rect(15,9,32,11,accent)
+            rect(22,9,25,11,GOLD)
+            rect(23,10,24,10,accent)
+        if hat=='bucket':
+            rect(16,4,31,8,accent)
+            rect(15,7,32,10,accent)
+            rect(14,9,33,9,outfit)
+            rect(12,10,35,11,accent)
+            rect(22,6,25,8,GOLD)
+    draw_head()
+    for x in (8,36):
+        rect(x,40,x+3,42,accent)
+    # Single logical pixel outline against sky, grass and gold cards.
+    silhouette = Image.new('RGBA', im.size, INK)
+    silhouette.putalpha(im.getchannel('A').filter(ImageFilter.MaxFilter(3)))
+    im = Image.alpha_composite(silhouette, im)
 
     return im.resize((N * S, N * S), Image.NEAREST)
 

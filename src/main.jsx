@@ -11,6 +11,7 @@ import { audio } from './audio/chiptune.js'
 import { challenge, profile } from './game/riders.js'
 import { sharedCompanion } from './game/companionCards.js'
 import { petFor } from './data/petCollection.js'
+import { guardExit } from './game/exitGuard.js'
 
 if(import.meta.env.PROD && /^https?:$/.test(location.protocol) && 'serviceWorker' in navigator){
   window.addEventListener('load',()=>{
@@ -91,6 +92,7 @@ window.addEventListener('unhandledrejection', () => {
 })
 
 startButton.addEventListener('click', async () => {
+  guardExit()
   audio.wake()
   audio.select()
   startButton.disabled = true

@@ -122,6 +122,10 @@
 .trajectory i{position:absolute;width:6px;height:6px;background:#ffe29a;border-radius:50%;box-shadow:0 0 5px #ffe29a;transform:translate(-50%,-50%)}
 .aim-readout{position:absolute;z-index:13;left:25%;top:78%;transform:translateX(-50%);padding:5px 7px;background:#172936eF;border:1px solid #ffe29a;color:#ffe29a;font:800 9px ui-monospace,monospace;white-space:nowrap}
 .aim-readout span{margin-left:5px;color:#7de1c4}
+.frisbee-arena .aim-readout {left:50%;top:6%;font-size:12px;padding:7px 10px;pointer-events:none}
+.frisbee-arena .aim-readout[data-clear=true] {border-color:#84f000;color:#84f000;background:#101010}
+.frisbee-arena:has([data-clear=true]) .trajectory i {background:#84f000;box-shadow:0 0 0 2px #101010}
+.frisbee-disc:focus-visible {outline:3px solid #fff;outline-offset:6px}
 .throw-result{position:absolute;z-index:12;left:73%;top:29%;transform:translateX(-50%);font:400 20px var(--font-display);text-shadow:3px 3px #071018;animation:score-pop .7s ease-out forwards}
 .throw-result.hit{color:#bbee66}.throw-result.miss{color:#ffad86}
 .companion-play-message{min-height:22px;margin:10px 2px 7px;text-align:center;color:#d8e8d1;font-size:13px;line-height:1.3}

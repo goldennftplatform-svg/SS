@@ -2,6 +2,7 @@ import React,{useState,useEffect,useRef} from 'react'
 import {openPark,kennels,toys,beds} from '../game/fetchPark.js'
 import {audio} from '../audio/chiptune.js'
 import { getRealmForCity } from '../data/olympusAssets.js'
+import ParkPup from './ParkPup.jsx'
 
 const names=['Maple','Pepper','Fern'],colors=['#ffe49c','#abe5ff','#ffbda9']
 export const RELAY_LIMIT = 35
@@ -28,6 +29,16 @@ export default function FetchRelay({cityId=0,trial=false,upgrades={},onQuit,onFi
   const park=useRef(),finish=useRef(onFinish);finish.current=onFinish
   const game=useRef({jobs:[null,null,null],bank:new Set(),time:0,started:false,elapsed:0,lastDelivery:-Infinity,chain:0,chainBonus:0}).current
   const [dog,pick]=useState(0),[status,say]=useState('Opening the park...'),[,paint]=useState(0)
+  function dispatch(runner,n){
+    if(!park.current.send(runner,toys[n])){say(`${names[runner]} couldn't reach relic ${n+1}. Try another dog.`);return}
+    game.started=true
+    game.jobs[runner]={toy:n,back:false}
+    audio.select()
+    say(`${names[runner]} is after relic ${n+1}.`)
+    const next=game.jobs.findIndex(j=>!j)
+    if(next>=0)pick(next)
+    paint(v=>v+1)
+  }
   useEffect(()=>{
     let active=true,id,last
     openPark().then(p=>{
@@ -73,6 +84,12 @@ export default function FetchRelay({cityId=0,trial=false,upgrades={},onQuit,onFi
               }
             }
           })
+          const free=game.jobs.findIndex(j=>!j)
+          if(game.queue!=null&&free>=0&&game.time<limit){
+            const queued=game.queue
+            game.queue=null
+            dispatch(free,queued)
+          }
           if(game.bank.size===toys.length||game.time>=limit){
             const count=game.bank.size,late=count<toys.length,bonus=late?0:Math.max(0,Math.floor(limit-game.time))
             finish.current({points:count*perRelic+bonus*10+game.chainBonus,late,tip:bonus>=tipThreshold?25:0,performance:count/toys.length,mistakes:toys.length-count,serviceLabel:`${count}/${toys.length} relics fetched · ${Math.ceil(game.time)}s`});return
@@ -92,15 +109,15 @@ export default function FetchRelay({cityId=0,trial=false,upgrades={},onQuit,onFi
   const remaining=Math.max(0,limit-game.time)
   function send(n){
     const runner=game.jobs[dog]?game.jobs.findIndex(j=>!j):dog
-    if(!park.current||runner<0||game.bank.has(n)||game.jobs.some(j=>j?.toy===n))return
-    if(!park.current.send(runner,toys[n])){say(`${names[runner]} couldn't reach relic ${n+1}. Try another dog.`);return}
-    game.started=true;game.jobs[runner]={toy:n,back:false};audio.select()
-    say(`${names[runner]} is after relic ${n+1}.`)
-    const next=game.jobs.findIndex(j=>!j);if(next>=0)pick(next)
-    paint(v=>v+1)
+    if(!park.current||game.bank.has(n)||game.jobs.some(j=>j?.toy===n))return
+    if(runner<0){
+      game.queue=game.queue===n?null:n
+      say(game.queue==null?'Queue cleared.':`Next dog → relic ${n+1}. Tap again to cancel.`)
+      paint(v=>v+1)
+    }else dispatch(runner,n)
   }
   return <section className={`mow-mode pack-walk relay-mode realm-bg ${getRealmForCity(cityId)?.bgClass || "realm-roman-colosseum"}`}><div className="realm-overlay" aria-hidden="true"/><header><button onClick={onQuit}>← Map</button><b>SCŪPH · DOG PARK</b></header><main>
-    <small>{trial?'OLYMPUS TRIAL':'TEAM DISPATCH'}</small><h1>Relic Relay</h1>
+    <h1>{trial?'Trial · ':''}Relic Relay</h1>
     <div className="mow-stats relay-hud"><b>{game.bank.size}/{toys.length} home</b><b>{activeDogs}/3 running</b><b className={remaining<=8?'relay-low':''}>{remaining>0&&remaining<1?'<1':Math.floor(remaining)}s left</b></div>
     <div className="relay-chain"><span>{chainTime>0?`${game.chain}× chain`:'Relay chain'}</span>
       <progress aria-label="Time left to chain a delivery" value={chainTime} max={chainWindow}/>
@@ -114,15 +131,17 @@ export default function FetchRelay({cityId=0,trial=false,upgrades={},onQuit,onFi
       {toys.map(([x,z],n)=>{
         const runner=assigned[n]
         if(game.bank.has(n)||game.jobs[runner]?.back)return null
-        return <g className={runner<0&&readyDog>=0?'relay-pickup':''} key={n} onClick={()=>send(n)} transform={`translate(${10*x} ${10*z})`}>
+        return <g className={runner<0?'relay-pickup':''} key={n} onClick={()=>send(n)} transform={`translate(${10*x} ${10*z})`}>
           <circle r="12" fill="transparent"/>
           {runner>=0&&<circle r="11" fill="none" stroke={colors[runner]} strokeWidth="2" strokeDasharray="3 2"/>}
-          <Relic number={n+1} color={colors[runner]}/>
+          {game.queue===n&&<circle r="12" fill="#101010" stroke="#84f000" strokeWidth="2"/>}
+          <Relic number={n+1} color={game.queue===n?'#84f000':colors[runner]}/>
         </g>
       })}
-      {kennels.map(([x,z],i)=>{const pos=park.current?.agents[i].position(),job=game.jobs[i];return <g key={i} transform={`translate(${10*(pos?.x??x)} ${10*(pos?.z??z)})`}>
-        <ellipse rx="4.6" ry="4" fill={colors[i]} stroke={i===readyDog?'white':'#493f32'}/><path d="m-4-1-2-4 4 1m4 2 1-4-4 1" fill="#564432"/><text textAnchor="middle" y="2" fontSize="5">{names[i][0]}</text>
-        {job?.back&&<g transform="translate(0 -9) scale(.65)" pointerEvents="none"><Relic number={job.toy+1} color={colors[i]}/></g>}</g>})}
+      {kennels.map(([x,z],i)=>{const pos=park.current?.agents[i].position(),job=game.jobs[i];return <g key={i} pointerEvents="none" transform={`translate(${10*(pos?.x??x)} ${10*(pos?.z??z)})`}>
+        <ellipse cy="5" rx="7" ry="3" fill={colors[i]} stroke={i===readyDog?'#84f000':'#493f32'}/>
+        <g transform="scale(.44)"><ParkPup index={i} running={!!job}/></g>
+        {job?.back&&<g transform="translate(0 -12) scale(.65)"><Relic number={job.toy+1} color={colors[i]}/></g>}</g>})}
     </svg>
     <div className="relay-team">{names.map((name,i)=>{
       const job=game.jobs[i]
@@ -132,9 +151,9 @@ export default function FetchRelay({cityId=0,trial=false,upgrades={},onQuit,onFi
     })}</div>
     <div className="relay-relics">{toys.map((_,i)=>{
       const runner=assigned[i], banked=game.bank.has(i)
-      const state=banked?'Home':runner<0?'Field':game.jobs[runner].back?'Carried':'Marked'
-      return <button key={i} disabled={!park.current||state!=='Field'||readyDog<0} data-state={state} aria-label={`Relic ${i+1}, ${state}`} onClick={()=>send(i)}><strong>{i+1}</strong><small>{state}</small></button>
+      const state=banked?'Home':game.queue===i?'Next':runner<0?'Field':game.jobs[runner].back?'Carried':'Marked'
+      return <button key={i} disabled={!park.current||banked||runner>=0} data-state={state} aria-label={`Relic ${i+1}, ${state}`} onClick={()=>send(i)}><strong>{i+1}</strong><small>{state}</small></button>
     })}</div>
-    <p role="status">{status}</p><small>{perRelic} pts per relic{crewPoints>0?` (includes +${crewPoints} crew)`:''}. Bring six relics home in {limit}s. Link returns within {chainWindow}s for +{CHAIN_POINTS} points. Finish with {tipThreshold}s left for a tip.</small>
+    <p role="status">{status}{readyDog<0&&game.queue==null?' Tap a relic to queue it.':''}</p><small>{perRelic} pts per relic{crewPoints>0?` (includes +${crewPoints} crew)`:''}. Bring six relics home in {limit}s. Link returns within {chainWindow}s for +{CHAIN_POINTS} points. Finish with {tipThreshold}s left for a tip.</small>
   </main></section>
 }

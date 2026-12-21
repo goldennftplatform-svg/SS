@@ -1,0 +1,35 @@
+.pack-walk main {padding:10px 12px 24px}
+.pack-walk main > p[role=status],.pack-walk main > small:last-child {display:block;color:#fff1d2;background:#14111fef;padding:6px;letter-spacing:0}
+.pack-walk .mow-pad,.pack-walk .relay-relics {margin-bottom:6px}
+.pack-walk .dispatch-budget,.pack-walk .pack-order,.pack-walk p[role=status] {margin:6px auto;font:700 14px/1.35 system-ui}
+.pack-walk .pack-order {color:#fff1d2;background:#101010d9;padding:6px;min-height:32px}
+.pack-walk .pack-trail {touch-action:manipulation;cursor:pointer}
+.pack-walk .mow-pad {margin:6px auto;display:grid;grid-template-columns:1fr 1.6fr 1fr}
+.pack-walk .mow-pad button {min-height:48px;font-size:16px}
+.pack-walk .mow-pad .recommended,.relay-mode .relay-relics button[data-state=Next] {background:#84f000;border:2px solid #fff1d2;color:#101010}
+.pack-walk .mow-pad button:disabled {background:#342a41;color:#fff1d2;border-color:#806c95}
+.pack-walk button:focus-visible {outline:3px solid #fff;outline-offset:2px}
+.trail-steps {display:flex;gap:4px;margin:6px auto}
+.trail-steps span {flex:1;background:#271c32;color:#fff1d2;border:1px solid #a4815c}
+.trail-steps [aria-current] {background:#ffc53d;color:#101010}
+.trail-steps [data-clear=true] {background:#28633b}
+.trail-steps [data-clear=false] {background:#b51e32}
+.pack-walk .relay-team button,.pack-walk .relay-relics button {min-height:46px}
+.pack-walk .relay-team button[aria-pressed=true] {background:#28633b;border-color:#84f000}
+.relay-mode .relay-relics button small {letter-spacing:0;font-size:clamp(9px,2.4vw,11px)}
+@media(prefers-reduced-motion:no-preference) {
+  .park-runner {animation:park-stride .32s steps(2) infinite}
+  @keyframes park-stride {50% {transform:translateY(-2px)}}
+}
+@media(max-width:420px){
+  .pack-walk .relay-relics {grid-template-columns:repeat(3,1fr)}
+  .pack-walk .relay-relics button {display:flex;justify-content:center;gap:5px}
+  .pack-walk .relay-relics button small {font-size:12px}
+}
+@media(max-height:510px) and (min-width:580px){
+  .pack-walk main {max-width:none;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:3px 10px;align-items:center}
+  .pack-walk main > * {grid-column:2}
+  .pack-walk main :is(.pack-trail,.relay-arena) {grid-column:1;grid-row:1/10;width:100%;max-height:78dvh}
+  .pack-walk main :is(h1,p,.mow-pad,.trail-steps,.relay-team,.relay-relics) {margin:0;width:100%}
+  .pack-walk .relay-relics {grid-template-columns:repeat(3,1fr)}
+}

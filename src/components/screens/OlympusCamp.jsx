@@ -1,10 +1,11 @@
 import React from 'react'
 import { GearOverlay } from '../GearArt.jsx'
 import { getOlympusPortrait } from '../../data/olympusAssets.js'
-import { isPlayerId } from '../../data/players.js'
+import PetPortrait from '../PetPortrait.jsx'
+import { petFor } from '../../data/petCollection.js'
 
-export default function OlympusCamp({ heroId, gear, gearMarks }) {
-  const heroPortrait = isPlayerId(heroId) ? getOlympusPortrait(heroId) : null
+export default function OlympusCamp({ heroId, gear, gearMarks, pet, guest, motion }) {
+  const visitor = guest.id===pet.id ? petFor(pet.id===1?8:1) : guest
   return <div className="olympus-camp" aria-hidden="true">
     <svg viewBox="0 0 320 156" preserveAspectRatio="xMidYMid slice" shapeRendering="crispEdges">
       <defs>
@@ -35,24 +36,17 @@ export default function OlympusCamp({ heroId, gear, gearMarks }) {
       <g className="camp-birds" fill="#302a48">
         <path d="M0 3h4v2h3V3h4v2H8v2H3V5H0zm22 7h4v2h3v-2h4v2h-3v2h-5v-2h-3z"/>
       </g>
-      <g transform="translate(263 139)"><g className="camp-rabbit">
-        <path fill="#473647" d="M0 0h6v-4h3v-9h4v6h4v-6h4v13h3v6H0z"/>
-        <path fill="#d6b4aa" d="M4 0h8v-4h2v-7h2v9h3v-9h2v12h2v3H4z"/>
-        <path fill="#503946" d="M18-1h2v2h-2z"/><path fill="#f8dec7" d="M1-1h4v4H1z"/>
-      </g></g>
       <g className="camp-birds camp-birds-high" fill="#302a48">
         <path d="M76 18h5v2h3v-2h5v2h-4v2h-5v-2h-4zm74 12h4v2h3v-2h4v2h-3v2h-5v-2h-3z"/>
       </g>
     </svg>
-    <span className="camp-wildlife camp-dog-a"><span className="pixel-hero-frame" data-hero="sir-wags"/></span>
-    <span className="camp-wildlife camp-dog-b"><span className="pixel-hero-frame" data-hero="captain-sunbeam"/></span>
     <span className="camp-leaf camp-leaf-a" aria-hidden="true" />
     <span className="camp-leaf camp-leaf-b" aria-hidden="true" />
     <span className="camp-leaf camp-leaf-c" aria-hidden="true" />
-    <span className="camp-animal camp-scout"><span className="pixel-hero-frame" data-hero="hopscotch"/></span>
-    <span className="camp-animal camp-cleo"><span className="pixel-hero-frame" data-hero="duchess-litterly"/></span>
-    <span className="camp-animal camp-lead">{heroPortrait
-      ? <span className="camp-hero-portrait"><img src={heroPortrait} alt="" className="pixel-art"/><GearOverlay characterId={heroId} gear={gear} marks={gearMarks}/></span>
-      : <span className="pixel-hero-frame" data-hero={heroId}><GearOverlay characterId={heroId} gear={gear} marks={gearMarks}/></span>}</span>
+    <span className="camp-animal camp-scout"><PetPortrait pet={pet} paused={!motion} showBackground={false}/></span>
+    <span className="camp-animal camp-cleo"><PetPortrait pet={visitor} paused={!motion} showBackground={false}/></span>
+    <span className="camp-animal camp-lead">
+      <span className="camp-hero-portrait"><img src={getOlympusPortrait(heroId)} alt="" className="pixel-art"/><GearOverlay characterId={heroId} gear={gear} marks={gearMarks}/></span>
+    </span>
   </div>
 }
