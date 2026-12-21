@@ -5,7 +5,7 @@ export default defineConfig({
   base: './',
   plugins: [react()],
   build: {
-    assetsInlineLimit: 300000,
+    assetsInlineLimit: 1500000,
   },
   server: {
     port: 5174,
