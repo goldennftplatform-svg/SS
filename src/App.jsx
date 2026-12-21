@@ -26,6 +26,8 @@ import {BUSINESS_BOARD,challenge,recordScore,syncBoard,profile,onlineRanks} from
 import YardJob from './components/YardJob.jsx'
 import Results from './components/Results.jsx'
 import PerkScreen from './components/PerkScreen.jsx'
+import FirstRunGuide from './components/FirstRunGuide.jsx'
+import { completeFirstRun, funnelEvent, markFirstStep } from './game/firstRun.js'
 import { Dialogue, Callout } from './components/Dialogue.jsx'
 import { audio } from './audio/chiptune.js'
 import { buildLines } from './data/dialogue.js'
@@ -139,7 +141,8 @@ export default function App() {
   useEffect(() => {
     if (visitor || perkChoices.length || challenge() || save.dialogueSeen?.includes('intro')) return
     showDialogue('intro', {}, () => {
-      setSaveSafe((s) => markDialogue(s, 'intro'))
+      const now = Date.now()
+      setSaveSafe((s) => funnelEvent(markDialogue(s, 'intro'), 'firstRun:start', now))
       setScreen('map')
     })
   }, [visitor]) // eslint-disable-line react-hooks/exhaustive-deps
@@ -187,6 +190,8 @@ export default function App() {
   const saveNotes=(id,notes)=>setSaveSafe(current=>({
     ...current,companionMastery:{...current.companionMastery,[id]:{...current.companionMastery[id],notes}},
   }))
+
+  const markLogStep = () => { const now = Date.now(); setSaveSafe(current => markFirstStep(current, 'log', now)) }
 
   const openGearPack = (itemId, packId, currency) => {
     audio.coin()
@@ -317,6 +322,7 @@ export default function App() {
     const regulars = delta < 0 ? 'Lost a regular' : `+${delta} regular${delta === 1 ? '' : 's'}`
     rewards.dispatch = `${market.name}: ${regulars}. ${won ? (id === 19 ? 'Olympia secured! Campaign won. ' : 'Branch established! ') : ''}${newMarkets.length ? 'Roads opened: ' + newMarkets.join(', ') + '. ' : ''}${bonus ? 'Network bonus: +' + bonus + ' game coins. ' : ''}${streakBonus ? 'Streak bonus: +' + streakBonus + ' game coins. ' : ''}${late ? ' LATE: game rewards and reputation reduced. ' : ''}${!quality && !late ? ' More completed work earns referrals.' : ''}`
     next = logEvent(next, `${late ? '⏰' : won ? '🏁' : '🧹'} ${market.name} ${jobConfig.type} · ${rewards.stars}★ · +${rewards.coins}🪙${late ? ' · LATE' : ''}`)
+    next = markFirstStep(next, 'job')
 
     const didLevel = next.level > save.level
     rewards.gearUnlocks = GEAR.filter(item=>item.level>save.level && item.level<=next.level)
@@ -441,7 +447,8 @@ export default function App() {
         masteryLevel={save.companionMastery[activeCompanion(save)]?.level || 1}
         parkPerks={save.parkPerks}
         onQuit={() => setScreen('token')}
-        onFinish={result => setSaveSafe(current => {
+        onFinish={result => {
+          const saved = setSaveSafe(current => {
           const perkReward = result.parkPerkReward || {}
           const previousPerks = current.parkPerks || { spins: 0, pity: 0, claimed: [] }
           const wonPerk = result.parkPerk
@@ -483,7 +490,12 @@ export default function App() {
               },
             },
           })
-        })}
+          })
+          if (saved && result.catches > 0) {
+            const now = Date.now()
+            setSaveSafe(current => markFirstStep(current, 'catch', now))
+          }
+        }}
       />}
       {screen==='board-old' && <RiderBoard records={save.routeRecords} business={businessTotals(save.business)} onBusiness={()=>setScreen('business')} back={()=>setScreen('home')} play={playMode}/>}
       {screen === 'route' && jobConfig && (
@@ -531,7 +543,7 @@ export default function App() {
         </>
       ) : (
         <Shell save={save} screen={screen} setScreen={setScreen} onToggleSound={()=>audio.toggleMute()} muted={muted} notice={saveNotice}>
-          {screen==='home' && <HomeScreen save={save} onSaveNotes={saveNotes} onEquip={equipCompanion} cityId={city} onPlay={(mode)=>{ if(open(save,city)) briefJob(mode); else setScreen('map') }} onNavigate={setScreen} onTrialChange={setTrials} />}
+          {screen==='home' && <HomeScreen save={save} onSaveNotes={saveNotes} onFieldLog={markLogStep} onEquip={equipCompanion} cityId={city} onPlay={(mode)=>{ if(open(save,city)) briefJob(mode); else setScreen('map') }} onNavigate={setScreen} onTrialChange={setTrials} />}
           {screen==='empire' && <EmpireScreen save={save} onDaily={playDaily} dailyResult={dailyResult} dailyPending={dailyPending}
             onRestore={backup=>{const restored=migrateSave(backup);if(!setSaveSafe(restored,save.rev))return;setCity(cities[restored.lastCity]?.id??0);if(restored.perkChoices.length){setPerkReturn('empire');setScreen('perk')}}}
             onLedger={()=>setScreen('business')} onMap={()=>setScreen('map')} onForge={()=>setScreen('locker')} onCrew={()=>setScreen('hub')}/>}
@@ -548,6 +560,7 @@ export default function App() {
         </Shell>
       )}
 
+      <FirstRunGuide save={save} screen={screen} onSkip={() => { const now = Date.now(); setSaveSafe(current => completeFirstRun(current, now)) }} />
       {callout && <Callout line={callout} onDone={() => setCallout(null)} />}
       {dialogue && <Dialogue lines={dialogue.lines} onDone={finishDialogue} />}
       <button className="global-sound" onClick={() => audio.toggleMute()} title={muted ? 'Turn sound on' : 'Turn sound off'} aria-label="Toggle sound">

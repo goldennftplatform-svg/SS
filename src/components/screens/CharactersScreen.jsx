@@ -32,7 +32,7 @@ export default function CharactersScreen({save,onSelect,onEquip,onBuyPack,onEqui
         <h3>{active.name}</h3>
         <p><strong>{active.title}</strong></p>
         <p>{active.perk}</p>
-        <p className="small">Role: {o?.role || active.title}. Personality: {active.id==='sir-scoops'?'Confident, noble, funny, deadpan. A hero who treats cleanup like legend.':active.id==='hopscotch'?'Alert scout with a nose for trouble.':active.id==='duchess-litterly'?'Calm, clever, unbothered by chaos.':active.id==='sir-wags'?'Friendly champion who turns customers into fans.':active.id==='sir-hearthguard'?'Steady guardian of streaks and standards.':'Bold rally emperor who brings the crew home strong.'}</p>
+        <p className="small">Role: {o?.role || active.title}. Personality: {active.personality || 'Ready for the next dispatch.'}</p>
         <p className="small">Specialty: {active.perkShort}. {unlocked?'Available for dispatch.':`Unlocks at level ${active.unlockLevel}.`}</p>
         <button className="primary-btn" disabled={!unlocked} onClick={()=>onSelect(active.id)}>{save.activeCharacter===active.id?'Currently Selected':unlocked?'Select Character':'Locked'}</button>
         <CompanionPFP tokenId={save.companionPfp || 1} onEquip={onEquipCompanion} />

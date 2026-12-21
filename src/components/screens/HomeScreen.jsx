@@ -14,6 +14,7 @@ import TrialToggle from '../TrialToggle.jsx'
 import CompanionFieldLog from '../CompanionFieldLog.jsx'
 import PetPortrait from '../PetPortrait.jsx'
 import { activeCompanion, bondStatus } from '../../game/companionBond.js'
+import { isUnlocked, streakDay } from '../../game/firstRun.js'
 import { petFor, SUPPLY } from '../../data/petCollection.js'
 import { trailGuest } from '../../game/companionCards.js'
 import './home.css'
@@ -27,7 +28,7 @@ const MODES = [
   {id:'fetch', name:'Fetch Relay', desc:`Bring six relics home in ${RELAY_LIMIT}s. Chain your returns.`, meta:'Team strategy', art:'truck'},
 ]
 
-export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialChange,onSaveNotes,onEquip}){
+export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialChange,onSaveNotes,onEquip,onFieldLog}){
   const [reading,setReading]=useState(null)
   const [today,setToday]=useState(()=>trailGuest())
   useEffect(()=>{
@@ -65,11 +66,11 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
       if (event.target instanceof Element && event.target.closest('input, select, textarea, [contenteditable], [role=dialog]')) return
       if (document.querySelector('[role=dialog]')) return
       const mode = /^[1-6]$/.test(event.key) ? MODES[Number(event.key)-1] : null
-      if (mode) { event.preventDefault(); onPlay(mode.id) }
+      if (mode && isUnlocked(save, `mode:${mode.id}`)) { event.preventDefault(); onPlay(mode.id) }
     }
     window.addEventListener('keydown',keydown)
     return () => window.removeEventListener('keydown',keydown)
-  }, [onPlay])
+  }, [onPlay, save])
 
   const toggleMotion = () => setMotionEnabled(value => {
     const next = !value
@@ -83,6 +84,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
         <div className="eyebrow">MAPLE VALLEY TO OLYMPIA</div>
         <h2 id="camp-title">AGE OF <em>OLYMPUS</em></h2>
         <p>Ride the route. Clear the yard. Build your crew.</p>
+        <div className="camp-streak-pill" style={{display:'inline-block',margin:'0 0 10px',padding:'3px 10px',border:'1px solid #82f5ef',borderRadius:999,fontSize:11,letterSpacing:'.12em',color:'#82f5ef'}}>🔥 DAY {streakDay(save)} STREAK</div>
         <button className="primary-btn" onClick={()=>onNavigate('map')}>Open Campaign Map →</button>
         <button className="ghost-btn camp-daily-link" onClick={()=>onNavigate('empire')}>Daily Dispatch &amp; HQ</button>
         <button className="camp-motion-toggle" onClick={toggleMotion} aria-pressed={motionEnabled}>
@@ -109,7 +111,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
     <div className="camp-bond">
       <PetPortrait pet={pet} />
       <div><strong>{pet.name} · {bond.rank}</strong><small>{bond.next}</small></div>
-      <button className="ghost-btn" onClick={()=>setReading(pet.id)}>Field Log · {bond.unlocked}/4</button>
+      <button className="ghost-btn" onClick={()=>{onFieldLog?.();setReading(pet.id)}}>Field Log · {bond.unlocked}/4</button>
       <button className="ghost-btn" onClick={()=>{
         onNavigate('token')
         requestAnimationFrame(()=>document.querySelector('.pet-stage')?.scrollIntoView({block:'center'}))
@@ -120,20 +122,22 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
       <div><span>Today’s trail guest · #{String(today).padStart(4,'0')}</span>
         <strong>{guest.name} · {guest.breed.name}</strong></div>
       <small>Adventured with {partners.toLocaleString()} / {SUPPLY.toLocaleString()}<br/>New guest at 00:00 UTC</small>
-      <button className="ghost-btn" onClick={()=>setReading(today)} aria-haspopup="dialog">Meet {guest.name} →</button>
+      <button className="ghost-btn" onClick={()=>{onFieldLog?.();setReading(today)}} aria-haspopup="dialog">Meet {guest.name} →</button>
     </section>
     {reading && <CompanionFieldLog pet={petFor(reading)} mastery={save.companionMastery[reading]} onSaveNotes={onSaveNotes}
       active={reading===pet.id} onEquip={()=>onEquip(reading)} onClose={()=>setReading(null)}/>}
     <div className="section-title dispatch-title"><h2>Choose a dispatch</h2><span>Keyboard: <kbd>1</kbd>–<kbd>6</kbd></span></div>
     <TrialToggle enabled={trial} onChange={onTrialChange}/>
     <div className="mode-cards dispatch-modes">
-      {MODES.map((m,index)=> <article key={m.id} className="mode-card dispatch-mode" data-mode={m.id}>
+      {MODES.map((m,index)=>{
+        const locked = !isUnlocked(save, `mode:${m.id}`)
+        return <article key={m.id} className={`mode-card dispatch-mode${locked?' locked':''}`} data-mode={m.id} aria-disabled={locked||undefined}>
         <div className="dispatch-mode-art" aria-hidden="true"><BlockArt kind={m.art} character={active}/><kbd>{index+1}</kbd></div>
         <div className="meta">{m.meta}</div><h3>{m.name}</h3>
         <p>{trial&&m.id==='fetch'?`Bring six relics home in ${TRIAL_RELAY_LIMIT}s. Chain your returns.`:m.desc}</p>
         <p className="dispatch-best">{trial?'Trial best':'Town best'} · {records?.[`${cityId}:${m.id}`]?.toLocaleString()??'—'}</p>
-        <button className="primary-btn" aria-keyshortcuts={String(index+1)} onClick={()=>onPlay(m.id)}>Play {m.name} →</button>
-      </article>)}
+        <button className="primary-btn" aria-keyshortcuts={String(index+1)} disabled={locked} onClick={()=>onPlay(m.id)}>{locked?'🔒 Unlock with first dispatch':`Play ${m.name} →`}</button>
+      </article>})}
     </div>
 
     <div className="camp-links">

@@ -1,80 +1,11 @@
 // SCUPH SAFARI - canonical game data
 // Brand facts pulled from SCUPH.COM (Maple Valley pet waste & pet care).
 
-export const CHARACTERS = [
-  {
-    id: 'sir-scoops',
-    name: 'Argos the Golden',
-    title: 'The Knight Scuphr',
-    perk: 'Wide scoop radius. Slow, steady, thorough.',
-    perkShort: 'Wide Scoop',
-    unlockLevel: 1,
-    color: '#FFC53D',
-    accent: '#B51E32',
-    sprite: '🗡️',
-    perkEffect: { scoopRadius: 1.6, speed: 0.9 },
-  },
-  {
-    id: 'hopscotch',
-    name: 'Scout the Shepherd',
-    title: 'Temple Tracker',
-    perk: 'Sniffs out hidden piles and hazards early.',
-    perkShort: 'Sniffer',
-    unlockLevel: 2,
-    color: '#8B5A2B',
-    accent: '#603B91',
-    sprite: '🐕',
-    perkEffect: { visibility: 1.5, speed: 1.0 },
-  },
-  {
-    id: 'duchess-litterly',
-    name: 'Cleo the Tabby',
-    title: 'Oracle of the Litter',
-    perk: 'Litter-box combo bonus. Cats stay calm.',
-    perkShort: 'Cat Calm',
-    unlockLevel: 3,
-    color: '#FF8736',
-    accent: '#603B91',
-    sprite: '🐈',
-    perkEffect: { litterBonus: 2, speed: 1.0 },
-  },
-  {
-    id: 'sir-wags',
-    name: 'Brutus the Pit',
-    title: 'Colosseum Champion',
-    perk: 'Friendly dogs wave back — double walking tips.',
-    perkShort: 'Wag Master',
-    unlockLevel: 4,
-    color: '#FFF1D2',
-    accent: '#2458A6',
-    sprite: '🐕‍🦺',
-    perkEffect: { waveTips: 2, speed: 1.05 },
-  },
-  {
-    id: 'sir-hearthguard',
-    name: 'Titan the Bulldog',
-    title: 'Guardian of the Hearth',
-    perk: 'Overnight shield protects your combo streak.',
-    perkShort: 'Hearth Shield',
-    unlockLevel: 5,
-    color: '#c9a46c',
-    accent: '#28633B',
-    sprite: '🏰',
-    perkEffect: { comboShield: true, speed: 0.95 },
-  },
-  {
-    id: 'captain-sunbeam',
-    name: 'Corgi Caesar',
-    title: 'Rally Emperor',
-    perk: 'Speed burst on the final stretch. Leads the crew.',
-    perkShort: 'Rally Speed',
-    unlockLevel: 6,
-    color: '#FFC53D',
-    accent: '#B51E32',
-    sprite: '🦁',
-    perkEffect: { finalSpeed: 1.5, speed: 1.1 },
-  },
-]
+import { PLAYERS } from './players.js'
+
+// The pickable heroes are people (SCUPH'rs): 12 heroes, 7 men and 5 women.
+// Dogs and cats stay in the world as companions, never as the player.
+export const CHARACTERS = PLAYERS
 
 // Real services from SCUPH.COM, ordered as the business-lesson upsell tree.
 export const SERVICES = [

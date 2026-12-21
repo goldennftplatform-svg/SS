@@ -1,3 +1,5 @@
+import { PLAYERS } from './players.js'
+
 // Age of Olympus visual asset manifest. IDs preserved for save/logic compatibility.
 export const OLYMPUS = {
   palette: {
@@ -5,6 +7,12 @@ export const OLYMPUS = {
     crimson:'#B51E32', purple:'#603B91', aegean:'#2458A6', sunset:'#FF8736', forest:'#28633B',
   },
   characters: {
+    // The playable SCUPH'rs are people. Dogs and cats below are companions only.
+    ...Object.fromEntries(PLAYERS.map(p => [p.id, {
+      id: p.id, name: p.name, title: p.title, role: p.role,
+      portrait: `./assets/olympus/characters/${p.id}.png`,
+      animations: ['idle', 'walk', 'run', 'scoop', 'victory'],
+    }])),
     'sir-scoops':       { id:'sir-scoops', name:'Argos the Golden', title:'Hero of Olympus', role:'Signature golden retriever hero', portrait:'./assets/olympus/characters/argos-golden.png', spriteSheet:'./assets/olympus/sheets/argos-golden.json', animations:['idle','walk','run','scoop','victory'], signature:['black Deal With It sunglasses','white/lime checker reflections','golden laurel crown','crimson Roman cape'] },
     'hopscotch':        { id:'hopscotch', name:'Scout the Shepherd', title:'Temple Tracker', role:'German shepherd scout', portrait:'./assets/olympus/characters/scout-shepherd.png', spriteSheet:'./assets/olympus/sheets/scout-shepherd.json', animations:['idle','walk','run','sniff','victory'] },
     'duchess-litterly': { id:'duchess-litterly', name:'Cleo the Tabby', title:'Oracle of the Litter', role:'Orange tabby cat oracle', portrait:'./assets/olympus/characters/cleo-tabby.png', spriteSheet:'./assets/olympus/sheets/cleo-tabby.json', animations:['idle','walk','run','calm','victory'] },

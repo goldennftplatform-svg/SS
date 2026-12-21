@@ -118,7 +118,11 @@ test('existing campaign balances, ledger entries and unlocks survive migration',
     achievements:['first-scoop'],academy:{business:{lessons:{launch:true}}},routeRecords:{'0:mower':1400},
     business:{towns:{0:{collected:155,costs:37,jobs:1}},milestones:['first-surplus']}}
   const next=migrateSave(prior)
-  for(const key of ['level','coins','packPoints','achievements','unlockedCharacters','gearMarks','academy','routeRecords'])assert.deepEqual(next[key],prior[key])
+  for(const key of ['level','coins','packPoints','achievements','gearMarks','academy','routeRecords'])assert.deepEqual(next[key],prior[key])
+  // Pet-era unlocks migrate onto the human roster at the same unlock level.
+  assert.ok(next.unlockedCharacters.includes('cyrus-vale'))
+  assert.ok(next.unlockedCharacters.includes('cato-sunbeam'))
+  assert.equal(next.unlockedCharacters.length, 8)
   assert.equal(next.gear.tool,'golden-shovel')
   assert.equal(businessTotals(next.business).profit,118)
   assert.deepEqual(next.dailyRecords,{})

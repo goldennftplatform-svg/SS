@@ -1,7 +1,10 @@
 import React from 'react'
 import { GearOverlay } from '../GearArt.jsx'
+import { getOlympusPortrait } from '../../data/olympusAssets.js'
+import { isPlayerId } from '../../data/players.js'
 
 export default function OlympusCamp({ heroId, gear, gearMarks }) {
+  const heroPortrait = isPlayerId(heroId) ? getOlympusPortrait(heroId) : null
   return <div className="olympus-camp" aria-hidden="true">
     <svg viewBox="0 0 320 156" preserveAspectRatio="xMidYMid slice" shapeRendering="crispEdges">
       <defs>
@@ -48,6 +51,8 @@ export default function OlympusCamp({ heroId, gear, gearMarks }) {
     <span className="camp-leaf camp-leaf-c" aria-hidden="true" />
     <span className="camp-animal camp-scout"><span className="pixel-hero-frame" data-hero="hopscotch"/></span>
     <span className="camp-animal camp-cleo"><span className="pixel-hero-frame" data-hero="duchess-litterly"/></span>
-    <span className="camp-animal camp-lead"><span className="pixel-hero-frame" data-hero={heroId}><GearOverlay characterId={heroId} gear={gear} marks={gearMarks}/></span></span>
+    <span className="camp-animal camp-lead">{heroPortrait
+      ? <span className="camp-hero-portrait"><img src={heroPortrait} alt="" className="pixel-art"/><GearOverlay characterId={heroId} gear={gear} marks={gearMarks}/></span>
+      : <span className="pixel-hero-frame" data-hero={heroId}><GearOverlay characterId={heroId} gear={gear} marks={gearMarks}/></span>}</span>
   </div>
 }

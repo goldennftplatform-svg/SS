@@ -103,7 +103,7 @@ function RoutePanel({ save, onStartRoute, onStartYard }) {
 function CrewPanel({ save, onSelectCharacter, onEquipCompanion }) {
   return (
     <div>
-      <div className="panel-head"><h2>Your Scuphr Crew</h2><p>Six heroes. One clean mission. Level up to unlock them all.</p></div>
+      <div className="panel-head"><h2>Your Scuphr Crew</h2><p>Twelve SCUPH'rs. One clean mission. Level up to unlock them all.</p></div>
       <CompanionPFP tokenId={save.companionPfp || 1} onEquip={onEquipCompanion} />
       <div className="crew-grid">
         {CHARACTERS.map((c) => {

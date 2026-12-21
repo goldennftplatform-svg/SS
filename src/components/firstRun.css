@@ -1,0 +1,124 @@
+/* First-run guide: companion hint bubble + first-steps checklist. */
+.firstrun {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 60;
+  display: grid;
+  gap: 8px;
+  max-width: 300px;
+  pointer-events: none;
+}
+
+.firstrun-bubble,
+.firstrun-card {
+  pointer-events: auto;
+  background: #1b1030;
+  border: 2px solid #82f5ef;
+  box-shadow: 0 0 0 2px #0b0616, 0 8px 24px rgba(0, 0, 0, .5);
+  color: #fff6d9;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.firstrun-bubble {
+  padding: 10px 12px;
+  position: relative;
+}
+
+.firstrun-bubble::after {
+  content: '';
+  position: absolute;
+  left: 22px;
+  bottom: -8px;
+  width: 12px;
+  height: 12px;
+  background: #1b1030;
+  border-right: 2px solid #82f5ef;
+  border-bottom: 2px solid #82f5ef;
+  transform: rotate(45deg);
+}
+
+.firstrun-bubble p { margin: 4px 0 0; }
+
+.firstrun-who {
+  font-size: 10px;
+  letter-spacing: .14em;
+  color: #82f5ef;
+}
+
+.firstrun-card { padding: 10px 12px; }
+
+.firstrun-toggle {
+  all: unset;
+  cursor: pointer;
+  font-size: 11px;
+  letter-spacing: .12em;
+  color: #82f5ef;
+  display: block;
+  width: 100%;
+}
+
+.firstrun-toggle b { color: #fff6d9; }
+
+.firstrun-list {
+  list-style: none;
+  margin: 8px 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+}
+
+.firstrun-list li { opacity: .85; }
+
+.firstrun-list li.done {
+  opacity: 1;
+  color: #9ff7b0;
+  text-decoration: line-through;
+  text-decoration-color: rgba(159, 247, 176, .5);
+}
+
+.firstrun-list li.flash {
+  color: #ffe066;
+  animation: firstrun-pop .6s ease;
+}
+
+@keyframes firstrun-pop {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+.firstrun-bar {
+  height: 6px;
+  background: #0b0616;
+  border: 1px solid #3a2a5a;
+  margin: 6px 0 8px;
+}
+
+.firstrun-bar i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #82f5ef, #ffe066);
+  transition: width .35s ease;
+}
+
+.firstrun-skip {
+  all: unset;
+  cursor: pointer;
+  font-size: 11px;
+  color: #b9a8d8;
+  text-decoration: underline;
+}
+
+.firstrun-skip:hover { color: #fff6d9; }
+
+@media (max-width: 640px) {
+  .firstrun {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    max-width: none;
+  }
+  .firstrun-bubble { font-size: 12px; }
+}

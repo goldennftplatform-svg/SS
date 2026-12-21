@@ -4,6 +4,7 @@ import { BRAND_ART, CHARACTERS } from '../data/gameData.js'
 import { getOlympusPortrait } from '../data/olympusAssets.js'
 import { achievementProgress, academyProgress } from '../game/progression.js'
 import { careerRank } from '../data/career.js'
+import { isUnlocked } from '../game/firstRun.js'
 
 const NAV = [
   ['home','Play'],['empire','Empire HQ'],['map','Campaign Map'],['characters','Characters'],['academy','Academy'],['community','Community'],['fame','Hall of Fame'],['token','$SCUPH']
@@ -27,7 +28,13 @@ export default function Shell({save,screen,setScreen,children,onToggleSound,mute
         <div className="small" style={{marginTop:6}}>Academy {ap.done}/{ap.total}</div>
       </div>
       <nav className="nav-links">
-        {NAV.map(([id,label])=> <button key={id} aria-label={label.toUpperCase()} className={(screen===id || (screen==='locker'&&id==='characters'))?'active':''} onClick={()=>setScreen(id)}>{label}</button>)}
+        {NAV.map(([id,label])=>{
+          const locked = !isUnlocked(save, id)
+          return <button key={id} aria-label={label.toUpperCase()} disabled={locked}
+            title={locked ? 'Finish your first dispatch to unlock' : undefined}
+            className={(screen===id || (screen==='locker'&&id==='characters'))?'active':''}
+            onClick={()=>setScreen(id)}>{label}{locked?' 🔒':''}</button>
+        })}
       </nav>
       <div style={{display:'grid',gap:8}}>
         {notice ? <div className="result-toast" role="status" style={{margin:0,fontSize:12}}>{notice}</div> : null}

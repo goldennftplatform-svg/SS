@@ -7,6 +7,8 @@ import { initialPackPoints, normalizeGearMarks } from './gearPacks.js'
 import { normalizeBusiness } from './business.js'
 import { normalizeRecurring } from './contracts.js'
 import { normalizeBond } from './companionBond.js'
+import { FIRST_RUN_STEPS } from './firstRun.js'
+import { migrateLegacyCharacter } from '../data/players.js'
 
 const SAVE_KEY = 'scuph-safari-save-v1'
 export const SAVE_VERSION = 4
@@ -15,14 +17,17 @@ export const defaultSave = () => ({
   saveVersion: SAVE_VERSION,
   rev: 0,
   updatedAt: 0,
+  firstRun: { completed: false, steps: [], seen: {}, startedAt: 0 },
+  funnel: [],
+  lastSeenDay: '',
   coins: 120,
   bones: 0,
   xp: 0,
   level: 1,
   reputation: 3.0,
   streak: 1,
-  unlockedCharacters: ['sir-scoops'],
-  activeCharacter: 'sir-scoops',
+  unlockedCharacters: ['cyrus-vale'],
+  activeCharacter: 'cyrus-vale',
   companionPfp: null,
   companionPlay: { bestScore: 0, bestCombo: 0, rounds: 0, catches: 0, perfectCatches: 0 },
   parkPerks: { spins: 0, pity: 0, claimed: [] },
@@ -80,6 +85,25 @@ export function migrateSave(raw){
     recurringCustomers: normalizeRecurring(s.recurringCustomers),
     fieldwork: { ...base.fieldwork, ...s.fieldwork },
   }
+  // First-run guide: any save written before this field existed is a veteran
+  // save, so it is marked complete and its UI/flow is untouched.
+  const legacySave = s.firstRun === undefined && Object.keys(s).length > 0
+  const rawFirstRun = s.firstRun && typeof s.firstRun === 'object' ? s.firstRun : null
+  merged.firstRun = {
+    completed: rawFirstRun ? rawFirstRun.completed === true : legacySave,
+    steps: rawFirstRun && Array.isArray(rawFirstRun.steps)
+      ? [...new Set(rawFirstRun.steps.filter(id => FIRST_RUN_STEPS.some(step => step.id === id)))]
+      : legacySave ? FIRST_RUN_STEPS.map(step => step.id) : [],
+    seen: rawFirstRun && rawFirstRun.seen && typeof rawFirstRun.seen === 'object' ? rawFirstRun.seen : {},
+    startedAt: Math.max(0, Math.floor(Number(rawFirstRun?.startedAt) || 0)),
+  }
+  merged.funnel = Array.isArray(s.funnel)
+    ? s.funnel
+      .filter(entry => entry && typeof entry.e === 'string')
+      .map(entry => ({ e: entry.e.slice(0, 60), t: Math.max(0, Math.floor(Number(entry.t) || 0)) }))
+      .slice(-120)
+    : []
+  merged.lastSeenDay = typeof s.lastSeenDay === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s.lastSeenDay) ? s.lastSeenDay : ''
   // normalize known fields
   merged.rev = Math.max(0, Math.floor(Number(s.rev ?? merged.rev) || 0))
   merged.updatedAt = Math.max(0, Math.floor(Number(s.updatedAt ?? merged.updatedAt) || 0))
@@ -96,6 +120,7 @@ export function migrateSave(raw){
   if (merged.level === MAX_LEVEL) merged.xp = 0
   merged.reputation = Math.max(0, Math.min(5, Number(merged.reputation)||0))
   merged.streak = Math.max(1, Number(merged.streak)||1)
+  merged.activeCharacter = migrateLegacyCharacter(merged.activeCharacter) || merged.activeCharacter
   if(!CHARACTERS.some(c=>c.id===merged.activeCharacter)) merged.activeCharacter = base.activeCharacter
   const companionPfp = Number(merged.companionPfp)
   merged.companionPfp = Number.isInteger(companionPfp) && companionPfp >= 1 && companionPfp <= 2222 ? companionPfp : null
@@ -118,8 +143,12 @@ export function migrateSave(raw){
     bestScore: Math.max(0, Math.floor(Number(value?.bestScore) || 0)),
     level: Math.max(1, Math.min(5, Math.floor(Number(value?.level) || 1))),
   }]))
-  merged.unlockedCharacters = Array.isArray(merged.unlockedCharacters)?merged.unlockedCharacters.filter(id=>CHARACTERS.some(c=>c.id===id)):base.unlockedCharacters
-  if(!merged.unlockedCharacters.includes('sir-scoops')) merged.unlockedCharacters.unshift('sir-scoops')
+  merged.unlockedCharacters = Array.isArray(merged.unlockedCharacters)
+    ? merged.unlockedCharacters.map(id => migrateLegacyCharacter(id) || id).filter(id=>CHARACTERS.some(c=>c.id===id))
+    : base.unlockedCharacters
+  // Saves from the old pet roster keep whatever their level had already earned.
+  merged.unlockedCharacters = [...new Set([...merged.unlockedCharacters, ...CHARACTERS.filter(c=>c.unlockLevel<=merged.level).map(c=>c.id)])]
+  if(!merged.unlockedCharacters.includes(base.activeCharacter)) merged.unlockedCharacters.unshift(base.activeCharacter)
   merged.unlockedServices = Array.isArray(merged.unlockedServices)?merged.unlockedServices.filter(id=>SERVICES.some(sv=>sv.id===id)):base.unlockedServices
   if(!merged.unlockedServices.includes('waste-removal')) merged.unlockedServices.unshift('waste-removal')
   merged.perks = Array.isArray(merged.perks)?merged.perks.filter(Boolean):[]
