@@ -96,7 +96,7 @@ try {
     await writeFile(resolve(out,`${id}.png`),Buffer.from(png,'base64'))
     const {reference,...stats}=proof
     await click(/review gas/i)
-    await page.getByText(/This edition was submitted/).waitFor()
+    await page.getByText(/This inscription was submitted/).waitFor()
     assert.equal(await page.getByRole('button',{name:/inscribe test portrait/i}).count(),0)
     rows.push({id,label,frame,...stats,reference,payload:'data:image/png;base64,'+png})
   }
@@ -108,7 +108,7 @@ try {
       localStorage.setItem('scuph-special:scuph-safari-save-v1',JSON.stringify({dialogueSeen:['intro','dispatch'],upgrades:{crew:4}}))
     })
     await page.goto(new URL('./',url).href)
-    await page.getByText('SEPOLIA · SPECIAL EDITION').waitFor()
+    await page.locator('.boot-brand').getByText('EP-0001').waitFor()
     await click(/start game/i)
     await click(/mower maze/i)
     for(let step=0;step<20;step++){

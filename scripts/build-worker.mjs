@@ -6,6 +6,7 @@ const files=['./','./index.html','./manifest.webmanifest','./assets/brand/olympu
   ...[...html.matchAll(/(?:src|href)="(\.\/assets\/[^"]+\.(?:js|css))"/g)].map(m=>m[1])]
 const hash=createHash('sha256')
 files.push('./assets/brand/olympus-dusk-wide.png','./assets/brand/olympus-dusk-tall.png')
+files.push('./fonts/pressstart2p.woff2','./fonts/nunito.woff2','./fonts/vt323.woff2')
 const lore='data/companion-lore'
 files.push(`./${lore}/manifest.json`)
 for(const name of (await readdir(`dist/${lore}/shards`)).sort())files.push(`./${lore}/shards/${name}`)

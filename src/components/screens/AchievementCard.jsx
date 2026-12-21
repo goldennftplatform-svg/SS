@@ -6,7 +6,7 @@ export default function AchievementCard({ hero, level, unlocked, total }) {
   const [card, setCard] = useState(null)
   const [error, setError] = useState(false)
   const [copyStatus, setCopyStatus] = useState('')
-  const caption = `${hero.name} · Level ${level} · ${unlocked}/${total} achievements in SCUPH SAFARI: The Age of Olympus. https://ss.aisp.live/`
+  const caption = `${hero.name} · Level ${level} · ${unlocked}/${total} achievements in SCŪPH SAFARI: The Age of Olympus. EVERPAK EP-0001 · https://ss.aisp.live/`
 
   useEffect(() => {
     let active = true

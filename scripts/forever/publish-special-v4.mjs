@@ -1,21 +1,25 @@
-import assert from 'node:assert/strict'
+﻿import assert from 'node:assert/strict'
 import {readFileSync,appendFileSync} from 'node:fs'
 import {createHash} from 'node:crypto'
 import {brotliCompressSync} from 'node:zlib'
 import {createRequire} from 'node:module'
+import {execFileSync} from 'node:child_process'
 const {Wallet,getCreateAddress,keccak256,formatEther}=createRequire(new URL('../../mint/package.json',import.meta.url))('ethers')
 const dir='artifacts/sepolia-special/'
 const source=readFileSync(dir+'SCUPH-SAFARI.html')
 const sha=b=>createHash('sha256').update(b).digest('hex')
 const v5=process.argv.includes('--v5')
 const v6=process.argv.includes('--v6')
-assert.ok(!(v5 && v6))
-assert.equal(sha(source),v6?'9599c5c8047b0d52d644eef078c862054ba0f22c4dd392fda0a17deef22d49f0':v5?'cad1b3de9386f5e7196de2dd533f20d6a9744ff22f87c535bb9d499a861f3bf8':'4d7cb074fd644bf13acc8b8aaaa9844cfe56cac1f86285a60a8bbe9f03252a75')
+const v7=process.argv.includes('--v7')
+const v8=process.argv.includes('--v8')
+assert.ok([v5,v6,v7,v8].filter(Boolean).length<=1)
+const expected={v8:['7174a90c6cd793f99bf6f962ebe30b7eb8f861b577cf4095eee1d22b24ecb4c8','c60247c730af3e3778f1b906a13e355158cc6bb78196cfe0139620c81a57be44',59],v7:['1f074c92262c68dd46d2e6abeeee38c82ac2ccf1b0d3146ec7073016ffac969e','a9bf2551612a69c3e3b2b01e1f1c21cbee551af6a03ff3c1c81bb75c3aeb2670',42],v6:['9599c5c8047b0d52d644eef078c862054ba0f22c4dd392fda0a17deef22d49f0','bda0d0eb740e2ee74eef76ed2d8125b489592b37d1c9e8e6f1572a2d3d9fa369',39],v5:['cad1b3de9386f5e7196de2dd533f20d6a9744ff22f87c535bb9d499a861f3bf8','4016644b87327b248ec63e881745355217bf1258ded806f7bf262315add94a57',39],v4:['4d7cb074fd644bf13acc8b8aaaa9844cfe56cac1f86285a60a8bbe9f03252a75','e6369e135fedc7f0e00f109f55fee093868f8a503adea2675a5a1e290e28a87a',39]}[v8?'v8':v7?'v7':v6?'v6':v5?'v5':'v4']
+assert.equal(sha(source),expected[0])
 assert.ok(source.includes('Phantom selected.') && source.includes('Connect Ethereum gas wallet (Sepolia)'))
 const packed=brotliCompressSync(source)
-assert.equal(sha(packed),v6?'bda0d0eb740e2ee74eef76ed2d8125b489592b37d1c9e8e6f1572a2d3d9fa369':v5?'4016644b87327b248ec63e881745355217bf1258ded806f7bf262315add94a57':'e6369e135fedc7f0e00f109f55fee093868f8a503adea2675a5a1e290e28a87a')
-const from='0xc4009C9ad20d7B56a7Ac9753E3014B65Cc8fbaf2',chainId=11155111n
-const startNonce=v6?80:v5?40:0
+assert.equal(sha(packed),expected[1])
+const from=(v7||v8)?'0x05b68fba27357515b489FFc2B0b89B04770CF7B3':'0xc4009C9ad20d7B56a7Ac9753E3014B65Cc8fbaf2',chainId=11155111n
+const startNonce=v8?43:v6?80:v5?40:0
 const plan=[],chunks=[]
 function add(bytes){
   assert.ok(bytes.length>0&&bytes.length<=24000)
@@ -26,9 +30,10 @@ function add(bytes){
   return {address,sha256:sha(bytes)}
 }
 for(let i=0;i<packed.length;i+=24000)chunks.push(add(packed.subarray(i,i+24000)))
-assert.equal(chunks.length,39)
+assert.equal(chunks.length,expected[2])
 const root=add(Buffer.from(JSON.stringify({version:1,codec:'br',bytes:source.length,sha256:sha(source),compressed:sha(packed),chunks})))
 console.log({root})
+if(process.argv.includes('--plan'))process.exit(0)
 const url=process.env.TRIX_SEPOLIA_RPC_URL
 assert.ok(url?.startsWith('https://'))
 async function rpc(method,params=[]){
@@ -41,7 +46,7 @@ async function rpc(method,params=[]){
     await new Promise(done=>setTimeout(done,1000*2**i))
   }
 }
-const gasLimit=42000000n,maxFeePerGas=v6?17000n:v5?34000n:120000n,maxPriorityFeePerGas=v6?8000n:v5?20000n:100000n
+const gasLimit=42000000n,maxFeePerGas=v8?4000n:v7?9000n:v6?17000n:v5?34000n:120000n,maxPriorityFeePerGas=v8?1000n:v7?2000n:v6?8000n:v5?20000n:100000n
 const gas='0x'+gasLimit.toString(16)
 async function check(nonce){
   assert.equal(BigInt(await rpc('eth_chainId')),chainId)
@@ -67,7 +72,10 @@ if(remaining.length){
   assert.ok(await rpc('eth_call',[{from,data,gas},'latest'])===runtime)
 }
 if(process.argv[2]==='--send'&&remaining.length){
-  const signer=new Wallet(JSON.parse(readFileSync(process.argv[3])).throwaway.privateKey)
+  const signer=(v7||v8)?new Wallet(execFileSync('powershell.exe',['-NoProfile','-NonInteractive','-Command',
+    '$key=ConvertTo-SecureString ([Console]::ReadLine()); [Net.NetworkCredential]::new("",$key).Password'],
+    {input:readFileSync(dir+'deployer-v7.dpapi','utf8')+'\n',encoding:'utf8',stdio:['pipe','pipe','ignore']}).trim())
+    :new Wallet(JSON.parse(readFileSync(process.argv[3])).throwaway.privateKey)
   assert.equal(signer.address,from)
   async function confirm({item,hash}){
     for(let i=0;i<50;i++){
@@ -77,7 +85,7 @@ if(process.argv[2]==='--send'&&remaining.length){
       assert.equal(r.contractAddress.toLowerCase(),item.address.toLowerCase())
       await verify(item,r.blockNumber)
       const record={nonce:item.nonce,address:item.address,hash,block:Number(r.blockNumber),feeWei:String(BigInt(r.gasUsed)*BigInt(r.effectiveGasPrice))}
-      appendFileSync(dir+(v6?'receipts-v6.jsonl':v5?'receipts-v5.jsonl':'receipts-v4.jsonl'),JSON.stringify(record)+'\n')
+      appendFileSync(dir+(v8?'receipts-v8.jsonl':v7?'receipts-v7.jsonl':v6?'receipts-v6.jsonl':v5?'receipts-v5.jsonl':'receipts-v4.jsonl'),JSON.stringify(record)+'\n')
       console.log('Verified',item.nonce,hash)
       return
     }

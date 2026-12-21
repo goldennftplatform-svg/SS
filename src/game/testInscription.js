@@ -1,6 +1,6 @@
 export const SEPOLIA = '0xaa36a7'
 export const receiptKey = 'scuph.sepolia.inscription.v1'
-export const editionTag = (tokenId, from, to) => `scuph-sepolia-${tokenId}-${from.toLowerCase()}-${to.toLowerCase()}`
+export const inscriptionTag = (tokenId, from, to) => `scuph-sepolia-${tokenId}-${from.toLowerCase()}-${to.toLowerCase()}`
 
 export async function checkWallet(provider, from) {
   const chain = await provider.request({ method: 'eth_chainId' })
@@ -23,8 +23,8 @@ export async function prepareInscription({ provider, from, to, pet, portrait }) 
   const canvas = document.createElement('canvas')
   canvas.width = canvas.height = 40
   canvas.getContext('2d').drawImage(image, 0, 0, 40, 40)
-  // Namespace test editions by the two wallets so different testers can try Maple.
-  const tag = editionTag(pet.id, from, to)
+  // Namespace test inscriptions by both wallets so different testers can try Maple.
+  const tag = inscriptionTag(pet.id, from, to)
   const uri = canvas.toDataURL('image/png').replace(';base64,', `;name=${tag};base64,`)
   const data = '0x' + Array.from(new TextEncoder().encode(uri), byte => byte.toString(16).padStart(2, '0')).join('')
   const tx = { from, to, value: '0x0', chainId: SEPOLIA, data }

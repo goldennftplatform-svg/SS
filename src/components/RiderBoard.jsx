@@ -41,7 +41,7 @@ export default function RiderBoard({ back, play, records, business, onBusiness, 
   }
 
   return <section className={embedded ? 'mow-mode rider-board rider-embedded' : 'mow-mode rider-board'}>
-    <header><button onClick={back}>← Map</button><b>SCUPH · RIDER CLUB</b></header>
+    <header><button onClick={back}>← Map</button><b>SCŪPH · RIDER CLUB</b></header>
     <main>
       <h1>{rider.name ? `House of ${rider.name}` : 'Name your house'}</h1>
       <HouseNameForm records={records} onSave={next => { setRider(next); setLink(''); setNotice('') }}/>

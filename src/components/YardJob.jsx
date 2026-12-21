@@ -588,7 +588,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
   const endSwipe = () => { swipeRef.current = null }
   const phase = YARD_PHASES[phaseIndex]
   const tier = combo >= TIERS[2] ? 3 : combo >= TIERS[1] ? 2 : combo >= TIERS[0] ? 1 : 0
-  const comboTier = ['', 'HOT STREAK', 'SCUPH STORM', 'LEGENDARY SCŪPHR'][tier]
+  const comboTier = ['', 'HOT STREAK', 'SCŪPH STORM', 'LEGENDARY SCŪPHR'][tier]
   const tool = { find: '🔍', scoop: '🧹', mow: '🚜', rake: '🍂' }[phase.id]
   const urgent = timeLeft <= 8
   const full = carried >= capacity
@@ -604,7 +604,7 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
           {scoopOnly ? <b>🚲 DELIVERED {hauled.current}/{BUSHES}</b> : YARD_PHASES.map((p, i) => <div key={p.id} className={`phase-pill ${i < phaseIndex ? 'done' : i === phaseIndex ? 'active' : ''}`}><span>{p.icon}</span><small>{p.label}</small></div>)}
         </div>
         <div className="yard-hud-right">
-          <span className="yard-score" aria-label="SCUPH Bonus progress">{ridePoints+hauled.current*200}/{SCUPH_ROUTE_TARGET} pts</span>
+          <span className="yard-score" aria-label="SCŪPH Bonus progress">{ridePoints+hauled.current*200}/{SCUPH_ROUTE_TARGET} pts</span>
           <span className={`timer ${urgent ? 'low' : ''}`}>⏱ {timeLeft}s</span>
         </div>
       </div>

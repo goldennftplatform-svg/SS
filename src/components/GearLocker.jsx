@@ -13,7 +13,7 @@ export default function GearLocker({ save, onEquip, onBuyPack }) {
   const grade = gearGrade(marks)
   return <section className="panel-card gear-locker" aria-labelledby="gear-locker-title">
     <div className="eyebrow">LEVEL REWARDS</div>
-    <h3 id="gear-locker-title">SCUPH Locker</h3>
+    <h3 id="gear-locker-title">SCŪPH Locker</h3>
     <p>Level up to earn gear. Pick a hat and a tool for your crew. Gear changes your look; upgrades still handle performance.</p>
     <section className="gear-workshop" aria-labelledby="gear-packs-title">
       <div className="forge-header">

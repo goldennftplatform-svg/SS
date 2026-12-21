@@ -9,6 +9,8 @@ import './components/blockWorld.css'
 import './components/dispatchChoices.css'
 import { audio } from './audio/chiptune.js'
 import { challenge, profile } from './game/riders.js'
+import { sharedCompanion } from './game/companionCards.js'
+import { petFor } from './data/petCollection.js'
 
 if(import.meta.env.PROD && /^https?:$/.test(location.protocol) && 'serviceWorker' in navigator){
   window.addEventListener('load',()=>{
@@ -41,6 +43,30 @@ soundButton.addEventListener('click',()=>{
   syncSound()
 })
 document.getElementById('boot-guide').addEventListener('click',()=>document.getElementById('boot-help').showModal())
+const proof = document.getElementById('boot-proof')
+proof.addEventListener('click',()=>document.getElementById('cart-proof').showModal())
+if (window.everpak) {
+  const { root, release, chunks, cached, game, launcher } = window.everpak
+  if (/^https?:$/.test(location.protocol)) {
+    const base = /\/onchain\/(?:index\.html)?$/.test(location.pathname) ? '../' : './'
+    for (const [rel,path] of [['manifest','manifest.webmanifest'], ['apple-touch-icon','icons/apple.png']]) {
+      const link = document.createElement('link')
+      link.rel = rel
+      link.href = base + path
+      document.head.append(link)
+    }
+  }
+  proof.textContent = '✓ On-chain · Sepolia'
+  document.getElementById('proof-status').textContent = cached
+    ? 'This copy was recovered from Sepolia earlier. Its SHA-256 matched the cartridge before launch.'
+    : `Checked the manifest, all ${chunks} pieces from Sepolia and the complete game before launch.`
+  document.getElementById('proof-sha').textContent = release
+  document.getElementById('proof-explorer').href = `https://sepolia.etherscan.io/address/${root}`
+  document.getElementById('proof-download').href = game
+  document.getElementById('proof-launcher').href = launcher
+  document.getElementById('proof-record').hidden = false
+  document.getElementById('proof-home').hidden = true
+}
 const bootStart = performance.getEntriesByName('scuph-boot', 'mark')[0]?.startTime ?? 0
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 const bootFailure = (message) => {
@@ -103,6 +129,10 @@ if (new URLSearchParams(location.search).get('testmint') === '1') {
   const house = profile().name
   if (house) document.getElementById('boot-greeting').textContent = `Hello, House of ${house}.`
   if (challenge()) startButton.textContent = 'Open friend challenge →'
+  else if (sharedCompanion()) {
+    const pet=petFor(sharedCompanion())
+    document.getElementById('boot-greeting').textContent = `Meet ${pet.name} · #${String(pet.id).padStart(4,'0')}`
+  }
   document.getElementById('boot-loading').hidden = true
   document.getElementById('boot-welcome').hidden = false
   const startOnEnter=event=>{

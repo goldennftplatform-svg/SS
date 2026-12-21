@@ -99,7 +99,7 @@ export default function FetchRelay({cityId=0,trial=false,upgrades={},onQuit,onFi
     const next=game.jobs.findIndex(j=>!j);if(next>=0)pick(next)
     paint(v=>v+1)
   }
-  return <section className={`mow-mode pack-walk relay-mode realm-bg ${getRealmForCity(cityId)?.bgClass || "realm-roman-colosseum"}`}><div className="realm-overlay" aria-hidden="true"/><header><button onClick={onQuit}>← Map</button><b>SCUPH · DOG PARK</b></header><main>
+  return <section className={`mow-mode pack-walk relay-mode realm-bg ${getRealmForCity(cityId)?.bgClass || "realm-roman-colosseum"}`}><div className="realm-overlay" aria-hidden="true"/><header><button onClick={onQuit}>← Map</button><b>SCŪPH · DOG PARK</b></header><main>
     <small>{trial?'OLYMPUS TRIAL':'TEAM DISPATCH'}</small><h1>Relic Relay</h1>
     <div className="mow-stats relay-hud"><b>{game.bank.size}/{toys.length} home</b><b>{activeDogs}/3 running</b><b className={remaining<=8?'relay-low':''}>{remaining>0&&remaining<1?'<1':Math.floor(remaining)}s left</b></div>
     <div className="relay-chain"><span>{chainTime>0?`${game.chain}× chain`:'Relay chain'}</span>

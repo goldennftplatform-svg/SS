@@ -183,7 +183,7 @@ export default function RouteGame({ market, cityId=0, characterId, gear, gearMar
       {gaps.map(at=><span key={at} className="ride-mini-house" style={{left:progress(at)}}>∧</span>)}
       <span className="ride-mini-house" style={{left:'98%'}}>🏡</span><b className="ride-mini-bike" style={{left:progress(run.distance)}}>🚲</b>
     </div></div>
-    <div className="stop-order"><small>{trial?'OLYMPUS TRIAL':shortcut?'RIDGE SHORTCUT':'SCUPH DISPATCH'} · LEG 1/2 · {['Gardens Path','Marble Steps','Olympus View'][district]}</small>
+    <div className="stop-order"><small>{trial?'OLYMPUS TRIAL':shortcut?'RIDGE SHORTCUT':'SCŪPH DISPATCH'} · LEG 1/2 · {['Gardens Path','Marble Steps','Olympus View'][district]}</small>
       <strong>{!started?(chooseRoute?'Choose your route to the customer.':'Read the barricades. Time your jumps.'):steerNext?`Fence ahead · stay ${fence.side>0?'RIGHT ▶':'◀ LEFT'}`:jumpNow?'Jump now!':gap?`Gap ahead · bonus paw ${side}`:'Customer’s gate ahead'}{!started && record>0 && ` · Best ${record}`}</strong>
        <span>{!started?'Steer ← → · Jump ↑ swipe or Space · Boost Shift · 3 clean = +1 boost · Skim gold edges for +15':`Next: ${Math.ceil(Math.max(0,(steerNext?fence.at:gap??length)-run.distance))} m · ${run.gaps*75+run.badges*50+run.bonus} pts · Service clock ${clockDelay>0?'−':'+'}${Math.abs(clockDelay)}s`}</span></div>
      <div className="ride-viewport" onPointerDown={beginSwipe} onPointerMove={moveSwipe} onPointerUp={endSwipe} onPointerCancel={endSwipe}><canvas className="courier-scene" ref={canvas} aria-label="South Sound bike ride. Follow dispatch cues to steer and jump."/>

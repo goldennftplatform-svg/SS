@@ -1,28 +1,37 @@
-# SCŪPH SAFARI · On-chain Edition (Sepolia)
+﻿# SCÅªPH SAFARI â€” On-Chain (Sepolia)
 
-The [On-chain Edition](https://goldennftplatform-svg.github.io/SS/onchain/) verifies a copy recovered from Ethereum Sepolia during the Pages build. It keeps the `scuph-special:` storage prefix to preserve existing saves. Progress stays on the device.
+[Play SCÅªPH SAFARI](https://goldennftplatform-svg.github.io/SS/). Both `/SS/` and [the existing `/SS/onchain/` link](https://goldennftplatform-svg.github.io/SS/onchain/) load the same EVERPAK EP-0001 cartridge (v7). Each URL keeps its previous saves: `/SS/` uses the original keys and `/SS/onchain/` uses the `scuph-special:` prefix. Progress stays on the device.
 
-The archive includes the corrected dusk cliff, all five bag tiers, crew scoring, save retries, companion voices and the portrait inscription diagnostic. The diagnostic uses test gas with a real wallet. An inscription does not grant ERC-721 ownership. No wallet is required to play.
+The browser verifies the pinned manifest, reads all 59 chunks directly via public Sepolia RPC, and rehashes local cached bytes offline before launch. The proof button downloads the verified game and the portable launcher file, which can recover independently. SHA-256 digests and contract addresses are pinned in `special` in `scripts/forever/read-sepolia.mjs`.
+
+GitHub Pages is the gateway. Sepolia is a testnet with no guaranteed lifetime. Wallets are optional and not needed to play; wallet features and the portrait inscription diagnostic target testnet, and rehearsals inject a mock provider, so checkout remains testnet/mock preview only. An inscription does not grant ERC-721 ownership.
+
+## Compare release.bin
+
+The launcher reads contract code from Sepolia. The [HTML download](https://goldennftplatform-svg.github.io/SS/onchain/release.bin) is available for manual comparison.
+
+- [Sepolia manifest](https://sepolia.etherscan.io/address/0xCA799f6F7Bb21a65DCEAFbf5A4eEE4C509E959DA) SHA-256: `7abc1b8834836fb1bc2e567a984665e5b2938701c107f60e789b3b0b80bcd2fb`
+- HTML: 4,832,658 bytes; SHA-256 `7174a90c6cd793f99bf6f962ebe30b7eb8f861b577cf4095eee1d22b24ecb4c8`
+- Compressed Brotli: 1,001,254 bytes; SHA-256 `c60247c730af3e3778f1b906a13e355158cc6bb78196cfe0139620c81a57be44`
 
 ## Verify independently
 
-From the game directory, run `node scripts/forever/read-sepolia.mjs --special --play` with Node 22. This reads the manifest and 39 chunks at a single block, verifies their digests, decompresses and verifies the HTML, then serves it on loopback. Set `SEPOLIA_READ_RPC` for another Sepolia endpoint. Omit `--special` for the original release.
+From the game directory with Node 22:
 
-- [Manifest](https://sepolia.etherscan.io/address/0xF57b93faA463940A57ba02af64f6832070B41057)
-- Manifest SHA-256: `c5cf46ef5777af5e4205ea131f160e7ac34f7e0e1ee54f4bd8fd52d9d1c66d15`
-- [Standalone HTML bytes](https://goldennftplatform-svg.github.io/SS/onchain/release.bin): 4,082,932 bytes; SHA-256 `9599c5c8047b0d52d644eef078c862054ba0f22c4dd392fda0a17deef22d49f0`
-- Brotli: 926,141 bytes; SHA-256 `bda0d0eb740e2ee74eef76ed2d8125b489592b37d1c9e8e6f1572a2d3d9fa369`
+- `node scripts/forever/read-sepolia.mjs --special --play` verifies v7 (manifest plus 59 chunks), decompresses and checks it, then serves loopback.
+- `--v6` selects v6; omit `--special` for the original release, and add `--play` to serve it.
+- Set `SEPOLIA_READ_RPC` for another Sepolia endpoint.
 
-This snapshot includes the frisbee pointer fixes, LTCvm preview and Phantom guidance. Finish the Vite build before packing and test the packed HTML before sealing.
+## Rehearse
 
-## Repeat the browser rehearsal
-
-After installing project dependencies and Chromium, run:
+After installing project dependencies and Chromium:
 
 ```sh
+node scripts/forever/test-recovery.mjs
 node scripts/forever/test-pages.mjs https://goldennftplatform-svg.github.io/SS/onchain/
 node tests/chatter.mjs https://goldennftplatform-svg.github.io/SS/onchain/
 node tests/portrait-rehearsal.mjs artifacts/sepolia-special/rehearsal 'https://goldennftplatform-svg.github.io/SS/onchain/?testmint=1' 20
 ```
 
-The second command injects a mock provider into isolated browser contexts. It checks each portrait against the selected preview, tests matching and mismatched receipts, blocks duplicate submissions and verifies a Mower Maze loss, save reload and crew scoring display. This does not spend gas or test a live checkout.
+The portrait rehearsal injects a mock provider into isolated contexts and does not spend gas or exercise a real checkout.
+

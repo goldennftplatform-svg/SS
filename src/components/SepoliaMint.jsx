@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react'
 // TRIXmoji / DOSWAPZ: trix-hunt/testnet/wallet.js (Sepolia switch/add and account approval).
 import '../game/trixSepoliaWallet.js'
-import { checkWallet, editionTag, ether, prepareInscription, receiptKey } from '../game/testInscription.js'
+import { checkWallet, inscriptionTag, ether, prepareInscription, receiptKey } from '../game/testInscription.js'
 import { petFor, SUPPLY } from '../data/petCollection.js'
 import { COMPANION_PRICE, COMPANION_PRICE_LABEL } from '../data/mintPrice.js'
 import { settleTestOrder } from '../game/testSettlement.js'
@@ -88,10 +88,10 @@ export default function SepoliaMint() {
     setPlan(null); setRow(null); report('')
     const settlement = settleTestOrder(currency, [{ kind: currency === 'SOL' ? 'swap-output' : 'transfer',
       currency: 'SCUPH', amount: COMPANION_PRICE }])
-    const existing = records()[editionTag(pet.id, account, recipient.trim())]
+    const existing = records()[inscriptionTag(pet.id, account, recipient.trim())]
     if (existing) {
       setRow(existing)
-      report(existing.hash ? 'This edition was submitted. Check the receipt below.' : 'A wallet request was started. Check wallet activity before retrying.')
+      report(existing.hash ? 'This inscription was submitted. Check the receipt below.' : 'A wallet request was started. Check wallet activity before retrying.')
       return
     }
     const next = await prepareInscription({ provider, from: account, to: recipient.trim(), pet, portrait: art.current.querySelector('svg') })
@@ -102,7 +102,7 @@ export default function SepoliaMint() {
   async function mint() {
     await navigator.locks.request(receiptKey, async () => {
       const existing = records()[plan.tag]
-      if (existing) { setRow(existing); setPlan(null); throw Error('This edition already has a wallet request.') }
+      if (existing) { setRow(existing); setPlan(null); throw Error('This inscription already has a wallet request.') }
       await checkWallet(provider, plan.tx.from)
       if (Date.now() >= plan.expires) { setPlan(null); throw Error('Gas quote expired. Review again.') }
       const entry = { tag: plan.tag, from: plan.tx.from, to: plan.tx.to, data: plan.tx.data, hash: '' }
@@ -141,7 +141,7 @@ export default function SepoliaMint() {
   }
 
   return <main className="panel-card" style={{maxWidth:660, margin:'24px auto', padding:20, overflowWrap:'anywhere'}}>
-    <a href="./">← Back to SCŪPH Safari</a>
+    <a href="./">← Back to SCŪPH SAFARI</a>
     <p className="eyebrow">OLYMPUS COMPANIONS · ETHEREUM SEPOLIA</p>
     <h1>Test mint</h1>
     <p>Preview a companion and test on Ethereum Sepolia. No mainnet payments. The $SCUPH purchase is simulated.</p>
@@ -172,5 +172,9 @@ export default function SepoliaMint() {
         <button className="ghost-btn" disabled={!account} onClick={()=>run(checkReceipt)}>Check receipt</button></div>}
     </fieldset>
     <p role="status">{message}</p>
+    {message.startsWith('Confirmed on Sepolia.') && row && <div style={{border:'2px solid #76e8bc',padding:14,background:'#162a31',color:'#baffdd'}}>
+      <strong>✓ SEPOLIA · PORTRAIT CONFIRMED</strong>
+      <p>{pet.name} #{String(tokenId).padStart(4,'0')} · Test inscription only. ERC-721 ownership is separate.</p>
+    </div>}
   </main>
 }

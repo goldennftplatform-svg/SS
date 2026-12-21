@@ -46,7 +46,7 @@ export default function FameScreen({ save, onPlay, onBusiness, onRanked }) {
   return <div className="fame-screen">
     <header className="fame-hero">
       <div>
-        <div className="eyebrow">SCUPH COMMUNITY · SEASON 01</div>
+        <div className="eyebrow">SCŪPH COMMUNITY · SEASON 01</div>
         <h2>Hall of Fame</h2>
         <p>Ten houses. One board. Build your record and take the top spot.</p>
       </div>
@@ -68,7 +68,7 @@ export default function FameScreen({ save, onPlay, onBusiness, onRanked }) {
       <div className="fame-board-head">
         <div>
           <span className="fame-label">SEASON SHOWCASE</span>
-          <h3 id="fame-board-title">Top 10 SCUPH'rs</h3>
+          <h3 id="fame-board-title">Top 10 SCŪPH'rs</h3>
         </div>
         <span className="fame-board-status"><i /> SHOWCASE + LOCAL</span>
       </div>

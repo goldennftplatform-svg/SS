@@ -122,6 +122,13 @@
 .dispatch-home .dispatch-mode .dispatch-best { color: #e8c98d; font-size: 11px; }
 .dispatch-mode button { font-size: 17px; padding: 8px; }
 .camp-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.trail-guest { display:flex; align-items:center; flex-wrap:wrap; gap:10px; margin-top:8px; padding:10px; background:#2a2040; border:2px solid #7e628e; color:#ffe3a1; }
+.trail-guest .pet-portrait { width:46px; height:46px; box-shadow:2px 2px #140f26; }
+.trail-guest div { display:grid; gap:4px; flex:1 1 160px; }
+.trail-guest span { color:#dbc9fa; font:700 11px/1.4 monospace; text-transform:uppercase; }
+.trail-guest strong { font:900 17px/1.2 Nunito,system-ui,sans-serif; }
+.trail-guest small { color:#f0dfc3; font:700 12px/1.5 system-ui,sans-serif; flex:1 0 auto; }
+.trail-guest button { font-size:14px; flex:1 0 auto; }
 @media(max-width:620px) {
   .camp-banner { grid-template-columns: minmax(0,1fr); }
   .olympus-camp { grid-area: 1 / 1; min-height: 0; }

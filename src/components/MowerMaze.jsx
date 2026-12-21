@@ -69,7 +69,7 @@ export default function MowerMaze({city,cityId,level,trial=false,daily,onFinish,
     const key=e=>{const dir=keys[e.key];if(dir){e.preventDefault();if(!e.repeat)act.current(...dir)}}
     window.addEventListener('keydown',key);return()=>{clearInterval(timer.current);window.removeEventListener('keydown',key)}
   },[])
-  return <section className={`mow-mode realm-bg ${getRealmForCity(cityId??city)?.bgClass || "realm-gardens-olympus"}`}><div className="realm-overlay" aria-hidden="true"/><header><button onClick={onQuit}>← Map</button><b>SCUPH · MOWER MAZE</b></header>
+  return <section className={`mow-mode realm-bg ${getRealmForCity(cityId??city)?.bgClass || "realm-gardens-olympus"}`}><div className="realm-overlay" aria-hidden="true"/><header><button onClick={onQuit}>← Map</button><b>SCŪPH · MOWER MAZE</b></header>
     <main><small>{daily?`DAILY DISPATCH · ${daily.day} UTC`:trial?'OLYMPUS TRIAL · 17 STRIPES TOTAL':`LAWN PUZZLE · ${MOWER_PAR}-STRIPE FUEL BUDGET`}</small><h1>Clear the sacred grove.</h1>
     <div className="mow-stats"><b>🌱 {cut.size}/{total} cut</b><b>⚡ {fuel-moves} stripes left</b></div>
     {planning && <p className="dispatch-budget">{moves<MOWER_PAR

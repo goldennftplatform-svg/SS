@@ -31,11 +31,12 @@ jobs:
           VITE_TEST_CHECKOUT_URL: ${{ vars.VITE_TEST_CHECKOUT_URL }}
       - run: npm run test:release
       - run: node scripts/testnet-metadata.mjs
-      - name: Recover verified Sepolia test page
+      - name: Verify the on-chain cartridge and both launch paths
         run: |
           node scripts/forever/pages.mjs
+          node scripts/forever/test-recovery.mjs --corrupt-only
           node scripts/forever/test-pages.mjs
-        timeout-minutes: 3
+        timeout-minutes: 5
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

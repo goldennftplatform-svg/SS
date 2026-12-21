@@ -14,6 +14,7 @@ mint/test-wallets.json
 # Local mood board and exploratory crops; not shipped game assets.
 /public/assets/brand/*
 !/public/assets/brand/scuph-logo.png
+!/public/assets/brand/scuph-og.png
 !/public/assets/brand/olympus-burst.png
 !/public/assets/brand/olympus-burst-LICENSE.txt
 /public/assets/characters/*.webp

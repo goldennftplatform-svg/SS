@@ -1,5 +1,5 @@
 .fieldlog-backdrop {
-  position: fixed; inset: 0; z-index: 90; display: grid; place-items: center;
+  position: fixed; inset: 0; z-index: 101; display: grid; place-items: center;
   padding: 16px; background: #07050bc4; backdrop-filter: blur(4px);
   overflow: auto;
 }
@@ -29,7 +29,14 @@
 
 .fieldlog-body { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); min-height: 0; flex: 1; }
 .fieldlog-canon { padding: 16px; border-right: 1px solid #3d3244; overflow: auto; display: flex; flex-direction: column; gap: 10px; }
-.fieldlog-art { width: min(220px, 62%); margin: 0 auto; border: 1px solid #6d5a70; background: #191524; }
+.fieldlog .fieldlog-art { width: min(220px, 62%); flex:none; aspect-ratio:1; margin: 0 auto; border: 1px solid #6d5a70; background: #191524; }
+.companion-share { display:grid; gap:8px; min-width:0; font:700 14px Nunito,system-ui,sans-serif; }
+.companion-share img { display:block; width:100%; height:auto; }
+.companion-share div { display:flex; gap:6px; flex-wrap:wrap; }
+.companion-share .ghost-btn { text-align:center; flex:1 0 auto; padding:10px; min-height:44px; font:900 14px Nunito,system-ui,sans-serif; text-decoration:none; }
+.companion-share > button { color:#ffda86; border-color:#c99755; background:#342440; }
+.companion-share input { font:12px monospace; width:100%; min-width:0; padding:8px; color:#bdfbe4; background:#151120; border:1px solid #6d5a70; }
+.companion-share small { color:#ccebde; }
 .fieldlog-facts { margin: 0; display: grid; gap: 4px; }
 .fieldlog-facts div { display: flex; justify-content: space-between; gap: 10px; padding: 4px 0; border-bottom: 1px solid #3d3244; font: 600 11px/1.35 system-ui, sans-serif; }
 .fieldlog-facts dt { color: #b9a9b8; }
@@ -92,9 +99,9 @@
 @media (max-width: 760px) {
   .fieldlog-backdrop { padding: 0; align-items: stretch; }
   .fieldlog { max-height: 100dvh; border-width: 0 0 2px; }
-  .fieldlog-body { grid-template-columns: 1fr; overflow: auto; }
-  .fieldlog-canon { border-right: 0; border-bottom: 1px solid #3d3244; }
-  .fieldlog-art { width: min(170px, 48%); }
+  .fieldlog-body { grid-template-columns: minmax(0,1fr); grid-auto-rows:max-content; overflow:auto; }
+  .fieldlog-canon { overflow:visible; border-right: 0; border-bottom: 1px solid #3d3244; }
+  .fieldlog .fieldlog-art { width: min(170px, 48%); }
   .fieldlog-log { max-height: 42vh; }
   .fieldlog-head { flex-wrap: wrap; }
   .fieldlog-chat-head small { display: none; }

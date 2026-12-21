@@ -26,7 +26,7 @@ export default function Results({ rewards, save, saveNotice, leveledUp, needsPer
       <div className="results-card">
         <CharacterSprite character={characterById(save.activeCharacter)} pose="report" gear={save.gear} gearMarks={save.gearMarks}/>
         {rewards.trial && <p className="trial-marker">OLYMPUS TRIAL</p>}
-        <div className="results-banner">{rewards.late ? 'DISPATCH MISSED' : stars === 3 ? 'LEGENDARY SCUPH!' : 'DISPATCH COMPLETE'}</div>
+        <div className="results-banner">{rewards.late ? 'DISPATCH MISSED' : stars === 3 ? 'LEGENDARY SCŪPH!' : 'DISPATCH COMPLETE'}</div>
         <div className="stars" aria-label={`${stars} of 3 stars`}>{[0, 1, 2].map((i) => <span key={i} className={i < stars ? 'lit' : ''} aria-hidden="true">★</span>)}</div>
         <p className="results-sub">{rewards.dispatch}</p>
         {milestone && <section className="empire-reveal" aria-label="Empire milestones">
@@ -57,7 +57,7 @@ export default function Results({ rewards, save, saveNotice, leveledUp, needsPer
            </div>
          </section>}
           {rewards.upsell && upsellChoice && <p className="upsell-result">{upsellChoice.accepted ? `✅ Opportunity opened · +${upsellChoice.coins} coins${upsellChoice.xp ? ` · +${upsellChoice.xp} XP` : ''}` : '✅ Relationship protected · no hard sell today.'}</p>}
-        {rewards.scuphBonus > 0 && <p className="scuph-bonus-prompt"><strong>SCUPH BONUS!</strong> <span>+{rewards.scuphBonus} game coins</span></p>}
+        {rewards.scuphBonus > 0 && <p className="scuph-bonus-prompt"><strong>SCŪPH BONUS!</strong> <span>+{rewards.scuphBonus} game coins</span></p>}
         {rewards.trial && <p className="scuph-bonus-prompt"><strong>TRIAL BONUS</strong> <span>{rewards.trialBonus ? `+${rewards.trialBonus} game coins` : 'Finish on time with 2 stars or more to earn it.'}</span></p>}
         {receipt&&<section className="job-receipt" aria-label="Simulated job receipt">
           <h3>Job receipt · simulated USD</h3>

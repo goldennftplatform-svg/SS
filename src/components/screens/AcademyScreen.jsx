@@ -29,7 +29,7 @@ export default function AcademyScreen({save,onSave,onMap,onPractice}){
     }
   }
   return <div className="academy-screen">
-    <div className="section-title"><h2>SCUPH Academy</h2><span className="badge">{prog.done}/{prog.total} lessons complete</span></div>
+    <div className="section-title"><h2>SCŪPH Academy</h2><span className="badge">{prog.done}/{prog.total} lessons complete</span></div>
     <div className="notice" style={{marginBottom:12}}><strong>Start a franchise: free business sprint</strong><p>Plan your first route, work out the numbers, close an invoice, and turn a good job into repeat business. Play and learn for free. Academy prices and fees are practice examples.</p></div>
     <div className="grid-2">
       <div className="panel-card">

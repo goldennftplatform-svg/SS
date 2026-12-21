@@ -18,6 +18,8 @@ import CommunityScreen from './components/screens/CommunityScreen.jsx'
 import FameScreen from './components/screens/FameScreen.jsx'
 import TokenScreen from './components/screens/TokenScreen.jsx'
 import CompanionPlay from './components/CompanionPlay.jsx'
+import CompanionFieldLog from './components/CompanionFieldLog.jsx'
+import { sharedCompanion } from './game/companionCards.js'
 import { activeCompanion, bondStatus, rememberGame } from './game/companionBond.js'
 import { petFor } from './data/petCollection.js'
 import {BUSINESS_BOARD,challenge,recordScore,syncBoard,profile,onlineRanks} from './game/riders.js'
@@ -50,6 +52,7 @@ function withPerkOffer(next) {
 
 export default function App() {
   const [companionLevel, setCompanionLevel] = useState('classic')
+  const [visitor,setVisitor] = useState(()=>challenge() ? null : sharedCompanion())
   const [save, setSaveState] = useState(() => {
     const s = loadSave()
     return s.contract ? s : { ...s, contract: makeContract(s, cities) }
@@ -113,8 +116,8 @@ export default function App() {
     return false
   }, [adoptSave])
   useEffect(() => {
-    const track = screen === 'route' ? (jobConfig?.urgency ? 'urgent' : 'route')
-      : ['yard','mower','walk'].includes(screen) ? 'yard' : 'main'
+    const gameModes = new Set(['route', 'yard', 'mower', 'walk', 'fetch'])
+    const track = gameModes.has(screen) ? (jobConfig?.urgency ? 'urgent' : 'route') : 'main'
     audio.setTrack(track)
   }, [screen, jobConfig?.urgency])
 
@@ -134,12 +137,12 @@ export default function App() {
   }, [])
 
   useEffect(() => {
-    if (perkChoices.length || challenge() || save.dialogueSeen?.includes('intro')) return
+    if (visitor || perkChoices.length || challenge() || save.dialogueSeen?.includes('intro')) return
     showDialogue('intro', {}, () => {
       setSaveSafe((s) => markDialogue(s, 'intro'))
       setScreen('map')
     })
-  }, []) // eslint-disable-line react-hooks/exhaustive-deps
+  }, [visitor]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const briefJob = (type, lessonId) => {
     if (!open(save, city)) return
@@ -380,7 +383,7 @@ export default function App() {
   }
 
   const reset = () => {
-    if (window.confirm('Reset all SCUPH SAFARI progress? This cannot be undone.')) {
+    if (window.confirm('Reset all SCŪPH SAFARI progress? This cannot be undone.')) {
       const fresh = migrateSave({})
       if(!setSaveSafe({ ...fresh, contract: makeContract(fresh, cities) },save.rev)) return
       setCity(0)
@@ -404,6 +407,16 @@ export default function App() {
   }
 
   const playMode = (mode)=>{ setScreen('map'); if(open(save,city)) briefJob(mode) }
+  if (visitor) return <>
+    <CompanionFieldLog pet={petFor(visitor)} mastery={save.companionMastery[visitor]} active={activeCompanion(save)===visitor}
+      onEquip={()=>equipCompanion(visitor)} onSaveNotes={saveNotes} onClose={()=>{
+        const url=new URL(location.href)
+        url.searchParams.delete('companion')
+        if (location.protocol!=='file:') history.replaceState(null,'',url)
+        setVisitor(null)
+      }}/>
+    {saveNotice && <p role="alert" style={{position:'fixed',top:0,zIndex:102,background:'#291d32'}}>{saveNotice}</p>}
+  </>
   const screenIsGame = ['route','gate','yard','mower','walk','fetch','daily','results','unsaved','perk','board-old','companion-world'].includes(screen)
   return (
     <div className="app">
@@ -518,7 +531,7 @@ export default function App() {
         </>
       ) : (
         <Shell save={save} screen={screen} setScreen={setScreen} onToggleSound={()=>audio.toggleMute()} muted={muted} notice={saveNotice}>
-          {screen==='home' && <HomeScreen save={save} onSaveNotes={saveNotes} cityId={city} onPlay={(mode)=>{ if(open(save,city)) briefJob(mode); else setScreen('map') }} onNavigate={setScreen} onTrialChange={setTrials} />}
+          {screen==='home' && <HomeScreen save={save} onSaveNotes={saveNotes} onEquip={equipCompanion} cityId={city} onPlay={(mode)=>{ if(open(save,city)) briefJob(mode); else setScreen('map') }} onNavigate={setScreen} onTrialChange={setTrials} />}
           {screen==='empire' && <EmpireScreen save={save} onDaily={playDaily} dailyResult={dailyResult} dailyPending={dailyPending}
             onRestore={backup=>{const restored=migrateSave(backup);if(!setSaveSafe(restored,save.rev))return;setCity(cities[restored.lastCity]?.id??0);if(restored.perkChoices.length){setPerkReturn('empire');setScreen('perk')}}}
             onLedger={()=>setScreen('business')} onMap={()=>setScreen('map')} onForge={()=>setScreen('locker')} onCrew={()=>setScreen('hub')}/>}

@@ -1,4 +1,4 @@
-// Fictional dialogue only. Preferences are stable across devices and editions,
+// Fictional dialogue only. Preferences are stable across devices and releases,
 // separate from sealed collectible traits and the player's private notes.
 const menu = {
   Dog: [

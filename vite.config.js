@@ -4,6 +4,9 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   base: './',
   plugins: [react()],
+  build: {
+    assetsInlineLimit: 300000,
+  },
   server: {
     port: 5174,
     proxy: {

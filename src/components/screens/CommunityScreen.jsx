@@ -8,7 +8,7 @@ export default function CommunityScreen({ save, onFame }) {
   const achievements = achievementProgress(save)
   const unlocked = achievements.filter(a => a.unlocked).length
   return <div className="community-screen">
-    <div className="section-title"><h2>SCUPH Community</h2></div>
+    <div className="section-title"><h2>SCŪPH Community</h2></div>
     <div className="community-feature">
       <AchievementCard hero={characterById(save.activeCharacter)} level={save.level} unlocked={unlocked} total={achievements.length}/>
       <section className="panel-card community-rival">

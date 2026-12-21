@@ -45,8 +45,8 @@ export default function TokenScreen({ save, onPlayWorld, onEquip, onSaveNotes, l
       </div>
 
       <div className="panel-card">
-        <h3>Make Your Own Meme Art</h3>
-        <p>Grab art from our posts, remix it, and make your own meme/community art around the SCUPH universe. Keep it fun, original to you, and respectful.</p>
+        <h3>Share a companion card</h3>
+        <p>Open a companion’s Field Log and choose Share companion to save a pixel card or send a friend their story.</p>
         <h3 style={{marginTop:16}}>Risk Disclosure</h3>
         <p className="small">$SCUPH can be volatile, hard to sell, or lose all value. There is no promise of returns, liquidity, or future utility. Holding it does not grant equity, ownership, revenue sharing, profit rights, or a claim on the SCUPH service business. Nothing on this page is investment advice.</p>
       </div>

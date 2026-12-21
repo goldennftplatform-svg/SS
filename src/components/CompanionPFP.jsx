@@ -30,7 +30,7 @@ export default function CompanionPFP({ tokenId = 1, onEquip, compact = false }) 
           onChange={event => setDraft(event.target.value)} />
         <button className="ghost-btn">Equip preview</button>
       </form>}
-      <small>Uses the same deterministic portrait and traits as the planned on-chain NFT. Ownership verification will be required before live equipping.</small>
+      <small>Choose any companion for free. Selecting a portrait gives no NFT ownership or gameplay advantage.</small>
     </div>
   </section>
 }

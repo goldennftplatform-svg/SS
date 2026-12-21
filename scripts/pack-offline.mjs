@@ -1,16 +1,18 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises'
 import { resolve } from 'node:path'
 
-const read = path => readFile(resolve('dist', path.replace(/^\//, '')), 'utf8')
+const read = async path => (await readFile(resolve('dist', path.replace(/^\//, '')), 'utf8')).replaceAll('\r\n','\n')
 let page = await read('index.html')
 const js = page.match(/<script[^>]+src="([^"]+)"[^>]*><\/script>/)
 const css = page.match(/<link[^>]+href="([^"]+\.css)"[^>]*>/)
 async function inlineArt(source) {
-  const paths = new Set(source.match(/(?:\.\.\/|\.\/)assets\/(?:olympus\/|brand\/)[\w/-]+\.(?:png|svg|json)/g))
-  const types = { png: 'image/png', svg: 'image/svg+xml', json: 'application/json' }
+  const paths = new Set(source.match(/\.\.?\/(?:assets\/(?:olympus|brand|audio)\/[\w/-]+\.(?:png|svg|json|ogg|mp3|wav)|fonts\/\w+\.woff2)/g))
+  const types = { png: 'image/png', svg: 'image/svg+xml', json: 'application/json', woff2: 'font/woff2', ogg: 'audio/ogg', mp3: 'audio/mpeg', wav: 'audio/wav' }
   for (const path of paths) {
-    const content = await readFile(resolve('dist', path.replace(/^\.\.?\//, '')))
-    const type = types[path.split('.').at(-1)]
+    const file = path.replace(/^\.\.?\//, '')
+    const ext = path.split('.').at(-1)
+    const content = ['svg','json'].includes(ext) ? Buffer.from(await read(file)) : await readFile(resolve('dist',file))
+    const type = types[ext]
     source = source.replaceAll(path, `data:${type};base64,${content.toString('base64')}`)
   }
   return source
@@ -22,6 +24,7 @@ for(const [expr,name] of [...code.matchAll(/import\("\.\/([^"/]+\.js)"\)/g)]){
 }
 const style = await inlineArt(await read(css[1]))
 const effectsLicense = await read('assets/brand/olympus-burst-LICENSE.txt')
+const fontLicenses = await Promise.all(['nunito','pressstart2p','vt323'].map(name=>read(`fonts/${name}-OFL.txt`)))
 page = await inlineArt(page)
 const manifest=JSON.parse(await read('data/companion-lore/manifest.json'))
 const entries=[]
@@ -33,15 +36,16 @@ page=page.replace('</body>',()=>`<script type="application/json" id="offline-lor
 page = page.replace(js[0], '').replace(css[0], () => `<style>${style}</style>`)
   .replace(/<link[^>]+https:\/\/fonts\.[^>]+>/g, '')
   .replace(/<link rel="(?:manifest|apple-touch-icon)"[^>]*>/g, '')
-  .replace('</body>', () => `<!-- pixelfx reward artwork\n${effectsLicense}-->\n<script type="module">${code}</script></body>`)
+  .replace('</body>', () => `<!-- pixelfx reward artwork\n${effectsLicense}\n${fontLicenses.join('\n')}-->\n<script type="module">${code}</script></body>`)
 const special=process.argv.includes('--special')
 const folder=special?'artifacts/sepolia-special':'release'
 if(special){
   if(/https?:\/\/[^"'\s]+\.supabase\.co|eyJhbGciOi/.test(page))throw Error('Review embedded backend settings before sealing')
-  page=page.replace('<h2 id="boot-greeting">','<div style="color:#ffe0a2;font:700 13px system-ui;letter-spacing:2px;text-shadow:0 2px 3px #160d30">SEPOLIA · SPECIAL EDITION</div><h2 id="boot-greeting">')
+  // One immutable payload for both URLs. Preserve the pre-existing save slots.
+  page=page
     .replaceAll(/\b(?:window\.)?localStorage\b/g,'window.specialStorage')
-    .replace('<head>',`<head><script>
-      const specialPrefix='scuph-special:'
+    .replace('<body>',`<body><script>
+      const specialPrefix=location.protocol==='file:' || /\\/(onchain|special)\\/(index\\.html)?$/.test(location.pathname) ? 'scuph-special:' : ''
       window.specialStorage={
         prefix:specialPrefix,
         getItem:key=>localStorage.getItem(specialPrefix+key),
@@ -49,8 +53,9 @@ if(special){
         removeItem:key=>localStorage.removeItem(specialPrefix+key)
       }
     </script>`)
-  if(!page.includes('window.specialStorage=')||!page.includes('SPECIAL EDITION'))throw Error('Missing edition markers')
+  if(!page.includes('window.specialStorage=')||!page.includes('EP-0001')||/special edition|on-chain edition/i.test(page))throw Error('Invalid EVERPAK branding')
+  if(/\.\.?\/(?:assets|fonts)\/[\w/-]+\.(?:woff2|svg|png|json|js)|https:\/\/fonts\./.test(page))throw Error('External game resource in cartridge')
 }
 await mkdir(folder, { recursive: true })
 await writeFile(`${folder}/SCUPH-SAFARI.html`, page)
-console.log(`Offline edition: ${folder}/SCUPH-SAFARI.html`)
+console.log(`Standalone cartridge: ${folder}/SCUPH-SAFARI.html`)

@@ -3,14 +3,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>SCŪPH SAFARI · Sepolia test</title>
+<title>SCŪPH SAFARI — On-chain Archive (Original)</title>
 <style>
   body{margin:0;min-height:100svh;display:grid;place-items:center;text-align:center;background:#100f33;color:#fff;font:17px/1.5 system-ui}
-  main{padding:24px} h1{margin:0;color:#ffda78} a{color:#a5eaff}
+  main{padding:24px;max-width:40rem} h1{margin:0;color:#ffda78} a{color:#a5eaff} .sub{opacity:.85;font-size:14px}
 </style>
 <main>
   <h1>SCŪPH SAFARI</h1>
-  <p id="status">Verifying the Sepolia release…</p>
+  <p><strong>Original on-chain archive</strong></p>
+  <p id="status">Verifying the on-chain release…</p>
+  <p class="sub">Recovered from Ethereum Sepolia. <a href="../onchain/">Open current on-chain build</a></p>
   <a href="https://sepolia.etherscan.io/address/0xFA2117C635E428FC45E7d991FE4530129581fe21">View original archive on Sepolia</a>
 </main>
 <script>
@@ -28,7 +30,7 @@
       .replaceAll(/\b(?:window\.)?localStorage\b/g,'window.sepoliaStorage')
       .replaceAll('navigator.serviceWorker.getRegistrations()', 'navigator.serviceWorker.getRegistrations().then(list=>list.filter(r=>r.scope===new URL("./",location.href).href))')
       .replaceAll("key.startsWith('scuph-safari:')","key.startsWith('scuph-sepolia:')")
-    // This adapter only targets the SHA-pinned Sepolia edition. Keep the raw
+    // This adapter only targets the SHA-pinned Sepolia archive. Keep the raw
     // release downloadable and allow comparison with its original dialogue.
     if(!new URLSearchParams(location.search).has('original')){
       const {personalReply}=await import('./voice.js')
@@ -37,7 +39,7 @@
       if(html.split(hook).length!==2)throw Error('Unexpected Field Log version')
       html=html.replace(hook,'ze=!Ui(Y)&&(Ox(J,t,Y)||window.sepoliaVoice(J,Y,f))')
         .replace('`${e.name} is listening at the trailhead.`','window.sepoliaVoice(l,"hello")')
-        .replace('"What did you find on patrol today?"','"What’s your favorite food?","What do you do for fun?","What did you find on patrol today?"')
+        .replace('"What did you find on patrol today?"','"What\u2019s your favorite food?","What do you do for fun?","What did you find on patrol today?"')
         .replace('Composed from the sealed canon.','Sepolia + companion voice preview')
         .replace('Composed from verified traits and the sealed canon.','Favorites are in-game dialogue added by this test page.')
     }

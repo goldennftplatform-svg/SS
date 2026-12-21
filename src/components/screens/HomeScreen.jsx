@@ -14,7 +14,8 @@ import TrialToggle from '../TrialToggle.jsx'
 import CompanionFieldLog from '../CompanionFieldLog.jsx'
 import PetPortrait from '../PetPortrait.jsx'
 import { activeCompanion, bondStatus } from '../../game/companionBond.js'
-import { petFor } from '../../data/petCollection.js'
+import { petFor, SUPPLY } from '../../data/petCollection.js'
+import { trailGuest } from '../../game/companionCards.js'
 import './home.css'
 
 const MODES = [
@@ -26,8 +27,17 @@ const MODES = [
   {id:'fetch', name:'Fetch Relay', desc:`Bring six relics home in ${RELAY_LIMIT}s. Chain your returns.`, meta:'Team strategy', art:'truck'},
 ]
 
-export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialChange,onSaveNotes}){
-  const [reading,setReading]=useState(false)
+export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialChange,onSaveNotes,onEquip}){
+  const [reading,setReading]=useState(null)
+  const [today,setToday]=useState(()=>trailGuest())
+  useEffect(()=>{
+    const update=()=>setToday(trailGuest())
+    const timer=setInterval(update,60000)
+    document.addEventListener('visibilitychange',update)
+    return ()=>{ clearInterval(timer);document.removeEventListener('visibilitychange',update) }
+  },[])
+  const guest=petFor(today)
+  const partners=Object.values(save.companionMastery).filter(m=>bondStatus(m).count>0).length
   const pet=petFor(activeCompanion(save))
   const mastery=save.companionMastery[pet.id]
   const bond=bondStatus(mastery)
@@ -99,13 +109,21 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
     <div className="camp-bond">
       <PetPortrait pet={pet} />
       <div><strong>{pet.name} · {bond.rank}</strong><small>{bond.next}</small></div>
-      <button className="ghost-btn" onClick={()=>setReading(true)}>Field Log · {bond.unlocked}/4</button>
+      <button className="ghost-btn" onClick={()=>setReading(pet.id)}>Field Log · {bond.unlocked}/4</button>
       <button className="ghost-btn" onClick={()=>{
         onNavigate('token')
         requestAnimationFrame(()=>document.querySelector('.pet-stage')?.scrollIntoView({block:'center'}))
       }}>Choose companion</button>
     </div>
-    {reading && <CompanionFieldLog pet={pet} mastery={mastery} onSaveNotes={onSaveNotes} active onClose={()=>setReading(false)}/>}
+    <section className="trail-guest" aria-label="Today’s trail guest">
+      <PetPortrait pet={guest}/>
+      <div><span>Today’s trail guest · #{String(today).padStart(4,'0')}</span>
+        <strong>{guest.name} · {guest.breed.name}</strong></div>
+      <small>Adventured with {partners.toLocaleString()} / {SUPPLY.toLocaleString()}<br/>New guest at 00:00 UTC</small>
+      <button className="ghost-btn" onClick={()=>setReading(today)} aria-haspopup="dialog">Meet {guest.name} →</button>
+    </section>
+    {reading && <CompanionFieldLog pet={petFor(reading)} mastery={save.companionMastery[reading]} onSaveNotes={onSaveNotes}
+      active={reading===pet.id} onEquip={()=>onEquip(reading)} onClose={()=>setReading(null)}/>}
     <div className="section-title dispatch-title"><h2>Choose a dispatch</h2><span>Keyboard: <kbd>1</kbd>–<kbd>6</kbd></span></div>
     <TrialToggle enabled={trial} onChange={onTrialChange}/>
     <div className="mode-cards dispatch-modes">
@@ -120,7 +138,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
 
     <div className="camp-links">
       <button className="ghost-btn" onClick={()=>onNavigate('business')}>Business Ledger →</button>
-      <button className="ghost-btn" onClick={()=>onNavigate('locker')}>SCUPH Locker{nextGear?` · Lv ${nextGear.level}: ${nextGear.name}`:''}</button>
+      <button className="ghost-btn" onClick={()=>onNavigate('locker')}>SCŪPH Locker{nextGear?` · Lv ${nextGear.level}: ${nextGear.name}`:''}</button>
       <button className="ghost-btn" onClick={()=>onNavigate('academy')}>Free Business Sprint · {ap.done}/{ap.total} lessons</button>
       <button className="ghost-btn" onClick={()=>onNavigate('token')}>$SCUPH Info</button>
     </div>

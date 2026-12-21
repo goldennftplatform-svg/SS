@@ -9,17 +9,27 @@ import { pathToFileURL } from 'node:url'
 const original={
   root:'0xFA2117C635E428FC45E7d991FE4530129581fe21',
   seal:'cff21947368b8c7a90e315422eb3f4b78bde752683609999753b4f41eb1ffe86',
-  release:'26c65dbb0637057d6ce31cb27135e630b36ba3c7e9861aab2bfc8421d83e58a9',size:4062243
+  release:'26c65dbb0637057d6ce31cb27135e630b36ba3c7e9861aab2bfc8421d83e58a9',size:4062243,count:39
 }
-export const special={
+const v6={
   root:'0xF57b93faA463940A57ba02af64f6832070B41057',
   seal:'c5cf46ef5777af5e4205ea131f160e7ac34f7e0e1ee54f4bd8fd52d9d1c66d15',
-  release:'9599c5c8047b0d52d644eef078c862054ba0f22c4dd392fda0a17deef22d49f0',size:4082932
+  release:'9599c5c8047b0d52d644eef078c862054ba0f22c4dd392fda0a17deef22d49f0',size:4082932,count:39
+}
+const v7={
+  root:'0x96600D1c1D0242B7aC3862c002bcB6Fd02967603',
+  seal:'9695044eeff81193cba1307326a64b4a35a8754f969cbd410f01edf9691762d5',
+  release:'1f074c92262c68dd46d2e6abeeee38c82ac2ccf1b0d3146ec7073016ffac969e',size:4394366,count:42
+}
+export const special={
+  root:'0xCA799f6F7Bb21a65DCEAFbf5A4eEE4C509E959DA',
+  seal:'7abc1b8834836fb1bc2e567a984665e5b2938701c107f60e789b3b0b80bcd2fb',
+  release:'7174a90c6cd793f99bf6f962ebe30b7eb8f861b577cf4095eee1d22b24ecb4c8',size:4832658,count:59
 }
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex')
 
-export async function readSepolia(endpoint='https://sepolia.drpc.org',edition=original){
-  const {root,seal,release,size}=edition
+export async function readSepolia(endpoint='https://sepolia.drpc.org',pin=original){
+  const {root,seal,release,size,count}=pin
   let id=0
   async function rpc(method,params=[]){
     const requestId=++id
@@ -47,8 +57,8 @@ export async function readSepolia(endpoint='https://sepolia.drpc.org',edition=or
   assert.equal(codec,'br')
   assert.equal(sha256,release)
   assert.equal(bytes,size)
-  assert.equal(chunks.length,39)
-  assert.equal(new Set(chunks.map(c=>c.address.toLowerCase())).size,39)
+  assert.equal(chunks.length,count)
+  assert.equal(new Set(chunks.map(c=>c.address.toLowerCase())).size,count)
   const parts=[]
   for(let i=0;i<chunks.length;i+=3){
     parts.push(...await Promise.all(chunks.slice(i,i+3).map(c=>payload(c.address,c.sha256))))
@@ -63,7 +73,8 @@ export async function readSepolia(endpoint='https://sepolia.drpc.org',edition=or
 }
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
-  const html=await readSepolia(process.env.SEPOLIA_READ_RPC,process.argv.includes('--special')?special:original)
+  const pin=process.argv.includes('--special')?special:process.argv.includes('--v8')?special:process.argv.includes('--v7')?v7:process.argv.includes('--v6')?v6:original
+  const html=await readSepolia(process.env.SEPOLIA_READ_RPC,pin)
   if(process.argv.includes('--stdout'))process.stdout.write(html)
   if(process.argv.includes('--play')){
     // Stable loopback origin keeps campaign saves across restarts.

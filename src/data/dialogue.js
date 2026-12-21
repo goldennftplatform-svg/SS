@@ -36,7 +36,7 @@ export const SCRIPTS = {
     L('scoops', 'Carry only what you can haul. Keep moving or the chain dies. No farming.'),
   ],
   hotStreak: [L('scoops', 'HOT STREAK! The crowd is starting to notice.')],
-  storm: [L('dispatch', 'SCUPH STORM! Keep that chain alive!')],
+  storm: [L('dispatch', 'SCŪPH STORM! Keep that chain alive!')],
   legend: [L('narrator', 'LEGENDARY SCUPHR. Somewhere, a tiny laurel salutes you.')],
   comboLost: [L('dispatch', 'Chain broken! No time for daydreams out there.')],
   sprinkler: [L('mascot', 'SPRINKLER! I was peaceful one moment ago!')],
@@ -57,7 +57,7 @@ export const SCRIPTS = {
     L('captain', 'That is how a route becomes an empire. Onward!'),
   ],
   olympia: [
-    L('narrator', 'Olympia secured. The throne knows the name SCUPH.'),
+    L('narrator', 'Olympia secured. The throne knows the name SCŪPH.'),
     L('scoops', 'We came. We scuphed. We left a cleaner kingdom.'),
   ],
   levelUp: [

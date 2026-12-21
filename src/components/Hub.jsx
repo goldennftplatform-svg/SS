@@ -15,7 +15,7 @@ export default function Hub({ save, onMap, onBuyUpgrade, onSelectCharacter, onEq
       <header className="hud">
         <div className="hud-brand">
           <img src={BRAND_ART.logo} width="80" height="32" alt="" />
-          <span>SCUPH SAFARI · BIKE DEPOT</span>
+          <span>SCŪPH SAFARI · BIKE DEPOT</span>
         </div>
         <div className="hud-stats">
           <span className="stat" title="Level">⭐ Lv {save.level}</span>

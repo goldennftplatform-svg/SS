@@ -89,7 +89,7 @@ export default function PackWalk({level,market,cityId=0,trial=false,upgrades={},
   const [kind,at]=course[Math.min(r.leg,course.length-1)],dir=kind==='bridge'?(at<50?'LEFT':'RIGHT'):(at<50?'RIGHT':'LEFT')
   const y=8+59*Math.min(1,r.elapsed/duration)
   const heelNow=!r.used && (trial||r.whistles>0) && duration-r.elapsed<=1.3 && duration-r.elapsed>=.45
-  return <section className={`mow-mode pack-walk realm-bg ${getRealmForCity(cityId)?.bgClass || "realm-valley-gods"}`}><div className="realm-overlay" aria-hidden="true"/><header><button onClick={onQuit}>← Map</button><b>SCUPH · PACK WALK</b></header><main>
+  return <section className={`mow-mode pack-walk realm-bg ${getRealmForCity(cityId)?.bgClass || "realm-valley-gods"}`}><div className="realm-overlay" aria-hidden="true"/><header><button onClick={onQuit}>← Map</button><b>SCŪPH · PACK WALK</b></header><main>
     <small>{market} / {trial?'OLYMPUS TRIAL':'DOG WALKING'}</small><h1>Lead the pack through Olympus.</h1>
     <div className="mow-stats"><b>🐾 {r.x.length}/4 dogs</b><b>{r.clear}/9 clean passes</b></div>
     {!trial&&<p className="dispatch-budget">Whistles {r.whistles}/{WHISTLES} · Bridges {r.bridgesClear}/3 · ${WALK_PACK_PREMIUM} premium for all bridges and 8 clean passes</p>}

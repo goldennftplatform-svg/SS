@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import PetPortrait from './PetPortrait.jsx'
+import CompanionShare from './CompanionShare.jsx'
 import { oracleReply, oracleSuggestions } from '../game/fieldLogOracle.js'
 import { personalReply } from '../game/companionVoice.js'
 import { bondJournal, bondReply, chatProgress, savedNotes } from '../game/companionBond.js'
@@ -57,6 +58,7 @@ export default function CompanionFieldLog({ pet, mastery, active, onEquip, onClo
   const streamRef = useRef(null)
   const revealRef = useRef(null)
   const logRef = useRef(null)
+  const portraitRef = useRef(null)
   const closeRef = useRef(null)
   const mountedRef = useRef(true)
   const canonRef = useRef(null)
@@ -353,7 +355,7 @@ export default function CompanionFieldLog({ pet, mastery, active, onEquip, onClo
       </header>
 
       <div className="fieldlog-body">
-        <div className="fieldlog-canon">
+        <div className="fieldlog-canon" ref={portraitRef}>
           <PetPortrait pet={pet} className="fieldlog-art" />
 
           {canonState === 'loading' && <p className="fieldlog-note">Opening the sealed canon…</p>}
@@ -362,6 +364,7 @@ export default function CompanionFieldLog({ pet, mastery, active, onEquip, onClo
           </p>}
 
           {canon && <>
+            <CompanionShare key={pet.id} pet={pet} motto={canon.motto} portraitRef={portraitRef}/>
             <section className="bond-book" aria-label="Our story">
               <div className="fieldlog-eyebrow">OUR STORY · {journal.unlocked}/4</div>
               <strong>{journal.rank} · {journal.count} {journal.count===1?'game':'games'}</strong>

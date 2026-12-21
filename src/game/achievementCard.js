@@ -49,7 +49,7 @@ export async function makeAchievementCard({ portrait, name, level, unlocked, tot
       rect('#fff2ac', x - 2, y, 5, 1)
     })
 
-    text('SCUPH SAFARI', 19, '#ffe0a0', 132, 36, 172)
+    text('SCŪPH SAFARI', 19, '#ffe0a0', 132, 36, 172)
     text('THE AGE OF OLYMPUS', 9, '#cfa8c8', 133, 50, 166)
     rect('#7c5a6f', 132, 57, 170, 1)
     text(name.toUpperCase(), 14, '#fff0d1', 132, 78, 174)

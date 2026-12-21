@@ -1,6 +1,10 @@
-# 🟢 SCUPH SAFARI
+# SCŪPH SAFARI — The Age of Olympus
 
-**[Play or install on your phone](https://goldennftplatform-svg.github.io/SS/).** In iPhone/iPad Safari use Share → Add to Home Screen. In Android Chrome use **Install game** or the browser menu → Install app. After the first online load finishes caching, the installed game can launch offline. Saves stay local to the browser/app.
+**[Play SCŪPH SAFARI](https://goldennftplatform-svg.github.io/SS/)** for free. No wallet required. Choose **On-chain · Sepolia** on the title screen to check the cartridge, save the game for offline play, or download a launcher that can recover it without GitHub.
+
+EVERPAK EP-0001 is stored on Ethereum Sepolia, a testnet with no guaranteed lifetime. GitHub Pages serves the launcher. Both game links open the same verified cartridge and preserve their separate browser saves. [How to verify and recover the game](scripts/forever/SPECIAL.md).
+
+**Install:** In iPhone/iPad Safari use Share → Add to Home Screen. In Android Chrome use the browser menu → Install app. After caching completes you can reopen the game offline.
 
 **New in this build:** a full in-game dialogue cast (intro, dispatch, combo callouts, customer reactions, branch/level celebrations), a procedural **instrumental 8-bit soundtrack** — main map theme plus `route`, `yard` and `urgent` loops, with extra layers unlocking at levels 3 and 5 — generated at the reference track's ~112 BPM in E♭ minor. No vocals, no samples, no downloads. Tap-to-advance dialogue blips, scoop/coin/fanfare SFX, and a mute button are included. The map now has a campaign tracker, daily contract, next-unlock meter, activity log, animated flags/paws/sparkles and per-town customer progress rings. Streaks of 3+ clean jobs pay a bonus. Yard Jobs are now real action sprints: the knight moves and collects on contact while a departure clock threatens your pay, reputation and regulars.
 
