@@ -1,12 +1,9 @@
-import React, { useEffect, useRef, useState } from 'react'
+﻿import React, { useEffect, useRef, useState } from 'react'
 // TRIXmoji / DOSWAPZ: trix-hunt/testnet/wallet.js (Sepolia switch/add and account approval).
 import '../game/trixSepoliaWallet.js'
 import { checkWallet, inscriptionTag, ether, prepareInscription, receiptKey } from '../game/testInscription.js'
 import { petFor, SUPPLY } from '../data/petCollection.js'
-import { COMPANION_PRICE, COMPANION_PRICE_LABEL } from '../data/mintPrice.js'
-import { settleTestOrder } from '../game/testSettlement.js'
 import PetPortrait from './PetPortrait.jsx'
-import DepositCheckout from './DepositCheckout.jsx'
 
 const validHash = value => /^0x[0-9a-f]{64}$/i.test(value ?? '')
 const records = () => JSON.parse(localStorage.getItem(receiptKey) || '{}')
@@ -35,7 +32,6 @@ export default function SepoliaMint() {
   const [chosen, choose] = useState('')
   const [account, setAccount] = useState('')
   const [recipient, setRecipient] = useState('')
-  const [currency, setCurrency] = useState('SCUPH')
   const [plan, setPlan] = useState(null)
   const [row, setRow] = useState(null)
   const [message, report] = useState('')
@@ -78,25 +74,23 @@ export default function SepoliaMint() {
   }
 
   async function connect() {
-    if (!provider) throw Error('Enable an Ethereum wallet extension or open this page in the MetaMask browser. Sepolia gas requires test ETH.')
+    if (!provider) throw Error('Open this page with an Ethereum wallet (MetaMask recommended). This test uses Sepolia test ETH for gas only.')
     const address = await globalThis.TrixSepoliaWallet.connect(provider, undefined, report)
     setAccount(address); setRecipient(address); setPlan(null); setRow(null)
-    report('Connected on Sepolia. Your connected wallet pays test gas.')
+    report('Wallet connected on Sepolia.')
   }
 
   async function review() {
     setPlan(null); setRow(null); report('')
-    const settlement = settleTestOrder(currency, [{ kind: currency === 'SOL' ? 'swap-output' : 'transfer',
-      currency: 'SCUPH', amount: COMPANION_PRICE }])
     const existing = records()[inscriptionTag(pet.id, account, recipient.trim())]
     if (existing) {
       setRow(existing)
-      report(existing.hash ? 'This inscription was submitted. Check the receipt below.' : 'A wallet request was started. Check wallet activity before retrying.')
+      report(existing.hash ? 'This inscription was already submitted. Check the receipt below.' : 'A wallet request was started. Check wallet activity before retrying.')
       return
     }
     const next = await prepareInscription({ provider, from: account, to: recipient.trim(), pet, portrait: art.current.querySelector('svg') })
-    setPlan({ ...next, settlement })
-    report('Review the recipient and gas allowance, then approve the transaction in your wallet.')
+    setPlan(next)
+    report('Review the details, then confirm in your wallet.')
   }
 
   async function mint() {
@@ -116,10 +110,10 @@ export default function SepoliaMint() {
         throw error
       }
       setPlan(null)
-      if (!validHash(hash)) { setRow(entry); throw Error('No hash returned. Check wallet activity.') }
+      if (!validHash(hash)) { setRow(entry); throw Error('No transaction hash returned. Check wallet activity.') }
       entry.hash = hash
       setRow(entry); save(entry.tag, entry)
-      report('Submitted to Sepolia. Check the receipt, then view the Ethscriptions index.')
+      report('Submitted to Sepolia. Check the receipt below.')
     })
   }
 
@@ -137,44 +131,103 @@ export default function SepoliaMint() {
     }
     if (receipt.status !== '0x1') throw Error('No confirmed receipt yet.')
     setRow({ ...row, hash }); save(row.tag, { ...row, hash })
-    report('Confirmed on Sepolia. Open the Ethscriptions index to verify that the portrait was recognized.')
+    report('Confirmed on Sepolia.')
   }
 
-  return <main className="panel-card" style={{maxWidth:660, margin:'24px auto', padding:20, overflowWrap:'anywhere'}}>
-    <a href="./">← Back to SCŪPH SAFARI</a>
-    <p className="eyebrow">OLYMPUS COMPANIONS · ETHEREUM SEPOLIA</p>
-    <h1>Test mint</h1>
-    <p>Preview a companion and test on Ethereum Sepolia. No mainnet payments. The $SCUPH purchase is simulated.</p>
-    <div ref={art} style={{width:150}}><PetPortrait pet={pet}/></div>
-    <p><strong>{pet.name}</strong> · {pet.breed.name}</p>
-    <label>Companion # <input disabled={busy} type="number" min="1" max={SUPPLY} value={number} onChange={e=>{setNumber(e.target.value);setPlan(null);setRow(null);report('')}}/></label>
-    <DepositCheckout petId={tokenId}/>
-    <h2>Test a portrait on Ethereum Sepolia</h2>
-    <p><strong>SOL in Phantom and Sepolia test ETH in MetaMask?</strong> Choose MetaMask below. This test uses only Sepolia test ETH. Leave your SOL in Phantom.</p>
-    <p>The portrait inscription does not mint an ERC-721 or grant ownership.</p>
-    <fieldset disabled={busy} style={{display:'grid', gap:12}}>
-      <label>Simulated checkout <select value={currency} onChange={e=>{setCurrency(e.target.value);setPlan(null);setRow(null);report('')}}>
-        <option value="SCUPH">{COMPANION_PRICE_LABEL} directly</option>
-        <option value="SOL">Buy {COMPANION_PRICE_LABEL} with SOL</option>
-      </select></label>
-      {options.length > 1 && <label>Ethereum wallet for Sepolia gas <select value={chosen || options[0].id} onChange={e=>{choose(e.target.value);setAccount('');setRecipient('');setPlan(null);setRow(null);report('')}}>
-        {options.map(item=><option key={item.id} value={item.id}>{item.name}</option>)}</select></label>}
-      {(provider?.isPhantom || /phantom/i.test(selected?.name)) && <p role="note"><strong>Phantom selected.</strong> This connects your Phantom Ethereum address (0x…). Your Solana account stays separate.</p>}
-      <button className="primary-btn" onClick={()=>run(connect)}>Connect Ethereum gas wallet (Sepolia)</button>
-      {account && <><small>Connected Ethereum wallet (Sepolia gas / 0x address): {account}</small>
-        <label>Ethereum recipient (0x address that receives the art) <input style={{width:'100%'}} placeholder="0x... Ethereum address only" value={recipient} onChange={e=>{setRecipient(e.target.value);setPlan(null);setRow(null);report('')}}/></label>
-        <button className="ghost-btn" disabled={!validId} onClick={()=>run(review)}>Review gas &amp; recipient</button></>}
-      {plan && <div><p>Simulated settlement: {plan.settlement.inputCurrency === 'SOL' ? 'SOL → ' : ''}{COMPANION_PRICE_LABEL} credited to treasury.</p>
-        <p>#{pet.id} → {plan.tx.to}<br/>Gas tank: {ether(plan.balance)} Sepolia ETH<br/>Requested gas allowance: {ether(plan.maxCost)} Sepolia ETH</p>
-        <button className="primary-btn" onClick={()=>run(mint)}>Inscribe test portrait</button></div>}
-      {row && <div>{validHash(row.hash) ? <p><a href={`https://sepolia.etherscan.io/tx/${row.hash}`}>View transaction</a> · <a href={`https://sepolia.ethscriptions.com/ethscriptions/${row.hash}`}>View Ethscription</a></p>
-        : <label>Recover wallet transaction hash <input id="recovery-hash"/></label>}
-        <button className="ghost-btn" disabled={!account} onClick={()=>run(checkReceipt)}>Check receipt</button></div>}
+  const step = !account ? 1 : !plan && !row?.hash ? 2 : row?.hash ? 4 : 3
+
+  return <main className="panel-card mint-studio" style={{maxWidth:720, margin:'24px auto', padding:24, overflowWrap:'anywhere'}}>
+    <a className="ghost-btn" href="./" style={{display:'inline-block', marginBottom:16}}>Back to SCŪPH SAFARI</a>
+    <p className="eyebrow">Olympus Companions · Sepolia Test</p>
+    <h1 style={{margin:'6px 0 8px'}}>Companion Portrait Inscription</h1>
+    <p style={{maxWidth:560, opacity:.86, marginTop:0}}>
+      Preview a companion portrait and inscribe a test record on Ethereum Sepolia. No real tokens, no mainnet ETH, and no purchase required.
+      Permanent collection home: <strong>Ethereum mainnet</strong> (announced at launch).
+    </p>
+
+    <div style={{display:'grid', gridTemplateColumns:'minmax(140px,180px) 1fr', gap:20, alignItems:'start', margin:'20px 0'}}>
+      <div ref={art} style={{width:'100%', maxWidth:180}}><PetPortrait pet={pet}/></div>
+      <div>
+        <p style={{margin:'0 0 4px', fontSize:12, opacity:.7, letterSpacing:'.08em', textTransform:'uppercase'}}>Selected companion</p>
+        <p style={{margin:0, fontSize:22}}><strong>{pet.name}</strong> <span style={{opacity:.75}}>#{String(pet.id).padStart(4,'0')}</span></p>
+        <p style={{margin:'4px 0 14px', opacity:.8}}>{pet.breed.name}</p>
+        <label style={{display:'grid', gap:6, maxWidth:220}}>
+          <span>Companion number</span>
+          <input disabled={busy} type="number" min="1" max={SUPPLY} value={number} onChange={e=>{setNumber(e.target.value);setPlan(null);setRow(null);report('')}}/>
+        </label>
+      </div>
+    </div>
+
+    <div style={{display:'grid', gap:10, margin:'18px 0 6px'}}>
+      {['Connect wallet', 'Review inscription', 'Confirm in wallet', 'Receipt'].map((label, i) => (
+        <div key={label} style={{display:'flex', alignItems:'center', gap:10, opacity: step === i + 1 ? 1 : .55}}>
+          <span style={{width:24,height:24,borderRadius:999,display:'inline-grid',placeItems:'center',fontSize:12,border:'1px solid currentColor',background: step > i + 1 ? 'currentColor' : 'transparent', color: step > i + 1 ? '#111' : 'inherit'}}>{step > i + 1 ? '✓' : i + 1}</span>
+          <span>{label}</span>
+        </div>
+      ))}
+    </div>
+
+    <fieldset disabled={busy} style={{display:'grid', gap:14, marginTop:18, padding:16, border:'1px solid rgba(255,255,255,.14)', borderRadius:12}}>
+      <legend style={{padding:'0 8px'}}>Sepolia test inscription</legend>
+      <p style={{margin:0, opacity:.8}}>Gas is paid with Sepolia test ETH only. Your Solana assets are not used.</p>
+
+      {options.length > 1 && <label style={{display:'grid', gap:6}}>Ethereum wallet
+        <select value={chosen || options[0].id} onChange={e=>{choose(e.target.value);setAccount('');setRecipient('');setPlan(null);setRow(null);report('')}}>
+          {options.map(item=><option key={item.id} value={item.id}>{item.name}</option>)}
+        </select>
+      </label>}
+
+      {(provider?.isPhantom || /phantom/i.test(selected?.name)) && <p role="note" style={{margin:0, padding:10, borderRadius:8, background:'rgba(255,255,255,.06)'}}>
+        <strong>Phantom selected.</strong> This uses Phantom’s Ethereum address (0x…). Your Solana address and SOL balance are not used here.
+      </p>}
+
+      <div style={{display:'flex', gap:10, flexWrap:'wrap'}}>
+        <button className="primary-btn" onClick={()=>run(connect)}>{account ? 'Reconnect wallet' : 'Connect Sepolia wallet'}</button>
+      </div>
+
+      {account && <>
+        <div style={{display:'grid', gap:6}}>
+          <small style={{opacity:.7}}>Connected wallet (Sepolia)</small>
+          <code style={{fontSize:12, wordBreak:'break-all'}}>{account}</code>
+        </div>
+        <label style={{display:'grid', gap:6}}>Recipient address (receives the inscription)
+          <input style={{width:'100%'}} placeholder="0x..." value={recipient} onChange={e=>{setRecipient(e.target.value);setPlan(null);setRow(null);report('')}}/>
+        </label>
+        <div style={{display:'flex', gap:10, flexWrap:'wrap'}}>
+          <button className="ghost-btn" disabled={!validId} onClick={()=>run(review)}>Review inscription</button>
+        </div>
+      </>}
+
+      {plan && <div style={{display:'grid', gap:8, padding:14, borderRadius:10, background:'rgba(255,255,255,.05)'}}>
+        <p style={{margin:0}}><strong>Ready to inscribe</strong></p>
+        <p style={{margin:0, opacity:.85}}>Companion #{pet.id} · {pet.name}</p>
+        <p style={{margin:0, opacity:.85}}>Recipient: <code style={{fontSize:12}}>{plan.tx.to}</code></p>
+        <p style={{margin:0, opacity:.85}}>Wallet balance: {ether(plan.balance)} Sepolia ETH</p>
+        <p style={{margin:0, opacity:.85}}>Max gas allowance: {ether(plan.maxCost)} Sepolia ETH</p>
+        <p style={{margin:0, fontSize:12, opacity:.7}}>This creates a Sepolia test inscription. It does not mint an ERC-721 or transfer ownership.</p>
+        <div><button className="primary-btn" onClick={()=>run(mint)}>Inscribe test portrait</button></div>
+      </div>}
+
+      {row && <div style={{display:'grid', gap:8, padding:14, borderRadius:10, background:'rgba(255,255,255,.05)'}}>
+        {validHash(row.hash) ? <p style={{margin:0}}>
+          <a href={`https://sepolia.etherscan.io/tx/${row.hash}`} target="_blank" rel="noreferrer">View transaction</a>
+          {' · '}
+          <a href={`https://sepolia.ethscriptions.com/ethscriptions/${row.hash}`} target="_blank" rel="noreferrer">View Ethscription</a>
+        </p>
+        : <label style={{display:'grid', gap:6}}>Recover transaction hash
+            <input id="recovery-hash" placeholder="0x..."/>
+          </label>}
+        <div><button className="ghost-btn" disabled={!account} onClick={()=>run(checkReceipt)}>Check receipt</button></div>
+      </div>}
     </fieldset>
-    <p role="status">{message}</p>
-    {message.startsWith('Confirmed on Sepolia.') && row && <div style={{border:'2px solid #76e8bc',padding:14,background:'#162a31',color:'#baffdd'}}>
-      <strong>✓ SEPOLIA · PORTRAIT CONFIRMED</strong>
-      <p>{pet.name} #{String(tokenId).padStart(4,'0')} · Test inscription only. ERC-721 ownership is separate.</p>
+
+    {message && <p role="status" style={{marginTop:14, padding:'10px 12px', borderRadius:8, background:'rgba(255,255,255,.06)'}}>{message}</p>}
+
+    {message === 'Confirmed on Sepolia.' && row && <div style={{marginTop:14, border:'1px solid rgba(118,232,188,.45)', padding:16, borderRadius:12, background:'rgba(22,42,49,.8)'}}>
+      <strong style={{color:'#baffdd'}}>Portrait inscription confirmed</strong>
+      <p style={{margin:'8px 0 0', opacity:.9}}>{pet.name} #{String(tokenId).padStart(4,'0')} was inscribed on Sepolia as a test record. ERC-721 ownership remains separate from this test inscription.</p>
     </div>}
+
+    <p style={{marginTop:18, fontSize:12, opacity:.6}}>Test network only. No mainnet transaction will be requested by this flow.</p>
   </main>
 }
