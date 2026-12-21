@@ -1,6 +1,7 @@
 import { chromium, expect } from '@playwright/test'
 import { preview } from 'vite'
 import { pathToFileURL } from 'node:url'
+import { PLAYERS } from '../src/data/players.js'
 
 const target=process.argv[2]
 const browser=await chromium.launch()
@@ -39,6 +40,14 @@ try {
     await page.getByLabel('Your question').fill('What do you like to eat?')
     await page.getByRole('button',{name:'Send',exact:true}).click()
     await expect(page.locator('.fieldlog-msg.assistant p').last()).toContainText('sunbeam crisps')
+    await page.getByRole('button',{name:'Close',exact:true}).click()
+    await page.getByRole('button',{name:'CHARACTERS',exact:true}).click()
+    const portraits=page.locator('.character-card .portrait img')
+    await expect(portraits).toHaveCount(PLAYERS.length)
+    expect(await portraits.evaluateAll(async images=>Promise.all(images.map(async img=>{
+      await img.decode()
+      return [img.alt,img.naturalWidth,img.src.startsWith('data:image/png;')]
+    })))).toEqual(PLAYERS.map(p=>[p.name,96,standalone]))
     expect(errors).toEqual([])
     console.log(`${standalone?'Standalone HTML':url}: offline boot, last shard and chat passed`)
     await page.close()

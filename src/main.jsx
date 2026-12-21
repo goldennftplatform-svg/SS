@@ -30,6 +30,7 @@ if(import.meta.env.PROD && /^https?:$/.test(location.protocol) && 'serviceWorker
 }
 
 const root = document.getElementById('root')
+const bootTime = Date.now()
 const startButton = document.getElementById('boot-start')
 const soundButton = document.getElementById('boot-audio')
 function syncSound(){
@@ -104,7 +105,7 @@ startButton.addEventListener('click', async () => {
     ], { duration: 180, easing: 'steps(8, end)', fill: 'forwards' })
     // The curtain sits under the title until the circle has closed.
     await close.finished.catch(() => {})
-    flushSync(() => createRoot(root).render(<React.StrictMode><App /></React.StrictMode>))
+    flushSync(() => createRoot(root).render(<React.StrictMode><App bootTime={bootTime} /></React.StrictMode>))
     boot.remove()
     const open = curtain.animate([
       { width: '0vmax', height: '0vmax' }, { width: '150vmax', height: '150vmax' },
@@ -113,7 +114,7 @@ startButton.addEventListener('click', async () => {
     curtain.remove()
   } else {
     boot.remove()
-    createRoot(root).render(<React.StrictMode><App /></React.StrictMode>)
+    createRoot(root).render(<React.StrictMode><App bootTime={bootTime} /></React.StrictMode>)
   }
   root.inert = false
   root.classList.add('game-ready')

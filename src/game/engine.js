@@ -20,6 +20,7 @@ export const defaultSave = () => ({
   firstRun: { completed: false, steps: [], seen: {}, startedAt: 0 },
   funnel: [],
   lastSeenDay: '',
+  visitStreak: 1,
   coins: 120,
   bones: 0,
   xp: 0,
@@ -97,6 +98,7 @@ export function migrateSave(raw){
     seen: rawFirstRun && rawFirstRun.seen && typeof rawFirstRun.seen === 'object' ? rawFirstRun.seen : {},
     startedAt: Math.max(0, Math.floor(Number(rawFirstRun?.startedAt) || 0)),
   }
+  if (merged.firstRun.steps.length === FIRST_RUN_STEPS.length) merged.firstRun.completed = true
   merged.funnel = Array.isArray(s.funnel)
     ? s.funnel
       .filter(entry => entry && typeof entry.e === 'string')
@@ -104,6 +106,7 @@ export function migrateSave(raw){
       .slice(-120)
     : []
   merged.lastSeenDay = typeof s.lastSeenDay === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s.lastSeenDay) ? s.lastSeenDay : ''
+  merged.visitStreak = Math.max(1, Math.min(99999, Math.trunc(Number(s.visitStreak)) || 1))
   // normalize known fields
   merged.rev = Math.max(0, Math.floor(Number(s.rev ?? merged.rev) || 0))
   merged.updatedAt = Math.max(0, Math.floor(Number(s.updatedAt ?? merged.updatedAt) || 0))

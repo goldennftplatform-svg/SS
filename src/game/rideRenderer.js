@@ -3,24 +3,7 @@
 import { scenery, contactBurst } from './routeScenery.js'
 import { resizePixelCanvas } from './pixelCanvas.js'
 
-const RIDER = [
-  '...L.L.L.L...',
-  '...LLLLLLL...',
-  '..OOAAAAAOO..',
-  '.ODDAAAAADDO.',
-  '.ODFOOOOFDDO.',
-  '.ODOIOIOODDO.',
-  '..ODAAADDOO..',
-  '...OHHHHO....',
-  '..ORRRRRRO...',
-  '.ORRHRHRRRO..',
-  '.ORRRRRRRRO..',
-  '..ORRRRRDO...',
-  '...ODDDOO....',
-]
-const RIDER_COLORS={O:'#231827',A:'#f5bb50',D:'#a85a36',F:'#ffe5a0',L:'#b2d657',I:'#f2ffe0',H:'#f77364',R:'#a72b4c'}
-
-export function rideRenderer(canvas, {market,night, gaps, paws, fences, opening, length, lift, jersey, hatLayers}) {
+export function rideRenderer(canvas, {market,night, gaps, paws, fences, opening, length, lift, rider, hatLayers}) {
   const terrain=scenery(market), motion=window.matchMedia('(prefers-reduced-motion: reduce)')
   const g=canvas.getContext('2d',{alpha:false}), sky=document.createElement('canvas')
   const bg=sky.getContext('2d')
@@ -196,16 +179,12 @@ export function rideRenderer(canvas, {market,night, gaps, paws, fences, opening,
     stroke(g,'#293739',5,6,-37,10,-24-pedal,6,-15-pedal)
     const flutter=motion.matches?0:Math.floor(r.t*12)%3
     poly(g,'#681936',-6,-43,-12-flutter,-29,-4,-31,3,-39)
-    RIDER.forEach((row,y)=>{
-      for(let x=0;x<row.length;x++){
-        const pixel=row[x]
-        if(pixel==='.'||(hat&&pixel==='L'))continue
-        g.fillStyle=pixel==='R'&&jersey?jersey:RIDER_COLORS[pixel]
-        g.fillRect((x-6.5)*2.6,(y-13)*2.6-33,2.6,2.6)
-      }
-    })
+    if(rider.complete && rider.naturalWidth){
+      g.imageSmoothingEnabled=false
+      g.drawImage(rider,-24,-80,48,48)
+    }
     if(hat){
-      g.save();g.translate(-14.4,-74);g.scale(1.2,1.2)
+      g.save();g.translate(-12,-88)
       for(const {path,color,outline} of hat){
         if(outline){g.strokeStyle=outline;g.lineWidth=2;g.stroke(path)}
         g.fillStyle=color;g.fill(path)

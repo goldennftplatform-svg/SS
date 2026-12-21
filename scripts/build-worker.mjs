@@ -26,7 +26,7 @@ const urls=${JSON.stringify(files)}
 const precached=new Set(urls.map(url=>new URL(url,self.registration.scope).href))
 self.addEventListener('install',e=>e.waitUntil((async()=>{
   const c=await caches.open(cache)
-  await c.addAll(urls)
+  await c.addAll(urls.map(path=>new Request(new URL(path,self.registration.scope),{cache:'reload'})))
   await self.skipWaiting()
 })()))
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
@@ -42,7 +42,9 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{
 self.addEventListener('message',e=>{if(e.data?.type==='scuph-update-check')e.waitUntil(self.registration.update())})
 self.addEventListener('fetch',e=>{
  if(e.request.method!=='GET'||!e.request.url.startsWith(self.registration.scope))return
-  if(['api/','forever/','special/'].some(path=>e.request.url.startsWith(self.registration.scope+path)))return
+  const path=new URL(e.request.url).pathname.slice(new URL(self.registration.scope).pathname.length)
+  if(['api','forever','special','onchain'].includes(path.split('/')[0]))return
+  if(e.request.mode==='navigate' && path && path!=='index.html')return
  e.respondWith((async()=>{
    const c=await caches.open(cache)
    const key=e.request.mode==='navigate'?'./index.html':e.request

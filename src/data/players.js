@@ -5,6 +5,7 @@
 export const PLAYERS = [
   {
     id: 'cyrus-vale',
+    portrait: './assets/olympus/characters/cyrus-vale.png',
     name: 'Cyrus Vale',
     title: 'The Knight Scuphr',
     gender: 'm',
@@ -20,6 +21,7 @@ export const PLAYERS = [
   },
   {
     id: 'marcus-ridge',
+    portrait: './assets/olympus/characters/marcus-ridge.png',
     name: 'Marcus Ridge',
     title: 'Temple Tracker',
     gender: 'm',
@@ -35,6 +37,7 @@ export const PLAYERS = [
   },
   {
     id: 'cleo-litterly',
+    portrait: './assets/olympus/characters/cleo-litterly.png',
     name: 'Cleo Litterly',
     title: 'Oracle of the Litter',
     gender: 'f',
@@ -50,6 +53,7 @@ export const PLAYERS = [
   },
   {
     id: 'bruno-stone',
+    portrait: './assets/olympus/characters/bruno-stone.png',
     name: 'Bruno Stone',
     title: 'Colosseum Champion',
     gender: 'm',
@@ -65,6 +69,7 @@ export const PLAYERS = [
   },
   {
     id: 'titus-ember',
+    portrait: './assets/olympus/characters/titus-ember.png',
     name: 'Titus Ember',
     title: 'Guardian of the Hearth',
     gender: 'm',
@@ -80,6 +85,7 @@ export const PLAYERS = [
   },
   {
     id: 'cato-sunbeam',
+    portrait: './assets/olympus/characters/cato-sunbeam.png',
     name: 'Cato Sunbeam',
     title: 'Rally Emperor',
     gender: 'm',
@@ -95,6 +101,7 @@ export const PLAYERS = [
   },
   {
     id: 'duchess-hops',
+    portrait: './assets/olympus/characters/duchess-hops.png',
     name: 'Duchess Hops',
     title: 'Temple Dancer',
     gender: 'f',
@@ -110,6 +117,7 @@ export const PLAYERS = [
   },
   {
     id: 'felix-briar',
+    portrait: './assets/olympus/characters/felix-briar.png',
     name: 'Felix Briar',
     title: 'Grove Ranger',
     gender: 'm',
@@ -125,6 +133,7 @@ export const PLAYERS = [
   },
   {
     id: 'aurelia-dawn',
+    portrait: './assets/olympus/characters/aurelia-dawn.png',
     name: 'Aurelia Dawn',
     title: 'Morning Herald',
     gender: 'f',
@@ -140,6 +149,7 @@ export const PLAYERS = [
   },
   {
     id: 'julius-quinn',
+    portrait: './assets/olympus/characters/julius-quinn.png',
     name: 'Julius Quinn',
     title: 'Relic Runner',
     gender: 'm',
@@ -155,6 +165,7 @@ export const PLAYERS = [
   },
   {
     id: 'juno-hearth',
+    portrait: './assets/olympus/characters/juno-hearth.png',
     name: 'Juno Hearth',
     title: 'Keeper of the Flame',
     gender: 'f',
@@ -170,6 +181,7 @@ export const PLAYERS = [
   },
   {
     id: 'livia-lark',
+    portrait: './assets/olympus/characters/livia-lark.png',
     name: 'Livia Lark',
     title: 'Trail Whisperer',
     gender: 'f',

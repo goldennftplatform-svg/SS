@@ -1,124 +1,78 @@
-/* First-run guide: companion hint bubble + first-steps checklist. */
-.firstrun {
-  position: fixed;
-  right: 16px;
-  bottom: 16px;
-  z-index: 60;
-  display: grid;
-  gap: 8px;
-  max-width: 300px;
-  pointer-events: none;
+.firstrun {display:flex;flex-direction:column;height:100dvh;min-height:340px;background:#151222;color:#fff1d2}
+.guide-head,.guide-footer {position:relative;display:flex;align-items:center;gap:10px;padding:6px clamp(8px,3vw,32px);background:#181425;color:#fff1d2}
+.guide-head ol {flex:1;display:flex;align-items:center;gap:clamp(6px,2vw,20px);padding:0;margin:0;list-style:none;font:800 clamp(11px,2.4vw,15px) system-ui;color:#bfafcd}
+.guide-head li {padding:5px 0;border-bottom:3px solid transparent;white-space:nowrap}
+.guide-head li[aria-current] {color:#ffdb71;border-color:#ffbe30}
+.guide-head button {border:1px solid #766687;color:#fff1d2;background:#241c34;padding:6px 9px;min-height:40px;cursor:pointer;font:700 13px system-ui}
+.firstrun [role=alert] {padding:6px 12px;background:#54283c;color:white}
+.guide-brief {position:relative;display:grid;gap:5px;text-align:center;padding:13px 6px;background:#291f3a;color:#ffdc80;border-bottom:3px solid #ffbf40}
+.guide-brief strong {font:400 clamp(12px,3.2vw,19px)/1.5 var(--font-display);text-shadow:2px 2px #160e20}
+.guide-brief span,.guide-footer span {font:700 clamp(12px,2.5vw,16px)/1.3 system-ui;color:#fff1d2}
+.guide-footer {position:relative;justify-content:center;gap:24px;border-top:3px solid #ffbf40;padding-block:10px}
+.guide-footer button,.guide-log button {min-height:46px;flex-shrink:0;cursor:pointer}
+.firstrun .first-yard {position:relative;isolation:isolate;flex:1;min-height:0}
+.first-yard .yard-arena::before {content:'';position:absolute;inset:0 0 73%;background:url('/assets/brand/olympus-dusk-wide.png') center 56% /cover;image-rendering:pixelated}
+.yard-job .yard-truck,.yard-job button.yard-obj.poop {pointer-events:auto;cursor:pointer;min-width:44px;min-height:44px;display:grid;place-items:center;padding:0;border:none;background:transparent}
+.yard-job .yard-truck {width:72px}
+.yard-job .yard-truck small {font-size:9px;padding:2px;background:#1b192b}
+.first-yard .yard-target-field {bottom:clamp(27px,5vh,46px)}
+.first-yard button.yard-obj.poop {width:clamp(54px,8vw,78px);height:clamp(54px,8vw,78px);background:#ffea8530;border:2px dashed #ffeb98;border-radius:50%}
+.first-yard button.yard-obj.next-pile,.first-yard .yard-truck.calling {border:3px solid #ffdd62;background:#ffcb413b;box-shadow:0 0 0 3px #211830,0 0 25px #ffdf66;animation:none}
+.first-yard .yard-truck.calling {padding:4px}
+.yard-job .target-number {position:absolute;left:50%;top:-12px;transform:translateX(-50%);min-width:20px;color:#fff4c9;background:#1b192b;border:1px solid #ffeaa1;padding:3px;font:900 12px/1 system-ui}
+.yard-job button.poop .block-art {width:clamp(40px,6vw,64px);height:auto}
+.first-yard .yard-truck .block-art {width:54px}
+.yard-friend {position:absolute;width:clamp(46px,8vw,85px);transform:translate(-50%,-50%);filter:drop-shadow(2px 3px #251427a0);pointer-events:none}
+.first-yard .yard-player {width:clamp(68px,11vw,108px);height:clamp(68px,11vw,108px)}
+.field-hero {position:absolute;inset:0;display:grid;justify-items:center;align-items:start;filter:drop-shadow(1px 2px #211824) drop-shadow(-1px -1px #211824)}
+.field-hero .gear-avatar {width:75%;height:75%}
+.field-boots {position:absolute;width:75%;top:71%;left:12.5%}
+.hand-scoop {position:absolute;left:74%;top:42%;width:29%;transform:rotate(-18deg);transform-origin:40% 60%}
+.yard-player .yard-tool {right:-9%;top:43%;width:36%}
+.yard-player .yard-tool svg {width:100%}
+.scoop-feedback {position:absolute;left:77%;top:10%;color:#fff4a9;text-shadow:2px 2px #21162b;font:14px var(--font-display)}
+@media (prefers-reduced-motion:no-preference){
+  .moving .stride-left,.moving .stride-right {animation:step-boot .32s steps(2,end) infinite}
+  .moving .stride-right {animation-delay:-.16s}
+  .moving .field-hero .gear-avatar {animation:step-body .16s steps(2,end) infinite}
+  .popping .hand-scoop {transform:rotate(-55deg)}
+  @keyframes step-boot {50% {transform:translateY(-21%)}}
+  @keyframes step-body {50% {transform:translateY(-3%)}}
 }
-
-.firstrun-bubble,
-.firstrun-card {
-  pointer-events: auto;
-  background: #1b1030;
-  border: 2px solid #82f5ef;
-  box-shadow: 0 0 0 2px #0b0616, 0 8px 24px rgba(0, 0, 0, .5);
-  color: #fff6d9;
-  font-size: 13px;
-  line-height: 1.4;
+.firstrun .first-fetch {flex:1;min-height:0;padding:0;background:#141126}
+.first-fetch .companion-play-card {margin:clamp(12px,4vh,36px) auto;width:min(94%,800px)}
+.first-fetch .frisbee-arena {min-height:225px;height:clamp(225px,calc(100dvh - 265px),540px)}
+.first-fetch button.catch-zone {cursor:pointer;color:#24192f;background:#ffdc70;border:3px dashed #291b35;box-shadow:0 0 0 4px #ffe8a6;font:900 14px system-ui;animation:none}
+.first-fetch .companion-play-message {font:800 16px/1.4 system-ui;color:#ffdc70}
+.first-fetch .launch-spot {top:52%;left:26%}
+.first-fetch .frisbee-companion {width:clamp(56px,15vw,84px);height:auto}
+.first-fetch .frisbee-disc::after {content:'';position:absolute;inset:-14px -6px}
+.firstrun button:focus-visible {outline:3px solid white;outline-offset:4px}
+.guide-log {position:relative;flex:1;display:grid;place-items:center;overflow:auto;padding:20px}
+.guide-log article {position:relative;width:min(410px,100%);padding:20px;text-align:center;color:#fff1d2;background:#181328f5;border:3px solid #ffbf40;box-shadow:6px 6px #120b20}
+.guide-log .pet-portrait {width:min(55%,22vh);margin:18px auto;border:3px solid #ffdb75}
+.guide-log h2 {font:400 clamp(14px,3.5vw,20px)/1.45 var(--font-display);color:#ffdc70}
+.guide-log p {font:600 16px/1.45 system-ui}
+@media(max-width:500px){
+  .guide-head {gap:5px}
+  .guide-head button {padding:4px 7px}
+  .guide-footer {display:grid;gap:6px;text-align:center}
+  .guide-footer button.primary-btn {padding:8px 14px;font:900 15px system-ui;text-align:center}
 }
-
-.firstrun-bubble {
-  padding: 10px 12px;
-  position: relative;
-}
-
-.firstrun-bubble::after {
-  content: '';
-  position: absolute;
-  left: 22px;
-  bottom: -8px;
-  width: 12px;
-  height: 12px;
-  background: #1b1030;
-  border-right: 2px solid #82f5ef;
-  border-bottom: 2px solid #82f5ef;
-  transform: rotate(45deg);
-}
-
-.firstrun-bubble p { margin: 4px 0 0; }
-
-.firstrun-who {
-  font-size: 10px;
-  letter-spacing: .14em;
-  color: #82f5ef;
-}
-
-.firstrun-card { padding: 10px 12px; }
-
-.firstrun-toggle {
-  all: unset;
-  cursor: pointer;
-  font-size: 11px;
-  letter-spacing: .12em;
-  color: #82f5ef;
-  display: block;
-  width: 100%;
-}
-
-.firstrun-toggle b { color: #fff6d9; }
-
-.firstrun-list {
-  list-style: none;
-  margin: 8px 0;
-  padding: 0;
-  display: grid;
-  gap: 4px;
-}
-
-.firstrun-list li { opacity: .85; }
-
-.firstrun-list li.done {
-  opacity: 1;
-  color: #9ff7b0;
-  text-decoration: line-through;
-  text-decoration-color: rgba(159, 247, 176, .5);
-}
-
-.firstrun-list li.flash {
-  color: #ffe066;
-  animation: firstrun-pop .6s ease;
-}
-
-@keyframes firstrun-pop {
-  0% { transform: scale(1); }
-  35% { transform: scale(1.06); }
-  100% { transform: scale(1); }
-}
-
-.firstrun-bar {
-  height: 6px;
-  background: #0b0616;
-  border: 1px solid #3a2a5a;
-  margin: 6px 0 8px;
-}
-
-.firstrun-bar i {
-  display: block;
-  height: 100%;
-  background: linear-gradient(90deg, #82f5ef, #ffe066);
-  transition: width .35s ease;
-}
-
-.firstrun-skip {
-  all: unset;
-  cursor: pointer;
-  font-size: 11px;
-  color: #b9a8d8;
-  text-decoration: underline;
-}
-
-.firstrun-skip:hover { color: #fff6d9; }
-
-@media (max-width: 640px) {
-  .firstrun {
-    left: 12px;
-    right: 12px;
-    bottom: 12px;
-    max-width: none;
-  }
-  .firstrun-bubble { font-size: 12px; }
+@media(max-height:510px){
+  .guide-brief {padding:4px;gap:2px}
+  .guide-head,.guide-footer {padding-block:3px}
+  .first-yard .yard-player {width:50px;height:50px}
+  .first-yard button.yard-obj.poop {width:44px;height:44px;font-size:24px}
+  .first-fetch .companion-play-card {margin:5px auto;padding:4px}
+  .first-fetch .frisbee-arena {min-height:140px;height:calc(100dvh - 177px)}
+  .first-fetch .companion-play-message {margin:4px;font-size:14px}
+  .first-fetch .frisbee-companion {width:48px}
+  .first-fetch .throw-hint {display:none}
+  .first-fetch button.catch-zone {width:76px;height:76px}
+  .guide-log {padding:6px}
+  .guide-log article {padding:12px;display:grid;grid-template-columns:28% 1fr;align-items:center;gap:8px}
+  .guide-log .pet-portrait {grid-row:1/4;grid-column:1;width:100%;margin:0}
+  .guide-log article :is(h2,p) {margin:0;font-size:14px}
+  .guide-log button {grid-column:1/-1;text-align:center}
 }

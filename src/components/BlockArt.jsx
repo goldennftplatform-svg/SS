@@ -42,7 +42,12 @@ export const BlockArt = memo(function BlockArt({ kind, variant = 0, character, p
     case 'house': art = <Cabin variant={variant}/>; break
     case 'worker': art = <Worker ride={pose === 'ride'} {...{pose}} color={character?.id === 'sir-scoops' ? leaf : character?.color} id={character?.id}/>; break
     case 'pine': art = <>{box(25,41,9,19,'#6d4520')}{box(8,31,40,15,'#28633B',7)}{box(14,20,28,14,'#2f7a49',6)}{box(21,10,15,13,'#84F000',5)}</>; break
-    case 'pile': art = <><image href="./assets/olympus/items/waste-relic.png" x='8' y='8' width='48' height='48' imageRendering='pixelated'/></>; break
+    case 'pile': art = <g shapeRendering="crispEdges">
+      <path fill="#2b1626" d="M6 53V39h6V28h8v-9h9V9h9v6h7v11h7v11h6v16h-5v4H11v-4z"/>
+      <path fill="#ae5c34" d="M10 41h6v-9h8v-9h9v-8h3v4h5v10h7v11h6v12H10z"/>
+      <path fill="#713728" d="M17 36h23v-6h8v10H17zm20 10h12v-5h5v11H10v-4h27zM25 26h12v-6h4v9H25z"/>
+      <path fill="#edaa60" d="M14 42h10v4H14zm6-10h8v4h-8zm8-9h6v3h-6z"/>
+    </g>;break
     case 'truck': art = <><image href="./assets/olympus/items/waste-bag.png" x='8' y='8' width='48' height='48' imageRendering='pixelated'/></>; break
     case 'grass': art = <>{box(7,32,11,17,'#28633B')}{box(22,19,10,30,lime)}{box(36,28,11,21,'#2f7a49')}</>; break
     case 'leaf': art = <>{box(9,35,14,10,'#B51E32')}{box(20,27,16,14,'#FF8736')}{box(33,19,12,14,'#FFC53D')}{box(43,15,6,9,'#603B91')}</>; break

@@ -6,6 +6,8 @@ import './companionPlay.css'
 
 const MAX_THROWS = 6
 const ANCHOR = { x: 24, y: 70 }
+const GUIDE_ANCHOR = { x: 26, y: 52 }
+const GUIDE_TARGET = { x: 72, y: 62 }
 const CHASE_START = { x: 15, y: 74 }
 const CLASSIC_TARGETS = [
   { x: 54, y: 62 },
@@ -25,11 +27,11 @@ const OBSTACLE_TARGETS = [
 ]
 const clamp = (value, min, max) => Math.max(min, Math.min(max, value))
 // Preview, collision checks and the airborne disc all follow the same arc.
-function discPoint({endX,endY,curve,arc},progress) {
+function discPoint({anchor,endX,endY,curve,arc},progress) {
   const lift = Math.sin(progress * Math.PI)
   return {
-    x: ANCHOR.x + (endX - ANCHOR.x) * progress + lift * curve,
-    y: ANCHOR.y + (endY - ANCHOR.y) * progress - lift * arc,
+    x: anchor.x + (endX - anchor.x) * progress + lift * curve,
+    y: anchor.y + (endY - anchor.y) * progress - lift * arc,
   }
 }
 const DOG_STATES = ['READY', 'RUNNING', 'APPROACHING', 'JUMPING', 'DIVING', 'CATCHING', 'LANDING', 'CELEBRATING', 'MISSING']
@@ -71,8 +73,10 @@ const LEVELS = {
   ] },
 }
 
-export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScore = 0, masteryLevel = 1, bond, parkPerks = {}, onQuit, onFinish }) {
-  const pet = petFor(tokenId)
+export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScore = 0, masteryLevel = 1, bond, parkPerks = {}, onQuit, onFinish, onFirstCatch, rewards }) {
+  const intro=!!onFirstCatch
+  const pet = useMemo(()=>petFor(tokenId),[tokenId])
+  const anchor = intro ? GUIDE_ANCHOR : ANCHOR
   const levelData = LEVELS[level] || LEVELS.classic
   const arenaRef = useRef(null)
   const animationRef = useRef(null)
@@ -98,9 +102,10 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
   const perkTimerRef = useRef(null)
   const flightTimerRef = useRef(null)
 
-  const obstacles = useMemo(() => levelData.obstacles, [levelData])
-  const activeTarget = targetFor(level, MAX_THROWS - throwsLeft)
+  const obstacles = useMemo(() => intro?[]:levelData.obstacles, [levelData,intro])
+  const activeTarget = intro ? GUIDE_TARGET : targetFor(level, MAX_THROWS - throwsLeft)
   const parkPets = useMemo(() => {
+    if(intro)return []
     const pets = []
     let token = Math.floor(Math.random() * 2222) + 1
     while (pets.length < 4) {
@@ -116,7 +121,7 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
       token = (token + 137) % 2222 + 1
     }
     return pets
-  }, [pet.id])
+  }, [pet.id,intro])
 
   useEffect(() => () => {
     cancelAnimationFrame(animationRef.current)
@@ -185,6 +190,12 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
       if (result.multiplier > 1) audio.combo(Math.min(3, Math.floor(result.multiplier * 2)))
       if (result.perfect) audio.fanfare()
     }
+    if(intro){
+      if(result.hit){
+        if(!onFirstCatch(result))setMessage('Catch made! Free some storage and try again to save it.')
+      }else setMessage('So close! Tap the ring to throw again.')
+      return
+    }
     setScore(value => value + result.points)
     setCombo(value => result.hit ? value + 1 : 0)
     setCatches(value => value + (result.hit ? 1 : 0))
@@ -202,7 +213,7 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
       }
       return next
     })
-  }, [catches, combo, onFinish, perfectCatches, score])
+  }, [catches, combo, intro, onFirstCatch, perfectCatches, score])
 
   const animateThrow = useCallback((throwData) => {
     cancelAnimationFrame(animationRef.current)
@@ -264,14 +275,14 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
     // The player throws for the dog: drag direction, distance, and loft all matter.
     const endX = clamp(pointerX, 30, 92)
     const endY = clamp(pointerY, 38, 86)
-    const dx = endX - ANCHOR.x
-    const dy = ANCHOR.y - endY // positive = higher throw
+    const dx = endX - anchor.x
+    const dy = anchor.y - endY // positive = higher throw
     const distance = clamp(Math.hypot(dx, dy), 8, 95)
     const accuracy = Math.hypot(endX - activeTarget.x, (endY - activeTarget.y) * .95)
     const arc = clamp(8 + Math.max(0, dy) * 0.9 + Math.max(0, -dy) * 0.12 + distance * 0.06, 8, 74)
     const curve = clamp(dx * 0.1 + (endY - 62) * 0.08, -dx * .16, dx * .16)
     const duration = clamp(700 + distance * 9 + Math.abs(dy) * 4, 850, 1450)
-    const catchRadius = level === 'obstacle' ? 5.5 : 6
+    const catchRadius = intro ? 17 : level === 'obstacle' ? 5.5 : 6
     const dogLag = clamp(.12 + distance / 260 + Math.max(0, dy) / 500, .12, .42)
     const reachable = accuracy <= catchRadius
     const jump = reachable && arc >= 38
@@ -282,9 +293,9 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
     const labels = { clean: 'CLEAN CATCH', perfect: 'PERFECT CATCH', running: 'RUNNING CATCH', jump: 'JUMP CATCH', diving: 'DIVING CATCH', lastSecond: 'LAST SECOND CATCH' }
     const basePoints = CATCH_SCORES[catchType] || 0
     const nextMultiplier = comboMultiplier(combo + (reachable ? 1 : 0))
-    const points = Math.round(basePoints * nextMultiplier * (level === 'power' ? 2 : 1))
-    return { endX, endY, dx, dy, distance, accuracy, arc, curve, duration, catchRadius, dogLag, catchType, label: labels[catchType], reachable, perfect: catchType === 'perfect', multiplier: nextMultiplier, points }
-  }, [activeTarget, combo, level])
+    const points = reachable ? Math.round(basePoints * nextMultiplier * (level === 'power' ? 2 : 1)) : 0
+    return { anchor, endX, endY, dx, dy, distance, accuracy, arc, curve, duration, catchRadius, dogLag, catchType, label: labels[catchType], reachable, perfect: catchType === 'perfect', multiplier: nextMultiplier, points }
+  }, [activeTarget, anchor, combo, level, intro])
 
   const releaseThrow = useCallback((clientX, clientY) => {
     if (flight || finished || !arenaRef.current) return
@@ -319,6 +330,12 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
     dragRef.current = { pointerId: event.pointerId, x:event.clientX, y:event.clientY }
     setLastResult(null)
     setMessage('Drag to aim. Release to throw.')
+  }
+  const throwToRing = () => {
+    const arena=arenaRef.current
+    const rect=arena.getBoundingClientRect()
+    releaseThrow(rect.left+arena.clientLeft+arena.clientWidth*activeTarget.x/100,
+      rect.top+arena.clientTop+arena.clientHeight*activeTarget.y/100)
   }
 
   const moved = (drag, event) => Math.hypot(event.clientX - drag.x, event.clientY - drag.y) >= 5
@@ -384,7 +401,7 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
     setMessage('DRAG TO AIM - RELEASE TO THROW')
   }
 
-  const disc = flight ? discPoint(flight,flight.progress) : ANCHOR
+  const disc = flight ? discPoint(flight,flight.progress) : anchor
   const bank = flight ? -12 * Math.cos(Math.PI * flight.progress) : aim ? -12 : 0
   const frisbee = {
     left: `${disc.x}%`, top: `${disc.y}%`,
@@ -395,24 +412,27 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
     ? { left: `${flight.dogX ?? (CHASE_START.x + (flight.endX - CHASE_START.x) * flight.progress)}%`, top: `${flight.dogY ?? (CHASE_START.y + (flight.endY - CHASE_START.y) * flight.progress)}%` }
     : { left: `${CHASE_START.x}%`, top: `${CHASE_START.y}%` }
 
-  return <main className="companion-play">
-    <header className="companion-play-header">
+  return <main className={`companion-play ${intro?'first-fetch':''}`}>
+    {intro ? <header className="guide-brief" role="status">
+      <strong>Play fetch with {pet.name}</strong>
+      <span>{rewards?`Cleanup saved! +${rewards.coins} game coins · +${rewards.xp} XP`:'One catch unlocks your Field Log.'}</span>
+    </header> : <header className="companion-play-header">
       <button className="companion-play-back" onClick={leavePark}>← Collection</button>
       <div>
         <div className="companion-play-kicker">OLYMPUS COMPANION PLAY</div>
         <h1>Frisbee Run</h1>
       </div>
       <div className="companion-play-clock">{throwsLeft}/{MAX_THROWS}</div>
-    </header>
+    </header>}
 
     <section className="companion-play-card">
-      <div className="companion-play-hud">
+      {!intro && <><div className="companion-play-hud">
         <span>Score <b>{score}</b></span>
         <span>Chain <b className={combo > 1 ? 'chain-hot' : ''}>{combo}× · {comboMultiplier(combo).toFixed(2)}×</b></span>
         <span>{level === 'obstacle' ? 'Gates' : 'Best'} <b>{level === 'obstacle' ? `${catches}/${MAX_THROWS}` : Math.max(bestScore, score)}</b></span>
       </div>
       <div className="companion-level-strip"><b>GARDENS DOG PARK</b><span>{levelData.name.toUpperCase()} · {levelData.kicker}</span><b>ROUND 01</b></div>
-      <div className="companion-objective"><span>YOUR JOB</span><b>{levelData.objective}</b><em>Reward: {levelData.reward}</em></div>
+      <div className="companion-objective"><span>YOUR JOB</span><b>{levelData.objective}</b><em>Reward: {levelData.reward}</em></div></>}
 
       <div
         ref={arenaRef}
@@ -422,7 +442,7 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
         onPointerCancel={cancelPull}
         onLostPointerCapture={cancelPull}
         role="application"
-        aria-label="Frisbee launcher. Drag to aim at the landing spot and release to throw."
+        aria-label={intro?'Tap the ring or drag the disc to the ring.':'Frisbee launcher. Drag to aim at the landing spot and release to throw.'}
       >
         <div className="arena-stars" aria-hidden="true"><i /><i /><i /><i /><i /></div>
         <div className="frisbee-sun" />
@@ -449,10 +469,11 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
           <PetPortrait pet={parkPet.pet} showBackground={false} className="park-dog-art" />
           <span aria-hidden="true">●</span>
         </div>)}
-        <div className={`catch-zone ${level === 'obstacle' ? 'gate-target' : ''}`} style={{ left: `${activeTarget.x}%`, top: `${activeTarget.y}%` }}><i /><b>{level === 'obstacle' ? `GATE ${MAX_THROWS - throwsLeft + 1}` : 'DROP HERE'}</b></div>
+        {intro ? <button type="button" className="catch-zone" disabled={!!flight} onClick={throwToRing} style={{left:`${activeTarget.x}%`,top:`${activeTarget.y}%`}}>Tap here</button>
+          : <div className={`catch-zone ${level === 'obstacle' ? 'gate-target' : ''}`} style={{ left: `${activeTarget.x}%`, top: `${activeTarget.y}%` }}><i /><b>{level === 'obstacle' ? `GATE ${MAX_THROWS - throwsLeft + 1}` : 'DROP HERE'}</b></div>}
         {aim && <div className="landing-preview" style={{ left: `${aim.endX}%`, top: `${aim.endY}%` }} aria-hidden="true">LAND</div>}
         {level === 'power' && <div className="park-powerups" aria-label="Power up mode bonuses"><i>⚡</i><i>2×</i><i>✚</i></div>}
-        {!flight && !aim && <div className="throw-tutorial" aria-label="How to throw">
+        {!intro && !flight && !aim && <div className="throw-tutorial" aria-label="How to throw">
           <div className="ghost-throw-disc">●</div>
           <div><b>GRAB THE DISC</b><strong>DRAG TO AIM</strong><small>RELEASE TO THROW</small></div>
         </div>}
@@ -470,10 +491,10 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
         {flight && <div className="flight-trail" style={{
           left: frisbee.left,
           top: frisbee.top,
-          transform: `translate(-50%, -50%) rotate(${Math.atan2(flight.endY - ANCHOR.y, flight.endX - ANCHOR.x) * 180 / Math.PI}deg)`,
+          transform: `translate(-50%, -50%) rotate(${Math.atan2(flight.endY - anchor.y, flight.endX - anchor.x) * 180 / Math.PI}deg)`,
         }} aria-hidden="true"><i /><i /><i /></div>}
         <div className="launch-spot" aria-hidden="true"><i>START</i></div>
-        <button className={`frisbee-disc ${aim ? 'being-pulled' : ''}`} style={frisbee} onPointerDown={beginPull} aria-label="Pull frisbee to aim">
+        <button className={`frisbee-disc ${aim ? 'being-pulled' : ''}`} style={frisbee} onPointerDown={beginPull} onClick={intro?throwToRing:undefined} aria-label={intro?'Throw frisbee':'Pull frisbee to aim'}>
           ◉
         </button>
         {aim && <div className="aim-readout"><b>AIMING</b> <span>release to throw</span></div>}
@@ -503,12 +524,13 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
         </div>}
       </div>
 
+      {intro ? <p className="companion-play-message" role="status">{flight?`${pet.name} is chasing the disc…`:lastResult?message:'Tap the ring or drag the disc to it.'}</p> : <>
       <p className="companion-play-message" role="status">{message}</p>
       <div className="dog-status" aria-live="polite">DOG: <b>{flight?.dogState || dogState}</b>{lastResult?.hit && lastResult.multiplier > 1 ? ` · ${lastResult.multiplier}× COMBO` : ''}</div>
       <div className="companion-play-actions">
         {!finished && <span className="drag-only-note">{flight ? 'COMPANION CHASING…' : 'TOUCH DISC · DRAG IT · RELEASE'}</span>}
       </div>
-      <small className="companion-play-help">{level === 'obstacle' ? 'Aim past obstacles toward the green gate. The LAND marker shows where it will land.' : `Mastery Lv ${masteryLevel} · Drag to aim, release to throw. Each round has different targets.`}</small>
+      <small className="companion-play-help">{level === 'obstacle' ? 'Aim past obstacles toward the green gate. The LAND marker shows where it will land.' : `Mastery Lv ${masteryLevel} · Drag to aim, release to throw. Each round has different targets.`}</small></>}
     </section>
   </main>
 }

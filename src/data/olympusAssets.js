@@ -10,7 +10,7 @@ export const OLYMPUS = {
     // The playable SCUPH'rs are people. Dogs and cats below are companions only.
     ...Object.fromEntries(PLAYERS.map(p => [p.id, {
       id: p.id, name: p.name, title: p.title, role: p.role,
-      portrait: `./assets/olympus/characters/${p.id}.png`,
+      portrait: p.portrait,
       animations: ['idle', 'walk', 'run', 'scoop', 'victory'],
     }])),
     'sir-scoops':       { id:'sir-scoops', name:'Argos the Golden', title:'Hero of Olympus', role:'Signature golden retriever hero', portrait:'./assets/olympus/characters/argos-golden.png', spriteSheet:'./assets/olympus/sheets/argos-golden.json', animations:['idle','walk','run','scoop','victory'], signature:['black Deal With It sunglasses','white/lime checker reflections','golden laurel crown','crimson Roman cape'] },

@@ -50,10 +50,13 @@ export default function RouteGame({ market, cityId=0, characterId, gear, gearMar
     const colors=hat&&gearColors(hat,hatMarks)
     const hatLayers=hat&&GEAR_SHAPES[hat.art??hat.id].map((shape,index)=>({shape,color:index===0?'#22172b':colors[index],
       outline:index===0&&gearGrade(hatMarks).level>=3?colors[0]:null}))
-    const draw=rideRenderer(canvas.current,{market,night:urgency,gaps,paws,fences,opening,length,lift,hatLayers,jersey:char.id==='sir-scoops'?null:char.color})
+    const rider=new Image()
+    rider.src=char.portrait
+    const draw=rideRenderer(canvas.current,{market,night:urgency,gaps,paws,fences,opening,length,lift,hatLayers,rider})
+    rider.onload=()=>draw(run)
     painter.current=draw;draw(run)
     const observer=new ResizeObserver(()=>draw(run));observer.observe(canvas.current)
-    return ()=>{observer.disconnect();painter.current=null}
+    return ()=>{rider.onload=null;observer.disconnect();painter.current=null}
   },[run,urgency,opening,char,market,paws,fences,gaps,length,hat,hatMarks])
   const finish = useRef(onFinish); finish.current = onFinish
   const hop = () => {

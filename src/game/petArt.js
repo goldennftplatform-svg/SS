@@ -1,13 +1,24 @@
-// A tiny pixel painter: every companion is drawn into a 40x40 grid from primitives.
-// Pure data in, pure data out, so the art can be tested and previewed without React.
+// Both the square portraits and the little park sprites use the same face,
+// palette and wardrobe. No draw consumes randomness from the collection.
 export const GRID = 40
+const ink = '#1b1529', white = '#fff9df', gold = '#ffcb38', bronze = '#b56026'
+const fabrics = [
+  ['#df3049','#811e47','#ff7d68'], ['#297bdb','#283581','#72e4fc'],
+  ['#8348cb','#46287e','#c99bfd'], ['#1caa91','#136163','#79f5bb'],
+  ['#383854','#1a1831','#77799a'], ['#f8862f','#af3d3a','#ffe073'],
+  ['#f45d9c','#932f67','#ffb8d5'], ['#f5ebd2','#a1a0bf','#ffffff'],
+]
+const skies = {
+  meadow:['#83dfa6','#a4e978','#7be5ca'], temple:['#98baff','#b6a6ff','#89dafa'],
+  sunset:['#ff94aa','#ffac73','#ff8b80'], night:['#8384e0','#9871ce','#6380ce'],
+  gold:['#ffd05a','#ffbd58','#ffe582'], pond:['#62dbdc','#75c5ff','#7ce6be'],
+  aura:['#dc91fb','#ffa4dc','#ac9aff'],
+}
+export const portraitSky = pet => skies[pet.background.id][pet.id % 3]
+export const portraitTimings = pet => [1480+(pet.id%7)*110, 160, 130, 310]
 
-// Motion is deterministic per token so every Companion has its own living
-// rhythm without storing extra state in the collection metadata.
 export function petMotion(pet) {
-  const id = Math.max(1, Number(pet?.id) || 1)
-  const breed = String(pet?.breed?.id || '')
-  const seed = id * 7919 + breed.length * 131
+  const seed = pet.id * 7919 + pet.breed.id.length * 131
   return {
     '--pet-breathe': `${2.4 + (seed % 19) / 10}s`,
     '--pet-idle': `${1.35 + (seed % 17) / 10}s`,
@@ -19,426 +30,315 @@ export function petMotion(pet) {
   }
 }
 
-const EYE_WHITE = '#fff8e8'
-const NOSE_PINK = '#dd8f92'
-const NOSE_DARK = '#2a1c26'
-
-function makeGrid() {
-  return Array.from({ length: GRID }, () => Array(GRID).fill(null))
+// Independent, stable visual variations. The original collectible's traits,
+// odds, name, rarity and canon stay exactly as rolled.
+export function wardrobe(pet) {
+  const seed = Math.imul(pet.id, 0x6c8e9cf5) >>> 0
+  const accessory = pet.accessory.id
+  const hat = ['crown','leaf','halo'].includes(accessory) ? accessory
+    : pet.id === 1 ? 'crest' : pet.id === 2 ? 'phones' : pet.id === 3 ? 'cap'
+    : pet.id === 777 || pet.breed.id === 'phoenix' ? 'bare'
+    : ['cap','knit','crest','bucket','bare','phones','bare','wing','cap','knit','bare','band'][seed % 12]
+  const glasses = accessory === 'goggles' ? 'goggles' : pet.id === 1 ? 'shades'
+    : pet.id <= 4 || pet.eyes.second || pet.id === 2222 ? 'bare'
+    : ['bare','bare','round','shades','bare','stereo','visor','bare','round','bare'][(seed >>> 12) % 10]
+  return { hat, glasses, cloth: fabrics[pet.id === 1 ? 0 : (seed >>> 23) % fabrics.length] }
 }
 
-export function petPixels(pet, frame = 0) {
-  const cells = makeGrid()
-  const C = pet.coat.colors
-  const kind = pet.species.id === 'mythic'
-    ? (pet.breed.id === 'phoenix' ? 'feline' : 'canine')
-    : pet.species.kind
-  const build = pet.breed.build
-  const eye = pet.eyes.color
-  const eye2 = pet.eyes.second ?? eye
-  const set = (x, y, color) => {
-    if (!color || !Number.isInteger(x) || !Number.isInteger(y)) return
-    if (x < 0 || x >= GRID || y < 0 || y >= GRID) return
-    cells[y][x] = color
+export function petPixels(pet, frame = 0, portrait = false) {
+  const cells = Array.from({ length: GRID }, () => Array(GRID).fill(null))
+  const { base, light, cream, shadow } = pet.coat.colors
+  const { hat, glasses, cloth:[cloth, fold, sheen] } = wardrobe(pet)
+  const { id:breed, ears, markings, build } = pet.breed
+  const species = pet.species.id
+  const cat = species === 'cat' || breed === 'phoenix'
+  const bird = species === 'parrot', gills = species === 'axolotl'
+  const floppy = ears === 'floppy' || breed === 'lop'
+  const pink = '#fa8891', blue = '#6adfff'
+  const set = (x,y,c) => { if (cells[y] && x >= 0 && x < GRID) cells[y][x] = c }
+  const rect = (x,y,w,h,c) => {
+    for(let i=y; i<y+h; i++) for(let j=x; j<x+w; j++) set(j,i,c)
   }
-  const rect = (x, y, w, h, color) => {
-    for (let yy = y; yy < y + h; yy++) for (let xx = x; xx < x + w; xx++) set(xx, yy, color)
+  const box = (x,y,w,h,c) => {
+    rect(x+1,y,w-2,h,c)
+    rect(x,y+1,w,h-2,c)
   }
-  const ellipse = (cx, cy, rx, ry, color) => {
-    for (let y = Math.floor(cy - ry); y <= Math.ceil(cy + ry); y++) {
-      for (let x = Math.floor(cx - rx); x <= Math.ceil(cx + rx); x++) {
-        if (((x - cx) / rx) ** 2 + ((y - cy) / ry) ** 2 <= 1) set(x, y, color)
-      }
+  // Stamps are drawn at native resolution, including mirrored ears and wings.
+  const palette = { '#':ink, b:base, l:light, c:cream, s:shadow, p:pink, w:white,
+    g:gold, d:bronze, r:cloth, f:fold, h:sheen }
+  const stamp = (x,y,rows,flip=false) => rows.forEach((row,i)=>{
+    for(let j=0;j<row.length;j++) if(palette[row[j]]) set(x+(flip?-j:j), y+i, palette[row[j]])
+  })
+  const pair = (x,y,rows) => { stamp(x,y,rows);stamp(40-x,y,rows,true) }
+  const shine = (x,y,c=white) => {rect(x-1,y,3,1,c);rect(x,y-1,1,3,c)}
+  const bounce = frame % 4 === 1 ? 1 : 0
+  const acc = pet.accessory.id
+  if(portrait){
+    // Tiny location cues leave an uninterrupted field of color around the face.
+    const sky = pet.background.id
+    if(sky==='night'||sky==='pond')stamp(3,3,['.www','www','ww','ww','www..w','.wwww'])
+    if(sky==='gold'||sky==='sunset')box(29,2,8,8,'#ffec9b')
+    if(sky==='temple')pair(0,27,['.wwwww','..ccc','..wc.','..wc.','..wc.','..wc.','..wc.','..wc.','..wc.','..wc.','..wc.','..wc.','.wwwww'])
+    if(sky==='meadow')pair(0,36,['..w','w.w.','www.w','wwwww'])
+    if(sky==='pond')pair(0,34,['wwww..','...www','ww....'])
+    if(sky==='aura'||sky==='gold'){shine(4,14);shine(36,28);shine(32,4)}
+    set(36,10,white);set(5,26,white)
+  }
+
+  // Shoulders, cloak and ruff. Field sprites have smaller bodies, tails and feet.
+  if(!portrait){
+    if(pet.breed.tail!=='stub'){
+      const tailY = 24 + bounce
+      box(27,tailY+6,9,6,ink);box(32,tailY,6,10,ink)
+      box(28,tailY+7,7,4,shadow);rect(33,tailY+2,4,6,base)
+      rect(33,tailY+1,4,3,cream)
+      if(pet.breed.tail==='ringed')rect(33,tailY+5,4,2,ink)
     }
-  }
-  const triangle = (a, b, c, color) => {
-    const sign = (p1, p2, p3) => (p1[0] - p3[0]) * (p2[1] - p3[1]) - (p2[0] - p3[0]) * (p1[1] - p3[1])
-    const minX = Math.min(a[0], b[0], c[0]), maxX = Math.max(a[0], b[0], c[0])
-    const minY = Math.min(a[1], b[1], c[1]), maxY = Math.max(a[1], b[1], c[1])
-    for (let y = minY; y <= maxY; y++) for (let x = minX; x <= maxX; x++) {
-      const d1 = sign([x, y], a, b), d2 = sign([x, y], b, c), d3 = sign([x, y], c, a)
-      const hasNeg = d1 < 0 || d2 < 0 || d3 < 0
-      const hasPos = d1 > 0 || d2 > 0 || d3 > 0
-      if (!(hasNeg && hasPos)) set(x, y, color)
+    box(10,23,21,15,ink);box(11,24,19,13,base);box(15,28,11,9,cream)
+    for(const x of [11,22]){
+      const y=35+(x===11?bounce:-bounce)
+      box(x,y,8,5,ink);box(x+1,y,6,4,cream);rect(x+3,y+2,1,2,shadow)
     }
-  }
-
-  const headY = 15
-  const headRx = build === 'round' ? 11 : kind === 'amphibian' || kind === 'rodent' ? 11 : 10
-  const headRy = kind === 'amphibian' || kind === 'rodent' ? 8 : 9
-  const bodyY = build === 'long' ? 33 : 32
-  const bodyRx = build === 'long' ? 10 : build === 'round' ? 9 : 8
-  const bodyRy = build === 'long' ? 5 : build === 'round' ? 7 : 6
-  const earTwitch = [0, -1, 0, 1][Math.trunc(Number(frame) || 0) % 4]
-
-  // Shadow
-  ellipse(20, 39, 11, 1, '#120d1a')
-  ellipse(20, 38, 10, 1, '#00000055')
-
-  // Tail, behind everything
-  const tail = pet.breed.tail
-  if (tail === 'curl') {
-    ellipse(30, 33, 4, 3, C.outline)
-    ellipse(30, 33, 3, 2, C.base)
-    ellipse(33, 30, 3, 2, C.outline)
-    ellipse(33, 30, 2, 1, C.base)
-    ellipse(32, 27, 2, 2, C.outline)
-    ellipse(32, 27, 1, 1, C.cream)
-  } else if (tail === 'plume' || tail === 'bushy') {
-    const wide = tail === 'bushy' ? 5 : 4
-    ellipse(30, 31, wide, 6, C.outline)
-    ellipse(30, 31, wide - 1, 5, C.base)
-    ellipse(31, 27, 2, 2, C.cream)
-    ellipse(29, 34, 2, 2, C.light)
-  } else if (tail === 'ringed') {
-    ellipse(30, 32, 4, 5, C.outline)
-    ellipse(30, 32, 3, 4, C.base)
-    for (const y of [29, 32, 35]) rect(28, y, 5, 1, C.shadow)
-  } else if (tail === 'fin') {
-    ellipse(30, 33, 4, 4, C.outline)
-    ellipse(30, 33, 3, 3, C.light)
-    rect(29, 31, 1, 4, C.shadow)
-  } else if (tail === 'puff') {
-    ellipse(30, 34, 3, 3, C.outline)
-    ellipse(30, 34, 2, 2, C.cream)
   } else {
-    ellipse(29, 34, 3, 2, C.outline)
-    ellipse(29, 34, 2, 1, C.base)
-  }
-
-  // Body, seated
-  ellipse(20, bodyY, bodyRx, bodyRy, C.outline)
-  ellipse(20, bodyY - 1, bodyRx - 1, bodyRy - 1, C.base)
-  ellipse(20, bodyY + 2, bodyRx - 3, bodyRy - 3, C.cream)
-  ellipse(26, bodyY, 3, 4, C.shadow)
-  ellipse(14, bodyY, 2, 4, C.light)
-
-  // The ruff overlaps both silhouettes, even on a long-bodied pet with no collar.
-  ellipse(20, 25, 6, 6, C.outline)
-  ellipse(20, 25, 5, 5, C.shadow)
-  ellipse(19, 27, 3, 3, C.cream)
-  if (kind === 'bird') {
-    for (const side of [-1, 1]) {
-      const wing = 20 + side * 6
-      ellipse(wing, 30, 3, 6, C.outline)
-      ellipse(wing, 29, 2, 4, C.base)
-      rect(wing - 1, 28, 2, 3, C.light)
+    for(let i=0;i<13;i++){
+      const w = Math.min(15,8+i)
+      rect(20-w,27+i,2*w+1,1,ink)
+      rect(21-w,27+i,2*w-1,1,i<6?fold:cloth)
+      rect(22-w,27+i,2,1,sheen);rect(16+w,27+i,4,1,fold)
+      rect(12+Math.floor(i/2),27+i,17-i,1,cream)
     }
+    pair(9,36,['.g','gg','gd','d'])
+  }
+  const band = pet.collar.color
+  if(band){
+    box(10,28,21,5,ink);rect(11,29,19,3,band)
+    for(const x of [13,16,24,27])set(x,31,white)
+    box(18,31,5,5,ink);box(19,32,3,3,gold);set(20,32,white)
+  }
+  if(acc==='scarf'||acc==='bandana'){
+    const color = acc==='scarf'?'#ff9e2e':'#f23d46'
+    const shade = acc==='scarf'?'#bd4e24':'#9a1943'
+    box(9,30,23,5,ink);box(10,30,21,4,color);rect(12,33,17,1,shade)
+    if(acc==='scarf'){
+      box(23,31,6,9,ink);rect(24,32,4,7,color);rect(24,36,4,1,white);rect(24,38,4,1,white)
+    }else for(let i=0;i<6;i++){
+      rect(13+i,33+i,15-i*2,1,ink);rect(14+i,33+i,13-i*2,1,i===4?shade:color)
+    }
+    shine(20,34,white)
+  } else if(acc==='star'){
+    pair(11,30,['gg','..gg','....gg','......gg'])
+    stamp(16,31,['....#','...#g#','...#w#','###gwg###','.#gwggg#','..#ggd#','..#gdg#','.#gd#dg#','.##...##'])
+  } else if(!band) {
+    pair(11,31,['gg','..gg','....gg','......gg']);box(18,34,5,4,bronze);box(19,34,3,3,gold)
   }
 
-  // Front paws with toes
-  for (const x of [15, 23]) {
-    ellipse(x, 36, 3, 2, C.outline)
-    ellipse(x, 36, 2, 1, C.cream)
-    set(x, 37, C.shadow)
+  // Distinct ear silhouettes: folded hounds, pricked cats, long rabbits,
+  // feathery gills and rounded ears each cut a different outline.
+  if(ears==='long'&&!floppy){
+    pair(7,1+bounce,['..###','.#llb#','#lclbb#','#lppsb#','#lppps#','#lppps#','#lppps#','#bppps#','#bppps#','#bsssb#','#bbbbbb#','#bbbbbbb#','.#bbbbbb#','..#bbbbb#'])
+  } else if(ears==='round'){
+    for(const x of [3,28]){box(x,7+bounce,10,10,ink);box(x+1,8+bounce,8,8,light);box(x+2,9+bounce,6,6,shadow)}
+  } else if(gills){
+    pair(0,10+bounce,['...##','..#ll#','..#lpp#','...#ppp#','....#ppp#','.##..#ppp#','#ll##pppp#','#pppppppp#','.###ppppp#','....#pppp#','..##pppp#','.#lpppp#','.#ppp##','..###'])
+  } else if(bird){
+    stamp(16,2,['....##...##','...#gl###l#','...#gllbl#','.###gglbl#','#ggggllb#','.#gggglb#','..#ggggbb#','...#gggbb#'])
+  } else if(!floppy){
+    const wide = ears==='huge'||breed==='sphynx'||breed==='corgi'
+    const x = wide ? 3 : cat ? 6 : 7
+    pair(x, (wide?2:cat?5:4)+bounce, [
+      '.##','.#l##','.#lll#','#llbbl#','#lssbbl#','#lsppsb#','#lspppsb#','#bspppsbb#',
+      '#bspppsbbb#','#bsssssbbbb#','#bbbbbbbbbbb#','.#bbbbbbbbbb#','..#bbbbbbbbb#','...#bbbbbbbb#',
+    ])
+    if(breed==='maine-coon')pair(5,2,['#','##','.#l#','.#ll#'])
   }
-
-  // Ears behind the head: the head covers the base so there is no seam.
-  const ears = pet.breed.ears
-  const ear = (side, phase) => {
-    const x = side < 0 ? 11 : 29
-    const dir = side < 0 ? -1 : 1
-    const twitch = earTwitch * dir
-    if (ears === 'floppy') {
-      if (phase !== 'front') return
-      ellipse(x + dir * 2 + twitch, headY + 3, 4, 6, C.outline)
-      ellipse(x + dir * 2 + twitch, headY + 3, 3, 5, C.shadow)
-      ellipse(x + dir * 2 + twitch, headY + 5, 2, 3, C.base)
-    } else if (ears === 'pointy' || ears === 'huge') {
-      if (phase !== 'back') return
-      const big = ears === 'huge'
-      // Share the temple edge with the cheek instead of ending on a flat ear base.
-      const point = (leftX, y) => [side < 0 ? leftX + twitch : 40 - leftX + twitch, y]
-      const temple = point(big ? 7 : 9, 10)
-      const brow = point(18, 9)
-      const cheek = point(11, 18)
-      triangle(point(big ? 5 : 9, big ? 0 : 1), temple, brow, C.outline)
-      triangle(temple, cheek, brow, C.outline)
-      const fold = point(big ? 8 : 10, 10)
-      const innerBrow = point(17, 9)
-      triangle(point(big ? 6 : 10, 3), fold, innerBrow, C.shadow)
-      triangle(fold, point(12, 17), innerBrow, C.base)
-      triangle(point(big ? 7 : 11, 5), point(big ? 9 : 11, 10), point(16, 9), C.cream)
-    } else if (ears === 'round') {
-      if (phase !== 'back') return
-      ellipse(x + twitch, headY - 6, 4, 3, C.outline)
-      ellipse(x + twitch, headY - 6, 3, 2, C.shadow)
-      ellipse(x + twitch, headY - 6, 2, 1, C.base)
-    } else if (ears === 'long') {
-      if (pet.breed.id === 'lop') {
-        if (phase !== 'front') return
-        ellipse(x + dir + twitch, 14, 3, 8, C.outline)
-        ellipse(x + dir + twitch, 14, 2, 7, C.base)
-        ellipse(x + dir + twitch, 15, 1, 5, C.shadow)
-        return
-      }
-      if (phase !== 'back') return
-      ellipse(x + twitch, 9, 3, 8, C.outline)
-      ellipse(x + twitch, 9, 2, 7, C.base)
-      ellipse(x + twitch, 8, 1, 5, C.cream)
-    } else if (ears === 'gill') {
-      if (phase !== 'front') return
-      ellipse(x + dir * 2, headY, 3, 4, C.shadow)
-      for (let i = 0; i < 3; i++) {
-        ellipse(x + dir * (4 + i), headY - 4 + i * 3, 2, 1.5, C.outline)
-        ellipse(x + dir * (4 + i), headY - 4 + i * 3, 1, 1, C.light)
-      }
-    } else if (ears === 'tuft') {
-      if (phase !== 'back') return
-      if (kind === 'bird') {
-        const root = side < 0 ? 18 : 21
-        triangle([root, 9], [root + 2, 9], [root + 5, side < 0 ? 1 : 3], C.shadow)
-        triangle([root, 8], [root + 1, 8], [root + 5, side < 0 ? 1 : 3], C.light)
+  const width = (build==='round'||gills||cat) ? 14 : build==='long'?11:13
+  // Each row is inked once to keep a solid, stepped contour at icon size.
+  const profile=[6,9,10,11,12,12,13,13,13,13,13,13,13,13,13,13,13,12,12,11,10,8,6]
+  profile.forEach((span,i)=>{
+    const y=9+i, w=span+width-13, edge=20-w
+    rect(edge,y,2*w+1,1,ink)
+    if(i===0||i===22)return
+    rect(edge+1,y,2*w-1,1,base)
+    rect(edge+1,y,2,1,light);rect(18+w,y,2,1,shadow)
+    if(i===1)rect(edge+1,y,2*w-1,1,light)
+    if(i>16)rect(edge+2,y,2*w-3,1,cream)
+    if(i===21)rect(edge+1,y,2*w-1,1,shadow)
+  })
+  if(floppy){
+    pair(breed==='pug'?6:4,11+bounce,[
+      '...#####','..#lllbb#','.#llbbbb#','.#lbbbbb#','#lbbbbs#','#lbbbbs#','#lbbbbs#','#bbbbs#','#bbbbs#','#bbbbs#','#bbbbs#','#bbbss#','.#bss#','..###',
+    ].slice(0,breed==='pug'?9:14))
+    if(breed==='pug')pair(6,19+bounce,['#bsss#','.####'])
+    if(breed==='poodle')for(const x of [3,30]){box(x,17,8,9,ink);box(x+1,18,6,7,light);box(x+2,19,5,6,base)}
+  }
+  if(cat||species==='fox')pair(4,21,['.##..b','.#lbbb','..#lbb','.#llcc','#llccc','.##ccc','...##c','.....#'])
+  if(markings==='mask'){
+    pair(9,14,['....ssss','..sssssss','.sssssssss','ssssssssss','ssssssssss','ssssssssss','.ssssssss','...ssss'])
+    rect(19,13,3,9,cream)
+  }else if(markings==='stripe'){
+    for(const x of [15,19,23])rect(x,11,2,x===19?6:4,shadow)
+    pair(7,21,['sss','.s','ssss'])
+  }else if(markings==='spots'){
+    for(const [x,y] of [[14,12],[23,14],[10,21],[28,22],[24,10],[12,26]])box(x,y,3,3,shadow)
+  }else if(markings==='patches'){
+    box(10,12,8,10,shadow);box(24,19,7,7,light);box(13,13,5,3,light)
+  }else if(breed==='corgi'||breed==='shiba'||breed==='golden-hound'){
+    stamp(17,12,['...cc','...cc','...cc','..lcc','..lcc','..lcc','..ccc','..cccc','..cccc','..cccc'])
+    pair(12,15,['.ccc','ccc'])
+  }
+  // Bright eyes, brows and a tiny muzzle offset towards the right.
+  const smile = pet.id%5
+  for(const [x,color] of [[12,pet.eyes.color],[24,pet.eyes.second??pet.eyes.color]]){
+    const y=18
+    box(x,y,6,6,ink);rect(x+1,y+1,4,4,color)
+    rect(x+2,y+1,cat?2:3,3,ink);rect(x+1,y+1,2,2,white);set(x+4,y+4,white)
+    if((smile===2||species==='capybara')&&!pet.eyes.second){rect(x,y,6,2,base);rect(x,y+2,6,1,ink)}
+    else if(smile===3){rect(x,y-2,5,1,ink);set(x+(x<20?5:0),y-1,ink)}
+    else if(cat){rect(x,y,6,1,ink);set(x+(x<20?-1:6),y-1,ink)}
+    else rect(x+1,y-2,3,1,cream)
+    rect(x+(x<20?-1:3),y+6,3,1,pink)
+  }
+  if(bird){
+    pair(8,23,['.rrr','rrrr','.rrr'])
+    stamp(17,22,['..#####','.#wwggg#','#ggggggg#','###ddggg#','..#ddgg#','...#dg#','....##'])
+  }
+  else if(gills)stamp(16,24,['#.......#','.#######'])
+  else if(species==='capybara'){
+    box(13,22,15,7,shadow)
+    stamp(15,23,['.##.....##.','...........','.....#.....','..#######..'])
+  }
+  else {
+    const snout = cat || species==='rabbit' ? 4 : 6
+    box(21-snout,22,snout*2,6,breed==='pug'?shadow:cream)
+    const nose = cat||species==='rabbit' ? pink : ink
+    rect(19,23,4,2,nose);rect(20,25,2,1,ink);set(19,23,nose===ink?'#927987':white)
+    if(smile===0 || species==='capybara')rect(18,26,6,1,ink)
+    else stamp(17,25,['#..##..#','.##..##'])
+    if(species==='rabbit')stamp(19,27,['w#w','w#w'])
+    if((species==='dog'||species==='fox')&&(smile===1||smile===4))stamp(19,26,['####','#pp#','#pp#','.##'])
+    if(cat||species==='otter')pair(4,24,['######','....','..#####'])
+    if(species==='otter')pair(15,24,['s.s','.s.'])
+  }
+  // Frames and reflections, including true two-tone lenses on odd-eyed pets.
+  if(glasses!=='bare'){
+    rect(8,18,25,2,ink)
+    for(const [x,iris] of [[10,pet.eyes.color],[22,pet.eyes.second??pet.eyes.color]]){
+      if(glasses==='round'||glasses==='goggles'){
+        box(x+1,16,8,9,ink);box(x,17,10,7,ink)
+        box(x+1,17,8,7,glasses==='goggles'?blue:gold)
+        box(x+2,18,6,5,ink);rect(x+3,19,4,3,iris);rect(x+4,19,2,2,ink)
+        rect(x+2,18,2,2,white);set(x+7,21,white)
       } else {
-        triangle([x, headY], [x + dir * 2, 2], [x - dir * 5, headY - 5], C.outline)
-        triangle([x - dir, headY - 2], [x + dir, 5], [x - dir * 4, headY - 5], C.shadow)
+        const stereo=glasses==='stereo', visor=glasses==='visor'
+        rect(x,17,10,5,ink);rect(x+1,22,8,1,ink);rect(x+2,23,6,1,ink)
+        rect(x+1,18,8,4,stereo?(x===10?'#fc3d70':blue):visor?fold:'#302953')
+        rect(x+2,21,6,1,visor?sheen:'#6b61be')
+        stamp(x+2,18,['.ww.w','ww.w','w'])
+        rect(x+6,20,2,2,iris)
+        if(visor){rect(9,17,24,1,sheen);rect(19,18,4,4,fold);rect(19,21,4,1,sheen)}
       }
     }
   }
-  ear(-1, 'back')
-  ear(1, 'back')
-
-  // Head
-  ellipse(20, headY, headRx, headRy, C.outline)
-  ellipse(20, headY - 1, headRx - 1, headRy - 1, C.base)
-  ellipse(17, headY - 3, headRx - 4, headRy - 4, C.light)
-  ellipse(24, headY + 4, 5, 3, C.shadow)
-
-  ear(-1, 'front')
-  ear(1, 'front')
-
-  // Cheek fur gives cats a wider face than dogs.
-  if (kind === 'feline') {
-    for (const side of [-1, 1]) {
-      const x = side < 0 ? 9 : 31
-      triangle([x, headY + 1], [x + side * -3, headY + 5], [x + side * 1, headY + 7], C.outline)
-      triangle([x, headY + 2], [x + side * -2, headY + 5], [x + side * 1, headY + 6], C.base)
+  if(hat==='cap'||hat==='knit'||hat==='bucket'||hat==='wing'){
+    const knit=hat==='knit', bucket=hat==='bucket'
+    for(let i=0;i<10;i++){
+      const w=bucket?9+Math.floor(i/3):[5,8,10,11,11,12,12,12,12,12][i]
+      rect(20-w,4+i,2*w+1,1,ink)
+      if(i){rect(21-w,4+i,2*w-1,1,cloth);rect(21-w,4+i,3,1,sheen);rect(17+w,4+i,3,1,fold)}
+    }
+    if(knit){
+      for(let i=12;i<31;i+=3)rect(i,7,1,5,fold)
+      box(6,11,29,5,ink);rect(7,12,27,3,fold);rect(7,12,27,1,sheen)
+      rect(24,12,5,3,white);rect(25,13,3,1,cloth)
+    }else{
+      box(bucket?4:14,12,bucket?33:24,4,ink);rect(bucket?5:15,13,bucket?31:22,2,fold)
+      rect(bucket?6:17,13,bucket?29:19,1,sheen)
+      stamp(20,6,['.ggg.','gw..g','.ggg.','...wg','gggg.'])
+    }
+    if(hat==='wing')pair(2,6,['####','#www###','.#cwwww#','..#cccw#','..#wwwc#','...###g#'])
+  }else if(hat==='crest'){
+    stamp(12,1,['.....########','...##hhrrrrrr##','..#hrrrrrrrrrrf#','.#hrrffffffffff#','#hrrff#########','#rrf##ggggggg#','#ff#ggwwgggggg#','###gwgggggggdd#'])
+    box(9,8,23,7,ink);box(10,9,21,5,gold);rect(12,9,12,1,white);rect(11,12,19,2,bronze)
+    pair(9,13,['#gggggggggggg','#gd##########','#gd#','#gd#','###'])
+    stamp(18,11,['.###','#grg#','#grg#','.#g#','..#'])
+  }else if(hat==='phones'){
+    rect(12,5,17,4,ink);rect(13,6,15,2,fold);rect(14,6,12,1,sheen)
+    pair(6,6,['....###','...#hh#','..#hr#','.#hr#','.#rf#','#hr#','#rf#','#rf#','#rf#'])
+    pair(4,14,['..####','.#hrrf#','#hrrrf#','#hrrrf#','#rggrf#','#rggrf#','#rrrff#','.#rff#','..###'])
+  }else if(hat==='band'){
+    box(7,11,27,5,ink);rect(8,12,25,3,cloth);rect(10,12,20,1,sheen);shine(22,13,gold)
+  }else if(hat==='crown'){
+    stamp(11,2,['.........#','........#g#','#...#...#w#...#...#','#g.#g#.#ggg#.#g#..#','#g##gg##ggg##gg##g#','#gwggggggwgggggggg#','.#ggggggggggggggd#','.#ddddddddddddddd#','.#gwgggggwggggggg#','.#gggrgggrgggrggd#','.#ggggggggggggggd#','..###############'])
+  }else if(hat==='halo'){
+    box(10,2,21,5,bronze);rect(11,3,19,3,gold);rect(13,3,15,1,white)
+    rect(13,4,15,1,portrait?portraitSky(pet):null);shine(12,3)
+  }
+  if(hat==='leaf'||pet.id===2222){
+    for(let i=0;i<5;i++)for(const x of [8+i*2,29-i*2]){
+      box(x,5+i,4,5,'#2e543c');rect(x+1,6+i,2,3,'#86cd42');set(x+1,6+i,'#e6ff7c')
+    }
+    shine(20,12,gold)
+  }
+  if(acc==='flower'){
+    for(const [x,y] of [[6,9],[3,12],[9,12],[6,15]]){box(x,y,5,5,ink);box(x+1,y+1,3,3,'#ff76ad')}
+    box(6,12,5,5,gold);rect(7,13,2,2,white)
+  }
+  // Keep the rolled collar visible even with a scarf or a bandana.
+  if(band){
+    for(const x of [11,24]){
+      rect(x,31,6,2,band);rect(x+1,31,2,1,white)
     }
   }
-
-  // Markings
-  const markings = pet.breed.markings
-  if (markings === 'mask') {
-    ellipse(15, headY - 1, 6, 4, C.shadow)
-    ellipse(25, headY - 1, 6, 4, C.shadow)
-    rect(19, headY - 4, 2, 3, C.cream)
-    ellipse(15, headY - 1, 3, 2, C.cream)
-    ellipse(25, headY - 1, 3, 2, C.cream)
-  } else if (markings === 'stripe') {
-    for (let i = 0; i < 3; i++) rect(16 + i * 3, headY - 8, 1, 5, C.shadow)
-    rect(17, headY - 2, 6, 1, C.shadow)
-  } else if (markings === 'patches') {
-    ellipse(13, headY - 4, 3, 2, C.light)
-    ellipse(27, headY + 2, 3, 2, C.light)
-    ellipse(16, bodyY - 1, 3, 2, C.light)
-  } else if (markings === 'spots') {
-    for (const [x, y] of [[13, 10], [26, 11], [16, 20], [25, 19], [15, 31], [25, 33]]) ellipse(x, y, 1, 1, C.shadow)
-  }
-
-  // Muzzle and nose
-  const muzzleY = headY + 5
-  if (kind === 'bird') {
-    triangle([18, headY + 2], [22, headY + 2], [20, headY + 8], '#e8a24b')
-    triangle([19, headY + 3], [21, headY + 3], [20, headY + 6], '#f6c16e')
-    set(20, headY + 7, '#b56c33')
-  } else if (kind === 'feline') {
-    ellipse(20, muzzleY, 4, 3, C.cream)
-    triangle([18, muzzleY - 1], [21, muzzleY - 1], [19.5, muzzleY + 2], NOSE_PINK)
-    set(19, muzzleY + 3, C.outline)
-    set(21, muzzleY + 3, C.outline)
-    set(20, muzzleY + 2, C.outline)
-    set(19, muzzleY + 4, C.outline)
-    set(21, muzzleY + 4, C.outline)
-  } else if (kind === 'canine') {
-    ellipse(20, muzzleY, 5, 4, C.cream)
-    rect(19, muzzleY - 2, 3, 2, NOSE_DARK)
-    set(19, muzzleY - 2, '#6b5260')
-    set(20, muzzleY, C.outline)
-    set(18, muzzleY + 1, C.outline)
-    set(19, muzzleY + 2, C.outline)
-    set(20, muzzleY + 1, C.outline)
-    set(21, muzzleY + 2, C.outline)
-    set(22, muzzleY + 1, C.outline)
-    rect(19, muzzleY + 3, 2, 2, '#d9828d')
-    set(19, muzzleY + 3, '#f2b5bb')
-  } else if (kind === 'rabbit') {
-    ellipse(20, muzzleY, 3, 2, C.cream)
-    rect(19, muzzleY - 1, 2, 1, NOSE_PINK)
-    rect(19, muzzleY + 1, 1, 2, EYE_WHITE)
-    rect(21, muzzleY + 1, 1, 2, EYE_WHITE)
-  } else if (kind === 'rodent') {
-    ellipse(20, muzzleY, 6, 3, C.cream)
-    rect(18, muzzleY - 2, 5, 2, NOSE_DARK)
-    rect(19, muzzleY + 1, 3, 1, C.outline)
-  } else if (kind === 'amphibian') {
-    ellipse(20, muzzleY, 4, 2, C.cream)
-    set(18, muzzleY, C.outline)
-    set(22, muzzleY, C.outline)
-    for (const x of [16, 17, 18, 19, 20, 21, 22, 23]) set(x, muzzleY + 2, C.outline)
-    set(15, muzzleY + 1, C.outline)
-    set(24, muzzleY + 1, C.outline)
-  } else if (kind === 'mustelid') {
-    ellipse(20, muzzleY, 4, 3, C.cream)
-    rect(19, muzzleY - 1, 2, 2, NOSE_DARK)
-    rect(18, muzzleY + 1, 5, 1, C.outline)
-  } else {
-    ellipse(20, muzzleY, 4, 3, C.cream)
-    rect(19, muzzleY - 1, 2, 1, NOSE_DARK)
-    rect(18, muzzleY + 1, 5, 1, C.outline)
-  }
-
-  // Whiskers
-  if (kind === 'feline' || kind === 'mustelid') {
-    rect(7, muzzleY - 1, 6, 1, C.cream)
-    rect(7, muzzleY + 2, 6, 1, C.cream)
-    rect(27, muzzleY - 1, 6, 1, C.cream)
-    rect(27, muzzleY + 2, 6, 1, C.cream)
-  }
-
-  // Eyes
-  const eyeY = headY - 3
-  const eyeStyle = kind === 'feline' ? 'slit' : kind === 'rodent' ? 'sleepy' : 'round'
-  const drawEye = (x, color) => {
-    rect(x + 1, eyeY, 2, 1, C.outline)
-    rect(x, eyeY + 1, 4, 2, C.outline)
-    rect(x + 1, eyeY + 3, 2, 1, C.outline)
-    rect(x + 1, eyeY + 1, 2, 2, color)
-    set(x + 1, eyeY + 1, EYE_WHITE)
-    if (eyeStyle === 'slit') set(x + 2, eyeY + 2, '#241a26')
-    if (eyeStyle === 'sleepy') rect(x + 1, eyeY + 1, 2, 1, C.shadow)
-  }
-  drawEye(13, eye)
-  drawEye(24, eye2)
-
-  // Collar and tag
-  if (pet.collar.color) {
-    rect(13, 26, 14, 2, C.outline)
-    rect(13, 26, 14, 1, pet.collar.color)
-    rect(19, 28, 3, 3, '#f4d06f')
-    set(20, 29, '#fff2b8')
-  }
-
-  // Accessories
-  const accessory = pet.accessory
-  if (accessory.id === 'bandana') {
-    triangle([13, 27], [27, 27], [20, 35], C.outline)
-    triangle([14, 28], [26, 28], [20, 33], accessory.color)
-    set(18, 30, '#ffffff55')
-  } else if (accessory.id === 'scarf') {
-    rect(13, 26, 14, 3, C.outline)
-    // Break up the enlarged pixel band so the scarf reads as fabric,
-    // rather than a UI rule crossing the companion's body.
-    rect(14, 26, 12, 1, accessory.color)
-    rect(13, 27, 14, 1, accessory.color)
-    set(15, 26, '#fff2b8')
-    set(16, 26, accessory.color)
-    rect(23, 28, 4, 7, C.outline)
-    rect(24, 28, 2, 5, accessory.color)
-    set(24, 29, '#fff2b8')
-    set(25, 29, accessory.color)
-    rect(23, 34, 4, 2, C.outline)
-    rect(24, 34, 2, 1, accessory.color)
-  } else if (accessory.id === 'flower') {
-    for (const [x, y] of [[29, 8], [33, 8], [31, 6], [31, 10]]) rect(x, y, 2, 2, accessory.color)
-    rect(31, 8, 2, 2, '#f4d06f')
-  } else if (accessory.id === 'goggles') {
-    rect(11, eyeY - 1, 18, 2, '#3a3240')
-    // Keep the lenses on the same centers as the two eyes. The old right
-    // lens was three pixels too far inward, which made #2 look cross-eyed.
-    for (const [x, lensEye] of [[14, eye], [25, eye2]]) {
-      ellipse(x, eyeY + 1, 4, 3, C.outline)
-      ellipse(x, eyeY + 1, 3, 2, accessory.color)
-      set(x, eyeY + 1, lensEye)
-      set(x + 1, eyeY + 2, lensEye)
-      set(x - 1, eyeY, '#ffffffcc')
-    }
-    rect(18, eyeY, 4, 1, '#3a3240')
-  } else if (accessory.id === 'star') {
-    for (const [x, y] of [[19, 31], [21, 31], [20, 30], [20, 32], [20, 31]]) rect(x, y, 1, 1, accessory.color)
-  } else if (accessory.id === 'leaf') {
-    ellipse(31, 9, 3, 2, '#5d7d43')
-    ellipse(31, 9, 2, 1, accessory.color)
-    rect(29, 10, 1, 3, '#5d7d43')
-  } else if (accessory.id === 'crown') {
-    rect(14, 7, 12, 2, C.outline)
-    rect(14, 7, 12, 1, accessory.color)
-    for (const x of [15, 19, 23]) triangle([x, 7], [x + 2, 7], [x + 1, 3], accessory.color)
-    set(20, 7, '#fff2b8')
-  } else if (accessory.id === 'halo') {
-    rect(16, 2, 9, 1, '#ffe9a0')
-    rect(16, 6, 9, 1, '#e7b75f')
-    for (const x of [13, 25]) {
-      rect(x, 3, 3, 1, '#ffe9a0')
-      rect(x, 5, 3, 1, '#e7b75f')
-    }
-    for (const [x, y] of [[13, 4], [27, 4], [20, 2]]) set(x, y, '#fff6c8')
-  }
-
-  // Founder grails get a signature that remains readable at thumbnail size.
-  if (pet.id === 777) {
-    const water = '#76e0cf'
-    for (const [x, y] of [[5, 12], [34, 15], [7, 29], [32, 31], [10, 4], [29, 5]]) {
-      set(x, y, water); set(x + 1, y, '#b9f2df')
-    }
-    // Make the axolotl gills unmistakable instead of letting the generic
-    // head silhouette read as a small golden mammal.
-    for (const side of [-1, 1]) {
-      for (let i = 0; i < 3; i++) {
-        set(10 + (side < 0 ? -i : i), 12 + i, water)
-        set(9 + (side < 0 ? -i : i), 12 + i, '#b9f2df')
+  if(bird)stamp(14,frame===1?0:1,['.....#..#','..#.#g##g#','.#g#gwgg#','#ggwggg#','.ggggg#'])
+  if(breed==='phoenix')stamp(14,frame===1?0:1,['.....g','.....gg','..g..gg...g','..gg.gwg.gg','g.gggwwgggg','ggggwwwwgggg','dggwwwwwwggd','ddggggggggdd','.dddddddddd'])
+  if(breed==='cerberus')pair(0,25,['.#....#','##.##.##','#ssbbss#','#sgssgs#','#ss##ss#','.#sccs#','..####'])
+  if(pet.id===777){shine(5,6);shine(14,6,gold);shine(31,8);shine(35,30);shine(6,29,gold)}
+  if(frame){
+    if(frame===2 && glasses==='bare'){
+      for(const x of [12,24]){
+        rect(x,18,6,6,markings==='mask'?shadow:base)
+        rect(x,21,6,1,ink);set(x,20,ink);set(x+5,20,ink)
       }
+    }else if(glasses!=='bare'){
+      for(const x of [10,22])for(let y=0;y<4;y++)set(x+frame*2+1-y,18+y,white)
     }
-  } else if (pet.id === 2222) {
-    const laurel = '#a7cf75'
-    for (const [x, y] of [[9, 9], [10, 7], [12, 6], [28, 6], [30, 7], [31, 9]]) set(x, y, laurel)
-    for (const [x, y] of [[5, 18], [4, 20], [35, 18], [36, 20], [7, 25], [33, 25]]) {
-      set(x, y, '#ffe9a0'); set(x, y + 1, '#f0c35c')
+    shine(frame===3?35:4,frame===3?8:6,frame===2?gold:white)
+    if(frame===2)shine(35,29)
+    if(pet.tier.id==='legendary'||pet.tier.id==='mythic'){
+      shine(4,32-frame*3,gold)
+      shine(36,21-frame*3)
     }
-  }
-
-  // Hand-set mythic flourishes
-  if (pet.species.id === 'mythic') {
-    if (pet.breed.id === 'phoenix') {
-      for (const [x, y] of [[16, 4], [18, 2], [20, 3], [22, 2], [24, 4], [19, 6], [21, 6]]) {
-        set(x, y, '#f6a14a')
-        set(x, y + 1, '#ffd36a')
-      }
-    } else if (pet.breed.id === 'golden-hound') {
-      for (const [x, y] of [[11, 10], [12, 9], [10, 12], [29, 10], [28, 9], [30, 12]]) set(x, y, '#b6d76a')
-      for (const [x, y] of [[7, 6], [33, 5], [6, 22], [34, 21]]) set(x, y, '#ffe9a0')
-    } else if (pet.breed.id === 'cerberus') {
-      for (const [side, x] of [[-1, 8], [1, 32]]) {
-        ellipse(x, 27, 4, 4, C.outline)
-        ellipse(x, 27, 3, 3, C.shadow)
-        triangle([x - 3, 25], [x - 4, 21], [x - 1, 24], C.outline)
-        triangle([x + 3, 25], [x + 4, 21], [x + 1, 24], C.outline)
-        set(x + side, 26, eye)
-        set(x - side, 26, eye2)
-        set(x, 28, NOSE_DARK)
-      }
+    // A one-pixel nod, with the bottom edge anchored to the card.
+    if(portrait && (frame===1 || frame===2)){
+      for(let y=30;y>0;y--)cells[y]=cells[y-1].slice()
     }
   }
-
   return cells
 }
 
 export function pixelRuns(cells) {
-  const runs = []
-  for (let y = 0; y < GRID; y++) {
-    let x = 0
-    while (x < GRID) {
-      const color = cells[y][x]
-      if (!color) { x++; continue }
-      let width = 1
-      while (x + width < GRID && cells[y][x + width] === color) width++
-      runs.push({ x, y, width, color })
-      x += width
+  const runs=[]
+  for(let y=0;y<GRID;y++){
+    for(let x=0;x<GRID;){
+      const color=cells[y][x]
+      let width=1
+      while(x+width<GRID && cells[y][x+width]===color)width++
+      if(color)runs.push({x,y,width,color})
+      x+=width
     }
   }
   return runs
 }
 
-// Shape check for development and tests: one character per occupied pixel.
+// One path per color keeps the 2,222 SVG files and in-game DOM small.
+export function pixelPaths(cells){
+  const paths=new Map()
+  for(const {x,y,width,color} of pixelRuns(cells)){
+    paths.set(color,(paths.get(color)||'')+`M${x} ${y}h${width}v1h-${width}z`)
+  }
+  return paths
+}
+
 export function petAscii(pet) {
-  return petPixels(pet).map(row => row.map(cell => cell ? '#' : '.').join('')).join('\n')
+  return petPixels(pet).map(row=>row.map(cell=>cell?'#':'.').join('')).join('\n')
 }

@@ -1,11 +1,12 @@
 import React from 'react'
 import { BlockArt } from './BlockArt.jsx'
 import { getOlympusPortrait } from '../data/olympusAssets.js'
+import { PLAYERS } from '../data/players.js'
 import { GearOverlay } from './GearArt.jsx'
 
 export function ScoopKnight({ pose = 'ride' }) {
-  const src = getOlympusPortrait('sir-scoops') || './assets/olympus/characters/argos-golden.png'
-  return <img src={src} alt="Argos the Golden" className={`scoop-knight knight-${pose} pixel-art`} draggable="false" />
+  const hero = PLAYERS[0]
+  return <img src={hero.portrait} alt={hero.name} className={`scoop-knight knight-${pose} pixel-art`} draggable="false" />
 }
 
 export default function CharacterSprite({ character, pose = 'work', className = '', gear, gearMarks, gearTool=true }) {

@@ -13,6 +13,10 @@
 .pet-card { display: grid; grid-template-columns: minmax(120px, 42%) minmax(0, 1fr); gap: 12px; padding: 10px; background: #1b1624; border: 2px solid var(--tier, #8f7992); box-shadow: 4px 4px #0d0a12; }
 .pet-art { align-self: center; min-width: 0; }
 .pet-portrait { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+@media (prefers-reduced-motion:no-preference) {
+  .portrait-breathe { transform-box:fill-box; transform-origin:center bottom; animation:portrait-idle var(--pet-breathe) steps(2,end) infinite var(--pet-phase); }
+  @keyframes portrait-idle { 50% { transform:scaleY(var(--pet-squash)); } }
+}
 .pet-card-copy { min-width: 0; }
 .pet-card-top { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
 .pet-id { font: 800 12px/1 ui-monospace, monospace; color: #d8c7a4; }

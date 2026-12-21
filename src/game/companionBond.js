@@ -1,7 +1,7 @@
 // Personal progress belongs to the player's save, never the collectible's canon.
 const activities = {
   classic:'Classic Fetch', obstacle:'the obstacle course', power:'Power-up Fetch',
-  route:'the eBike route', urgent:'Rush Cleanup', yard:'Yard Refresh',
+  route:'the eBike route', urgent:'Rush Cleanup', yard:'Yard Refresh', cleanup:'our first cleanup',
   mower:'Mower Maze', daily:'the daily grove', walk:'Pack Walk', fetch:'Fetch Relay',
 }
 const milestones = [

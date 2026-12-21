@@ -1,5 +1,6 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises'
 import { resolve } from 'node:path'
+import { PLAYERS } from '../src/data/players.js'
 
 const read = async path => (await readFile(resolve('dist', path.replace(/^\//, '')), 'utf8')).replaceAll('\r\n','\n')
 let page = await read('index.html')
@@ -37,6 +38,10 @@ page = page.replace(js[0], '').replace(css[0], () => `<style>${style}</style>`)
   .replace(/<link[^>]+https:\/\/fonts\.[^>]+>/g, '')
   .replace(/<link rel="(?:manifest|apple-touch-icon)"[^>]*>/g, '')
   .replace('</body>', () => `<!-- pixelfx reward artwork\n${effectsLicense}\n${fontLicenses.join('\n')}-->\n<script type="module">${code}</script></body>`)
+for(const {portrait} of PLAYERS){
+  const pixels=await readFile(resolve('dist',portrait))
+  if(!page.includes(`data:image/png;base64,${pixels.toString('base64')}`))throw Error(`Missing player portrait: ${portrait}`)
+}
 const special=process.argv.includes('--special')
 const folder=special?'artifacts/sepolia-special':'release'
 if(special){

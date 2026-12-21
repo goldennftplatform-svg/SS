@@ -8,6 +8,7 @@ const browser=await chromium.launch()
 try{
  for(const url of process.argv[2]?[process.argv[2]]:[base+'forever/',base+'onchain/',base]){
    const archive=url.endsWith('/forever/')
+   const onchain=url.endsWith('/onchain/')
    const prefix=archive?'scuph-sepolia:':url.endsWith('/onchain/')?'scuph-special:':''
    const other=prefix?'':'scuph-special:'
   const page=await browser.newPage({reducedMotion:'reduce'})
@@ -22,18 +23,27 @@ try{
   await page.goto(url,{waitUntil:'domcontentloaded'})
   const play=page.getByRole('button',{name:/start game/i})
    await expect(play).toBeVisible({timeout:30000})
-   if(!archive){
+   if(onchain){
      expect(await page.evaluate(()=>window.everpak.release)).toBe(special.release)
      await page.click('#boot-proof')
      await expect(page.locator('#proof-sha')).toHaveText(special.release)
      await expect(page.locator('#proof-status')).toContainText(`${special.count} pieces`)
      await page.keyboard.press('Escape')
+   } else if(!archive){
+     expect(await page.evaluate(()=>!!window.everpak)).toBe(false)
+     await page.click('#boot-proof')
+     await expect(page.locator('#proof-home')).toHaveAttribute('href',/\/SS\/onchain\/$/)
+     await page.keyboard.press('Escape')
    }
   await page.waitForFunction(()=>navigator.serviceWorker.controller?.scriptURL===new URL('sw.js',location.href).href,null,{timeout:30000})
   await page.context().setOffline(true)
    await page.reload({waitUntil:'domcontentloaded'})
-   if(!archive)await expect(page.locator('#proof-status')).toContainText('recovered from Sepolia earlier')
-  await play.click({timeout:15000})
+   if(onchain)await expect(page.locator('#proof-status')).toContainText('recovered from Sepolia earlier')
+   await play.click({timeout:15000})
+   if(!prefix) {
+     await expect(page.locator('.camp-status')).toContainText('Cyrus Vale')
+     await expect(page.locator('.camp-lead img')).toHaveJSProperty('naturalWidth',96)
+   }
   await page.locator('.camp-bond').getByText(/Field Log/).click({timeout:10000})
   await expect(page.locator('.fieldlog-head')).toContainText('#2222')
   await page.getByRole('button',{name:/favorite food/i}).click()

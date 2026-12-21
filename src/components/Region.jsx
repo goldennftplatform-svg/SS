@@ -1,13 +1,13 @@
 import React, { useRef, useState } from 'react'
 import { cities, roads, count, open, owned, neighbors, dividend, flyerCost } from '../game/region.js'
 import { CHARACTERS, SERVICES } from '../data/gameData.js'
-import { ScoopKnight } from './CharacterSprite.jsx'
+import CharacterSprite from './CharacterSprite.jsx'
 import Install from './Install.jsx'
 import './region.css'
 import colors from '../data/palette.json'
 import { getRealmForCity } from '../data/olympusAssets.js'
 import TrialToggle from './TrialToggle.jsx'
-import { progressToNextLevel } from '../game/engine.js'
+import { characterById, progressToNextLevel } from '../game/engine.js'
 import { businessMoney } from '../game/business.js'
 
 const missions = { yard: '🚜 Yard refresh', route: '⚡ eBike route', urgent: '🚨 Rush cleanup', mower: '🌱 Mower Maze', walk:'🐕 Pack Walk', fetch:'🎾 Fetch Relay' }
@@ -59,7 +59,7 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
     <main className={(embedded?"atlas atlas-embedded":"atlas")+" realm-bg "+(getRealmForCity(id)?.bgClass||"realm-golden-acropolis")} style={Object.fromEntries(Object.entries(colors).map(([k, v]) => [`--${k}`, v]))}>
       <div className="realm-overlay" aria-hidden="true"/><header>
         <div className="atlas-title">
-          <div className="atlas-hero"><ScoopKnight pose="ride" /></div>
+          <div className="atlas-hero"><CharacterSprite className="scoop-knight" character={characterById(save.activeCharacter)} pose="ride" /></div>
           <div>
             <small><span className="brand-pip" /> SCŪPH SAFARI　/　CAMPAIGN 01</small>
             <h1>Age of <em>Olympus</em></h1>

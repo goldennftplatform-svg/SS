@@ -27,7 +27,7 @@ import YardJob from './components/YardJob.jsx'
 import Results from './components/Results.jsx'
 import PerkScreen from './components/PerkScreen.jsx'
 import FirstRunGuide from './components/FirstRunGuide.jsx'
-import { completeFirstRun, funnelEvent, markFirstStep } from './game/firstRun.js'
+import { completeFirstRun, firstAction, isGuiding, isUnlocked, markFirstStep, startVisit } from './game/firstRun.js'
 import { Dialogue, Callout } from './components/Dialogue.jsx'
 import { audio } from './audio/chiptune.js'
 import { buildLines } from './data/dialogue.js'
@@ -52,7 +52,7 @@ function withPerkOffer(next) {
   return { ...next, perkChoices: rollPerkChoices(next).map(p => p.id) }
 }
 
-export default function App() {
+export default function App({bootTime}) {
   const [companionLevel, setCompanionLevel] = useState('classic')
   const [visitor,setVisitor] = useState(()=>challenge() ? null : sharedCompanion())
   const [save, setSaveState] = useState(() => {
@@ -60,9 +60,10 @@ export default function App() {
     return s.contract ? s : { ...s, contract: makeContract(s, cities) }
   })
   const perkChoices = save.perkChoices.map(id => PERKS.find(p => p.id === id))
-  const [screen, setScreen] = useState(()=>perkChoices.length?'perk':challenge()?'fame':'home')
+  const [screen, setScreen] = useState(()=>perkChoices.length?'perk':challenge()?'fame':isGuiding(save)?'guide':'home')
   const [city, setCity] = useState(() => cities[save.lastCity]?.id ?? 0)
-  const [jobConfig, setJobConfig] = useState(null)
+  const [currentJob, setJobConfig] = useState(null)
+  const jobConfig = screen==='guide' ? {city:0,type:'route',intro:true,trial:false,ride:{points:0,mistakes:0}} : currentJob
   const [lastRewards, setLastRewards] = useState(null)
   const [daily,setDaily] = useState(null)
   const [dailyResult,setDailyResult] = useState('')
@@ -118,7 +119,7 @@ export default function App() {
     return false
   }, [adoptSave])
   useEffect(() => {
-    const gameModes = new Set(['route', 'yard', 'mower', 'walk', 'fetch'])
+    const gameModes = new Set(['route', 'yard', 'mower', 'walk', 'fetch', 'guide', 'companion-world'])
     const track = gameModes.has(screen) ? (jobConfig?.urgency ? 'urgent' : 'route') : 'main'
     audio.setTrack(track)
   }, [screen, jobConfig?.urgency])
@@ -138,17 +139,18 @@ export default function App() {
     if (line) setCallout(line)
   }, [])
 
+  const started = useRef(false)
   useEffect(() => {
-    if (visitor || perkChoices.length || challenge() || save.dialogueSeen?.includes('intro')) return
-    showDialogue('intro', {}, () => {
-      const now = Date.now()
-      setSaveSafe((s) => funnelEvent(markDialogue(s, 'intro'), 'firstRun:start', now))
-      setScreen('map')
-    })
-  }, [visitor]) // eslint-disable-line react-hooks/exhaustive-deps
+    if(started.current)return
+    started.current=true
+    setSaveSafe(s=>startVisit(isGuiding(s)?markDialogue(markDialogue(s,'intro'),'dispatch'):s,bootTime))
+  }, [bootTime,setSaveSafe])
+  useEffect(()=>{
+    if(screen==='guide' && !isGuiding(save))setScreen(perkChoices.length?'perk':'home')
+  },[screen,save,perkChoices.length])
 
   const briefJob = (type, lessonId) => {
-    if (!open(save, city)) return
+    if (!open(save, city) || !isUnlocked(save,`mode:${type}`)) return
     const market = cities[city]
     const jobType = type
     const config = { city, type: jobType, urgency: type === 'urgent', trial: save.settings.trials === true, lessonId }
@@ -191,7 +193,11 @@ export default function App() {
     ...current,companionMastery:{...current.companionMastery,[id]:{...current.companionMastery[id],notes}},
   }))
 
-  const markLogStep = () => { const now = Date.now(); setSaveSafe(current => markFirstStep(current, 'log', now)) }
+  const markLogStep = () => !isGuiding(currentSave.current) || setSaveSafe(current => markFirstStep(current, 'log'))
+  const recordAction = useCallback(event=>{
+    const next=firstAction(currentSave.current,event)
+    if(next!==currentSave.current)setSaveSafe(next)
+  },[setSaveSafe])
 
   const openGearPack = (itemId, packId, currency) => {
     audio.coin()
@@ -230,7 +236,7 @@ export default function App() {
     const rewards = scorer({ ...result, upgrades: save.upgrades })
     // Several modes share the yard scoring formula, but only a refresh counts as a perfect yard.
     rewards.yardRefresh = jobConfig.type==='yard' && !result.late
-    if (!result.late && rewards.stars >= 2) {
+    if (!jobConfig.intro && !result.late && rewards.stars >= 2) {
       const offers = {
         yard: { service: 'Waste Care add-on', prompt: 'The customer asks: “Could you add a weekly waste-care visit while you are already here?”', offer: 'Offer the recurring add-on', decline: 'Keep today’s job focused', coins: 35, xp: 45 },
         walk: { service: 'Photo-update upgrade', prompt: 'The customer asks: “Could we add photo updates to every walk?”', offer: 'Offer the photo-update upgrade', decline: 'Do not upsell this visit', coins: 30, xp: 40 },
@@ -243,11 +249,11 @@ export default function App() {
     const recordKey = `${jobConfig.city}:${jobConfig.type}`
     const recordType = jobConfig.trial ? 'trialRecords' : 'routeRecords'
     const previousBest = save[recordType]?.[recordKey]
-    const newBest = !result.late && (previousBest == null || result.points > previousBest)
+    const newBest = !jobConfig.intro && !result.late && (previousBest == null || result.points > previousBest)
     rewards.trial = jobConfig.trial
     {
       rewards.coins += result.tip
-      rewards.routeCard = jobConfig.type==='fetch'
+      rewards.routeCard = jobConfig.intro ? 'First cleanup · 3 piles delivered' : jobConfig.type==='fetch'
         ? `${result.serviceLabel} · ${result.points} relay pts${result.tip?' · +25 game coins for speedy returns':''}`
         : jobConfig.type==='walk'
         ? `${result.serviceLabel} · ${result.points} walk pts${result.tip?' · +25 game coins for a happy pack':''}`
@@ -295,7 +301,7 @@ export default function App() {
     let next = expand(applyRewards(contract.save, rewards), id, quality ? rewards.stars + Number(market.special === jobConfig.type) : 0)
     if(!late){
       const token=activeCompanion(next)
-      const mastery=rememberGame(next.companionMastery[token],{mode:jobConfig.type,stars:rewards.stars,score:result.points})
+      const mastery=rememberGame(next.companionMastery[token],{mode:jobConfig.intro?'cleanup':jobConfig.type,stars:rewards.stars,score:result.points})
       next.companionMastery={...next.companionMastery,[token]:mastery}
       const bond=bondStatus(mastery)
       rewards.bond=`${petFor(token).name} · ${bond.rank} · ${bond.announcement?`New Field Log chapter: ${bond.announcement}`:bond.next}`
@@ -322,7 +328,7 @@ export default function App() {
     const regulars = delta < 0 ? 'Lost a regular' : `+${delta} regular${delta === 1 ? '' : 's'}`
     rewards.dispatch = `${market.name}: ${regulars}. ${won ? (id === 19 ? 'Olympia secured! Campaign won. ' : 'Branch established! ') : ''}${newMarkets.length ? 'Roads opened: ' + newMarkets.join(', ') + '. ' : ''}${bonus ? 'Network bonus: +' + bonus + ' game coins. ' : ''}${streakBonus ? 'Streak bonus: +' + streakBonus + ' game coins. ' : ''}${late ? ' LATE: game rewards and reputation reduced. ' : ''}${!quality && !late ? ' More completed work earns referrals.' : ''}`
     next = logEvent(next, `${late ? '⏰' : won ? '🏁' : '🧹'} ${market.name} ${jobConfig.type} · ${rewards.stars}★ · +${rewards.coins}🪙${late ? ' · LATE' : ''}`)
-    next = markFirstStep(next, 'job')
+    if(!late) next = markFirstStep(next, 'job')
 
     const didLevel = next.level > save.level
     rewards.gearUnlocks = GEAR.filter(item=>item.level>save.level && item.level<=next.level)
@@ -336,6 +342,12 @@ export default function App() {
         return
       }
       setRetryJob(null)
+      if(jobConfig.intro){
+        setLastRewards(rewards)
+        setScreen(isGuiding(next)?'guide':next.perkChoices.length?'perk':'home')
+        audio.coin()
+        return
+      }
       if(!late && !jobConfig.trial){
         try { recordScore(jobConfig.type,result.points) }
         catch { setSaveNotice('Dispatch saved. The local leaderboard could not be updated.') }
@@ -390,10 +402,11 @@ export default function App() {
 
   const reset = () => {
     if (window.confirm('Reset all SCŪPH SAFARI progress? This cannot be undone.')) {
-      const fresh = migrateSave({})
+      const fresh = startVisit(markDialogue(markDialogue(migrateSave({}),'intro'),'dispatch'),Date.now())
       if(!setSaveSafe({ ...fresh, contract: makeContract(fresh, cities) },save.rev)) return
       setCity(0)
-      setScreen('map')
+      setLastRewards(null)
+      setScreen('guide')
       setLeveledUp(false)
       setDialogue(null)
     }
@@ -423,11 +436,27 @@ export default function App() {
       }}/>
     {saveNotice && <p role="alert" style={{position:'fixed',top:0,zIndex:102,background:'#291d32'}}>{saveNotice}</p>}
   </>
-  const screenIsGame = ['route','gate','yard','mower','walk','fetch','daily','results','unsaved','perk','board-old','companion-world'].includes(screen)
+  const screenIsGame = ['guide','route','gate','yard','mower','walk','fetch','daily','results','unsaved','perk','board-old','companion-world'].includes(screen)
   return (
     <div className="app">
       {screenIsGame ? (
         <>
+      {screen==='guide' && <FirstRunGuide save={save} rewards={lastRewards} notice={saveNotice} {...gameProps}
+        onSkip={()=>{if(setSaveSafe(completeFirstRun))setScreen(perkChoices.length?'perk':'home')}}
+        onAction={recordAction}
+        onFinish={result=>completeJob({...result,points:result.delivered*200,tip:0,badges:0},scoreRoute)}
+        onCatch={result=>setSaveSafe(current=>{
+          const token=activeCompanion(current)
+          const old=current.companionMastery[token]||{}
+          const mastery=rememberGame(old,{mode:'classic',catches:1,score:result.points,perfect:Number(result.perfect)})
+          mastery.catches=(old.catches||0)+1
+          mastery.level=Math.min(5,1+Math.floor(mastery.catches/5))
+          const play=current.companionPlay
+          return markFirstStep({...current,companionPfp:token,companionMastery:{...current.companionMastery,[token]:mastery},
+            companionPlay:{...play,rounds:play.rounds+1,catches:play.catches+1,perfectCatches:play.perfectCatches+Number(result.perfect)}},'catch')
+        })}
+        onLog={()=>{if(markLogStep()){setVisitor(activeCompanion(save));setScreen(perkChoices.length?'perk':'home')}}}
+      />}
       {screen==='unsaved' && <div className="screen results-screen dispatch-results realm-bg realm-golden-acropolis">
         <div className="results-card">
           <h2>Dispatch not saved</h2>
@@ -448,7 +477,7 @@ export default function App() {
         parkPerks={save.parkPerks}
         onQuit={() => setScreen('token')}
         onFinish={result => {
-          const saved = setSaveSafe(current => {
+           return setSaveSafe(current => {
           const perkReward = result.parkPerkReward || {}
           const previousPerks = current.parkPerks || { spins: 0, pity: 0, claimed: [] }
           const wonPerk = result.parkPerk
@@ -470,8 +499,8 @@ export default function App() {
           const oldMastery = rewarded.companionMastery?.[token] || {}
           const catches = (oldMastery.catches || 0) + result.catches
           const level = Math.min(5, 1 + Math.floor(catches / 5))
-          return migrateSave({
-            ...rewarded,
+           return migrateSave({
+             ...(result.catches>0 ? markFirstStep(rewarded,'catch') : rewarded),
             companionPlay: {
               ...previous,
               bestScore: Math.max(previous.bestScore || 0, result.score),
@@ -491,10 +520,6 @@ export default function App() {
             },
           })
           })
-          if (saved && result.catches > 0) {
-            const now = Date.now()
-            setSaveSafe(current => markFirstStep(current, 'catch', now))
-          }
         }}
       />}
       {screen==='board-old' && <RiderBoard records={save.routeRecords} business={businessTotals(save.business)} onBusiness={()=>setScreen('business')} back={()=>setScreen('home')} play={playMode}/>}
@@ -560,12 +585,11 @@ export default function App() {
         </Shell>
       )}
 
-      <FirstRunGuide save={save} screen={screen} onSkip={() => { const now = Date.now(); setSaveSafe(current => completeFirstRun(current, now)) }} />
       {callout && <Callout line={callout} onDone={() => setCallout(null)} />}
       {dialogue && <Dialogue lines={dialogue.lines} onDone={finishDialogue} />}
-      <button className="global-sound" onClick={() => audio.toggleMute()} title={muted ? 'Turn sound on' : 'Turn sound off'} aria-label="Toggle sound">
+      {screen!=='guide' && <button className="global-sound" onClick={() => audio.toggleMute()} title={muted ? 'Turn sound on' : 'Turn sound off'} aria-label="Toggle sound">
         {muted ? '🔇' : '🔊'}
-      </button>
+      </button>}
     </div>
   )
 }

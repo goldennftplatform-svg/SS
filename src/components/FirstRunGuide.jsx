@@ -1,53 +1,36 @@
-import React, { useEffect, useRef, useState } from 'react'
-import { FIRST_RUN_STEPS, guideHint, isGuiding, stepDone } from '../game/firstRun.js'
-import { audio } from '../audio/chiptune.js'
+import React from 'react'
+import { FIRST_RUN_STEPS, stepDone } from '../game/firstRun.js'
+import { activeCompanion, bondStatus } from '../game/companionBond.js'
+import { cities } from '../game/region.js'
+import { petFor } from '../data/petCollection.js'
+import YardJob from './YardJob.jsx'
+import CompanionPlay from './CompanionPlay.jsx'
+import PetPortrait from './PetPortrait.jsx'
 import './firstRun.css'
 
-export default function FirstRunGuide({ save, screen, onSkip }) {
-  const [open, setOpen] = useState(true)
-  const [flash, setFlash] = useState(null)
-  const steps = save.firstRun?.steps || []
-  const doneCount = steps.length
-  const prevCount = useRef(doneCount)
-
-  useEffect(() => {
-    if (doneCount > prevCount.current) {
-      audio.fanfare()
-      const newest = steps[doneCount - 1]
-      setFlash(newest)
-      const timer = setTimeout(() => setFlash(null), 2400)
-      prevCount.current = doneCount
-      return () => clearTimeout(timer)
-    }
-    prevCount.current = doneCount
-  }, [doneCount]) // eslint-disable-line react-hooks/exhaustive-deps
-
-  if (!isGuiding(save)) return null
-  const hint = guideHint(save, screen)
-  const total = FIRST_RUN_STEPS.length
-  return (
-    <div className="firstrun">
-      {hint && <div className="firstrun-bubble" role="status">
-        <span className="firstrun-who">SCOOPS</span>
-        <p>{hint.line}</p>
-      </div>}
-      <div className="firstrun-card">
-        <button className="firstrun-toggle" onClick={() => setOpen(value => !value)} aria-expanded={open}>
-          FIRST STEPS <b>{doneCount}/{total}</b> <span aria-hidden="true">{open ? '▾' : '▸'}</span>
-        </button>
-        {open && <>
-          <ol className="firstrun-list">
-            {FIRST_RUN_STEPS.map(step => {
-              const ok = stepDone(save, step.id)
-              return <li key={step.id} className={ok ? 'done' : flash === step.id ? 'flash' : ''}>
-                <span aria-hidden="true">{ok ? '✓' : '○'}</span> {step.label}
-              </li>
-            })}
-          </ol>
-          <div className="firstrun-bar"><i style={{ width: `${(doneCount / total) * 100}%` }} /></div>
-          <button className="firstrun-skip" onClick={onSkip}>I know the game - skip</button>
-        </>}
-      </div>
-    </div>
-  )
+export default function FirstRunGuide({save, rewards, notice, onAction, onFinish, onCatch, onLog, onSkip, muted, onToggleSound}) {
+  const pet = petFor(activeCompanion(save))
+  const step = FIRST_RUN_STEPS.find(item=>!stepDone(save,item.id))?.id
+  return <section className="firstrun" aria-label="First steps">
+    <header className="guide-head">
+      <ol>{FIRST_RUN_STEPS.map(({id,label})=>
+        <li key={id} aria-current={step===id?'step':undefined}>{stepDone(save,id)?'✓ ':''}{label}</li>
+      )}</ol>
+      <button onClick={onSkip}>Skip</button>
+      <button onClick={onToggleSound} aria-label="Toggle sound">{muted?'🔇':'🔊'}</button>
+    </header>
+    {notice && <div role="alert">{notice}</div>}
+    {step==='job' && <YardJob scoopOnly guidePet={pet} market={cities[0].name} characterId={save.activeCharacter}
+      gear={save.gear} gearMarks={save.gearMarks} upgrades={save.upgrades} perks={save.perks} onAction={onAction} onFinish={onFinish}/>}
+    {step==='catch' && <CompanionPlay tokenId={pet.id} rewards={rewards} onFirstCatch={onCatch} onQuit={onSkip}/>}
+    {step==='log' && <main className="guide-log realm-bg realm-gardens-olympus">
+      <article>
+        <div className="eyebrow">FIRST CATCH · {bondStatus(save.companionMastery[pet.id]).rank}</div>
+        <PetPortrait pet={pet}/>
+        <h2>{pet.name} caught it!</h2>
+        <p>Your first story is ready. Play together again to unlock another chapter.</p>
+        <button className="primary-btn" onClick={onLog}>Read our Field Log →</button>
+      </article>
+    </main>}
+  </section>
 }
