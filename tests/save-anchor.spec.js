@@ -80,15 +80,15 @@ test('browser coalesces repeated saves and confirms one Sepolia snapshot through
   await page.locator('#player-options').getByText(/\$SCUPH & save backup/).click()
   await expect(page.getByRole('heading', { name: 'Keep your campaign forever' })).toBeVisible()
 
-  await page.getByRole('button', { name: /Anchor save to Sepolia|Sign & confirm on Sepolia/ }).click()
-  await expect(page.locator('.save-anchor-msg')).toContainText(/Signed and submitted|Confirmed on Sepolia/)
+  await page.getByRole('button', { name: /Back up save to Sepolia|Confirm backup on Sepolia/ }).click()
+  await expect(page.locator('.save-anchor-msg')).toContainText(/Backed up on Sepolia|Your browser keeps the save/)
   const sent = await page.evaluate(() => window.__sent)
   expect(sent.length).toBe(1)
   expect(sent[0].data).toMatch(/^0x1e19df53/)
   expect(sepoliaCalls).toBeLessThanOrEqual(3)
   await expect(page.locator('.save-anchor-status')).toContainText('1 Sepolia snapshot')
 
-  await page.getByRole('button', { name: /Recover from Sepolia/ }).click()
+  await page.getByRole('button', { name: /Restore from Sepolia/ }).click()
   await expect(page.locator('.save-anchor-recovery')).toContainText('Lv 9')
   await page.getByRole('button', { name: /Restore this campaign/ }).click()
   await expect(page.locator('.save-anchor-msg')).toContainText('Restored from Sepolia')

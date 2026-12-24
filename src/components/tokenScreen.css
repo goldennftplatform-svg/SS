@@ -1,0 +1,54 @@
+/* Glanceable $SCUPH hub: friendly summary first, technical detail folded away. */
+.token-screen { display: grid; gap: 16px; }
+
+.token-glance {
+  border: 2px solid #ffc53d;
+  background: linear-gradient(180deg, #2b2317 0%, #17140f 100%);
+}
+.token-glance-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.token-chip {
+  padding: 6px 10px;
+  background: #17140f;
+  border: 1px solid #84f00080;
+  color: #dcffab;
+  font: 700 12px/1.3 system-ui, sans-serif;
+}
+.token-glance > p { margin: 12px 0; color: #fff1d2; font-size: 15px; }
+.token-glance-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.token-strip {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 6px 16px;
+}
+.token-strip h3 { margin: 4px 0; }
+.token-strip .small { margin: 0; }
+.token-strip-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.token-strip > .token-fold { grid-column: 1 / -1; }
+.token-strip code { word-break: break-all; font: 600 12px/1.5 ui-monospace, monospace; }
+
+.token-fold { margin-top: 10px; border-top: 1px solid #493e29; padding-top: 8px; }
+.token-fold > summary {
+  cursor: pointer;
+  color: #ffc53d;
+  font: 700 12px/1.4 system-ui, sans-serif;
+  padding: 2px 0;
+  list-style: none;
+}
+.token-fold > summary::-webkit-details-marker { display: none; }
+.token-fold > summary::before { content: '▸ '; }
+.token-fold[open] > summary::before { content: '▾ '; }
+.token-fold > summary:hover, .token-fold > summary:focus-visible { color: #dcffab; }
+.token-fold > p, .token-fold > ol, .token-fold > ul, .token-fold > .reward-disclosure {
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.pet-gate-details { margin-top: 0; border: 0; padding: 0 0 10px; }
+.save-anchor-tech > p { margin: 6px 0 0; }
+
+@media (max-width: 600px) {
+  .token-strip { grid-template-columns: 1fr; }
+  .token-glance-actions > button, .token-strip-actions > a, .token-strip-actions > button { flex: 1 1 auto; }
+}

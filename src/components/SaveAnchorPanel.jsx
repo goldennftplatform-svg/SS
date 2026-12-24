@@ -21,7 +21,7 @@ export default function SaveAnchorPanel({ save, onRestore }) {
 
   const run = async (fn) => {
     setBusy(true); setMessage('')
-    try { await fn() } catch (error) { setMessage(error.message || 'Sepolia save failed.') }
+    try { await fn() } catch (error) { setMessage(error.message || 'Save backup failed.') }
     finally { setBusy(false); setStatus(await anchorStatus(save)) }
   }
 
@@ -31,51 +31,52 @@ export default function SaveAnchorPanel({ save, onRestore }) {
     const confirmed = await flushOutbox(saveAnchorConfig())
     if (confirmed?.saveHash) setAnchorPlayer(confirmed.player)
     else if (queued?.player) setAnchorPlayer(queued.player)
-    setMessage(confirmed?.saveHash ? `Confirmed on Sepolia · seq ${confirmed.seq}` : 'Signed and submitted. Awaiting Sepolia confirmation; your browser keeps the save until it lands.')
+    setMessage(confirmed?.saveHash ? `Backed up on Sepolia · snapshot #${confirmed.seq}` : 'Signed and sent! Your browser keeps the save until Sepolia confirms it.')
   })
 
   const confirmPending = () => run(async () => {
     const confirmed = await flushOutbox(saveAnchorConfig())
     if (confirmed?.saveHash) {
       setAnchorPlayer(confirmed.player)
-      setMessage(`Confirmed on Sepolia · seq ${confirmed.seq}`)
-    } else setMessage('Submitted. Awaiting Sepolia confirmation; your browser keeps the save until it lands.')
+      setMessage(`Backed up on Sepolia · snapshot #${confirmed.seq}`)
+    } else setMessage('Still confirming. Your browser keeps the save until it lands.')
   })
 
   const recover = () => run(async () => {
     const accounts = await globalThis.ethereum?.request?.({ method: 'eth_requestAccounts' }) || []
-    if (!accounts[0]) throw Error('Connect the Ethereum wallet you used to anchor this campaign.')
+    if (!accounts[0]) throw Error('Connect the Ethereum wallet you used to back up this campaign.')
     setAnchorPlayer(accounts[0]); setPlayer(accounts[0])
     const found = await recoverFromChain({ player: accounts[0], txHash: status.txHash || readOutbox()?.txHash, ...saveAnchorConfig() })
     setRecovery(found)
-    setMessage(`Found campaign #${found.seq || 1} on Sepolia · block ${found.blockNumber}`)
+    setMessage(`Found your campaign on Sepolia · snapshot #${found.seq || 1}`)
   })
 
   const label = {
-    local: 'Local browser save', queued: 'Saved in browser · Sepolia snapshot ready',
-    pending: 'Submitted to Sepolia · confirming', confirmed: '✓ Confirmed on Sepolia',
-    mismatch: 'Local save is newer than Sepolia',
+    local: 'Saved in this browser',
+    queued: 'Saved in browser · backup ready',
+    pending: 'Backup sent · confirming on Sepolia',
+    confirmed: '✓ Backed up on Sepolia',
+    mismatch: 'Browser save is newer than backup',
   }[status.mode]
 
   return <section className="panel-card save-anchor-panel" aria-labelledby="save-anchor-title">
-    <div className="eyebrow">Free play · permanent save</div>
+    <div className="eyebrow">Free play · save backup</div>
     <h3 id="save-anchor-title">Keep your campaign forever</h3>
-    <p className="small">Playing is always free with no wallet or login. Your browser keeps a compressed copy of every save; snapshots to Sepolia are coalesced by progression milestone with a cooldown and daily cap, so playing again in the same browser never spams the testnet. Anchoring stores the full compressed campaign for recovery on any device.</p>
+    <p className="small">Your campaign saves automatically in this browser. Want a backup you can restore on another device? Send one snapshot to the Sepolia testnet — playing is always free, no wallet needed.</p>
     <div className="save-anchor-status" data-mode={status.mode}>
       <strong>{label}</strong>
-      <small>{contract ? `Registry ${short(contract)} · Sepolia` : 'Registry not configured'}
-        {player && ` · Wallet ${short(player)}`}{status.txHash && ` · Tx ${short(status.txHash)}`}
+      <small>One snapshot per milestone, so repeat play never spams the testnet
         {status.snapshotCount > 0 && ` · ${status.snapshotCount} Sepolia snapshot${status.snapshotCount === 1 ? '' : 's'}`}</small>
-      {status.mode === 'mismatch' && <small>One snapshot brings Sepolia up to date; all saves since are included.</small>}
+      {status.mode === 'mismatch' && <small>One backup brings Sepolia up to date; everything you played since is included.</small>}
     </div>
     <div className="save-anchor-actions">
       {(status.mode === 'local' || status.mode === 'mismatch' || status.mode === 'queued' ||
         (status.mode === 'confirmed' && status.milestoneAnchored === false)) &&
         <button className="primary-btn" disabled={busy || !contract} onClick={anchor}>
-          {status.mode === 'queued' ? 'Sign & confirm on Sepolia →' : 'Anchor save to Sepolia →'}
+          {status.mode === 'queued' ? 'Confirm backup on Sepolia →' : 'Back up save to Sepolia →'}
         </button>}
-      {status.mode === 'pending' && <button className="primary-btn" disabled={busy} onClick={confirmPending}>Check Sepolia confirmation</button>}
-      <button className="ghost-btn" disabled={busy || !contract} onClick={recover}>Recover from Sepolia</button>
+      {status.mode === 'pending' && <button className="primary-btn" disabled={busy} onClick={confirmPending}>Check Sepolia backup</button>}
+      <button className="ghost-btn" disabled={busy || !contract} onClick={recover}>Restore from Sepolia</button>
     </div>
     {message && <p className="small save-anchor-msg" role="status">{message}</p>}
     {recovery && <div className="save-anchor-recovery">
@@ -87,6 +88,11 @@ export default function SaveAnchorPanel({ save, onRestore }) {
         setRecovery(null)
       }}>Restore this campaign</button>
     </div>}
-    <p className="small">Sepolia is a testnet: your browser copy stays authoritative. {relayerUrl ? 'Gas is sponsored by the house wallet.' : 'Your wallet submits the Sepolia transaction; gas on Sepolia is fractions of a cent.'}</p>
+    <details className="token-fold save-anchor-tech">
+      <summary>How the backup works</summary>
+      <p className="small">Sepolia is a testnet: your browser copy stays authoritative. A snapshot stores your full compressed campaign so it can be recovered on any device. {relayerUrl ? 'Gas is sponsored by the house wallet.' : 'Your wallet submits the Sepolia transaction; gas is fractions of a cent.'}</p>
+      <p className="small">{contract ? `Registry ${short(contract)} · Sepolia` : 'Registry not configured'}
+        {player && ` · Wallet ${short(player)}`}{status.txHash && ` · Tx ${short(status.txHash)}`}</p>
+    </details>
   </section>
 }

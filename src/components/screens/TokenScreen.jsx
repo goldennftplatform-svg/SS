@@ -6,6 +6,7 @@ import { petFor } from '../../data/petCollection.js'
 import WalletLinkPanel from '../WalletLinkPanel.jsx'
 import SaveAnchorPanel from '../SaveAnchorPanel.jsx'
 import '../companionLevel.css'
+import '../tokenScreen.css'
 
 const COIN = {
   name: '$SCUPH',
@@ -13,6 +14,8 @@ const COIN = {
   mint: '5CtD6uGSjSXj4jmGZZ3eBjymfvekinm2ksinCtaXTRiX',
   trix: 'https://trix.market/coin/5CtD6uGSjSXj4jmGZZ3eBjymfvekinm2ksinCtaXTRiX',
 }
+
+const jumpTo = id => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
 
 export default function TokenScreen({ save, onRestore, onPlayWorld, onEquip, onSaveNotes, ltcvmAdapter = globalThis.scuphLtcvmPreview }){
   const token=activeCompanion(save)
@@ -22,53 +25,64 @@ export default function TokenScreen({ save, onRestore, onPlayWorld, onEquip, onS
   return <div className="token-screen">
     <div className="section-title"><h2>Game Rewards &amp; $SCUPH</h2></div>
 
-    <section className="panel-card reward-policy" aria-labelledby="game-rewards-title">
-      <div className="eyebrow">Player disclosure</div>
-      <h3 id="game-rewards-title">Game coins are not $SCUPH</h3>
-      <p className="notice token-disclaimer"><strong>{GAME_REWARD_NOTICE}</strong></p>
-      <RewardDisclosure/>
+    <section className="panel-card token-glance" aria-label="At a glance">
+      <div className="token-glance-chips">
+        <span className="token-chip">🎮 Free to play</span>
+        <span className="token-chip">🪙 $SCUPH on Solana</span>
+        <span className="token-chip">💾 Saved in this browser</span>
+      </div>
+      <p><strong>Game coins are rewards, not $SCUPH.</strong> No wallet or sign-in to play. Minting opens at launch.</p>
+      <div className="token-glance-actions">
+        <button className="primary-btn" onClick={() => jumpTo('save-anchor-title')}>💾 Back up my save</button>
+        <button className="ghost-btn" onClick={() => jumpTo('pet-collection-title')}>🐾 Companion preview</button>
+        <button className="ghost-btn" onClick={() => jumpTo('wallet-link-title')}>🔗 Optional wallets</button>
+      </div>
+      <details className="token-fold">
+        <summary>Full player disclosure · game coins vs $SCUPH</summary>
+        <p className="notice token-disclaimer"><strong>{GAME_REWARD_NOTICE}</strong></p>
+        <RewardDisclosure/>
+      </details>
     </section>
 
-      <div className="grid-2">
-      <div className="panel-card">
-        <h3>$SCUPH Community Collectable</h3>
-        <p>$SCUPH is a community token on Solana. Wallet linking is optional. The game does not sell tokens or process purchases.</p>
+    <section className="panel-card token-strip" aria-label="$SCUPH community token">
+      <div>
+        <div className="eyebrow">Community token</div>
+        <h3>🪙 {COIN.name} · {COIN.network}</h3>
+        <p className="small">Optional. The game never sells tokens or processes purchases.</p>
+      </div>
+      <div className="token-strip-actions">
+        <a className="ghost-btn" href={COIN.trix} target="_blank" rel="noopener noreferrer">View on Trix ↗</a>
+        <button className="ghost-btn" onClick={copy}>Copy mint</button>
+      </div>
+      <details className="token-fold">
+        <summary>Mint address &amp; risk note</summary>
         <ul className="list-clean">
           <li><strong>Name / Symbol:</strong> {COIN.name}</li>
           <li><strong>Network:</strong> {COIN.network}</li>
-          <li><strong>Mint:</strong> <code style={{wordBreak:'break-all'}}>{COIN.mint}</code></li>
+          <li><strong>Mint:</strong> <code>{COIN.mint}</code></li>
         </ul>
-        <div className="hero-actions" style={{marginTop:12}}>
-          <a className="ghost-btn" href={COIN.trix} target="_blank" rel="noopener noreferrer" style={{textDecoration:'none',display:'inline-block'}}>View on Trix ↗</a>
-          <button className="ghost-btn" onClick={copy}>Copy Mint</button>
-        </div>
-        <p className="small" style={{marginTop:10}}>Trix is a third-party site with its own terms. Verify the network and mint address before interacting.</p>
-      </div>
+        <p className="small">Trix is a third-party site with its own terms. Verify the network and mint address before interacting.</p>
+        <p className="small"><strong>Risk Disclosure:</strong> $SCUPH can be volatile, hard to sell, or lose all value. There is no promise of returns, liquidity, or future utility. Holding it does not grant equity, ownership, revenue sharing, profit rights, or a claim on the SCUPH service business. Nothing on this page is investment advice.</p>
+        <p className="small"><strong>Share a companion card:</strong> Open a companion’s Field Log and choose Share companion to save a pixel card or send a friend their story.</p>
+      </details>
+    </section>
 
-      <div className="panel-card">
-        <h3>Share a companion card</h3>
-        <p>Open a companion’s Field Log and choose Share companion to save a pixel card or send a friend their story.</p>
-        <h3 style={{marginTop:16}}>Risk Disclosure</h3>
-        <p className="small">$SCUPH can be volatile, hard to sell, or lose all value. There is no promise of returns, liquidity, or future utility. Holding it does not grant equity, ownership, revenue sharing, profit rights, or a claim on the SCUPH service business. Nothing on this page is investment advice.</p>
-      </div>
-      </div>
+    <SaveAnchorPanel save={save} onRestore={onRestore} />
+    <WalletLinkPanel ltcvmAdapter={ltcvmAdapter} mint={COIN.mint} />
 
-      <SaveAnchorPanel save={save} onRestore={onRestore} />
-      <WalletLinkPanel ltcvmAdapter={ltcvmAdapter} mint={COIN.mint} />
-      <section className="panel-card companion-world-launch">
-        <div>
-          <div className="eyebrow">Playable companion world · free sample</div>
-          <h3>Gardens Dog Park</h3>
-          <p>Classic Fetch is the main Companion Play level: pull the frisbee, release, and watch your pet chase it through a living dog park. No NFT or wallet required.</p>
-          <p className="small"><strong>{petFor(token).name} #{token} · {bond.rank}</strong> · {bond.next}</p>
-          <p className="small">Personal best: <strong>{mastery?.bestScore || 0}</strong> · Park rounds: <strong>{mastery?.rounds || 0}</strong> · Mastery: <strong>Lv {mastery?.level || 1}</strong></p>
-        </div>
-        <div className="companion-level-buttons">
-          <button className="primary-btn" onClick={() => onPlayWorld('classic')}>Play classic fetch →</button>
-          <button className="ghost-btn" onClick={() => onPlayWorld('obstacle')}>Obstacle course</button>
-          <button className="ghost-btn" onClick={() => onPlayWorld('power')}>Power-up mode</button>
-        </div>
-      </section>
-      <PetCollection save={save} active={token} onEquip={onEquip} onPlayWorld={onPlayWorld} onSaveNotes={onSaveNotes} />
+    <section className="panel-card companion-world-launch">
+      <div>
+        <div className="eyebrow">Free playable sample</div>
+        <h3>🐾 Gardens Dog Park</h3>
+        <p>Classic Fetch: pull the frisbee, release, and watch your pet chase it. No NFT or wallet required.</p>
+        <p className="small"><strong>{petFor(token).name} #{token} · {bond.rank}</strong> · Best {mastery?.bestScore || 0} · Lv {mastery?.level || 1}</p>
+      </div>
+      <div className="companion-level-buttons">
+        <button className="primary-btn" onClick={() => onPlayWorld('classic')}>Play classic fetch →</button>
+        <button className="ghost-btn" onClick={() => onPlayWorld('obstacle')}>Obstacle course</button>
+        <button className="ghost-btn" onClick={() => onPlayWorld('power')}>Power-up mode</button>
+      </div>
+    </section>
+    <PetCollection save={save} active={token} onEquip={onEquip} onPlayWorld={onPlayWorld} onSaveNotes={onSaveNotes} />
   </div>
 }

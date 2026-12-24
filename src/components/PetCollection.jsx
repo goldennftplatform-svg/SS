@@ -51,14 +51,15 @@ export default function PetCollection({save,active,onEquip,onPlayWorld,onSaveNot
 
     <div className="pet-gate">
       <button className="mint-lock" disabled aria-describedby="mint-lock-note">🔒 Mint locked · Stage 2</button>
-      <p id="mint-lock-note"><strong>{SEASON_STAGES.season2.label}:</strong> opens at a verified ${SEASON_STAGES.season2.marketCapUsd.toLocaleString()} $SCUPH market cap. Then {COMPANION_PRICE_LABEL} for one Ethereum mainnet ERC-721. Paying with SOL will buy the same amount of $SCUPH. Mainnet checkout is closed.</p>
-      <a className="primary-btn" href={`?testmint=1&pet=${selected}`}>Connect &amp; mint on Sepolia →</a>
+      <p id="mint-lock-note">Minting opens at launch. Preview the companions below for free.</p>
+      <a className="primary-btn" href={`?testmint=1&pet=${selected}`}>Explore testnet mint →</a>
     </div>
 
-    <div className="notice" style={{marginTop:12}}>
-      <strong>{SEASON_STAGES.season3.label}:</strong> {SEASON_STAGES.season3.detail}
-      <br /><small>{SEASON_GATE_NOTICE}</small>
-    </div>
+    <details className="token-fold pet-gate-details">
+      <summary>Launch &amp; season details</summary>
+      <p className="small"><strong>{SEASON_STAGES.season2.label}:</strong> opens at a verified ${SEASON_STAGES.season2.marketCapUsd.toLocaleString()} $SCUPH market cap. Then {COMPANION_PRICE_LABEL} for one Ethereum mainnet ERC-721. Paying with SOL will buy the same amount of $SCUPH. Mainnet checkout is closed.</p>
+      <p className="small"><strong>{SEASON_STAGES.season3.label}:</strong> {SEASON_STAGES.season3.detail} {SEASON_GATE_NOTICE}</p>
+    </details>
 
     <MintFlowPreview pet={pet} currency={currency} setCurrency={setCurrency} />
 

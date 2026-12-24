@@ -22,15 +22,19 @@ function BasicWallet({ adapter, mint }) {
   }
   return <section aria-label="LTCvm preview">
     <h4>LTC → $SCUPH · Preview only</h4>
-    <p>Keep your basic LTCvm wallet. No Phantom or MetaMask connection is needed for this preview.</p>
-    <ol>
-      <li>Start with LTC on Litecoin in LTCvm.</li>
-      <li>Review the exchange rate, fees and minimum $SCUPH you would receive.</li>
-      <li>Receive $SCUPH in the Solana account of that same LTCvm wallet, if supported.</li>
-    </ol>
-    <p><strong>Do not send funds.</strong> Exchanges are disabled. This preview grants no game coins or Ethereum Companion.</p>
+    <p>Keep your basic LTCvm wallet — no Phantom or MetaMask connection needed.</p>
+    <p><strong>Do not send funds.</strong> Exchanges are disabled.</p>
     <button className="ghost-btn" disabled={result === 'checking'} onClick={check}>Check wallet support</button>
     <p role="status">{result === 'checking' ? 'Checking…' : previewMessages[result]}</p>
+    <details className="token-fold">
+      <summary>How the preview works</summary>
+      <ol>
+        <li>Start with LTC on Litecoin in LTCvm.</li>
+        <li>Review the exchange rate, fees and minimum $SCUPH you would receive.</li>
+        <li>Receive $SCUPH in the Solana account of that same LTCvm wallet, if supported.</li>
+      </ol>
+      <p>This preview grants no game coins or Ethereum Companion.</p>
+    </details>
   </section>
 }
 
@@ -73,14 +77,14 @@ export default function WalletLinkPanel({ ltcvmAdapter, mint }) {
   const ready = ethereumSynced
 
   return <section className="panel-card wallet-link-panel" aria-labelledby="wallet-link-title">
-    <div className="eyebrow">OPTIONAL · FREE TO PLAY</div>
-    <h3 id="wallet-link-title">Wallet options</h3>
+    <div className="eyebrow">Optional · free to play</div>
+    <h3 id="wallet-link-title">🔗 Wallet options</h3>
     <div className="wallet-link-actions" role="group" aria-label="Wallet preference">
       <button className={basic ? 'primary-btn' : 'ghost-btn'} disabled={busy} aria-pressed={basic} onClick={()=>selectBasic(true)}>LTCvm basic · Preview</button>
       <button className={basic ? 'ghost-btn' : 'primary-btn'} disabled={busy} aria-pressed={!basic} onClick={()=>selectBasic(false)}>External wallets</button>
     </div>
     {basic ? <BasicWallet adapter={ltcvmAdapter} mint={mint}/> : <>
-    <p>Use Solana for payments and Ethereum Sepolia to check Companion ownership. Linking moves no funds.</p>
+    <p>Only needed for $SCUPH and Companion checks. Linking moves no funds.</p>
     <div className="wallet-link-actions">
       <button className={`wallet-sync-card ${solanaSynced ? 'synced' : ''}`} disabled={busy} onClick={() => run(linkSolana)}>
         <span className="wallet-sync-icon">🟣</span><span><strong>Phantom</strong><small>{solanaSynced ? '✓ Synced' : 'Optional payment wallet'}</small></span>
@@ -93,7 +97,7 @@ export default function WalletLinkPanel({ ltcvmAdapter, mint }) {
     <p className={`wallet-sync-summary ${ready ? 'ready' : ''}`} role="status">
       {ready
         ? `✓ Ethereum synced · ready to verify your Companion${solanaSynced ? ' · Solana synced' : ''}`
-        : 'Connect MetaMask to verify your Ethereum Companion. Phantom is optional until checkout opens.'}
+        : 'Connect MetaMask to check Companion ownership. Phantom is optional until checkout opens.'}
     </p>
     {ethereumSynced && <div className="wallet-pfp-check">
       <label htmlFor="wallet-pfp-token">Check Companion ownership</label>
