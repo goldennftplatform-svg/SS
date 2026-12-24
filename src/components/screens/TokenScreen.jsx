@@ -4,6 +4,7 @@ import PetCollection from '../PetCollection.jsx'
 import { activeCompanion, bondStatus } from '../../game/companionBond.js'
 import { petFor } from '../../data/petCollection.js'
 import WalletLinkPanel from '../WalletLinkPanel.jsx'
+import SaveAnchorPanel from '../SaveAnchorPanel.jsx'
 import '../companionLevel.css'
 
 const COIN = {
@@ -13,7 +14,7 @@ const COIN = {
   trix: 'https://trix.market/coin/5CtD6uGSjSXj4jmGZZ3eBjymfvekinm2ksinCtaXTRiX',
 }
 
-export default function TokenScreen({ save, onPlayWorld, onEquip, onSaveNotes, ltcvmAdapter = globalThis.scuphLtcvmPreview }){
+export default function TokenScreen({ save, onRestore, onPlayWorld, onEquip, onSaveNotes, ltcvmAdapter = globalThis.scuphLtcvmPreview }){
   const token=activeCompanion(save)
   const mastery=save.companionMastery[token]
   const bond=bondStatus(mastery)
@@ -52,6 +53,7 @@ export default function TokenScreen({ save, onPlayWorld, onEquip, onSaveNotes, l
       </div>
       </div>
 
+      <SaveAnchorPanel save={save} onRestore={onRestore} />
       <WalletLinkPanel ltcvmAdapter={ltcvmAdapter} mint={COIN.mint} />
       <section className="panel-card companion-world-launch">
         <div>

@@ -17,6 +17,7 @@ import AcademyScreen from './components/screens/AcademyScreen.jsx'
 import CommunityScreen from './components/screens/CommunityScreen.jsx'
 import FameScreen from './components/screens/FameScreen.jsx'
 import TokenScreen from './components/screens/TokenScreen.jsx'
+import { getAnchorPlayer, queueSave, saveAnchorConfig } from './game/saveAnchor.js'
 import CompanionPlay from './components/CompanionPlay.jsx'
 import CompanionFieldLog from './components/CompanionFieldLog.jsx'
 import { sharedCompanion } from './game/companionCards.js'
@@ -85,6 +86,12 @@ export default function App({bootTime}) {
 
   useEffect(() => audio.onChange(setMuted), [])
   useEffect(() => { audio.setLevel(save.level) }, [save.level])
+  // Browser retention outbox: every confirmed local save is compressed into
+  // localStorage until a Sepolia receipt confirms it (no wallet required to play).
+  useEffect(() => {
+    if (!saveAnchorConfig().contract) return
+    queueSave(save, { player: getAnchorPlayer(), ...saveAnchorConfig() }).catch(err => console.warn('save outbox', err))
+  }, [save.rev])
   useEffect(() => {
     const onStorage = (e) => {
       if (e.key !== (window.specialStorage?.prefix ?? '') + saveStorageKey()) return
@@ -118,6 +125,12 @@ export default function App({bootTime}) {
     } else setSaveNotice('Could not save. Storage is full or blocked. Free some space or allow storage and try again.')
     return false
   }, [adoptSave])
+  const restoreFromSepolia = useCallback((recovered) => {
+    if (setSaveSafe(() => recovered)) {
+      setCity(cities[recovered.lastCity]?.id ?? 0)
+      setSaveNotice('Campaign restored from Sepolia.')
+    }
+  }, [setSaveSafe])
   useEffect(() => {
     const gameModes = new Set(['route', 'yard', 'mower', 'walk', 'fetch', 'guide', 'companion-world'])
     const track = gameModes.has(screen) ? (jobConfig?.urgency ? 'urgent' : 'route') : 'main'
@@ -579,7 +592,7 @@ export default function App({bootTime}) {
           {screen==='academy' && <AcademyScreen save={save} onSave={saveLesson} onMap={()=>setScreen('map')} onPractice={briefJob} />}
           {screen==='community' && <CommunityScreen save={save} onFame={()=>setScreen('fame')} />}
           {screen==='fame' && <FameScreen save={save} onPlay={playMode} onBusiness={()=>setScreen('business')} onRanked={()=>setScreen('empire')} />}
-            {screen==='token' && <TokenScreen save={save} onSaveNotes={saveNotes} onEquip={equipCompanion} onPlayWorld={level => { setCompanionLevel(level); setScreen('companion-world') }} />}
+            {screen==='token' && <TokenScreen save={save} onRestore={restoreFromSepolia} onSaveNotes={saveNotes} onEquip={equipCompanion} onPlayWorld={level => { setCompanionLevel(level); setScreen('companion-world') }} />}
            {screen==='hub' && <Hub save={save} onMap={()=>setScreen('map')} onBuyUpgrade={buy} onSelectCharacter={(id)=>{audio.select(); setSaveSafe(s=>({...s,activeCharacter:id}))}} onEquipCompanion={equipCompanion} onReset={reset} />}
           {screen==='board' && <RiderBoard records={save.routeRecords} business={businessTotals(save.business)} onBusiness={()=>setScreen('business')} back={()=>setScreen('fame')} play={playMode} />}
         </Shell>
@@ -587,7 +600,7 @@ export default function App({bootTime}) {
 
       {callout && <Callout line={callout} onDone={() => setCallout(null)} />}
       {dialogue && <Dialogue lines={dialogue.lines} onDone={finishDialogue} />}
-      {screen!=='guide' && <button className="global-sound" onClick={() => audio.toggleMute()} title={muted ? 'Turn sound on' : 'Turn sound off'} aria-label="Toggle sound">
+      {!['guide','route','yard','mower','walk','fetch','moment'].includes(screen) && <button className="global-sound" onClick={() => audio.toggleMute()} title={muted ? 'Turn sound on' : 'Turn sound off'} aria-label="Toggle sound">
         {muted ? '🔇' : '🔊'}
       </button>}
     </div>

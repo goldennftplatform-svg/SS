@@ -1,0 +1,79 @@
+.atlas.campaign {padding:clamp(6px,1vw,16px);font:600 15px/1.4 system-ui,sans-serif;scroll-margin-top:8px}
+.campaign header {background:#14121ce8;padding:12px;margin-bottom:10px;flex-wrap:wrap;gap:12px}
+.campaign .atlas-title {gap:10px}
+.campaign .atlas-hero {width:64px}
+.campaign .atlas-title small {color:#ffc53d;font:800 11px/1.3 monospace}
+.campaign h1 {font-size:clamp(15px,1.8vw,26px);margin:5px 0}
+.campaign .atlas-sub {color:#ffebcc;font:600 13px/1.4 system-ui}
+.campaign .conquest {min-width:min(255px,100%);flex:1 0 225px;max-width:450px;color:#ffc53d;font:800 15px/1.3 system-ui}
+.conquest div,.regular-pips {display:flex;gap:3px;margin:8px 0 0}
+.conquest i,.campaign .regular-pips i {display:block;flex:1;height:13px;margin:0;background:#353149;border:1px solid #756f86}
+.conquest .started {background:#ff8736}
+.conquest .won {background:#ffc53d;border-color:#fff1d2}
+.campaign .atlas-layout {grid-template-columns:minmax(0,1fr) minmax(290px,27%);gap:12px}
+.campaign .map-shell,.campaign aside {border-width:2px}
+.campaign .customer-guide {display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#211e30;padding:10px}
+.campaign .customer-guide span {color:#fff1d2;font-size:13px}
+.campaign button,.campaign .map-tools select {font:750 14px/1.3 system-ui;min-height:44px;padding:8px;border:2px solid #9d8157;border-radius:2px}
+.campaign .customer-guide button,.campaign aside .next-town {color:#121522;background:#84f000;border-color:#c3ff78;text-align:center}
+.campaign .map-tools {padding:7px 10px;gap:6px}
+.campaign .map-tools select {min-width:0;flex:1;cursor:pointer;color:#fff1d2;background:#292237}
+.campaign .map-tools button {width:44px;color:#ffc53d;font-size:21px}
+.campaign .district {stroke:#746d80;stroke-width:2}
+.campaign .district.available {fill:#292940}
+.campaign .district.started {fill:#7b4529}
+.campaign .district.owned {fill:url(#conquered);stroke:#ffc53d;stroke-width:4}
+.selected-land {fill:#fff1d21a;stroke:#fff1d2;stroke-width:5}
+.campaign .town-label {font:800 16px/1 system-ui;stroke-width:5px;fill:#fff1d2}
+.campaign .won .town-label {fill:#ffe18f}
+.campaign .lead .town-label {fill:#aeff55}
+.campaign .town-pin:focus-visible {outline:4px solid white}
+.campaign .town-pin:hover circle:nth-child(1) {fill:#ffffff42}
+.campaign .map-scroll {container-type:inline-size}
+.campaign footer {padding:10px;gap:6px 14px;font:750 13px/1.4 system-ui}
+.campaign footer span:first-child {color:#ffc53d}
+.campaign footer span:nth-child(2) {color:#84f000}
+.campaign footer span:nth-child(3) {color:#ff9e52}
+.campaign footer span:last-child {color:white}
+.campaign aside {padding:14px;min-width:0}
+.campaign aside h2 {font-size:clamp(16px,1.5vw,22px);color:#fff1d2;overflow-wrap:anywhere}
+.campaign .town-report>span,.campaign aside p {color:#e7d7bf;font:550 14px/1.45 system-ui}
+.campaign aside .town-report>b {display:block;color:#fff1d2;margin-top:6px}
+.campaign .regular-pips i {text-align:center;height:24px;font:bold 16px/22px system-ui;color:#c5bdd3}
+.campaign .regular-pips .filled {color:#101010;background:#84f000;border-color:#e3ffad}
+.campaign .secured {border-left:4px solid #ffc53d;padding-left:12px}
+.campaign .secured small {color:#ffc53d}
+.campaign .secured .filled {background:#ffc53d;border-color:#ffefbf}
+.campaign aside .dispatch-lead {border-color:#84f000;background:#245335;text-align:center;font-size:17px}
+.dispatch-lead span {display:block;color:#daffb0;font-size:13px;margin-top:3px}
+.campaign aside .late-warning {color:#ffce99;font-size:13px}
+.campaign .dispatch-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr));gap:6px;margin:10px auto}
+.campaign .dispatch-grid button {font-size:13px;padding:6px 3px}
+.campaign aside .trial-toggle small {font:600 12px/1.4 system-ui;color:#d6c9b7}
+.campaign aside .contract-card {display:grid}
+.campaign :is(button,select):focus-visible {outline:3px solid white;outline-offset:1px}
+.campaign .atlas-actions {justify-content:flex-start}
+@container (max-width:580px){
+  .map-scroll[data-zoom="1"] .town-label,.map-scroll[data-zoom="1"] .geo-label {display:none}
+  .map-scroll[data-zoom="1"] .town-pin>g {scale:1.26;transform-box:fill-box;transform-origin:center}
+}
+@media(max-width:1160px){
+  .campaign .atlas-layout {grid-template-columns:minmax(0,1fr)}
+  .campaign .map-tools-note {display:none}
+}
+@media(max-width:600px){
+  .campaign header {padding:9px;gap:8px}
+  .campaign .atlas-hero {width:42px}
+  .campaign .atlas-title small {display:none}
+  .campaign .conquest {font-size:13px}
+  .conquest div {margin:5px 0 0;gap:2px}
+  .conquest i {height:9px}
+  .campaign .customer-guide {gap:5px;text-align:center;justify-content:center;padding:7px}
+  .campaign .customer-guide button {width:100%}
+  .campaign .map-tools {padding:4px}
+  .campaign .map-tools select {font-size:16px;padding:4px}
+  .campaign footer {font-size:12px;display:grid;grid-template-columns:1fr 1fr;padding:7px;gap:4px}
+  .campaign aside {padding:12px}
+  .campaign .map-scroll.is-zoomed {max-height:42svh}
+}
+@media(prefers-reduced-motion:reduce){.campaign .atlas-hero {animation:none}}

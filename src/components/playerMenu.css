@@ -32,7 +32,16 @@
 .player-menu small {display:block;font:700 12px/1.5 system-ui;color:#ffc53d}
 #player-options {position:absolute;top:100%;left:-10px;right:-10px;z-index:5;max-height:min(75dvh,370px);overflow:auto;border:3px solid #ffc53d;padding:7px;background:#171411;box-shadow:5px 5px #000}
 #player-options small {padding:6px 8px}
+.player-menu-status {padding:8px;border-bottom:2px solid #493e29;background:#24201a}
+.player-menu-status strong {display:block;font:800 13px/1.4 system-ui;color:#84f000}
+.player-menu-status[data-account=local] strong {color:#ffc53d}
+.player-menu-status small {padding:4px 0 0;color:#fff1d2;font:600 11px/1.45 system-ui}
+.player-menu-status .player-menu-chain {color:#dcffab;border-top:1px solid #493e29;margin-top:6px;padding-top:6px}
+.player-menu-sep {padding:7px 8px 3px;font:800 10px ui-monospace,monospace;letter-spacing:.1em;color:#c9b98a;border-top:1px solid #493e29}
+#player-options .player-menu-scuph {background:#ffc53d;color:#101010;font-weight:900;border-bottom:2px solid #101010}
+#player-options .player-menu-account {color:#dcffab}
 #player-options button {display:block;width:100%;border-top:1px solid #493e29}
 #player-options button:is(:hover,:focus-visible) {background:#342844;color:#fff}
+#player-options .player-menu-scuph:is(:hover,:focus-visible) {background:#ffe08c;color:#101010}
 .exit-notice {position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:99999;background:#101010;color:#fff1d2;border:3px solid #ffc53d;box-shadow:4px 4px #000;width:max-content;max-width:94vw;text-align:center;padding:4px 12px;font:700 15px/1.4 system-ui}
 .exit-notice button {color:#84f000;text-decoration:underline}

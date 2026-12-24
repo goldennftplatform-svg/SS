@@ -28,6 +28,15 @@ export const owned=(s,id)=>count(s,id)>=cities[id].goal
 export const neighbors=id=>roads.filter(r=>r.includes(id)).map(r=>r.find(i=>i!==id))
 export const open=(_s,_id)=>true // all realms playable; ownership/progression still tracked
 export const dividend=s=>cities.filter(c=>owned(s,c.id)).length*6
+// Finish nearby work first. This is a suggestion, never an unlock requirement.
+export function nextMarket(save){
+  const options=cities.filter(c=>open(save,c.id)&&!owned(save,c.id))
+  const started=options.filter(c=>count(save,c.id)>0)
+  const frontier=options.filter(c=>c.id===0||neighbors(c.id).some(id=>owned(save,id)))
+  const pool=started.length?started:frontier.length?frontier:options
+  const remaining=c=>c.goal-count(save,c.id)
+  return pool.sort((a,b)=>remaining(a)-remaining(b)||a.id-b.id)[0]
+}
 export function expand(s,id,gain){
   if(!cities[id]||!open(s,id)) return s
   return {...s,territories:{...s.territories,[id]:Math.min(cities[id].goal,count(s,id)+gain)}}

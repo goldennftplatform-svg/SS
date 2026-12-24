@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { CHARACTERS } from '../../data/gameData.js'
-import { cities, owned, open, count } from '../../game/region.js'
+import { cities, owned, nextMarket, count } from '../../game/region.js'
 import { achievementProgress, academyProgress } from '../../game/progression.js'
 import { progressToNextLevel } from '../../game/engine.js'
 import { OLYMPUS } from '../../data/olympusAssets.js'
@@ -53,7 +53,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
   const unlockedAch = ach.filter(a=>a.unlocked).length
   const ap = academyProgress(save)
   const campaignDone = cities.filter(c=>owned(save,c.id)).length
-  const nextCity = cities.find(c=>open(save,c.id)&&!owned(save,c.id)) || cities[cityId] || cities[0]
+  const nextCity = nextMarket(save)
   const trial = save.settings.trials === true
   const records = trial ? save.trialRecords : save.routeRecords
   const nextGear = GEAR.find(item=>item.level>save.level)
@@ -91,7 +91,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
       </div>
       <div className="camp-status">
         <div><span className="eyebrow">ACTIVE HERO</span><strong>{active.name}</strong><span>{active.title} · {active.perkShort}</span></div>
-        <div><span className="eyebrow">NEXT TOWN</span><strong>{nextCity.name}</strong><span>{count(save,nextCity.id)}/{nextCity.goal} regulars</span></div>
+          <div><span className="eyebrow">{nextCity?'NEXT TOWN':'REGION CONQUERED'}</span><strong>{nextCity?.name||'All towns secured'}</strong><span>{nextCity?`${count(save,nextCity.id)}/${nextCity.goal} regulars`:`${campaignDone}/${cities.length} flags`}</span></div>
       </div>
     </section>
 

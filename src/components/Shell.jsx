@@ -1,5 +1,7 @@
 ﻿import React, {useEffect,useRef,useState} from 'react'
 import {onlineRanks,profile} from '../game/riders.js'
+import {empireAccount} from '../game/empireOnline.js'
+import {anchorStatus} from '../game/saveAnchor.js'
 import './playerMenu.css'
 import { progressToNextLevel } from '../game/engine.js'
 import { BRAND_ART, CHARACTERS } from '../data/gameData.js'
@@ -15,15 +17,28 @@ const NAV = [
 function PlayerMenu({active,save,setScreen,screen,muted,onToggleSound}){
   const [opened,setOpened]=useState(false)
   const [house,setHouse]=useState(()=>profile().name)
+  const [cloud,setCloud]=useState(()=>Boolean(onlineRanks&&empireAccount()?.access_token))
+  const [anchor,setAnchor]=useState(()=>({mode:'local'}))
   const root=useRef(null)
   const trigger=useRef(null)
   useEffect(()=>{
-    const refresh=()=>setHouse(profile().name)
+    if(!opened)return
+    let active=true
+    anchorStatus(save).then(s=>{if(active)setAnchor(s)}).catch(()=>{})
+    return ()=>{active=false}
+  },[opened,save.rev])
+  useEffect(()=>{
+    const refresh=()=>{
+      setHouse(profile().name)
+      setCloud(Boolean(onlineRanks&&empireAccount()?.access_token))
+    }
     window.addEventListener('storage',refresh)
     window.addEventListener('safari-house',refresh)
+    window.addEventListener('safari-account',refresh)
     return ()=>{
       window.removeEventListener('storage',refresh)
       window.removeEventListener('safari-house',refresh)
+      window.removeEventListener('safari-account',refresh)
     }
   },[])
   useEffect(()=>setOpened(false),[screen])
@@ -56,16 +71,25 @@ function PlayerMenu({active,save,setScreen,screen,muted,onToggleSound}){
   return <div className="player-menu" ref={root}>
     <button ref={trigger} className="player-toggle" aria-label={`Player account: ${house||active.name}`} aria-expanded={opened} aria-controls="player-options" onClick={()=>setOpened(!opened)}>
       <img src={getOlympusPortrait(active.id)} alt="" width="42" height="42"/>
-      <span><strong>{house?`House of ${house}`:active.name}</strong><small>Lv {save.level} · Profile</small></span>
+      <span><strong>{house?`House of ${house}`:active.name}</strong><small>Lv {save.level} · {cloud?'Tracked account':'Local profile'}</small></span>
       <span aria-hidden="true">{opened?'▴':'▾'}</span>
     </button>
     <div id="player-options" hidden={!opened}>
-      <small>Local profile · This browser</small>
+      <div className="player-menu-status" data-account={cloud?'tracked':'local'}>
+        <strong>{cloud?'✓ Permanently tracked account':'Local browser account'}</strong>
+        <small>{cloud?'Signed in to cloud backup · campaign can be restored on another device.':'Saved on this device only · free play needs no wallet or sign-in.'}</small>
+        <small className="player-menu-chain">{anchor.mode==='confirmed'?'✓ Sepolia save confirmed':
+          anchor.mode==='queued'||anchor.mode==='pending'?'Sepolia save retained in browser · awaiting confirmation':
+          'Browser save retained · anchor to Sepolia from $SCUPH'}</small>
+      </div>
+      <button className="player-menu-scuph" onClick={()=>go('token')}>🪙 $SCUPH &amp; save backup</button>
+      <div className="player-menu-sep">Profile</div>
       <button onClick={()=>go('empire','house-title')}>{house?'Edit house name':'Name your house'}</button>
       <button onClick={()=>go('characters')}>Switch rider</button>
       <button onClick={()=>go('locker')}>Gear locker</button>
       <button onClick={()=>go('career')}>My career</button>
-      {onlineRanks&&<button onClick={()=>go('empire','empire-account')}>Account &amp; cloud backup</button>}
+      {onlineRanks&&<button className="player-menu-account" onClick={()=>go('empire','empire-account')}>{cloud?'Cloud account & backup':'Create a permanent account'}</button>}
+      <div className="player-menu-sep">Settings</div>
       <button onClick={onToggleSound}>{muted?'Turn sound on':'Turn sound off'}</button>
     </div>
   </div>

@@ -3,7 +3,7 @@
 import { scenery, contactBurst } from './routeScenery.js'
 import { resizePixelCanvas } from './pixelCanvas.js'
 
-export function rideRenderer(canvas, {market,night, gaps, paws, fences, opening, length, lift, rider, hatLayers}) {
+export function rideRenderer(canvas, {market,night, gaps, paws, fences, opening, length, lift, rider, hatLayers, speed=6, clearance=.7}) {
   const terrain=scenery(market), motion=window.matchMedia('(prefers-reduced-motion: reduce)')
   const g=canvas.getContext('2d',{alpha:false}), sky=document.createElement('canvas')
   const bg=sky.getContext('2d')
@@ -12,6 +12,7 @@ export function rideRenderer(canvas, {market,night, gaps, paws, fences, opening,
   function poly(c,ink,...v){c.fillStyle=ink;c.beginPath();c.moveTo(v[0],v[1]);for(let i=2;i<v.length;i+=2)c.lineTo(v[i],v[i+1]);c.closePath();c.fill()}
   function stroke(c,ink,width,...v){c.strokeStyle=ink;c.lineWidth=width;c.beginPath();c.moveTo(v[0],v[1]);for(let i=2;i<v.length;i+=2)c.lineTo(v[i],v[i+1]);c.stroke()}
   function oval(c,ink,x,y,rx,ry){c.fillStyle=ink;c.beginPath();c.ellipse(x,y,rx,ry,0,0,Math.PI*2);c.fill()}
+  const sAt=(p,w,h)=>Math.min(w,h)/220*(.08+.92*p)
   function pine(c,x,y,size,ink){
     c.save();c.translate(x,y);c.scale(size,size)
     poly(c,ink,-.04,0,.04,0,.04,-.16,.33,-.12,.16,-.37,.25,-.32,.11,-.6,.18,-.55,0,-1,-.15,-.56,-.1,-.59,-.24,-.34,-.16,-.38,-.32,-.15,-.04,-.17)
@@ -58,6 +59,15 @@ export function rideRenderer(canvas, {market,night, gaps, paws, fences, opening,
   gaps.forEach((at,i)=>props.push({at,side:paws[i],kind:'gap'}))
   props.push({at:length,side:1,kind:'client'})
   props.sort((a,b)=>b.at-a.at)
+  function critter(x,y,s,t,client){
+    const bob=client?Math.abs(Math.sin(t*7)):Math.abs(Math.sin(t*4+x))*.4
+    g.save();g.translate(x,y-bob*s);g.scale(s,s)
+    poly(g,'#2b2230',-4,0,-4,-9,-2,-12,2,-12,4,-9,4,0)
+    poly(g,'#f0d39a',-4,-8,-6,-13,-2,-10,2,-10,6,-13,4,-8)
+    g.fillStyle='#2b2230';g.fillRect(-2,-8,1.5,1.5);g.fillRect(1,-8,1.5,1.5)
+    if(client){g.fillStyle='#ffd35a';g.fillRect(-1,-6,2,2)}
+    g.restore()
+  }
   function cabin(x,y,s,client){
     g.save();g.translate(x,y);g.scale(s,s)
     const wall=night?'#7d7d9c':'#efd5a5'
@@ -123,6 +133,41 @@ export function rideRenderer(canvas, {market,night, gaps, paws, fences, opening,
       const gx=point(p,sign*(1.15+(i*17%59)/37))
       stroke(g,night?'#72937726':'#b7bf8e60',Math.max(.5,p*1.4),gx,yy,gx+p*3,yy-p*4)
     }
+    // Lane guide + jump-timing cue: makes the next move readable at phone size.
+    // Purely visual; contacts and scoring stay in RouteGame.
+    const nextGap=gaps.findIndex(at=>at>=r.distance)
+    const nextFence=fences.findIndex(f=>f.at>=r.distance)
+    const gapZ=nextGap>=0?gaps[nextGap]-r.distance:Infinity
+    const fenceZ=nextFence>=0?fences[nextFence].at-r.distance:Infinity
+    const fenceFirst=fenceZ<gapZ
+    const cueZ=fenceFirst?fenceZ:gapZ
+    if(cueZ<11){
+      const p=(1-cueZ/30)**2, cy=y(p), cx=center(p), pulse=.65+.35*Math.sin(r.t*9)
+      if(fenceFirst){
+        const f=fences[nextFence]
+        const laneAt=q=>cx+f.side*(opening+.16)*w*(.012+.248*q)
+        g.save();g.globalAlpha=.35+.45*pulse
+        for(let q=Math.max(.06,p);q<=.96;q+=.14){
+          const q2=Math.min(.99,q+.07)
+          stroke(g,'#84f000',Math.max(1.5,q*w*.008),laneAt(q),y(q),laneAt(q2),y(q2))
+        }
+        const ax=laneAt(Math.max(.08,p)), ay=y(Math.max(.08,p))-10*p
+        poly(g,'#84f000',ax+f.side*8*p,ay,ax-f.side*5*p,ay-6*p,ax-f.side*5*p,ay+6*p)
+        g.restore()
+      } else {
+        const lane=paws[nextGap], bx=cx+lane*w*(.012+.248*p), by=cy-19*sAt(p,w,h)
+        g.save();g.globalAlpha=.5+.5*pulse
+        oval(g,'#ffd35a55',bx,by,(7+4*pulse)*sAt(p,w,h),(7+4*pulse)*sAt(p,w,h))
+        stroke(g,'#ffe68c',Math.max(1.5,2.4*sAt(p,w,h)),bx-6*sAt(p,w,h),by+9*sAt(p,w,h),bx,by+15*sAt(p,w,h),bx+6*sAt(p,w,h),by+9*sAt(p,w,h))
+        g.restore()
+        const eta=gapZ/speed
+        if(eta>0 && lift(eta)>=clearance){
+          g.save();g.globalAlpha=.5+.5*pulse
+          stroke(g,'#ffe68c',Math.max(2,w*.008),cx-road(p)*.82,cy+2,cx+road(p)*.82,cy+2)
+          g.restore()
+        }
+      }
+    }
     for(const o of props){
       const z=o.at-r.distance;if(z<-.9||z>30)continue
       const t=1-z/30,p=t*t, cy=y(p),cx=center(p), rw=road(p), s=Math.min(w,h)/220*(.08+.92*p)
@@ -135,7 +180,10 @@ export function rideRenderer(canvas, {market,night, gaps, paws, fences, opening,
         }
         stroke(g,'#524e42',2.1*s,x,cy,x,cy-61*s,x-o.side*9*s,cy-63*s)
         oval(g,'#ffe2a6',x-o.side*9*s,cy-62*s,3*s,1.5*s)
-      }else if(o.kind==='cabin'||o.kind==='client')cabin(x,cy,s*1.45,o.kind==='client')
+      }else if(o.kind==='cabin'||o.kind==='client'){
+        cabin(x,cy,s*1.45,o.kind==='client')
+        if(o.kind==='client'||terrain.hash(o.at,17)>.55)critter(x-o.side*32*s,cy,s*1.1,r.t,o.kind==='client')
+      }
       else if(o.kind==='fence'){
         const left=cx-o.side*rw,end=cx+o.side*opening*w*(.012+.248*p), top=cy-12*s
         for(const px of [left,end])stroke(g,'#313638',2.4*s,px,cy,px,top-2*s)
@@ -156,9 +204,35 @@ export function rideRenderer(canvas, {market,night, gaps, paws, fences, opening,
         for(let i=-1;i<=1;i++)oval(g,'#67502f',bx+i*1.35*s,by-(i===0?1.8:1)*s,.56*s,.75*s)
       }
     }
+    // Finish gate bunting — the customer's gate becomes visible as you close in.
+    const finZ=length-r.distance
+    if(finZ>0&&finZ<26){
+      const p=(1-finZ/30)**2, cy=y(p), cx=center(p), rw=road(p), s=sAt(p,w,h)
+      stroke(g,'#46354d',2.4*s,cx-rw,cy,cx-rw,cy-54*s,cx+rw,cy-54*s,cx+rw,cy)
+      for(let i=0;i<9;i++){
+        const u=i/8, bx=cx-rw+2*rw*u, by=cy-54*s+Math.sin(u*Math.PI)*6*s
+        poly(g,i%2?'#ffc53d':'#84f000',bx-4*s,by,bx+4*s,by,bx,by+9*s)
+      }
+    }
     // Pedals stay animated independently of the drawn rider.
     const j=lift(r.t-r.jump),rx=w*(.5+.26*r.x),scale=Math.min(w*.0028,h*.0025,1.8)
-    if(r.t<r.assistUntil && !motion.matches){
+    const air=Math.min(1,j), boosting=r.t<r.assistUntil
+    if(!motion.matches && (boosting || r.chain>=6)){
+      for(let i=0;i<(boosting?8:4);i++){
+        const side=i%2?1:-1, px=side*w*(.06+(i*37)%23)/100
+        stroke(g,boosting?'#c5fff488':'#ffd35a55',Math.max(1,scale*(boosting?2:1)),px,h*(.22+(i*17)%48)/100,px+side*scale*6,h*(.22+(i*17)%48)/100+scale*14)
+      }
+    }
+    const landAge=r.t-(r.landTime??-10)
+    if(!motion.matches && landAge>=0 && landAge<.42){
+      const a=1-landAge/.42
+      for(const side of [-1,1])for(let i=0;i<3;i++){
+        g.save();g.globalAlpha=a*.7
+        oval(g,night?'#8c9ab0':'#ebd7b3',rx+side*(8+i*9+landAge*45)*scale,foot-scale*(3+i*4),scale*(3+landAge*14),scale*(2+landAge*5))
+        g.restore()
+      }
+    }
+    if(boosting && !motion.matches){
       for(const side of [-1,1]){
         for(let i=0;i<8;i++){
           const p=((r.distance*.11+i*.137)%1)
@@ -171,7 +245,7 @@ export function rideRenderer(canvas, {market,night, gaps, paws, fences, opening,
     }
     oval(g,'#24303380',rx,foot,18*scale,4*scale)
     g.save();g.translate(rx,foot-j*44*scale);g.scale(scale,scale)
-    if(!motion.matches)g.rotate(r.lean*.14)
+    if(!motion.matches)g.rotate(r.lean*.14-air*.20)
     const pedal=Math.sin(r.t*11)*4
     oval(g,'#212b2d',0,-12,4,14);stroke(g,'#99aaa1',1,0,-23,0,0)
     stroke(g,'#d9ad68',2,-8,-26,0,-8,9,-28,-8,-26)

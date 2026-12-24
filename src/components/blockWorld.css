@@ -99,3 +99,22 @@
 .mow-board .trim{animation:clip-grass .2s ease-out}.mow-pad button:active,.ride-controls button:active{transform:translateY(2px);filter:brightness(1.16)}
 @keyframes clip-grass{from{box-shadow:inset 0 0 0 4px #84F000}to{box-shadow:inset 0 0 0 0 transparent}}
 @media(prefers-reduced-motion:reduce){.mow-board .trim,.pixel-hero-frame{animation:none}}
+/* Bike feel: readable streak heat + thumb-friendly mobile controls. */
+.ride-streak{position:absolute;z-index:10;top:38px;left:8px;right:8px;height:14px;background:#1A1712cc;border:1px solid #FFC53D66;overflow:hidden;pointer-events:none}
+.ride-streak-fill{display:block;height:100%;background:linear-gradient(90deg,#84F000,#FFC53D);transition:width .12s linear}
+.ride-streak i{position:absolute;inset:0;font:800 9px ui-monospace,monospace;letter-spacing:.09em;color:#FFF1D2;text-shadow:1px 1px #101010;font-style:normal;display:grid;place-items:center}
+.ride-game.is-boosted .ride-viewport{box-shadow:inset 0 0 36px #35f9df66}
+.ride-game.is-hot .ride-viewport{box-shadow:inset 0 0 28px #ffc53d55}
+.ride-controls .ride-boost{background:#2A4a4a;color:#c5fff4;border-color:#35f9df;font:800 11px system-ui,sans-serif}
+.ride-controls .ride-jump{font-weight:900}
+@media (max-width:560px){
+  .ride-game .ride-controls{display:grid;grid-template-columns:repeat(3,1fr);grid-template-areas:"boost boost boost" "left jump right";bottom:4px;gap:5px;padding:0 6px}
+  .ride-game .ride-controls button{padding:4px;min-width:0;line-height:1.1}
+  .ride-game .ride-controls .ride-boost{grid-area:boost;justify-self:center;width:min(100%,190px);min-height:32px;font-size:11px;touch-action:manipulation}
+  .ride-game .ride-controls .ride-steer-left{grid-area:left}
+  .ride-game .ride-controls .ride-jump{grid-area:jump;min-height:62px;font-size:15px;touch-action:manipulation}
+  .ride-game .ride-controls .ride-steer-right{grid-area:right}
+  .ride-game .ride-controls .ride-steer{min-height:62px;font-size:24px;touch-action:none;user-select:none}
+  .ride-game .ride-streak{top:34px;height:12px}
+  .ride-game.urgent .ride-viewport{box-shadow:inset 0 0 20px #b51e3255}
+}

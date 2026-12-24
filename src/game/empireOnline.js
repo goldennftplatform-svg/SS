@@ -10,6 +10,7 @@ export function empireAccount() {
 
 function store(account) {
   localStorage.setItem(ACCOUNT_KEY,JSON.stringify(account))
+  window.dispatchEvent(new Event('safari-account'))
   return account
 }
 
@@ -31,7 +32,10 @@ export async function empireSignIn(email,password,signup) {
   return Boolean(response.access_token)
 }
 
-export function empireSignOut() { localStorage.removeItem(ACCOUNT_KEY) }
+export function empireSignOut() {
+  localStorage.removeItem(ACCOUNT_KEY)
+  window.dispatchEvent(new Event('safari-account'))
+}
 export async function empireProfile(args={}) {
   return ranksRequest('/rest/v1/rpc/empire_profile',await token(),args)
 }

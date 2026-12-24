@@ -20,6 +20,11 @@ const MIRRORED_SHORTCUT_FENCES = SHORTCUT_FENCES.map(fence => ({ ...fence, side:
 const lift = t => t > 0 && t < .95 ? 4 * (t/.95) * (1-t/.95) : 0
 const clamp = v => Math.max(-1, Math.min(1,v))
 const serviceDelay = (mistakes, shortcut) => Math.min(4, shortcut ? 2*mistakes-3 : mistakes)
+const haptic = pattern => {
+  try {
+    if (navigator.vibrate && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) navigator.vibrate(pattern)
+  } catch {}
+}
 
 export default function RouteGame({ market, cityId=0, characterId, gear, gearMarks, urgency, upgrades, level, record, trial=false, chooseRoute=false, onFinish, onQuit }) {
   const char = characterById(characterId)
@@ -32,7 +37,7 @@ export default function RouteGame({ market, cityId=0, characterId, gear, gearMar
   const clearance = (urgency ? .82 : .70) + (trial ? .07 : 0) + (shortcut ? .16 : 0)
   const fences = shortcut ? (cityId % 2 ? MIRRORED_SHORTCUT_FENCES : SHORTCUT_FENCES) : (cityId % 2 ? MIRRORED_FENCES : FENCES)
   const paws = cityId % 2 ? MIRRORED_PAWS : PAWS
-  const run = useRef({ distance:0, x:0, t:0, jump:-10, gaps:0, badges:0, mistakes:0, gapIndex:0, coneIndex:0, message:'',cells:2,assistUntil:0,bonus:0,chain:0,bestChain:0,skims:0,lean:0 }).current
+  const run = useRef({ distance:0, x:0, t:0, jump:-10, gaps:0, badges:0, mistakes:0, gapIndex:0, coneIndex:0, message:'',cells:2,assistUntil:0,bonus:0,chain:0,bestChain:0,skims:0,lean:0,landTime:-10,district:0,heat:0 }).current
   const assist=()=>{
     if(!started || !run.cells || run.t<run.assistUntil)return
     run.cells--
@@ -52,17 +57,17 @@ export default function RouteGame({ market, cityId=0, characterId, gear, gearMar
       outline:index===0&&gearGrade(hatMarks).level>=3?colors[0]:null}))
     const rider=new Image()
     rider.src=char.portrait
-    const draw=rideRenderer(canvas.current,{market,night:urgency,gaps,paws,fences,opening,length,lift,hatLayers,rider})
+    const draw=rideRenderer(canvas.current,{market,night:urgency,gaps,paws,fences,opening,length,lift,hatLayers,rider,speed,clearance})
     rider.onload=()=>draw(run)
     painter.current=draw;draw(run)
     const observer=new ResizeObserver(()=>draw(run));observer.observe(canvas.current)
     return ()=>{rider.onload=null;observer.disconnect();painter.current=null}
-  },[run,urgency,opening,char,market,paws,fences,gaps,length,hat,hatMarks])
+  },[run,urgency,opening,clearance,speed,char,market,paws,fences,gaps,length,hat,hatMarks])
   const finish = useRef(onFinish); finish.current = onFinish
   const hop = () => {
     if(!started)return
-    if(run.t-run.jump>=1.15)run.jump=run.t
-    else if(run.t-run.jump>=1.01)run.hopQueued=true
+    if(run.t-run.jump>=1.15){run.jump=run.t;haptic(12)}
+    else if(run.t-run.jump>=.86)run.hopQueued=true
   }
   const steerSwipe = direction => {
     if (!started) return
@@ -72,18 +77,23 @@ export default function RouteGame({ market, cityId=0, characterId, gear, gearMar
   const beginSwipe = event => {
     if (event.target.closest('button') || !event.isPrimary) return
     event.currentTarget.setPointerCapture(event.pointerId)
-    swipe.current = { x: event.clientX, y: event.clientY }
+    swipe.current = { x: event.clientX, y: event.clientY, moved:false }
   }
   const moveSwipe = event => {
     if (!swipe.current || !event.isPrimary) return
     const dx = event.clientX - swipe.current.x
     const dy = event.clientY - swipe.current.y
-    if (Math.max(Math.abs(dx), Math.abs(dy)) < 28) return
+    if (Math.max(Math.abs(dx), Math.abs(dy)) < 24) return
+    swipe.current.moved = true
     swipe.current = null
-    if (Math.abs(dx) > Math.abs(dy)) steerSwipe(dx < 0 ? 'left' : 'right')
+    if (Math.abs(dx) > Math.abs(dy)) { steerSwipe(dx < 0 ? 'left' : 'right'); haptic(10) }
     else if (dy < 0) hop()
   }
-  const endSwipe = () => { swipe.current = null }
+  const endSwipe = () => {
+    // Quick tap anywhere on the road jumps — the most natural one-thumb move on mobile.
+    if (swipe.current && !swipe.current.moved) hop()
+    swipe.current = null
+  }
   useEffect(() => {
     if (!started) return
     const key = (e, down) => {
@@ -103,8 +113,11 @@ export default function RouteGame({ market, cityId=0, characterId, gear, gearMar
       if(charged){
         run.cells++
         run.bonus+=25
+        audio.combo(Math.min(3,Math.ceil(run.chain/3)))
         audio.phase()
-      } else if(points) audio.coin()
+        haptic([12,18,20])
+      } else if(points>=75){ audio.coin(); haptic(16) }
+      else if(points) { audio.coin(); haptic(8) }
       else audio.tap()
       run.message=`${label}${charged?' · +1 boost':''}${points || charged?` · +${points+(charged?25:0)} pts`:''}`
       run.messageUntil=run.t+(charged?1:.62)
@@ -126,6 +139,16 @@ export default function RouteGame({ market, cityId=0, characterId, gear, gearMar
       const boosted=run.t<run.assistUntil
       run.distance+=dt*speed*(boosted?1.38:1)
       const height=lift(run.t-run.jump)
+      const wasAir=run.wasAir||false
+      if(height===0&&wasAir){run.landTime=run.t;run.wasAir=false}
+      else if(height>0)run.wasAir=true
+      const district=Math.min(2,Math.floor(run.distance/length*3))
+      if(district!==run.district && run.messageUntil<=run.t){
+        run.district=district
+        run.message=`✦ ${['Gardens Path','Marble Steps','Olympus View'][district]}`
+        run.messageUntil=run.t+1.1
+        audio.blip(1.3)
+      }
       if (run.distance>=gaps[run.gapIndex]) {
         const lane=paws[run.gapIndex++]
         if (height>=clearance) {
@@ -133,8 +156,8 @@ export default function RouteGame({ market, cityId=0, characterId, gear, gearMar
           const paw=height>.80 && Math.abs(lane-run.x)<.24
           if (paw) run.badges++
           if(boosted)run.bonus+=25
-          clearObstacle(paw?'Brass paw':'Gap clear',75+(paw?50:0)+(boosted?25:0))
-        } else { run.chain=0; run.mistakes++; run.message=`HIT: road gap #${run.gapIndex} · ${height===0?'wheels on ground':'jump too low'}`; run.hitUntil=run.t+.45; audio.hurt() }
+          clearObstacle(paw?'🐾 Brass paw':'Gap clear',75+(paw?50:0)+(boosted?25:0))
+        } else { run.chain=0; run.mistakes++; run.message=`HIT: road gap #${run.gapIndex} · ${height===0?'wheels on ground':'jump too low'}`; run.hitUntil=run.t+.45; audio.hurt(); haptic([45,25,45]) }
         run.messageUntil=run.t+1.1
         run.fx={time:run.t,lane:run.x,height,kind:height<clearance?'hit':height>.80&&Math.abs(lane-run.x)<.24?'paw':'clear'}
       }
@@ -149,7 +172,7 @@ export default function RouteGame({ market, cityId=0, characterId, gear, gearMar
           run.messageUntil=run.t+1.25
           run.hitUntil=run.t+.45
           run.fx={time:run.t,lane:run.x,height,kind:'hit'}
-          audio.hurt()
+          audio.hurt(); haptic([45,25,45])
         } else if(margin<.14) {
           run.skims++
           run.bonus+=15
@@ -158,6 +181,7 @@ export default function RouteGame({ market, cityId=0, characterId, gear, gearMar
         } else clearObstacle('Clean pass',0)
       }
       if (run.distance>=length) {
+        audio.fanfare(); haptic([20,20,40])
         finish.current({ points:run.gaps*75+run.badges*50+run.bonus, gaps:run.gaps, badges:run.badges,
           bestChain:run.bestChain, skims:run.skims, mistakes:run.mistakes, shortcut, delay:serviceDelay(run.mistakes,shortcut) })
       } else {
@@ -179,8 +203,10 @@ export default function RouteGame({ market, cityId=0, characterId, gear, gearMar
   const district=Math.min(2,Math.floor(run.distance/length*3))
   const clockDelay=serviceDelay(run.mistakes,shortcut)
   const realm = getRealmForCity(cityId)?.bgClass || (urgency?"realm-midnight-kingdom":"realm-gardens-olympus")
-  return <div className={`ride-game block-${district} realm-bg ${realm} ${urgency?'urgent':''}`}><div className="realm-overlay" aria-hidden="true"/>
+  const heat=Math.min(9,run.chain)
+  return <div className={`ride-game block-${district} realm-bg ${realm} ${urgency?'urgent':''} ${boostLeft?'is-boosted':''} ${heat>=6?'is-hot':''}`}><div className="realm-overlay" aria-hidden="true"/>
     <div className="ride-hud"><button className="hud-quit" onClick={onQuit}>← Map</button><strong>{market}</strong><span className="ride-hud-right">{started?`${Math.round(speed*3.6*(boostLeft?1.38:1))} km/h · ${run.chain}/9 clean`:'⚡ eBike'}</span></div>
+    {started && <div className="ride-streak" aria-hidden="true"><span className="ride-streak-fill" style={{width:`${heat/9*100}%`}}/><i>{heat>=6?'🔥 ON FIRE':heat>=3?'⚡ STREAK':'CLEAN CHAIN'}</i></div>}
     <div className="ride-minimap"><div className="ride-mini-track">
       <i className="ride-mini-fill" style={{width:progress(run.distance)}}/>
       {gaps.map(at=><span key={at} className="ride-mini-house" style={{left:progress(at)}}>∧</span>)}
@@ -188,15 +214,15 @@ export default function RouteGame({ market, cityId=0, characterId, gear, gearMar
     </div></div>
     <div className="stop-order"><small>{trial?'OLYMPUS TRIAL':shortcut?'RIDGE SHORTCUT':'SCŪPH DISPATCH'} · LEG 1/2 · {['Gardens Path','Marble Steps','Olympus View'][district]}</small>
       <strong>{!started?(chooseRoute?'Choose your route to the customer.':'Read the barricades. Time your jumps.'):steerNext?`Fence ahead · stay ${fence.side>0?'RIGHT ▶':'◀ LEFT'}`:jumpNow?'Jump now!':gap?`Gap ahead · bonus paw ${side}`:'Customer’s gate ahead'}{!started && record>0 && ` · Best ${record}`}</strong>
-       <span>{!started?'Steer ← → · Jump ↑ swipe or Space · Boost Shift · 3 clean = +1 boost · Skim gold edges for +15':`Next: ${Math.ceil(Math.max(0,(steerNext?fence.at:gap??length)-run.distance))} m · ${run.gaps*75+run.badges*50+run.bonus} pts · Service clock ${clockDelay>0?'−':'+'}${Math.abs(clockDelay)}s`}</span></div>
+       <span>{!started?'Tap road to jump · swipe ← → to steer · Boost Shift · 3 clean = +1 boost · Skim gold edges for +15':`Next: ${Math.ceil(Math.max(0,(steerNext?fence.at:gap??length)-run.distance))} m · ${run.gaps*75+run.badges*50+run.bonus} pts · Service clock ${clockDelay>0?'−':'+'}${Math.abs(clockDelay)}s`}</span></div>
      <div className="ride-viewport" onPointerDown={beginSwipe} onPointerMove={moveSwipe} onPointerUp={endSwipe} onPointerCancel={endSwipe}><canvas className="courier-scene" ref={canvas} aria-label="South Sound bike ride. Follow dispatch cues to steer and jump."/>
       {run.messageUntil>run.t&&<div className="ride-banner">{run.message}</div>}
       <div className="ride-controls">{!started?chooseRoute?<div className="dispatch-options">
-        <button onClick={()=>start(true)}><strong>🚲 Main road →</strong><small>Wider openings · standard service clock</small></button>
-        <button onClick={()=>{setShortcut(true);start(true)}}><strong>⚡ Ridge shortcut →</strong><small>Tighter jumps · +3s clean · saves ${SHORTCUT_SAVINGS} travel · ${SHORTCUT_REPAIR} repair per hit</small></button>
-      </div>:<button className="ride-scoop" onClick={()=>start(true)}>🚲 Ride to {market} →</button>:<>
-        <button onClick={assist} disabled={!run.cells || run.t<run.assistUntil}>⚡ {run.t<run.assistUntil?'Boosting':`Boost ×${run.cells}`}</button>
-        {['left','jump','right'].map(dir=>dir==='jump'?<button key={dir} className={`ride-jump ${jumpNow?'lit':''}`} onClick={hop}>↑ Jump</button>:<button key={dir} aria-label={`Steer ${dir}`} onPointerDown={e=>{e.currentTarget.setPointerCapture(e.pointerId);keys.current['arrow'+dir]=true}} onLostPointerCapture={()=>{keys.current['arrow'+dir]=false}}>{dir==='left'?'◀':'▶'}</button>)}
+        <button onClick={()=>{audio.scoop();haptic(15);start(true)}}><strong>🚲 Main road →</strong><small>Wider openings · standard service clock</small></button>
+        <button onClick={()=>{audio.scoop();haptic(15);setShortcut(true);start(true)}}><strong>⚡ Ridge shortcut →</strong><small>Tighter jumps · +3s clean · saves ${SHORTCUT_SAVINGS} travel · ${SHORTCUT_REPAIR} repair per hit</small></button>
+      </div>:<button className="ride-scoop" onClick={()=>{audio.scoop();haptic(15);start(true)}}>🚲 Ride to {market} →</button>:<>
+        <button className="ride-boost" onClick={assist} disabled={!run.cells || run.t<run.assistUntil}>⚡ {run.t<run.assistUntil?'Boosting':`Boost ×${run.cells}`}</button>
+        {['left','jump','right'].map(dir=>dir==='jump'?<button key={dir} className={`ride-jump ${jumpNow?'lit':''}`} onClick={hop}>↑ Jump</button>:<button key={dir} className={`ride-steer ride-steer-${dir}`} aria-label={`Steer ${dir}`} onPointerDown={e=>{e.currentTarget.setPointerCapture(e.pointerId);keys.current['arrow'+dir]=true;haptic(8)}} onPointerUp={()=>{keys.current['arrow'+dir]=false}} onPointerCancel={()=>{keys.current['arrow'+dir]=false}} onLostPointerCapture={()=>{keys.current['arrow'+dir]=false}}>{dir==='left'?'◀':'▶'}</button>)}
       </>}</div>
     </div>
   </div>
