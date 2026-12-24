@@ -1,19 +1,13 @@
 import { test, expect } from '@playwright/test'
-import fs from 'node:fs'
-import { createHash } from 'node:crypto'
-import { Interface } from '../mint/node_modules/ethers/lib.esm/index.js'
+import fixture from './fixtures/save-anchor.json' with { type: 'json' }
 
-const abi = JSON.parse(fs.readFileSync(new URL('../mint/sepolia-save-registry.json', import.meta.url), 'utf8')).abi
-const iface = new Interface(abi)
-const PLAYER = '0x1111111111111111111111111111111111111111'
+const { player: PLAYER, blob: BLOB, saveHash: SAVE_HASH, logData: LOG_DATA } = fixture
 const TX = '0x' + 'ab'.repeat(32)
 const TOPIC = '0xdd2f0979b7d791ab927e0be525020f923d8e7ec3a30c09e36efb91c3cc551490'
-const BLOB = '0x00' + Buffer.from(JSON.stringify({ level: 9, coins: 999, rev: 3 })).toString('hex')
-const SAVE_HASH = '0x' + createHash('sha256').update(Buffer.from(BLOB.slice(2), 'hex')).digest('hex')
-const LOG_DATA = iface.encodeEventLog(iface.getEvent('SavedBytes'), [PLAYER, SAVE_HASH, BLOB, 1, 1, 1798100676]).data
+const CONTRACT = '0x710e683AfF733f38a58a65CB1CC84Bb869CaEec1'
 
 test('browser retains a compressed save outbox and confirms it through a wallet', async ({ page }) => {
-  await page.addInitScript(({ player, tx, topic, logData }) => {
+  await page.addInitScript(({ player, tx, topic, logData, contract }) => {
     localStorage.setItem('scuph-rider-v1', JSON.stringify({ name: 'Cedar Fox' }))
     localStorage.setItem('scuph-safari-save-v1', JSON.stringify({
       level: 4, coins: 478, dialogueSeen: ['intro', 'dispatch'],
@@ -26,12 +20,12 @@ test('browser retains a compressed save outbox and confirms it through a wallet'
         if (method === 'eth_signTypedData_v4') return '0x' + 'cd'.repeat(65)
         if (method === 'eth_sendTransaction') { window.__sent.push(params[0]); return tx }
         if (method === 'eth_getTransactionReceipt') return { status: '0x1', logs: [
-          { address: '0x710e683AfF733f38a58a65CB1CC84Bb869CaEec1', topics: [topic], data: logData },
+          { address: contract, topics: [topic], data: logData },
         ] }
         throw Error('unexpected method ' + method)
       },
     }
-  }, { player: PLAYER, tx: TX, topic: TOPIC, logData: LOG_DATA })
+  }, { player: PLAYER, tx: TX, topic: TOPIC, logData: LOG_DATA, contract: CONTRACT })
 
   await page.route('**/*', async route => {
     if (route.request().url().includes('sepolia.drpc.org')) {
@@ -39,8 +33,7 @@ test('browser retains a compressed save outbox and confirms it through a wallet'
       if (req.method === 'eth_getTransactionReceipt') {
         return route.fulfill({ status: 200, contentType: 'application/json',
           body: JSON.stringify({ jsonrpc: '2.0', id: 1, result: { status: '0x1',
-            logs: [{ address: '0x710e683AfF733f38a58a65CB1CC84Bb869CaEec1',
-              topics: [TOPIC], data: LOG_DATA }] } }) })
+            logs: [{ address: CONTRACT, topics: [TOPIC], data: LOG_DATA }] } }) })
       }
     }
     return route.continue()
