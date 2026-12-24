@@ -52,7 +52,7 @@ export default function SaveAnchorPanel({ save, onRestore }) {
   })
 
   const label = {
-    local: 'Local browser save', queued: 'Saved in browser · awaiting Sepolia',
+    local: 'Local browser save', queued: 'Saved in browser · Sepolia snapshot ready',
     pending: 'Submitted to Sepolia · confirming', confirmed: '✓ Confirmed on Sepolia',
     mismatch: 'Local save is newer than Sepolia',
   }[status.mode]
@@ -60,15 +60,17 @@ export default function SaveAnchorPanel({ save, onRestore }) {
   return <section className="panel-card save-anchor-panel" aria-labelledby="save-anchor-title">
     <div className="eyebrow">Free play · permanent save</div>
     <h3 id="save-anchor-title">Keep your campaign forever</h3>
-    <p className="small">Playing is always free with no wallet or login. Your browser keeps a compressed copy of every save; opt in to anchor its hash and full bytes on Sepolia so it can be recovered on any device.</p>
+    <p className="small">Playing is always free with no wallet or login. Your browser keeps a compressed copy of every save; snapshots to Sepolia are coalesced by progression milestone with a cooldown and daily cap, so playing again in the same browser never spams the testnet. Anchoring stores the full compressed campaign for recovery on any device.</p>
     <div className="save-anchor-status" data-mode={status.mode}>
       <strong>{label}</strong>
       <small>{contract ? `Registry ${short(contract)} · Sepolia` : 'Registry not configured'}
-        {player && ` · Wallet ${short(player)}`}{status.txHash && ` · Tx ${short(status.txHash)}`}</small>
-      {status.mode === 'mismatch' && <small>Anchor your latest browser save to bring Sepolia up to date.</small>}
+        {player && ` · Wallet ${short(player)}`}{status.txHash && ` · Tx ${short(status.txHash)}`}
+        {status.snapshotCount > 0 && ` · ${status.snapshotCount} Sepolia snapshot${status.snapshotCount === 1 ? '' : 's'}`}</small>
+      {status.mode === 'mismatch' && <small>One snapshot brings Sepolia up to date; all saves since are included.</small>}
     </div>
     <div className="save-anchor-actions">
-      {(status.mode === 'local' || status.mode === 'mismatch' || status.mode === 'queued') &&
+      {(status.mode === 'local' || status.mode === 'mismatch' || status.mode === 'queued' ||
+        (status.mode === 'confirmed' && status.milestoneAnchored === false)) &&
         <button className="primary-btn" disabled={busy || !contract} onClick={anchor}>
           {status.mode === 'queued' ? 'Sign & confirm on Sepolia →' : 'Anchor save to Sepolia →'}
         </button>}

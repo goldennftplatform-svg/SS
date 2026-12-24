@@ -6,8 +6,12 @@ export const SAVE_KEY = 'scuph-safari-save-v1'
 export const OUTBOX_KEY = 'scuph-save-outbox-v1'
 export const ANCHOR_KEY = 'scuph-save-anchor-v1'
 export const ANCHOR_PLAYER_KEY = 'scuph-anchor-player-v1'
+export const LEDGER_KEY = 'scuph-save-anchor-ledger-v1'
 export const SAVED_BYTES_TOPIC = '0xdd2f0979b7d791ab927e0be525020f923d8e7ec3a30c09e36efb91c3cc551490'
 export const CHAIN_ID = 11155111
+// Anti-abuse throttle: one Sepolia snapshot per milestone, with a cooldown and daily cap.
+export const AUTO_ANCHOR_COOLDOWN_MS = 10 * 60 * 1000
+export const AUTO_ANCHOR_DAILY_CAP = 12
 
 const env = import.meta.env || {}
 const setEnv = (key, value) => { if (value) env[key] = value }
@@ -80,8 +84,54 @@ export function hexToBytes32(hex) {
 
 export function readAnchor() { return read(ANCHOR_KEY) }
 export function readOutbox() { return read(OUTBOX_KEY) }
+export function readAnchorLedger() { return read(LEDGER_KEY) || { milestones: {}, daily: {}, lastAutoAt: 0 } }
+export function writeAnchorLedger(ledger) { return write(LEDGER_KEY, ledger) }
 export function setAnchorPlayer(address) { return write(ANCHOR_PLAYER_KEY, address) }
 export function getAnchorPlayer() { return read(ANCHOR_PLAYER_KEY) }
+
+// Coarse progression fingerprint: routine replays in one browser keep the same
+// milestone, so one Sepolia snapshot covers an entire play session instead of
+// writing a transaction for every save revision.
+export function saveMilestone(save) {
+  const n = v => Math.max(0, Math.floor(Number(v) || 0))
+  const level = Math.max(1, n(save.level))
+  const coinsBucket = Math.floor(n(save.coins) / 500)
+  const runs = n(save.routesCompleted) + n(save.yardJobsCompleted)
+  const runsBucket = Math.floor(runs / 10)
+  const upgrades = Object.values(save.upgrades || {}).reduce((sum, v) => sum + n(v), 0)
+  return `lv${level}|c${coinsBucket}|r${runsBucket}|t${Object.keys(save.territories || {}).length}` +
+    `|a${(save.achievements || []).length}|u${upgrades}`
+}
+
+function dayKey(now) { return new Date(now).toISOString().slice(0, 10) }
+
+export function anchorSnapshotCount() {
+  const ledger = readAnchorLedger()
+  return Object.values(ledger.milestones || {}).filter(m => m?.status === 'confirmed').length
+}
+
+// Decides whether a background Sepolia snapshot is warranted. Anonymous players
+// never touch Sepolia; linked wallets are throttled by milestone, cooldown and
+// a daily cap so playing 4 times in one browser cannot spam the testnet.
+export function shouldAutoAnchor(save, { now = Date.now(),
+  cooldownMs = AUTO_ANCHOR_COOLDOWN_MS, dailyCap = AUTO_ANCHOR_DAILY_CAP } = {}) {
+  const player = getAnchorPlayer()
+  if (!player) return { eligible: false, reason: 'no-wallet' }
+  const milestone = saveMilestone(save)
+  const ledger = readAnchorLedger()
+  if (ledger.milestones?.[milestone]) return { eligible: false, reason: 'milestone-anchored', milestone }
+  if (now - (Number(ledger.lastAutoAt) || 0) < cooldownMs) return { eligible: false, reason: 'cooldown', milestone }
+  if ((Number(ledger.daily?.[dayKey(now)]) || 0) >= dailyCap) return { eligible: false, reason: 'daily-cap', milestone }
+  return { eligible: true, milestone, player }
+}
+
+function recordMilestone(ledger, milestone, status, txHash = null, now = Date.now()) {
+  const current = ledger.milestones?.[milestone]
+  if (current?.status === 'confirmed') return ledger
+  const next = { ...ledger, milestones: { ...(ledger.milestones || {}),
+    [milestone]: { status, txHash: txHash || current?.txHash || null, at: now } } }
+  return next
+}
 
 export function anchorDomain(contract = CONTRACT()) {
   return { name: 'SCUPH SAFARI Save Registry', version: '1', chainId: CHAIN_ID, verifyingContract: contract }
@@ -112,12 +162,15 @@ export async function signAnchor(params) {
   return provider.request({ method: 'eth_signTypedData_v4', params: [player, JSON.stringify(typedAnchorData({ ...params, player }))] })
 }
 
-// Queue a save for Sepolia confirmation. Does not touch the gameplay save.
-export async function queueSave(save, { player, contract = CONTRACT(), rpcUrl = RPC() } = {}) {
+// Queue a save for Sepolia confirmation. Strictly local: no RPC, no wallet, no
+// transaction. Repeated saves coalesce into a single pending outbox slot so a
+// whole play session becomes at most one Sepolia snapshot.
+export async function queueSave(save, { player = getAnchorPlayer(), contract = CONTRACT() } = {}) {
   if (!contract) throw Error('Save registry contract is not configured.')
   const canonicalHash = await sha256Hex(canonicalSave(save))
   const blobHex = await encodeSave(save)
   const saveHash = await sha256Hex(hexBytes(blobHex))
+  const milestone = saveMilestone(save)
   const confirmed = readAnchor()
   const pending = readOutbox()
   const samePlayer = a => !player || !a?.player || a.player.toLowerCase() === player.toLowerCase()
@@ -125,16 +178,45 @@ export async function queueSave(save, { player, contract = CONTRACT(), rpcUrl = 
     return { status: 'confirmed', ...confirmed }
   }
   if (pending?.canonicalHash === canonicalHash && samePlayer(pending)) return pending
-  const remoteNonce = player && rpcUrl
-    ? await readOnChainNonce({ player, contract, rpcUrl }).catch(() => 0) : 0
-  const nonce = Math.max(remoteNonce, Number(confirmed?.nonce) || 0, Number(pending?.nonce) || 0) + 1
   const entry = {
-    player, contract, chainId: CHAIN_ID, nonce,
-    saveHash, canonicalHash, blobHex,
+    player: player || pending?.player || confirmed?.player || null,
+    contract, chainId: CHAIN_ID,
+    // Keep one nonce for the whole coalesced outbox; flush reconciles with chain.
+    nonce: pending?.nonce
+      ? Math.max(Number(pending.nonce), Number(confirmed?.nonce) || 0)
+      : (Number(confirmed?.nonce) || 0) + 1,
+    saveHash, canonicalHash, blobHex, milestone,
     status: 'queued', queuedAt: Date.now(), txHash: null,
+    signature: pending?.canonicalHash === canonicalHash ? pending.signature : null,
   }
   write(OUTBOX_KEY, entry)
   return entry
+}
+
+// Background snapshot policy: always retain locally; only spend a Sepolia
+// transaction on a new progression milestone, respecting cooldown + daily cap.
+// Gasless hosting (relayerUrl) enables silent background submission; without a
+// relayer the coalesced snapshot waits for one explicit click in the $SCUPH panel
+// so gameplay never triggers an unexpected wallet prompt.
+export async function autoAnchor(save, { now = Date.now(), ...options } = {}) {
+  const queued = await queueSave(save, options)
+  if (queued?.status === 'confirmed') return { queued, submitted: false }
+  const config = { ...saveAnchorConfig(), ...options }
+  const policy = shouldAutoAnchor(save, { now, ...options })
+  if (!policy.eligible || (!config.relayerUrl && !options.autoSubmit)) {
+    return { queued, submitted: false, reason: policy.reason || 'awaiting-wallet' }
+  }
+  let ledger = readAnchorLedger()
+  ledger = recordMilestone(ledger, policy.milestone, 'queued', null, now)
+  ledger.lastAutoAt = now
+  ledger.daily = { ...(ledger.daily || {}), [dayKey(now)]: (Number(ledger.daily?.[dayKey(now)]) || 0) + 1 }
+  writeAnchorLedger(ledger)
+  try {
+    const confirmed = await flushOutbox({ ...config, now })
+    return { queued, submitted: true, confirmed }
+  } catch (err) {
+    return { queued, submitted: false, reason: err.message }
+  }
 }
 
 export async function readOnChainNonce({ player, contract = CONTRACT(), rpcUrl = RPC() }) {
@@ -157,22 +239,58 @@ async function rpcCall(rpcUrl, method, params) {
   return json.result
 }
 
-// Submits the queued entry through the sponsored relayer when configured, or
-// directly from a player's own wallet; then waits for the receipt before
-// promoting the outbox entry to a confirmed anchor.
-export async function flushOutbox({ relayerUrl = RELAYER(), rpcUrl = RPC() } = {}) {
+async function waitForConfirmation(pending, { rpcUrl = RPC(), now = Date.now() } = {}) {
+  if (!rpcUrl || !pending?.txHash) return pending
+  for (let i = 0; i < 20; i++) {
+    const receipt = await rpcCall(rpcUrl, 'eth_getTransactionReceipt', [pending.txHash])
+    if (receipt?.status === '0x1') {
+      const log = (receipt.logs || []).find(l => l.topics?.[0]?.toLowerCase() === SAVED_BYTES_TOPIC)
+      const data = (log?.data || '').replace(/^0x/, '')
+      const seq = data.length >= 256 ? parseInt(data.slice(3 * 64, 4 * 64), 16) : 1
+      const confirmed = {
+        player: pending.player, contract: pending.contract, chainId: CHAIN_ID,
+        saveHash: pending.saveHash, canonicalHash: pending.canonicalHash,
+        nonce: pending.nonce, seq, txHash: pending.txHash, confirmedAt: now,
+      }
+      write(ANCHOR_KEY, confirmed)
+      clear(OUTBOX_KEY)
+      if (pending.milestone) {
+        const ledger = recordMilestone(readAnchorLedger(), pending.milestone, 'confirmed', pending.txHash, now)
+        writeAnchorLedger(ledger)
+      }
+      return confirmed
+    }
+    await new Promise(r => setTimeout(r, 2000))
+  }
+  pending.status = 'pending'
+  write(OUTBOX_KEY, pending)
+  if (pending.milestone) {
+    writeAnchorLedger(recordMilestone(readAnchorLedger(), pending.milestone, 'submitted', pending.txHash, now))
+  }
+  return pending
+}
+
+// Submits the coalesced outbox entry at most once through the sponsored relayer
+// or the player's wallet, then waits for the receipt before promoting it to a
+// confirmed anchor. Already-submitted entries are only polled, never resent.
+export async function flushOutbox({ relayerUrl = RELAYER(), rpcUrl = RPC(), now = Date.now() } = {}) {
   let pending = readOutbox()
   if (!pending) return readAnchor()
+  if (pending.txHash || pending.status === 'submitted') {
+    return waitForConfirmation(pending, { rpcUrl, now })
+  }
   const provider = globalThis.ethereum
   if (!pending.player) {
     if (!provider?.request) throw Error('Connect an Ethereum wallet to anchor this campaign on Sepolia.')
     const accounts = await provider.request({ method: 'eth_requestAccounts' })
     if (!accounts?.[0]) throw Error('No Ethereum wallet account selected.')
     pending.player = accounts[0]
-    const remote = rpcUrl ? await readOnChainNonce({ player: pending.player, contract: pending.contract, rpcUrl }).catch(() => 0) : 0
-    if (pending.nonce <= remote) { pending.nonce = remote + 1; pending.signature = null }
-    write(OUTBOX_KEY, pending)
     setAnchorPlayer(accounts[0])
+  }
+  // Reconcile the nonce with Sepolia once per submission, not on every save.
+  if (rpcUrl) {
+    const remote = await readOnChainNonce({ player: pending.player, contract: pending.contract, rpcUrl }).catch(() => 0)
+    if (pending.nonce <= remote) { pending.nonce = remote + 1; pending.signature = null }
   }
   if (!pending.signature) {
     pending.signature = await signAnchor(pending)
@@ -190,8 +308,6 @@ export async function flushOutbox({ relayerUrl = RELAYER(), rpcUrl = RPC() } = {
     const result = await res.json()
     if (!res.ok) throw Error(result.error || 'Anchor relayer unavailable')
     pending.txHash = result.txHash
-    pending.status = 'submitted'
-    write(OUTBOX_KEY, pending)
   } else {
     if (!provider?.request) throw Error('Anchor relayer is not configured.')
     pending.txHash = await provider.request({
@@ -199,30 +315,13 @@ export async function flushOutbox({ relayerUrl = RELAYER(), rpcUrl = RPC() } = {
       params: [{ from: pending.player, to: pending.contract,
         data: encodeAnchorBytesCalldata(pending) }],
     })
-    pending.status = 'submitted'
-    write(OUTBOX_KEY, pending)
   }
-  if (!rpcUrl) return pending
-  for (let i = 0; i < 20; i++) {
-    const receipt = await rpcCall(rpcUrl, 'eth_getTransactionReceipt', [pending.txHash])
-    if (receipt?.status === '0x1') {
-      const log = (receipt.logs || []).find(l => l.topics?.[0]?.toLowerCase() === SAVED_BYTES_TOPIC)
-      const data = (log?.data || '').replace(/^0x/, '')
-      const seq = data.length >= 256 ? parseInt(data.slice(3 * 64, 4 * 64), 16) : 1
-      const confirmed = {
-        player: pending.player, contract: pending.contract, chainId: CHAIN_ID,
-        saveHash: pending.saveHash, canonicalHash: pending.canonicalHash,
-        nonce: pending.nonce, seq, txHash: pending.txHash, confirmedAt: Date.now(),
-      }
-      write(ANCHOR_KEY, confirmed)
-      clear(OUTBOX_KEY)
-      return confirmed
-    }
-    await new Promise(r => setTimeout(r, 2000))
-  }
-  pending.status = 'pending'
+  pending.status = 'submitted'
   write(OUTBOX_KEY, pending)
-  return pending
+  if (pending.milestone) {
+    writeAnchorLedger(recordMilestone(readAnchorLedger(), pending.milestone, 'submitted', pending.txHash, now))
+  }
+  return waitForConfirmation(pending, { rpcUrl, now })
 }
 
 // Minimal ABI encoding for anchorBytes(address,bytes,uint256,bytes).
@@ -248,17 +347,21 @@ export async function anchorStatus(save) {
   const pending = readOutbox()
   const confirmed = readAnchor()
   const canonicalHash = await sha256Hex(canonicalSave(save))
+  const milestone = saveMilestone(save)
+  const ledger = readAnchorLedger()
+  const shared = { milestone, snapshotCount: anchorSnapshotCount(),
+    milestoneAnchored: Boolean(ledger.milestones?.[milestone]) }
   if (pending) {
-    return { mode: pending.status === 'submitted' ? 'pending' : 'queued',
+    return { ...shared, mode: pending.status === 'submitted' ? 'pending' : 'queued',
       saveHash: pending.saveHash, canonicalHash: pending.canonicalHash,
       txHash: pending.txHash, nonce: pending.nonce,
       matchesCurrent: pending.canonicalHash === canonicalHash }
   }
   if (confirmed?.canonicalHash === canonicalHash || confirmed?.saveHash === canonicalHash) {
-    return { mode: 'confirmed', ...confirmed, matchesCurrent: true }
+    return { ...shared, mode: 'confirmed', ...confirmed, matchesCurrent: true }
   }
-  if (confirmed) return { mode: 'mismatch', ...confirmed, matchesCurrent: false }
-  return { mode: 'local', matchesCurrent: true }
+  if (confirmed) return { ...shared, mode: 'mismatch', ...confirmed, matchesCurrent: false }
+  return { ...shared, mode: 'local', matchesCurrent: true }
 }
 
 function decodeSavedLog(log) {

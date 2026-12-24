@@ -79,8 +79,10 @@ function PlayerMenu({active,save,setScreen,screen,muted,onToggleSound}){
         <strong>{cloud?'✓ Permanently tracked account':'Local browser account'}</strong>
         <small>{cloud?'Signed in to cloud backup · campaign can be restored on another device.':'Saved on this device only · free play needs no wallet or sign-in.'}</small>
         <small className="player-menu-chain">{anchor.mode==='confirmed'?'✓ Sepolia save confirmed':
-          anchor.mode==='queued'||anchor.mode==='pending'?'Sepolia save retained in browser · awaiting confirmation':
-          'Browser save retained · anchor to Sepolia from $SCUPH'}</small>
+          anchor.mode==='pending'?'Sepolia snapshot submitted · awaiting confirmation':
+          anchor.mode==='queued'?'Browser save retained · Sepolia snapshot ready from $SCUPH':
+          'Browser save retained · one Sepolia snapshot per milestone from $SCUPH'}
+          {anchor.snapshotCount>0?` · ${anchor.snapshotCount} on Sepolia`:''}</small>
       </div>
       <button className="player-menu-scuph" onClick={()=>go('token')}>🪙 $SCUPH &amp; save backup</button>
       <div className="player-menu-sep">Profile</div>

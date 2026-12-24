@@ -17,7 +17,7 @@ import AcademyScreen from './components/screens/AcademyScreen.jsx'
 import CommunityScreen from './components/screens/CommunityScreen.jsx'
 import FameScreen from './components/screens/FameScreen.jsx'
 import TokenScreen from './components/screens/TokenScreen.jsx'
-import { getAnchorPlayer, queueSave, saveAnchorConfig } from './game/saveAnchor.js'
+import { autoAnchor, getAnchorPlayer, saveAnchorConfig } from './game/saveAnchor.js'
 import CompanionPlay from './components/CompanionPlay.jsx'
 import CompanionFieldLog from './components/CompanionFieldLog.jsx'
 import { sharedCompanion } from './game/companionCards.js'
@@ -86,11 +86,16 @@ export default function App({bootTime}) {
 
   useEffect(() => audio.onChange(setMuted), [])
   useEffect(() => { audio.setLevel(save.level) }, [save.level])
-  // Browser retention outbox: every confirmed local save is compressed into
-  // localStorage until a Sepolia receipt confirms it (no wallet required to play).
+  // Browser retention outbox: every local save is compressed into localStorage
+  // right away, coalesced to one Sepolia snapshot per progression milestone
+  // (debounced, cooldown + daily capped) so repeat play never spams the testnet.
   useEffect(() => {
     if (!saveAnchorConfig().contract) return
-    queueSave(save, { player: getAnchorPlayer(), ...saveAnchorConfig() }).catch(err => console.warn('save outbox', err))
+    const timer = setTimeout(() => {
+      autoAnchor(save, { player: getAnchorPlayer(), ...saveAnchorConfig() })
+        .catch(err => console.warn('save outbox', err))
+    }, 600)
+    return () => clearTimeout(timer)
   }, [save.rev])
   useEffect(() => {
     const onStorage = (e) => {
