@@ -1,5 +1,5 @@
 import React, { useRef, useState } from 'react'
-import { cities, roads, count, open, owned, neighbors, dividend, flyerCost, nextMarket } from '../game/region.js'
+import { cities, roads, count, open, owned, neighbors, dividend, flyerCost, nextMarket, revealed, revealRadius, startDist } from '../game/region.js'
 import { CHARACTERS, SERVICES } from '../data/gameData.js'
 import CharacterSprite from './CharacterSprite.jsx'
 import Install from './Install.jsx'
@@ -34,6 +34,7 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
   const c = cities[id]
   const available = open(save, id)
   const claimed = owned(save, id)
+  const visible = revealed(save, id)
   const branches = cities.filter((n) => owned(save, n.id))
   const stars = save.totalStars || 0
   const nextChar = CHARACTERS.find((x) => x.unlockLevel > save.level)
@@ -47,6 +48,11 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
   const recurring = save.recurringCustomers?.[id]
   const suggested = nextMarket(save)
   const left=c.goal-count(save,id)
+  const radius = revealRadius(save)
+  const revealedCount = cities.filter((n) => revealed(save, n.id)).length
+  const home = cities[0]
+  const isHome = id === 0
+  const fogged = !visible
   const atlas=useRef(null)
   const customer=useRef(null)
   React.useLayoutEffect(()=>{
@@ -91,8 +97,14 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
       <section className="atlas-layout">
         <div className="map-shell">
           <div className="customer-guide">
-            {suggested?<button type="button" onClick={findCustomer}>Find customer → {suggested.name}</button>:<b>✓ All {cities.length} flags planted</b>}
-            <span>{suggested?`${suggested.hood} · ${missions[suggested.special]} · ${suggested.goal-count(save,suggested.id)} to go`:'Replay any town for rewards.'}</span>
+            {suggested?<button type="button" onClick={findCustomer}>Find customer ? {suggested.name}</button>:<b>? All {cities.length} flags planted</b>}
+            <span>{suggested?`${suggested.hood} ? ${missions[suggested.special]} ? ${suggested.goal-count(save,suggested.id)} to go`:'Replay any town for rewards.'}</span>
+          </div>
+          <div className="map-legend" aria-label="Map progress">
+            <span className="map-legend-pill start">Start: {home.name}</span>
+            <span className="map-legend-pill seen">Revealed {revealedCount}/{cities.length}</span>
+            <span className="map-legend-pill level">Scout range Lv {save.level}</span>
+            <span className="map-legend-note">{revealedCount<cities.length?`Level up or clear nearby towns to reveal more of the map.`:`Full map revealed.`}</span>
           </div>
           <div className="map-tools">
             <select aria-label="Choose a town" value={id} onChange={e=>locate(cities[Number(e.target.value)])}>
@@ -115,7 +127,7 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
                 <pattern id="water" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="var(--fjord)" /><circle cx="4" cy="4" r="1" fill="#57759a" /></pattern>
               </defs>
               <rect width="1040" height="646" fill="var(--terrain)" />
-              {cities.map((n) => <polygon key={n.id} points={polygons[n.id]} className={`district ${owned(save,n.id)?'owned':count(save,n.id)?'started':'available'}`} onClick={() => locate(n)} />)}
+              {cities.map((n) => { const seen=revealed(save,n.id); return <polygon key={n.id} points={polygons[n.id]} className={`district ${owned(save,n.id)?'owned':count(save,n.id)?'started':'available'} ${seen?'':'fogged'}`} onClick={() => locate(n)} /> })}
               <polygon points={polygons[id]} className="selected-land" pointerEvents="none"/>
               <path d="M0 0H458L402 79 419 116 389 162 404 202 352 263 330 237 346 190 310 208 280 274 237 263 251 211 216 239 181 324 135 355 157 392 108 458 81 439 117 373 93 370 53 456 62 520 36 573 27 548 29 489 0 510Z" fill="url(#water)" stroke="#51678e" strokeWidth="2" />
               <g pointerEvents="none">
@@ -129,48 +141,55 @@ export default function Region({ save, id, select, onJob, onFlyer, onHQ, onBoard
               <g className="compass" transform="translate(976 96)"><circle r="30" fill="none" stroke="var(--border)" /><path d="M0-24 6 0 0 24-6 0Z" fill="var(--lime)" /><text y="-36" textAnchor="middle" className="geo-label">N</text></g>
               {roads.map(([a, b]) => {
                 const live = owned(save, a) && owned(save, b)
-                return <g key={`${a}-${b}`} pointerEvents="none">
-                  <path d={`M${cities[a].x} ${cities[a].y}L${cities[b].x} ${cities[b].y}`} stroke={live ? 'var(--gold)' : '#a3adba'} strokeWidth={live?5:3} strokeDasharray={live ? undefined : '5 7'} />
+                const seenRoad = revealed(save,a) || revealed(save,b)
+                return <g key={`${a}-${b}`} pointerEvents="none" opacity={seenRoad?1:.18}>
+                  <path d={`M${cities[a].x} ${cities[a].y}L${cities[b].x} ${cities[b].y}`} stroke={live ? 'var(--gold)' : seenRoad ? '#a3adba' : '#5f6978'} strokeWidth={live?5:3} strokeDasharray={live ? undefined : '5 7'} />
                 </g>
               })}
               {cities.map((n) => {
                 const isOwned = owned(save, n.id), isOpen = open(save, n.id)
+                const seen = revealed(save, n.id)
                 const total=count(save,n.id), lead=suggested?.id===n.id
+                const homeTown = n.id===0
                 const labelX=n.id===19?58:n.id===14?221:n.x
-                return <g key={n.id} className={`town-pin ${id===n.id?'selected':''} ${lead?'lead':''} ${isOwned?'won':''}`} tabIndex="0" role="button"
-                  aria-pressed={id===n.id} aria-label={`${n.name}, ${isOwned?'conquered':lead?'next customer':isOpen?'available':'locked'}, ${total} of ${n.goal} regulars`}
+                const fog = !seen
+                return <g key={n.id} className={`town-pin ${id===n.id?'selected':''} ${lead?'lead':''} ${isOwned?'won':''} ${fog?'fogged':''} ${homeTown?'home-town':''}`} tabIndex="0" role="button"
+                  aria-pressed={id===n.id} aria-label={`${n.name}${homeTown?', starting town':''}, ${isOwned?'conquered':lead?'next customer':fog?'undiscovered area':isOpen?'available':'locked'}, ${total} of ${n.goal} regulars`}
                   onClick={() => locate(n)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); locate(n) } }}>
-                  <g transform={`translate(${n.x} ${n.y})`}>
+                  <g transform={`translate(${n.x} ${n.y})`} opacity={fog?.48:1}>
                     <circle r="32" fill="transparent"/>
+                    {homeTown && <><circle r="36" fill="none" stroke="#84f000" strokeWidth="3" strokeDasharray="6 4" opacity=".9"/><text y="-40" textAnchor="middle" className="home-tag">START</text></>}
                     {id===n.id&&<circle r="30" fill="none" stroke="#fff" strokeWidth="5" strokeDasharray="14 5"/>}
-                    <circle r="21" fill={isOwned?'#ffc53d':lead?'#84f000':'#181827'} stroke="#101010" strokeWidth="4"/>
+                    <circle r="21" fill={isOwned?'#ffc53d':lead?'#84f000':fog?'#12131d':'#181827'} stroke={homeTown?'#84f000':'#101010'} strokeWidth="4"/>
                     {isOwned?<path fill="#231729" d="M-10-13H9v5h5v9H-6v13h-4z"/>:lead?
-                      <path fill="#101010" d="M-4-14h8v5h2v6H-6v-6h2zM-8 0H8v4h4v9h-24V4h4z"/>:
+                      <path fill="#101010" d="M-4-14h8v5h2v6H-6v-6h2zM-8 0H8v4h4v9h-24V4h4z"/>:fog?
+                      <text y="7" textAnchor="middle" fill="#8c93a3" fontSize="18" fontFamily="system-ui" fontWeight="800">?</text>:
                       <><circle r="20" fill="none" stroke="#9ca8b5" strokeWidth="2"/>
                       <circle r="20" fill="none" stroke="#ff8736" strokeWidth="5" pathLength="100" strokeDasharray={`${total*100/n.goal} 100`} transform="rotate(-90)"/>
-                      <text y="6" textAnchor="middle" fill="#fff1d2" fontSize="18" fontFamily="system-ui" fontWeight="800">{n.id===19?'★':total||'·'}</text></>}
+                      <text y="6" textAnchor="middle" fill="#fff1d2" fontSize="18" fontFamily="system-ui" fontWeight="800">{n.id===19?'?':total||'?'}</text></>}
                   </g>
-                  <text x={labelX} y={n.y+43} textAnchor="middle" className="town-label">{n.name}</text>
+                  <text x={labelX} y={n.y+43} textAnchor="middle" className="town-label">{fog?'???':n.name}</text>
                 </g>
               })}
             </svg>
           </div>
-          <footer><span>⚑ Conquered</span><span>● Next customer</span><span>◔ Regulars</span><span>◎ Selected</span></footer>
+                    <footer><span>START = Home base</span><span>? Conquered</span><span>? Next customer</span><span>? Fogged / level up to reveal</span></footer>
         </div>
 
         <aside>
-          <div className={`town-report${claimed?' secured':''}`} role="status" aria-atomic="true">
-            <small>{claimed?'⚑ CONQUERED':suggested?.id===id?'NEXT CUSTOMER':'OPEN TOWN'}</small>
-            <h2>{c.name}</h2>
-            <span>{c.hood} · {getRealmForCity(id)?.name}</span>
-            <div className="regular-pips" aria-hidden="true">{Array.from({length:c.goal},(_,i)=><i key={i} className={i<count(save,id)?'filled':''}>{i<count(save,id)?'✓':'·'}</i>)}</div>
-            <b>{count(save,id)}/{c.goal} regulars · {claimed?'Flag planted':`${left} to go`}</b>
-            <p>{claimed?`Branch secured. Your network pays +${dividend(save)} game coins per completed job.`:'Finish on time with at least 30% performance. Each star brings one regular. Local demand adds one more.'}</p>
+                    <div className={`town-report${claimed?' secured':''}${fogged?' fogged':''}${isHome?' home':''}`} role="status" aria-atomic="true">
+            <small>{isHome?'STARTING AREA':claimed?'CONQUERED':suggested?.id===id?'NEXT CUSTOMER':fogged?'UNDISCOVERED AREA':'OPEN TOWN'}</small>
+            <h2>{fogged?'???':c.name}</h2>
+            <span>{fogged?`Scout farther from ${home.name} to reveal this area.`:`${c.hood} ? ${getRealmForCity(id)?.name}`}</span>
+            <div className="regular-pips" aria-hidden="true">{Array.from({length:c.goal},(_,i)=><i key={i} className={i<count(save,id)?'filled':''}>{i<count(save,id)?'?':'?'}</i>)}</div>
+            <b>{count(save,id)}/{c.goal} regulars ? {claimed?'Flag planted':isHome && !count(save,id)?'Your first dispatch starts here':`${left} to go`}</b>
+            <p>{fogged?`This part of the map is still fogged. Reach Lv ${Math.max(save.level,(startDist(id)-1)*5+1)} / clear nearby towns to scout it.`:claimed?`Branch secured. Your network pays +${dividend(save)} game coins per completed job.`:isHome?`Maple Valley is your home base. Finish jobs here to earn regulars, level up, and reveal more of the South Sound.`:'Finish on time with at least 30% performance. Each star brings one regular. Local demand adds one more.'}</p>
           </div>
           {available ? <>
-            {claimed&&suggested&&<button className="next-town" onClick={findCustomer}>Next customer → {suggested.name}</button>}
+            {fogged&&<p className="fog-note">Undiscovered area. You can still scout it now, or level up to reveal it on the map.</p>}
+            {claimed&&suggested&&<button className="next-town" onClick={findCustomer}>Next customer ? {suggested.name}</button>}
             <button ref={customer} className="dispatch-lead" onClick={()=>onJob(c.special)} disabled={!isUnlocked(save,`mode:${c.special}`)}>
-              {missions[c.special]} →<span>{claimed?'Replay this town':'Local demand · +1 regular'}{save.settings.trials?' · Trial':''}</span>
+              {missions[c.special]} ?<span>{claimed?'Replay this town':isHome?'Start here ? Local demand +1 regular':'Local demand ? +1 regular'}{save.settings.trials?' ? Trial':''}</span>
             </button>
             <p className="late-warning">A late job costs one regular and can lower your flag.</p>
             {!claimed && id!==0 && <button disabled={save.coins<flyerCost} onClick={onFlyer}>Send flyers · {flyerCost} coins / +1 regular</button>}

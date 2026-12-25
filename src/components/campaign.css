@@ -77,3 +77,25 @@
   .campaign .map-scroll.is-zoomed {max-height:42svh}
 }
 @media(prefers-reduced-motion:reduce){.campaign .atlas-hero {animation:none}}
+
+.map-legend{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 10px;background:#1b1828;border-bottom:1px solid #433d57;color:#efe2c8;font:700 12px/1.3 system-ui}
+.map-legend-pill{padding:4px 8px;border:1px solid #7a6d52;background:#2a2437;color:#fff1d2}
+.map-legend-pill.start{border-color:#84f000;color:#d8ff9a;background:#1f3321}
+.map-legend-pill.seen{border-color:#ffc53d;color:#ffe3a1}
+.map-legend-pill.level{border-color:#8ea7d8;color:#d8e7ff}
+.map-legend-note{color:#d8ccb8;font-weight:600}
+.home-tag{font:900 12px/1 system-ui;fill:#caff7a;paint-order:stroke fill;stroke:#101010;stroke-width:4px}
+.town-pin.fogged .town-label{fill:#9aa2b3;font-size:13px}
+.town-pin.fogged:hover circle:nth-child(1){fill:#ffffff18}
+.town-pin.home-town .town-label{fill:#d8ff9a}
+.town-report.home{border-left:4px solid #84f000;padding-left:12px}
+.town-report.home small{color:#b8ff67}
+.town-report.fogged{border-left:4px solid #8ea7d8;padding-left:12px;opacity:.95}
+.town-report.fogged small{color:#cfe0ff}
+.fog-note{color:#d7e6ff!important;background:#24314a;border:1px solid #6f8bb8;padding:8px;font:600 13px/1.4 system-ui}
+
+.district.fogged{fill:#1a1d2a;stroke:#4f5668;opacity:.72}
+.campaign .district.fogged.owned{opacity:.95}
+.campaign .district.fogged.started{opacity:.88}
+.campaign .town-pin.fogged{filter:saturate(.2) brightness(.8)}
+.campaign .town-pin.home-town .town-label{paint-order:stroke fill;stroke:#101010;stroke-width:4px}

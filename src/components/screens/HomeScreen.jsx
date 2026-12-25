@@ -129,8 +129,11 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
     <div className="mode-cards dispatch-modes">
       {MODES.map((m,index)=>{
         const locked = !isUnlocked(save, `mode:${m.id}`)
+        const art = (m.id==='fetch' || m.id==='walk')
+          ? <PetPortrait pet={pet} className="dispatch-mode-pet" showBackground={false} paused={!motionEnabled}/>
+          : <BlockArt kind={m.art} character={active}/>
         return <article key={m.id} className={`mode-card dispatch-mode${locked?' locked':''}`} data-mode={m.id} aria-disabled={locked||undefined}>
-        <div className="dispatch-mode-art" aria-hidden="true"><BlockArt kind={m.art} character={active}/><kbd>{index+1}</kbd></div>
+        <div className="dispatch-mode-art" aria-hidden="true">{art}<kbd>{index+1}</kbd></div>
         <div className="meta">{m.meta}</div><h3>{m.name}</h3>
         <p>{trial&&m.id==='fetch'?`Bring six relics home in ${TRIAL_RELAY_LIMIT}s. Chain your returns.`:m.desc}</p>
         <p className="dispatch-best">{trial?'Trial best':'Town best'} · {records?.[`${cityId}:${m.id}`]?.toLocaleString()??'—'}</p>
@@ -141,7 +144,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
     <div className="camp-links">
       <button className="ghost-btn" onClick={()=>onNavigate('business')}>Business Ledger →</button>
       <button className="ghost-btn" onClick={()=>onNavigate('locker')}>SCŪPH Locker{nextGear?` · Lv ${nextGear.level}: ${nextGear.name}`:''}</button>
-      <button className="ghost-btn" onClick={()=>onNavigate('academy')}>Free Business Sprint · {ap.done}/{ap.total} lessons</button>
+      <button className="ghost-btn" onClick={()=>onNavigate('academy')}>Free Business Sprint ? {ap.done}/{ap.total} lessons</button>
       <button className="ghost-btn" onClick={()=>onNavigate('token')}>$SCUPH Info</button>
     </div>
   </div>

@@ -102,6 +102,8 @@
 [data-mode=walk] .dispatch-mode-art{--banner:#5d5582}
 [data-mode=fetch] .dispatch-mode-art{--banner:#3f6488}
 .dispatch-mode-art svg { width: 42px; height: 42px; shape-rendering: crispEdges; }
+.dispatch-mode-art .dispatch-mode-pet { width: 44px; height: 44px; border: 2px solid #101010; box-shadow: 2px 2px #101018; background:#2a2d42; }
+
 .dispatch-home .dispatch-mode h3 { font-size: 12px; }
 .dispatch-home .dispatch-mode p { font: 500 13px/1.4 system-ui; margin: 2px 0; }
 .dispatch-home .dispatch-mode .dispatch-best { color: #e8c98d; font-size: 11px; }

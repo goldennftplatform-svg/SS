@@ -28,6 +28,24 @@ export const owned=(s,id)=>count(s,id)>=cities[id].goal
 export const neighbors=id=>roads.filter(r=>r.includes(id)).map(r=>r.find(i=>i!==id))
 export const open=(_s,_id)=>true // all realms playable; ownership/progression still tracked
 export const dividend=s=>cities.filter(c=>owned(s,c.id)).length*6
+const dist0 = (() => {
+  const d = Array(cities.length).fill(99)
+  d[0] = 0
+  const q = [0]
+  for (let i = 0; i < q.length; i++) for (const n of neighbors(q[i])) if (d[n] > d[q[i]] + 1) { d[n] = d[q[i]] + 1; q.push(n) }
+  return d
+})()
+export const startDist = id => dist0[id] ?? 99
+export function revealRadius(save) {
+  const campaignDone = cities.filter(c => owned(save, c.id)).length
+  const progress = Math.max(save.level || 1, campaignDone * 2)
+  return 1 + Math.floor(progress / 5) // level 1 shows start area; level/progress reveals farther
+}
+export function revealed(save, id) {
+  if (id === 0 || count(save, id) > 0 || owned(save, id)) return true
+  if (neighbors(id).some(n => count(save, n) > 0 || owned(save, n))) return true
+  return startDist(id) <= revealRadius(save)
+}
 // Finish nearby work first. This is a suggestion, never an unlock requirement.
 export function nextMarket(save){
   const options=cities.filter(c=>open(save,c.id)&&!owned(save,c.id))
