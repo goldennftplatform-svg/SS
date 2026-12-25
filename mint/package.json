@@ -7,6 +7,8 @@
     "fixture:scuph": "node devnetScuphCli.mjs",
     "mint:test-scuph": "node devnetScuphCli.mjs topup",
     "test": "node --test rehearsal.test.mjs depositOrders.test.mjs onchainContract.test.mjs",
+    "cost:art": "node compare-art.mjs",
+    "cost:supply": "node rehearse-supply.mjs",
     "deploy:sepolia": "node sepolia.mjs deploy",
     "deploy:mainnet": "node productionDeploy.mjs",
     "deliver:sepolia": "node sepolia.mjs deliver",
@@ -19,6 +21,7 @@
     "@solana/web3.js": "1.98.4",
     "ethers": "6.15.0",
     "hardhat": "2.26.5",
+    "seadrop-solc": "npm:solc@0.8.38",
     "solc": "0.8.30"
   }
 }

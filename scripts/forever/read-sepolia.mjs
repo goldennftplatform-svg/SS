@@ -21,10 +21,15 @@ const v7={
   seal:'9695044eeff81193cba1307326a64b4a35a8754f969cbd410f01edf9691762d5',
   release:'1f074c92262c68dd46d2e6abeeee38c82ac2ccf1b0d3146ec7073016ffac969e',size:4394366,count:42
 }
-export const special={
+const v8={
   root:'0xCA799f6F7Bb21a65DCEAFbf5A4eEE4C509E959DA',
   seal:'7abc1b8834836fb1bc2e567a984665e5b2938701c107f60e789b3b0b80bcd2fb',
   release:'7174a90c6cd793f99bf6f962ebe30b7eb8f861b577cf4095eee1d22b24ecb4c8',size:4832658,count:59
+}
+export const special={
+  root:'0xA8bd380e968025CEBa2cc354EB1d77049Dfb2467',
+  seal:'80ccac35a71a98bb652e947777372aa67791ed3a41d1c94892c3f835cac2d273',
+  release:'b6dfdc515a5c0b96b586cc1813839b362e138c3315585e7213e59435d0dfa16e',size:6386700,count:104
 }
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex')
 
@@ -73,7 +78,7 @@ export async function readSepolia(endpoint='https://sepolia.drpc.org',pin=origin
 }
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
-  const pin=process.argv.includes('--special')?special:process.argv.includes('--v8')?special:process.argv.includes('--v7')?v7:process.argv.includes('--v6')?v6:original
+  const pin=process.argv.includes('--special')||process.argv.includes('--v9')?special:process.argv.includes('--v8')?v8:process.argv.includes('--v7')?v7:process.argv.includes('--v6')?v6:original
   const html=await readSepolia(process.env.SEPOLIA_READ_RPC,pin)
   if(process.argv.includes('--stdout'))process.stdout.write(html)
   if(process.argv.includes('--play')){

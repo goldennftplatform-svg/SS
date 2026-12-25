@@ -6,6 +6,7 @@ import { Connection, Keypair, PublicKey, SystemProgram, Transaction } from '@sol
 import { Interface, JsonRpcProvider, Wallet, encodeBase58, getAddress, hexlify, keccak256, parseUnits, sha256, verifyTypedData } from 'ethers'
 import { advanceOrder, depositWallet, matchDeposit, openOrder, orderStore, publicOrder } from './depositOrders.mjs'
 import { scuphRail } from './devnetScuph.mjs'
+import { recordIntent } from './record.mjs'
 
 function required(name) {
   if (!process.env[name]) throw Error(`Configure ${name} on the backend`)
@@ -26,7 +27,7 @@ if (mintMode === 'erc721' && !/^0x[0-9a-f]{40}$/i.test(contractAddress || '')) {
   throw Error('Configure SEPOLIA_CONTRACT for ERC-721 delivery')
 }
 const contractInterface = new Interface([
-  'function deliver(string orderId,address recipient,uint256 tokenId,uint256 nonce,string image,string attributes,bytes signature)',
+  'function deliver(string orderId,address recipient,uint256 tokenId,uint256 nonce,bytes metadata,bytes signature)',
 ])
 const requireOrderIntent = process.env.REQUIRE_ORDER_INTENT === '1'
 const intentDomain = {
@@ -98,31 +99,24 @@ const rails = {
   },
   async quote(pet, recipient, id) {
     if (await evm.getCode(recipient) !== '0x') throw Error('Use a standard Ethereum receiving wallet')
-    const metadataSet = process.env.METADATA_SET || 'testnet'
-    const file = await readFile(new URL(`../dist/${metadataSet}/companions/${pet}.json`, import.meta.url), 'utf8')
-    const metadata = JSON.parse(file)
-    const uri = metadata.image.replace(';base64,', `;name=olympus-sepolia-${pet}-${id};base64,`)
-    const attributes = JSON.stringify(metadata.attributes)
-    const bytes = Buffer.from(uri)
-    const compressed = gzipSync(bytes)
-    let data = hexlify(bytes.length <= compressed.length * 10 ? compressed : bytes)
+    let data
     let to = recipient
     if (mintMode === 'erc721') {
-      const domain = { name: 'Olympus Companions', version: '1', chainId: 11155111,
-        verifyingContract: contractAddress }
-      const types = { Mint: [
-        { name: 'orderId', type: 'string' }, { name: 'recipient', type: 'address' },
-        { name: 'tokenId', type: 'uint256' }, { name: 'nonce', type: 'uint256' },
-        { name: 'imageHash', type: 'bytes32' }, { name: 'attributesHash', type: 'bytes32' },
-      ] }
-      const message = {
-        orderId: id, recipient, tokenId: pet, nonce: pet,
-        imageHash: keccak256(Buffer.from(uri)),
-        attributesHash: keccak256(Buffer.from(attributes)),
-      }
+      const { args, domain, types, message } = recordIntent({
+        chainId: 11155111, contract: contractAddress, orderId: id, recipient, tokenId: pet, nonce: pet,
+      })
       const signature = await attestor.signTypedData(domain, types, message)
-      data = contractInterface.encodeFunctionData('deliver', [id, recipient, pet, pet, uri, attributes, signature])
+      data = contractInterface.encodeFunctionData('deliver', [...args, signature])
       to = contractAddress
+    } else {
+      // Calldata fallback: embed full metadata bytes (no on-chain ERC-721 delivery).
+      const metadataSet = process.env.METADATA_SET || 'testnet'
+      const file = await readFile(new URL(`../dist/${metadataSet}/companions/${pet}.json`, import.meta.url), 'utf8')
+      const metadata = JSON.parse(file)
+      const uri = metadata.image.replace(';base64,', `;name=olympus-sepolia-${pet}-${id};base64,`)
+      const bytes = Buffer.from(uri)
+      const compressed = gzipSync(bytes)
+      data = hexlify(bytes.length <= compressed.length * 10 ? compressed : bytes)
     }
     return { data, ...await price(to, data) }
   },

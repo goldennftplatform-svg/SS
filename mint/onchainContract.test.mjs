@@ -1,55 +1,33 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import fs from 'node:fs'
-import { createRequire } from 'node:module'
-import solc from 'solc'
-import hardhat from 'hardhat'
-import { BrowserProvider, ContractFactory, Wallet, id, keccak256, toUtf8Bytes } from 'ethers'
+import {Wallet} from 'ethers'
+import {localCollection} from './localCollection.mjs'
+import {recordIntent} from './record.mjs'
+import {CANON} from '../netlify/functions/_lore.mjs'
 
-const require = createRequire(import.meta.url)
-function artifact() {
-  const source = fs.readFileSync(new URL('./OlympusCompanionsOnchain.sol', import.meta.url), 'utf8')
-  const output = JSON.parse(solc.compile(JSON.stringify({
-    language: 'Solidity',
-    sources: { 'OlympusCompanionsOnchain.sol': { content: source } },
-    settings: { evmVersion: 'paris', optimizer: { enabled: true, runs: 200 },
-      outputSelection: { '*': { '*': ['abi', 'evm.bytecode.object'] } } },
-  }), { import: path => ({ contents: fs.readFileSync(require.resolve(path), 'utf8') }) }))
-  const errors = output.errors?.filter(item => item.severity === 'error') ?? []
-  if (errors.length) throw Error(errors.map(item => item.formattedMessage).join('\n'))
-  return output.contracts['OlympusCompanionsOnchain.sol'].OlympusCompanionsOnchain
+function decode(uri){
+  assert.match(uri,/^data:application\/json;base64,/)
+  return JSON.parse(Buffer.from(uri.split(',')[1],'base64'))
 }
-
-test('on-chain contract stores image and returns OpenSea-readable data JSON', async () => {
-  const provider = new BrowserProvider(hardhat.network.provider)
-  const admin = await provider.getSigner()
-  const attestor = Wallet.createRandom()
-  const recipient = Wallet.createRandom().address
-  const factory = new ContractFactory(artifact().abi, artifact().evm.bytecode.object, admin)
-  const nft = await factory.deploy(await admin.getAddress(), attestor.address, 'Olympus Companions', 'OLY')
-  await nft.waitForDeployment()
-  const contract = await nft.getAddress()
-  const orderId = 'onchain-test-1'
-  const image = 'data:image/svg+xml;base64,PHN2Zy8+'
-  const attributes = '[{"trait_type":"Species","value":"Dog"}]'
-  const payload = {
-    domain: { name: 'Olympus Companions', version: '1', chainId: 31337, verifyingContract: contract },
-    types: { Mint: [
-      { name: 'orderId', type: 'string' }, { name: 'recipient', type: 'address' },
-      { name: 'tokenId', type: 'uint256' }, { name: 'nonce', type: 'uint256' },
-      { name: 'imageHash', type: 'bytes32' }, { name: 'attributesHash', type: 'bytes32' },
-    ] },
-    message: {
-      orderId, recipient, tokenId: 1, nonce: 1,
-      imageHash: keccak256(toUtf8Bytes(image)), attributesHash: keccak256(toUtf8Bytes(attributes)),
-    },
+test('v2: the NFT alone recovers the exact animated art, traits and approved Field Log',async()=>{
+  const {nft,provider,attestor,contract}=await localCollection()
+  const recipient=Wallet.createRandom().address
+  const collection=decode(await nft.contractURI())
+  assert.equal(collection.name,'Olympus Companions')
+  assert.match(collection.image,/^data:image\/svg\+xml;base64,/)
+  for(const tokenId of [1,777,2222]){
+    const {domain,types,message,args}=recordIntent({chainId:31337,contract,tokenId,recipient,nonce:tokenId,orderId:`local-${tokenId}`})
+    const signature=await attestor.signTypedData(domain,types,message)
+    await assert.rejects(nft.tokenURI(tokenId))
+    await assert.rejects(nft.deliver(...args.slice(0,4),Buffer.from('{}'),signature),/invalid authorization/)
+    await (await nft.deliver(...args,signature)).wait()
+    const data=decode(await nft.tokenURI(tokenId))
+    assert.deepEqual(data,JSON.parse(args[4]))
+    assert.deepEqual(data.field_log,CANON.get(tokenId))
+    assert.equal(data.attributes[0].value,data.field_log.traits.species)
+    assert.match(data.image,/^data:image\/gif;base64,R0lGODlh/)
+    assert.equal(await nft.ownerOf(tokenId),recipient)
+    assert.equal(await provider.getCode(await nft.metadataRecord(tokenId)),`0x00${args[4].toString('hex')}`)
+    await assert.rejects(nft.deliver(...args,signature),/already minted|already used/)
   }
-  const signature = await attestor.signTypedData(payload.domain, payload.types, payload.message)
-  await (await nft.deliver(orderId, recipient, 1, 1, image, attributes, signature)).wait()
-  const uri = await nft.tokenURI(1)
-  assert.match(uri, /^data:application\/json;base64,/)
-  const metadata = JSON.parse(Buffer.from(uri.split(',')[1], 'base64').toString())
-  assert.equal(metadata.image, image)
-  assert.deepEqual(metadata.attributes, [{ trait_type: 'Species', value: 'Dog' }])
-  assert.equal(await nft.ownerOf(1), recipient)
 })

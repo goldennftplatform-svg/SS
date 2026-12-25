@@ -1,38 +1,24 @@
 import { mkdir, writeFile } from 'node:fs/promises'
 import { createHash } from 'node:crypto'
-import React from 'react'
-import { renderToStaticMarkup } from 'react-dom/server'
-import { createServer } from 'vite'
-import { petFor, SUPPLY, COLLECTION_NAME } from '../src/data/petCollection.js'
+import assert from 'node:assert/strict'
+import { resolve } from 'node:path'
+import { SUPPLY, COLLECTION_NAME } from '../src/data/petCollection.js'
+import { companionMetadata } from './companion-media.mjs'
 
 const output = process.env.MAINNET_METADATA_OUTPUT || 'dist/mainnet/companions'
-const dir = new URL(`../${output.replace(/^\/+/, '')}/`, import.meta.url)
-await mkdir(dir, { recursive: true })
-const vite = await createServer({ server: { middlewareMode: true, hmr: false }, appType: 'custom' })
-const manifest = []
-try {
-  const { default: Portrait } = await vite.ssrLoadModule('/src/components/PetPortrait.jsx')
-  for (let tokenId = 1; tokenId <= SUPPLY; tokenId++) {
-    const pet = petFor(tokenId)
-    const svg = renderToStaticMarkup(React.createElement(Portrait, { pet }))
-    const image = `data:image/svg+xml;base64,${Buffer.from(svg).toString('base64')}`
-    const metadata = {
-      name: `#${tokenId} ${pet.name}`,
-       description: `${COLLECTION_NAME} — ${pet.lore.line} An Olympus companion from the SCŪPH SAFARI universe.`,
-      image,
-      attributes: pet.traits.map(({ label, value }) => ({ trait_type: label, value })),
-    }
-    const bytes = Buffer.from(JSON.stringify(metadata))
-    await writeFile(new URL(`${tokenId}.json`, dir), bytes)
-    manifest.push({ tokenId, sha256: createHash('sha256').update(bytes).digest('hex') })
-  }
-} finally {
-  await vite.close()
+await mkdir(output,{recursive:true})
+const hash = data=>createHash('sha256').update(data).digest('hex')
+const files=[], images=new Set()
+for(let tokenId=1;tokenId<=SUPPLY;tokenId++){
+  const metadata=companionMetadata(tokenId)
+  const bytes=Buffer.from(JSON.stringify(metadata))
+  assert.ok(bytes.length<=24575,`Oversize metadata #${tokenId}`)
+  const imageHash=hash(metadata.image)
+  assert.ok(!images.has(imageHash),`Duplicate GIF #${tokenId}`)
+  images.add(imageHash)
+  await writeFile(resolve(output,`${tokenId}.json`),bytes)
+  files.push({tokenId,sha256:hash(bytes),bytes:bytes.length})
 }
-const manifestBytes = Buffer.from(JSON.stringify({
-  collection: COLLECTION_NAME, supply: SUPPLY, files: manifest,
-}, null, 2))
-await writeFile(new URL('manifest.json', dir), manifestBytes)
-console.log(JSON.stringify({
-  output, supply: SUPPLY, manifestSha256: createHash('sha256').update(manifestBytes).digest('hex'),
-}, null, 2))
+const manifest=JSON.stringify({collection:COLLECTION_NAME,supply:SUPPLY,files},null,2)
+await writeFile(resolve(output,'manifest.json'),manifest)
+console.log({output,uniqueAnimations:images.size,maxBytes:Math.max(...files.map(f=>f.bytes)),manifestSha256:hash(manifest)})

@@ -43,6 +43,8 @@ const CATCH_SCORES = {
   diving: 650,
   lastSecond: 750,
 }
+const PET_MOODS = ['sniffing 🌼','zoomies!','wag wag','wants the disc','spotted a squirrel?','doing a spin','play bow!','happy hop']
+const PET_BARKS = ['woof!','arf!','yip!','boop!','*sniff*','zoom!']
 export const PARK_PERKS = [
   { id: 'coin-cache', icon: '🪙', label: 'Coin cache', detail: '+25 game coins', reward: { coins: 25 } },
   { id: 'xp-boost', icon: '✨', label: 'XP boost', detail: '+35 XP', reward: { xp: 35 } },
@@ -116,12 +118,27 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
           left: [42, 61, 77, 88][pets.length],
           top: [39, 72, 54, 66][pets.length],
           delay: `${pets.length * -0.7}s`,
+          mood: PET_MOODS[(token + pets.length) % PET_MOODS.length],
+          bark: PET_BARKS[(token + pets.length * 3) % PET_BARKS.length],
         })
       }
       token = (token + 137) % 2222 + 1
     }
     return pets
   }, [pet.id,intro])
+  const [petQuip, setPetQuip] = useState(null)
+  useEffect(() => {
+    if(intro || !parkPets.length) return
+    const tick = () => {
+      const buddy = parkPets[Math.floor(Math.random() * parkPets.length)]
+      if(!buddy) return
+      const showMood = Math.random() > .45
+      setPetQuip({ id: buddy.pet.id, text: showMood ? buddy.mood : buddy.bark, kind: showMood ? 'mood' : 'bark' })
+    }
+    tick()
+    const id = window.setInterval(tick, 2600 + Math.random() * 1200)
+    return () => window.clearInterval(id)
+  }, [intro, parkPets])
 
   useEffect(() => () => {
     cancelAnimationFrame(animationRef.current)
@@ -494,10 +511,14 @@ export default function CompanionPlay({ tokenId = 2, level = 'classic', bestScor
         <div className="park-sign" aria-hidden="true"><i /><b>DOG<br />PARK</b></div>
         <div className="arena-flag" aria-hidden="true"><i /><b /></div>
         {obstacles.map((obstacle, index) => <div key={index} className={`frisbee-obstacle ${obstacle.type}`} style={{ left: `${obstacle.left}%`, top: `${obstacle.top}%` }} aria-label={obstacle.label}><i /><b /></div>)}
-        {parkPets.map((parkPet, index) => <div key={parkPet.pet.id} className={`park-dog park-pet-hazard park-dog-${index}`} style={{ left: `${parkPet.left}%`, top: `${parkPet.top}%`, '--dog-delay': parkPet.delay }} aria-label={`${parkPet.pet.name}, park pet hazard`}>
-          <PetPortrait pet={parkPet.pet} showBackground={false} className="park-dog-art" />
-          <span aria-hidden="true">●</span>
-        </div>)}
+        {parkPets.map((parkPet, index) => {
+          const talking = petQuip?.id === parkPet.pet.id
+          return <div key={parkPet.pet.id} className={`park-dog park-pet-hazard park-dog-${index} ${talking ? 'is-chatty' : ''}`} style={{ left: `${parkPet.left}%`, top: `${parkPet.top}%`, '--dog-delay': parkPet.delay }} aria-label={`${parkPet.pet.name}, park pet`}>
+            {talking && <span className={`park-pet-quip ${petQuip.kind}`}>{petQuip.text}</span>}
+            <PetPortrait pet={parkPet.pet} showBackground={false} className="park-dog-art" />
+            <span className="park-pet-dot" aria-hidden="true">●</span>
+          </div>
+        })}
         {intro ? <button type="button" className="catch-zone" disabled={!!flight} onClick={throwToRing} style={{left:`${activeTarget.x}%`,top:`${activeTarget.y}%`}}>Tap here</button>
           : <div className={`catch-zone ${level === 'obstacle' ? 'gate-target' : ''}`} style={{ left: `${activeTarget.x}%`, top: `${activeTarget.y}%` }}><i /><b>{level === 'obstacle' ? `GATE ${MAX_THROWS - throwsLeft + 1}` : 'DROP HERE'}</b></div>}
         {aim && <div className="landing-preview" style={{ left: `${aim.endX}%`, top: `${aim.endY}%` }} aria-hidden="true">{aim.obstacleHit?'BLOCKED':aim.reachable?'✓':'+'}</div>}

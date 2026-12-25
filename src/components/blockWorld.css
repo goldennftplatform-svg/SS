@@ -94,6 +94,8 @@
 .relay-mode .relay-relics button[data-state=Home]{background:#31574a;border-color:#9ac38b}
 .relay-mode .relay-team button:disabled,.relay-mode .relay-relics button:disabled{opacity:1;cursor:default}
 .relay-mode .relay-team small,.relay-mode .relay-relics small{font:inherit;font-size:clamp(9px,2.6vw,11px);letter-spacing:0;color:inherit}
+.relay-meet text{font-size:8px;animation:relay-bubble 1.2s ease-out forwards;filter:drop-shadow(1px 1px 0 #101010)}
+@keyframes relay-bubble{0%{opacity:0;transform:translateY(2px) scale(.7)}15%{opacity:1}100%{opacity:0;transform:translateY(-8px) scale(1.15)}}
 .pack-walk main{padding-top:8px}.pack-walk p{margin:8px 0}.pack-order{padding:5px;background:#1A1712;color:#FFC53D}.pack-walk .mow-pad button:disabled{opacity:.65}
 .mow-board {touch-action:none;user-select:none}.pack-trail,.mow-pad button{touch-action:manipulation;user-select:none}
 .mow-board .trim{animation:clip-grass .2s ease-out}.mow-pad button:active,.ride-controls button:active{transform:translateY(2px);filter:brightness(1.16)}

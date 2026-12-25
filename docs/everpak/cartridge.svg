@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1800" height="1500" viewBox="0 0 900 750">
+ <title>EVERPAK · EP-0001 · SCŪPH SAFARI · Holo cartridge concept</title>
+ <defs>
+  <linearGradient id="edge" x2=".35" y2="1">
+   <stop stop-color="#fafbff"/><stop offset=".12" stop-color="#99a3da"/><stop offset=".45" stop-color="#71639e"/><stop offset=".92" stop-color="#282446"/><stop offset="1" stop-color="#111023"/>
+  </linearGradient>
+  <linearGradient id="body" x2=".8" y2="1">
+   <stop stop-color="#6e669e"/><stop offset=".28" stop-color="#353264"/><stop offset=".65" stop-color="#24204d"/><stop offset="1" stop-color="#545180"/>
+  </linearGradient>
+  <linearGradient id="foil" x2="1" y2=".3">
+   <stop stop-color="#a596ff"/><stop offset=".14" stop-color="#85ffed"/><stop offset=".29" stop-color="#fff4b9"/><stop offset=".47" stop-color="#ffacf4"/><stop offset=".62" stop-color="#9f95ff"/><stop offset=".8" stop-color="#82fff4"/><stop offset="1" stop-color="#ffdf94"/>
+  </linearGradient>
+  <linearGradient id="gold" x2="0" y2="1">
+   <stop stop-color="#82492e"/><stop offset=".38" stop-color="#ffde85"/><stop offset="1" stop-color="#cd8543"/>
+  </linearGradient>
+  <pattern id="pins" width="20" height="36" patternUnits="userSpaceOnUse"><rect width="15" height="36" rx="2" fill="url(#gold)"/></pattern>
+  <pattern id="tracks" width="100" height="120" patternUnits="userSpaceOnUse">
+   <path d="M8 0v30l30 30v60M17 0v27l30 30v30M56 120V54L26 24V0M83 0v40L67 56v64" fill="none" stroke="#9cf3f3" stroke-width="2"/>
+   <circle cx="47" cy="88" r="4" fill="none" stroke="#b1fff0" stroke-width="2"/>
+  </pattern>
+  <pattern id="grip" width="60" height="17" patternUnits="userSpaceOnUse">
+   <rect x="0" y="2" width="60" height="10" rx="5" fill="#15142d"/><path d="M4 13h52" stroke="#9483cd" stroke-width="2"/>
+  </pattern>
+  <g id="screw"><circle r="13" fill="#161429" stroke="#837db4" stroke-width="2"/><circle r="8" fill="#716d9b"/><path d="M-5 0H5M0-5V5" stroke="#181731" stroke-width="3" transform="rotate(32)"/></g>
+  <path id="case" d="M32 680V119L118 33H782L868 119V680Q868 706 842 706H58Q32 706 32 680Z"/>
+  <clipPath id="label"><rect x="114" y="144" width="672" height="444" rx="22"/></clipPath>
+ </defs>
+ <use xlink:href="#case" y="20" fill="#16142f" stroke="#07091b" stroke-width="6"/>
+ <use xlink:href="#case" fill="url(#edge)" stroke="#17142b" stroke-width="5"/>
+ <use xlink:href="#case" transform="translate(13 12) scale(.971 .966)" fill="url(#body)" stroke="#b1aee3" stroke-width="2"/>
+ <use xlink:href="#case" transform="translate(13 12) scale(.971 .966)" fill="url(#tracks)" opacity=".12"/>
+ <path d="M124 46H776L739 112H161Z" fill="#19183b" stroke="#8981bc" stroke-width="3"/>
+ <g font-family="Arial, sans-serif" text-anchor="middle" font-weight="900">
+  <text x="450" y="95" font-size="46" letter-spacing="9" fill="url(#foil)" font-style="italic">EVERPAK</text>
+  <g fill="url(#foil)"><path d="M199 66h20l14 26h-20zM227 66h20l14 26h-20zM255 66h20l14 26h-20z"/><path d="M701 66h-20l-14 26h20zM673 66h-20l-14 26h20zM645 66h-20l-14 26h20z"/></g>
+  <rect x="99" y="129" width="702" height="474" rx="34" fill="#0f1028" stroke="#726c9f" stroke-width="3"/>
+  <rect x="110" y="140" width="680" height="452" rx="24" fill="url(#foil)"/>
+  <!-- GAME LABEL: replace only this group and the serial below. -->
+  <g clip-path="url(#label)" style="image-rendering:pixelated">
+   <image xlink:href="../../public/assets/brand/olympus-dusk-wide.png" x="114" y="144" width="672" height="444" preserveAspectRatio="xMidYMid slice"/>
+   <image xlink:href="../../public/assets/brand/olympus-crest-transparent.png" x="210" y="157" width="480" height="192"/>
+   <ellipse cx="450" cy="551" rx="236" ry="17" fill="#100b21" opacity=".8"/>
+   <image xlink:href="../../public/assets/olympus/characters/cleo-tabby.png" x="219" y="389" width="166" height="166"/>
+   <image xlink:href="../../public/assets/olympus/characters/corgi-caesar.png" x="515" y="389" width="166" height="166"/>
+   <image xlink:href="../../public/assets/olympus/characters/argos-golden.png" x="336" y="338" width="228" height="228"/>
+   <path d="M120 144h105L114 460V160ZM663 144h50L557 588h-50ZM737 144h12L593 588h-12Z" fill="url(#foil)" opacity=".12"/>
+  </g>
+  <g fill="url(#grip)"><rect x="54" y="221" width="32" height="289" rx="9"/><rect x="814" y="221" width="32" height="289" rx="9"/></g>
+  <use xlink:href="#screw" x="70" y="154"/><use xlink:href="#screw" x="830" y="154"/>
+  <use xlink:href="#screw" x="70" y="650"/><use xlink:href="#screw" x="830" y="650"/>
+  <rect x="107" y="619" width="686" height="59" rx="13" fill="#15152e" stroke="#75659f" stroke-width="2"/>
+  <g font-family="monospace" letter-spacing="2">
+   <text x="238" y="657" font-size="25" fill="#ffdf94">EP-0001</text>
+   <text x="654" y="655" font-size="18" fill="#c4fff4">SEPOLIA TEST</text>
+  </g>
+  <path d="M450 609l39 39-39 39-39-39z" fill="url(#foil)" stroke="#110f27" stroke-width="6"/>
+  <path d="M450 621l20 27-20 10-20-10zM430 653l20 11 20-11-20 23z" fill="#251c49"/>
+  <path d="M218 693h464l20 32H198Z" fill="#0b0b20"/>
+  <rect x="220" y="698" width="455" height="26" fill="url(#pins)"/>
+ </g>
+</svg>

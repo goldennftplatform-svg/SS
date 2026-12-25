@@ -40,9 +40,13 @@ try{
    await page.reload({waitUntil:'domcontentloaded'})
    if(onchain)await expect(page.locator('#proof-status')).toContainText('recovered from Sepolia earlier')
    await play.click({timeout:15000})
-   if(!prefix) {
-     await expect(page.locator('.camp-status')).toContainText('Cyrus Vale')
-     await expect(page.locator('.camp-lead img')).toHaveJSProperty('naturalWidth',96)
+   if(!archive) {
+      await expect(page.locator('.camp-status')).toContainText('Cyrus Vale')
+      await expect(page.locator('.camp-lead img')).toHaveJSProperty('naturalWidth',96)
+      await expect(page.locator('.camp-scout .pet-portrait')).toHaveAttribute('aria-label',/Argos Eternal/)
+      await page.locator('.player-toggle').click()
+      await expect(page.locator('#player-options')).toBeVisible()
+      await page.keyboard.press('Escape')
    }
   await page.locator('.camp-bond').getByText(/Field Log/).click({timeout:10000})
   await expect(page.locator('.fieldlog-head')).toContainText('#2222')

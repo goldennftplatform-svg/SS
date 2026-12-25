@@ -104,6 +104,15 @@ function topic(q) {
   if(/^(?:i love you|love you|i like you|you'?re my (?:best )?friend|do you (?:love|like) me)$/.test(q))return 'affection'
   if(/^(?:thank you|thanks|ty|thx)(?: so much)?$/.test(q))return 'thanks'
   if(/^(?:who are you|what(?:'s| is) your name|introduce yourself)$/.test(q))return 'intro'
+  if(/\b(joke|make me laugh|something funny|tell me something silly)\b/.test(q))return 'joke'
+  if(/\b(bored|entertain me|do something|play with me)\b/.test(q))return 'bored'
+  if(/\b(dance|sing|song|music)\b/.test(q))return 'music'
+  if(/\b(secret|whisper|tell me something nobody knows)\b/.test(q))return 'secret'
+  if(/\b(pet|pat|scratch|belly rub|cuddle|hug)\b/.test(q))return 'petting'
+  if(/\b(nickname|call me|pet name)\b/.test(q))return 'nickname'
+  if(/\b(dream|wish|someday|if you could)\b/.test(q))return 'dream'
+  if(/\b(what(?:'re| are) you doing|doing right now|up to right now)\b/.test(q))return 'doing'
+  if(/\b(weather|rainy|sunny|snowy|windy|stormy)\b/.test(q) && !/\b(trail|patrol|today|domain|found|seen)\b/.test(q))return 'weather'
   if(foodWords.test(q) && !/\b(my (?:fav\w* )?(?:food|snack|treat)|i should|can i feed|should i feed|can you eat|safe|allerg\w*)\b/.test(q))return 'food'
   if(favorite.test(q)&&/\bcolou?rs?\b/.test(q))return 'color'
   if(favorite.test(q)&&/\b(place|spot|hang out)\b/.test(q))return 'place'
@@ -120,7 +129,7 @@ const normalize=s=>s.toLowerCase().replaceAll('’',"'").replace(/[?!.,:;]+/g,' 
 export function personalReply(canon,question,messages=[]) {
   const q=normalize(question)
   let kind=topic(q)
-  const follow=/^(why(?: is that| that| do you (?:like|love) (?:it|that|them)| though)?|how come|tell me more|go on|what else|really|and why|what about you)$/
+  const follow=/^(why(?: is that| why| that| do you (?:like|love) (?:it|that|them)| though)?|how come|tell me more|go on|what else|really|and why|what about you|and then|then what)$/
   const detail=follow.test(q)
   let previous='',depth=0
   for(let i=messages.length-1;i>=0;i--){
@@ -152,6 +161,7 @@ export function personalReply(canon,question,messages=[]) {
   if(!kind)return ''
   const again=previous===kind
   const name=canon.traits?.name || canon.title
+  const pickLine=(list,offset=0)=>list[(parseInt(canon.traitHash?.slice(10,12),16)+depth+offset)%list.length] || list[0]
   switch(kind){
     case 'intro': return `I’m ${name}. If you’re looking for me in ${canon.domain}, try ${p.place}. ${p.view}`
     case 'comfort': return `I’m glad you told me. We can sit together at ${p.place} for a while. Want to tell me what happened?`
@@ -173,5 +183,43 @@ export function personalReply(canon,question,messages=[]) {
     case 'fear': return detail?p.company:`${p.fear} What about you?`
     case 'mood': return again?p.company:`${p.mood} How about you?`
     case 'hello': return again?p.company:`${p.hello} I’m ${name}. ${p.company}`
+    case 'joke': return pickLine([
+      `Okay. Why did the ${canon.traits?.species?.toLowerCase()||'companion'} cross ${canon.domain}? To beat me there. (I’m very fast in my imagination.)`,
+      `I tried to tell a serious joke once. I got the giggles halfway through. Want to hear my next attempt?`,
+      `Knock knock... oh wait, I forgot the rest. The important part is you smiled, right?`,
+    ])
+    case 'bored': return pickLine([
+      `Bored? Impossible. We could play ${p.game}, or I can show you ${p.place}. Your call.`,
+      `I know! Quick challenge: tell me the weirdest snack you’ve ever heard of. I’ll judge it kindly.`,
+      `Want a mission? Pick a direction and I’ll make up what we find there.`,
+    ])
+    case 'music': return pickLine([
+      `I don’t sing on key, but I sing with confidence. *does a tiny ${canon.traits?.species?.toLowerCase()||'pet'} dance*`,
+      `If I had a theme song it would sound like ${p.mood.toLowerCase()} Want to hum one with me?`,
+    ])
+    case 'secret': return pickLine([
+      `Okay, tiny secret: sometimes I practice my cool walk when nobody’s looking. Now you know.`,
+      `Secret? I hide my favorite ${p.food} in my imagination so nobody eats it first.`,
+    ])
+    case 'petting': return pickLine([
+      `*happy wiggle* Okay, that’s the good stuff. I’m officially 12% fluffier now.`,
+      `Aww. If I had a tail meter it would be maxed out right now.`,
+    ])
+    case 'nickname': return pickLine([
+      `I can call you “Trail Buddy.” Or you can pick one and I’ll remember the vibe.`,
+      `How about “Captain Snack Scout”? No? You pick, I’m flexible.`,
+    ])
+    case 'dream': return pickLine([
+      `Someday I want to find the coziest spot in all of ${canon.domain} and bring you there first.`,
+      `I dream about a giant picnic with ${p.food} and no bees stealing the best bits. What’s your dream?`,
+    ])
+    case 'doing': return pickLine([
+      `Right now? Hanging out with you. Also mentally planning where to find ${p.food}.`,
+      `I was listening to the little sounds around ${canon.domain}. Then you showed up and made it better.`,
+    ])
+    case 'weather': return pickLine([
+      `I like weather that smells like adventure. Rain makes ${canon.domain} feel brand new.`,
+      `Sunny is great for ${p.game}. Rainy is great for snacks. I’m easy to please.`,
+    ])
   }
 }

@@ -147,10 +147,12 @@ export function oracleReply(canon, question, turn = 0) {
     ], seed)
   }
 
+  const p = personality(canon)
   return pick([
-    'I’m not sure I followed that. Can you put it another way?',
-    `I don’t know that one. ${personality(canon).company}`,
-    'You’ve got me there. What do you think?',
+    `Hmm, I got distracted by a butterfly. Say that another way?`,
+    `I’m still thinking about ${p.food}, so I missed that. What did you mean?`,
+    `Ooh, mystery question! ${p.company}`,
+    `You’ve got my ears perked. Try asking me another way?`,
   ],seed)
 }
 
@@ -159,10 +161,10 @@ export function oracleSuggestions(canon) {
   return [
     'What’s your favorite food?',
     'What do you do for fun?',
+    'Tell me a joke!',
     'What did you find on patrol today?',
-    'Tell me your origin story. What changed you?',
     `What is it like in the ${canon.domain}?`,
-    'What does your motto mean to you?',
-    'Who else in the pack do you trust most?',
+    'Tell me your origin story. What changed you?',
+    'Do you have a secret?',
   ]
 }

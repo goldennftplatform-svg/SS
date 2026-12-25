@@ -2,6 +2,7 @@ import { AbiCoder, Contract, JsonRpcProvider, Wallet, formatUnits, getAddress, i
 import { contractArtifact, deploy, mockAuthorization, signPaidOrder } from './rehearsal.mjs'
 import { solQuote, verifyDevnetPayment } from './nativeSol.mjs'
 import { ORDER_TTL, recordMint } from '../src/game/mintOrders.js'
+import { recordIntent } from './record.mjs'
 
 function required(key) {
   if (!process.env[key]) throw new Error(`Missing ${key}`)
@@ -29,6 +30,7 @@ try {
     if (attestor && await nft.attestor() !== attestor.address) throw new Error('Attestor does not match deployed contract')
     const record = await nft.deliveryRecord(id(orderId))
     const params = { orderId, recipient, tokenId, contract, chainId: 11155111, attestor }
+    const v2 = typeof nft.tokenURI === 'function' && nft.interface?.fragments?.some(f => f.name === 'deliver' && f.inputs?.length === 6)
     if (command === 'quote-sol') {
       if (record !== ZeroHash || await nft.usedNonce(tokenId) || await nft.paused()) throw new Error('Order or token unavailable')
       const expiresAt = Math.floor(Date.now() / 1000) * 1000 + ORDER_TTL
@@ -40,10 +42,20 @@ try {
       if (record !== expected) throw new Error('Order was previously delivered with different details')
       console.log('Already delivered:', { recipient, tokenId })
     } else {
-      const { mint, args } = command === 'deliver-sol'
-        ? await signPaidOrder(await verifyDevnetPayment(makeSolQuote(params, Number(required('SOL_QUOTE_EXPIRES_MS'))),
-          required('SOL_PAYMENT_SIGNATURE')), params)
-        : await mockAuthorization(params)
+      let mint
+      let args
+      if (v2) {
+        // v2 on-chain: attestor signs the full metadata record (GIF+attrs+Field Log).
+        const { args: baseArgs, domain, types, message } = recordIntent({ chainId: 11155111, contract, orderId, recipient, tokenId, nonce: tokenId })
+        const signature = await attestor.signTypedData(domain, types, message)
+        args = [...baseArgs, signature]
+        mint = { state: 'authorized', tokenId }
+      } else {
+        ({ mint, args } = command === 'deliver-sol'
+          ? await signPaidOrder(await verifyDevnetPayment(makeSolQuote(params, Number(required('SOL_QUOTE_EXPIRES_MS'))),
+            required('SOL_PAYMENT_SIGNATURE')), params)
+          : await mockAuthorization(params))
+      }
       const tx = await nft.deliver(...args)
       console.log('Submitted:', tx.hash)
       const receipt = await tx.wait()

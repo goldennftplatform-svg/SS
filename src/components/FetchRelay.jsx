@@ -10,6 +10,19 @@ export const TRIAL_RELAY_LIMIT = 28
 const TIP_AT = 12
 const CHAIN_WINDOW = 3
 const CHAIN_POINTS = 25
+const MEET_DISTANCE = 2.2
+const MEET_COOLDOWN = 4.5
+const PARK_MOODS = [
+  (a,b)=>`${a} and ${b} do a happy little zoomie spin!`,
+  (a,b)=>`${a} gives ${b} a friendly nose boop.`,
+  (a,b)=>`${b} barks and ${a} barks back!`,
+  (a,b)=>`${a} and ${b} swap a speedy play bow.`,
+  (a,b)=>`${b} wiggles past ${a} with a silly tail wag.`,
+  (a,b)=>`${a} sniffs ${b}'s trail and gets the giggles.`,
+  (a,b)=>`${a} and ${b} race for the same patch of grass!`,
+  (a,b)=>`${b} does a tiny hop and ${a} copies it.`,
+]
+const PARK_BUBBLES = ['💫','🐾','💨','🎾','✨','💛','🐶','🌼']
 
 function Relic({ number, color = '#f5db65' }) {
   return <g shapeRendering="crispEdges" aria-hidden="true">
@@ -27,7 +40,7 @@ export default function FetchRelay({cityId=0,trial=false,upgrades={},onQuit,onFi
   const chainWindow=trial?2.25:CHAIN_WINDOW
   const tipThreshold=trial?8:TIP_AT
   const park=useRef(),finish=useRef(onFinish);finish.current=onFinish
-  const game=useRef({jobs:[null,null,null],bank:new Set(),time:0,started:false,elapsed:0,lastDelivery:-Infinity,chain:0,chainBonus:0}).current
+  const game=useRef({jobs:[null,null,null],bank:new Set(),time:0,started:false,elapsed:0,lastDelivery:-Infinity,chain:0,chainBonus:0,meetCooldowns:{},meets:[]}).current
   const [dog,pick]=useState(0),[status,say]=useState('Opening the park...'),[,paint]=useState(0)
   function dispatch(runner,n){
     if(!park.current.send(runner,toys[n])){say(`${names[runner]} couldn't reach relic ${n+1}. Try another dog.`);return}
@@ -84,6 +97,32 @@ export default function FetchRelay({cityId=0,trial=false,upgrades={},onQuit,onFi
               }
             }
           })
+          // Playful pet-to-pet moments when pups pass close by.
+          for(const m of game.meets) m.ttl-=dt
+          game.meets=game.meets.filter(m=>m.ttl>0)
+          for(let i=0;i<p.agents.length;i++){
+            for(let j=i+1;j<p.agents.length;j++){
+              const a=p.agents[i].position(), b=p.agents[j].position()
+              if(Math.hypot(a.x-b.x,a.z-b.z)>MEET_DISTANCE) continue
+              const key=`${i}-${j}`
+              if(game.time < (game.meetCooldowns[key]||0)) continue
+              game.meetCooldowns[key]=game.time + MEET_COOLDOWN + Math.random()*2.5
+              const mood=PARK_MOODS[(i*7+j*13+game.bank.size+Math.floor(game.time*2))%PARK_MOODS.length]
+              const bubble=PARK_BUBBLES[(i*3+j*5+Math.floor(game.time))%PARK_BUBBLES.length]
+              game.meets.push({x:(a.x+b.x)/2,z:(a.z+b.z)/2,text:bubble,ttl:1.2+Math.random()*.6})
+              // Give the passerby a tiny playful swerve so meetings feel alive.
+              if(game.jobs[i] && Math.random()>.45){
+                const [tx,tz]=game.jobs[i].back?kennels[i]:toys[game.jobs[i].toy]
+                p.send(i,[tx+(Math.random()-.5)*1.2, tz+(Math.random()-.5)*1.2])
+              }
+              // Keep the status line fun without interrupting delivery/chain callouts.
+              if(game.time-game.lastDelivery>1.2){
+                say(mood(names[i],names[j]))
+                audio.tap()
+              }
+              paint(v=>v+1)
+            }
+          }
           const free=game.jobs.findIndex(j=>!j)
           if(game.queue!=null&&free>=0&&game.time<limit){
             const queued=game.queue
@@ -142,6 +181,9 @@ export default function FetchRelay({cityId=0,trial=false,upgrades={},onQuit,onFi
         <ellipse cy="5" rx="7" ry="3" fill={colors[i]} stroke={i===readyDog?'#84f000':'#493f32'}/>
         <g transform="scale(.44)"><ParkPup index={i} running={!!job}/></g>
         {job?.back&&<g transform="translate(0 -12) scale(.65)"><Relic number={job.toy+1} color={colors[i]}/></g>}</g>})}
+      {game.meets.map((m,idx)=><g key={idx} className="relay-meet" pointerEvents="none" transform={`translate(${10*m.x} ${10*m.z - 10})`}>
+        <text textAnchor="middle" fontSize="8">{m.text}</text>
+      </g>)}
     </svg>
     <div className="relay-team">{names.map((name,i)=>{
       const job=game.jobs[i]
