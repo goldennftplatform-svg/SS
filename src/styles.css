@@ -585,17 +585,13 @@ button { font-family: inherit; cursor: pointer; image-rendering: pixelated; }
 @keyframes scoopPop { 50% { transform: translate(-50%, -50%) scale(1.25); } }
 @keyframes toolSwing { to { transform: rotate(-22deg) translateY(-2px); } }
 
-.yard-dpad {
-  position: absolute; right: 10px; bottom: 58px; z-index: 12; display: grid; gap: 3px; justify-items: center;
-  opacity: .85; touch-action: none;
-}
-.yard-dpad div { display: flex; gap: 3px; }
-.yard-dpad button {
-  width: 40px; height: 40px; border-radius: 0; border: 2px solid var(--ink); background: var(--cream);
-  color: var(--green-2); font-size: 15px; font-weight: 900; box-shadow: 0 3px 0 var(--ink); touch-action: none;
-}
-.yard-dpad button:active { transform: translateY(3px); box-shadow: none; background: var(--gold); }
-@media (max-width: 700px) { .yard-dpad { bottom: 52px; right: 6px; } .yard-dpad button { width: 36px; height: 36px; } }
+.yard-joystick{position:absolute;right:10px;bottom:58px;z-index:12;display:flex;flex-direction:column;align-items:center;gap:4px;touch-action:none;user-select:none}
+.yard-joy-base{--jx:0px;--jy:0px;position:relative;width:104px;height:104px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fffaf0,#ead39a 70%);border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink);display:grid;place-items:center}
+.yard-joy-ring{position:absolute;inset:14px;border-radius:50%;border:2px dashed rgba(43,31,26,.25)}
+.yard-joy-knob{width:44px;height:44px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe38a,#d89a1c 70%);border:2px solid var(--ink);box-shadow:2px 2px 0 rgba(43,31,26,.4);transform:translate(var(--jx),var(--jy));transition:transform 60ms linear}
+.yard-joy-base[data-active="1"] .yard-joy-knob{background:radial-gradient(circle at 35% 30%,#e6ffae,#9ad61a 70%)}
+.yard-joy-hint{font:700 9px/1 var(--font-pixel, monospace);letter-spacing:.08em;color:var(--ink);opacity:.7;text-transform:uppercase}
+@media (max-width: 700px) { .yard-joystick { bottom: 48px; right: 6px; } .yard-joy-base{width:96px;height:96px;} }
 
 /* ---------- pressure systems ---------- */
 .pressure-bar {

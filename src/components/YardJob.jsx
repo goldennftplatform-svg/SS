@@ -754,13 +754,14 @@ export default function YardJob({ market, cityId=0, characterId, gear, gearMarks
         <div className="perk-strip">{perks.length === 0 ? <span className="no-perks">No perks yet — level up to earn one!</span> : perks.map((id) => <span key={id} className="perk-chip">{id.replace(/-/g, ' ')}</span>)}</div>
       </div>
 
-      <div className="yard-dpad" onPointerCancel={() => { keysRef.current = {} }}>
-        <button onPointerDown={() => hold('up', true)} onPointerUp={() => hold('up', false)} onPointerLeave={() => hold('up', false)}>▲</button>
-        <div>
-          <button onPointerDown={() => hold('left', true)} onPointerUp={() => hold('left', false)} onPointerLeave={() => hold('left', false)}>◀</button>
-          <button onPointerDown={() => hold('down', true)} onPointerUp={() => hold('down', false)} onPointerLeave={() => hold('down', false)}>▼</button>
-          <button onPointerDown={() => hold('right', true)} onPointerUp={() => hold('right', false)} onPointerLeave={() => hold('right', false)}>▶</button>
+            <div className="yard-joystick" aria-label="Move joystick">
+        <div className="yard-joy-base"
+          onPointerDown={(e)=>{ const r=e.currentTarget.getBoundingClientRect(); const move=(ev)=>{ const dx=(ev.clientX-(r.left+r.width/2))/(r.width/2); const dy=(ev.clientY-(r.top+r.height/2))/(r.height/2); const dead=.22; keysRef.current.left=dx<-dead; keysRef.current.right=dx>dead; keysRef.current.up=dy<-dead; keysRef.current.down=dy>dead; e.currentTarget.style.setProperty('--jx', Math.max(-18,Math.min(18,dx*18))+'px'); e.currentTarget.style.setProperty('--jy', Math.max(-18,Math.min(18,dy*18))+'px'); e.currentTarget.dataset.active='1'; }; const up=()=>{ keysRef.current.left=keysRef.current.right=keysRef.current.up=keysRef.current.down=false; e.currentTarget.style.setProperty('--jx','0px'); e.currentTarget.style.setProperty('--jy','0px'); e.currentTarget.dataset.active='0'; window.removeEventListener('pointermove',move); window.removeEventListener('pointerup',up); window.removeEventListener('pointercancel',up); }; window.addEventListener('pointermove',move); window.addEventListener('pointerup',up); window.addEventListener('pointercancel',up); move(e); }}
+        >
+          <span className="yard-joy-ring" aria-hidden="true"></span>
+          <span className="yard-joy-knob" aria-hidden="true"></span>
         </div>
+        <div className="yard-joy-hint" aria-hidden="true">move</div>
       </div></>}
     </div>
   )

@@ -56,6 +56,13 @@
 .app .ride-hud,.app .yard-hud {background:#1A1712;color:#FFF1D2}
 .app .ride-hud strong,.app .yard-hud strong {font:700 14px system-ui,sans-serif;letter-spacing:.04em}
 .app .ride-controls button,.app .yard-dpad button {background:#2A2418;color:#FFF1D2;border:1px solid #FFC53D;border-radius:4px;box-shadow:0 2px 0 #000000;min-height:44px;font:650 13px system-ui,sans-serif}
+.yard-joystick{display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 0 6px;user-select:none;-webkit-user-select:none;touch-action:none}
+.yard-joy-base{--jx:0px;--jy:0px;position:relative;width:112px;height:112px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#3a3328,#1e1a14 70%);border:2px solid #FFC53D;box-shadow:inset 0 2px 10px #000,0 3px 0 #000;display:grid;place-items:center}
+.yard-joy-base[data-active="1"]{border-color:#84F000;box-shadow:inset 0 2px 10px #000,0 0 10px #84F00055,0 3px 0 #000}
+.yard-joy-ring{position:absolute;inset:14px;border-radius:50%;border:1px dashed #FFC53D55}
+.yard-joy-knob{width:48px;height:48px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe38a,#d89a1c 70%);border:2px solid #FFF1D2;box-shadow:0 3px 0 #6a4a10;transform:translate(var(--jx),var(--jy));transition:transform 60ms linear}
+.yard-joy-base[data-active="1"] .yard-joy-knob{background:radial-gradient(circle at 35% 30%,#d7ff8a,#84F000 70%)}
+.yard-joy-hint{font:700 10px system-ui,sans-serif;letter-spacing:.12em;color:#C9B98A;text-transform:uppercase}
 .app .ride-controls .ride-jump.lit {background:#84F000;color:#1A1712;border-color:#FFF1D2}
 .mow-mode{height:100%;overflow:auto;background:#101010;color:#FFF1D2;text-align:center;font:600 15px system-ui}
 .mow-mode header,.mow-stats,.mow-pad{display:flex;align-items:center;justify-content:space-between;gap:8px}
