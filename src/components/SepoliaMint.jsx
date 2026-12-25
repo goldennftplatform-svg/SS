@@ -41,6 +41,8 @@ export default function SepoliaMint() {
   const [options, setOptions] = useState([])
   const [chosen, choose] = useState('')
   const [account, setAccount] = useState('')
+  const [recipient, setRecipient] = useState('')
+  const [plan, setPlan] = useState(null)
   const [message, report] = useState('')
   const [busy, setBusy] = useState(false)
   const [txHash, setTxHash] = useState('')
@@ -81,7 +83,7 @@ export default function SepoliaMint() {
   async function connect() {
     if (!provider) throw Error('Open this page with an Ethereum wallet (MetaMask recommended). This uses Sepolia testnet.')
     const address = await globalThis.TrixSepoliaWallet.connect(provider, undefined, report)
-    setAccount(address); setOwner(''); setTxHash('')
+    setAccount(address); setRecipient(address); setOwner(''); setTxHash(''); setPlan(null)
     report('Wallet connected on Sepolia.')
   }
 
@@ -96,6 +98,15 @@ export default function SepoliaMint() {
       setOwner('')
       report('This companion is available to mint on Sepolia.')
     }
+  }
+
+  async function review() {
+    if(!account) throw Error('Connect your wallet first.')
+    const to = (recipient || '').trim()
+    if(!/^0x[0-9a-fA-F]{40}$/.test(to)) throw Error('Enter a valid recipient address.')
+    await refreshOwner()
+    setPlan({ tokenId, to, name: pet.name })
+    report('Ready to inscribe. Confirm in your wallet.')
   }
 
   async function mint() {
@@ -118,7 +129,7 @@ export default function SepoliaMint() {
       const tx = { from: account, to: CONTRACT, data, value: '0x0', chainId: SEPOLIA }
       const hash = await eth(provider,'eth_sendTransaction',[tx])
       if(!validHash(hash)) throw Error('No transaction hash returned.')
-      setTxHash(hash)
+      setTxHash(hash); setPlan(null)
       report('Submitted: ' + hash.slice(0,10) + '... waiting for confirmation...')
       // poll receipt
       let receipt = null
@@ -127,7 +138,7 @@ export default function SepoliaMint() {
         receipt = await eth(provider,'eth_getTransactionReceipt',[hash])
         if(receipt) break
       }
-      if(!receipt) throw Error('Submitted (tx ' + hash.slice(0,10) + '...). Check Etherscan for confirmation.')
+      if(!receipt) { report('Submitted (tx ' + hash.slice(0,10) + '...). Check Etherscan for confirmation.'); return }
       if(receipt.status !== '0x1') throw Error('Transaction reverted on-chain. (It may already be minted.)')
       try { const o = decodeAddress(await eth(provider,'eth_call',[{to:CONTRACT,data:encodeOwnerOf(tokenId)},'latest'])); setOwner(o) } catch {}
       report('Minted on-chain! Companion #' + tokenId + ' delivered to your wallet.')
@@ -162,27 +173,42 @@ export default function SepoliaMint() {
       <p style={{margin:0, opacity:.8}}>Gas is paid with Sepolia test ETH only. Art + metadata are stored on-chain. No server, no $SCUPH needed.</p>
 
       {options.length > 1 && <label style={{display:'grid', gap:6}}>Ethereum wallet
-        <select value={chosen || options[0].id} onChange={e=>{choose(e.target.value);setAccount('');setOwner('');setTxHash('');report('')}}>
+        <select value={chosen || options[0].id} onChange={e=>{choose(e.target.value);setAccount('');setRecipient('');setPlan(null);setOwner('');setTxHash('');report('')}}>
           {options.map(item=><option key={item.id} value={item.id}>{item.name}</option>)}
         </select>
       </label>}
 
+      {(provider?.isPhantom || /phantom/i.test(selected?.name)) && <p role="note" style={{margin:0, padding:10, borderRadius:8, background:'rgba(255,255,255,.06)'}}>
+        <strong>Phantom selected.</strong> This uses Phantom's Ethereum address (0x...). Your Solana address and SOL balance are not used here.
+      </p>}
+
       <div style={{display:'flex', gap:10, flexWrap:'wrap'}}>
         <button className="primary-btn" onClick={()=>run(connect)}>{account ? 'Reconnect wallet' : 'Connect Sepolia wallet'}</button>
-        {account && <button className="ghost-btn" disabled={!validId} onClick={()=>run(refreshOwner)}>Check availability</button>}
       </div>
 
-      {account && <div style={{display:'grid', gap:6}}>
-        <small style={{opacity:.7}}>Connected wallet (Sepolia)</small>
-        <code style={{fontSize:12, wordBreak:'break-all'}}>{account}</code>
+      {account && <>
+        <div style={{display:'grid', gap:6}}>
+          <small style={{opacity:.7}}>Connected wallet (Sepolia)</small>
+          <code style={{fontSize:12, wordBreak:'break-all'}}>{account}</code>
+        </div>
+        <label style={{display:'grid', gap:6}}>Recipient address (receives the inscription)
+          <input style={{width:'100%'}} placeholder="0x..." value={recipient} onChange={e=>{setRecipient(e.target.value);setPlan(null);setOwner('');report('')}}/>
+        </label>
+        <div style={{display:'flex', gap:10, flexWrap:'wrap'}}>
+          <button className="ghost-btn" disabled={!validId} onClick={()=>run(review)}>Review inscription</button>
+          <button className="ghost-btn" disabled={!validId} onClick={()=>run(refreshOwner)}>Check availability</button>
+        </div>
+      </>}
+
+      {plan && <div style={{display:'grid', gap:8, padding:14, borderRadius:10, background:'rgba(255,255,255,.05)'}}>
+        <p style={{margin:0}}><strong>Ready to inscribe</strong></p>
+        <p style={{margin:0, opacity:.85}}>Companion #{pet.id} - {pet.name}</p>
+        <p style={{margin:0, opacity:.85}}>Recipient: <code style={{fontSize:12}}>{plan.to}</code></p>
+        <p style={{margin:0, fontSize:12, opacity:.7}}>This mints the companion 100% on-chain on Sepolia (full art + metadata written to contract). No server.</p>
+        <div><button className="primary-btn" onClick={()=>run(mint)}>Inscribe test portrait</button></div>
       </div>}
 
-      {account && <div style={{display:'flex', gap:10, flexWrap:'wrap', alignItems:'center'}}>
-        <button className="primary-btn" disabled={!validId} onClick={()=>run(mint)}>Mint #{pet.id} on-chain</button>
-        <span style={{fontSize:12,opacity:.7}}>writes full art + metadata to Sepolia</span>
-      </div>}
-
-      {owner && <p style={{margin:0}}>Owner: <code style={{fontSize:12}}>{owner}</code>{owner.toLowerCase()===account.toLowerCase() ? ' (you)' : ''}</p>}
+      {owner && <p style={{margin:0}}>Owner: <code style={{fontSize:12}}>{owner}</code>{account && owner.toLowerCase()===account.toLowerCase() ? ' (you)' : ''}</p>}
       {validHash(txHash) && <p style={{margin:0}}>
         <a href={`https://sepolia.etherscan.io/tx/${txHash}`} target="_blank" rel="noreferrer">View transaction</a>
       </p>}
