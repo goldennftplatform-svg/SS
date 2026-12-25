@@ -73,6 +73,26 @@ contract OlympusCompanionsOnchain is ERC721, EIP712, Ownable2Step, Pausable {
         emit Delivered(orderHash, recipient, tokenId);
     }
 
+    /// Testnet convenience: connected wallet mints directly on-chain (no server/attestor).
+    /// Caller supplies the public companion record bytes. Testnet-only use.
+    function publicMint(uint256 tokenId, bytes calldata metadata)
+        external
+        whenNotPaused
+        returns (uint256)
+    {
+        address to = msg.sender;
+        bytes32 orderHash = keccak256(abi.encode(to, tokenId));
+        require(tokenId > 0 && tokenId <= MAX_SUPPLY, "invalid token");
+        require(metadata.length > 0 && metadata.length <= 24575, "invalid metadata size");
+        require(metadataRecord[tokenId] == address(0), "already minted");
+        require(deliveryRecord[orderHash] == bytes32(0), "already delivered");
+        deliveryRecord[orderHash] = keccak256(abi.encode(to, tokenId));
+        metadataRecord[tokenId] = address(new CompanionRecord(metadata));
+        _safeMint(to, tokenId);
+        emit Delivered(orderHash, to, tokenId);
+        return tokenId;
+    }
+
     function tokenURI(uint256 tokenId) public view override returns (string memory) {
         _requireOwned(tokenId);
         address record = metadataRecord[tokenId];

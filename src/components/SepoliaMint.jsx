@@ -1,18 +1,28 @@
-﻿import React, { useEffect, useRef, useState } from 'react'
-// TRIXmoji / DOSWAPZ: trix-hunt/testnet/wallet.js (Sepolia switch/add and account approval).
+import React, { useEffect, useState } from 'react'
 import '../game/trixSepoliaWallet.js'
-import { checkWallet, inscriptionTag, ether, prepareInscription, receiptKey } from '../game/testInscription.js'
 import { petFor, SUPPLY } from '../data/petCollection.js'
 import PetPortrait from './PetPortrait.jsx'
+import { companionMetadata, utf8Bytes } from '../game/companionMedia.js'
 
+const CONTRACT = import.meta.env.VITE_TEST_MINT_CONTRACT || '0xF71ac12001100462143c1DE39816e32Ee43a533e'
+const SEPOLIA = '0xaa36a7'
 const validHash = value => /^0x[0-9a-f]{64}$/i.test(value ?? '')
-const records = () => JSON.parse(localStorage.getItem(receiptKey) || '{}')
-function save(tag, row) {
-  const rows = records()
-  if (row) rows[tag] = row
-  else delete rows[tag]
-  localStorage.setItem(receiptKey, JSON.stringify(rows))
+
+function pad32(hex){ return hex.replace(/^0x/,'').padStart(64,'0') }
+function toHexBytes(u8){ return '0x'+Array.from(u8,b=>b.toString(16).padStart(2,'0')).join('') }
+function encodePublicMint(tokenId, metadataBytes){
+  const selector='0x0ed89c01' // publicMint(uint256,bytes)
+  const id = pad32(BigInt(tokenId).toString(16))
+  const offset = pad32((64).toString(16))
+  const len = pad32(metadataBytes.length.toString(16))
+  const data = Array.from(metadataBytes,b=>b.toString(16).padStart(2,'0')).join('')
+  const dataPadded = data.padEnd(Math.ceil(data.length/64)*64,'0')
+  return selector + id + offset + len + dataPadded
 }
+function encodeOwnerOf(tokenId){ return '0x6352211e' + pad32(BigInt(tokenId).toString(16)) }
+function decodeAddress(hex){ const h=(hex||'').replace(/^0x/,''); return h.length>=40 ? ('0x'+h.slice(-40)) : '' }
+
+async function eth(provider, method, params){ return provider.request({ method, params }) }
 
 function walletKind(provider) {
   if (!provider) return ''
@@ -31,12 +41,10 @@ export default function SepoliaMint() {
   const [options, setOptions] = useState([])
   const [chosen, choose] = useState('')
   const [account, setAccount] = useState('')
-  const [recipient, setRecipient] = useState('')
-  const [plan, setPlan] = useState(null)
-  const [row, setRow] = useState(null)
   const [message, report] = useState('')
   const [busy, setBusy] = useState(false)
-  const art = useRef(null)
+  const [txHash, setTxHash] = useState('')
+  const [owner, setOwner] = useState('')
   const tokenId = Number(number)
   const validId = Number.isInteger(tokenId) && tokenId >= 1 && tokenId <= SUPPLY
   const pet = petFor(validId ? tokenId : 1)
@@ -59,175 +67,134 @@ export default function SepoliaMint() {
   }, [])
 
   useEffect(() => {
-    function reset() { setAccount(''); setPlan(null); report('Wallet changed. Reconnect on Sepolia.') }
+    function reset() { setAccount(''); setOwner(''); report('Wallet changed. Reconnect on Sepolia.') }
     for (const event of ['accountsChanged', 'chainChanged', 'disconnect']) provider?.on?.(event, reset)
-    return () => {
-      for (const event of ['accountsChanged', 'chainChanged', 'disconnect']) provider?.removeListener?.(event, reset)
-    }
+    return () => { for (const event of ['accountsChanged', 'chainChanged', 'disconnect']) provider?.removeListener?.(event, reset) }
   }, [provider])
 
   async function run(action) {
-    setBusy(true)
-    report('')
-    try { await action() } catch (error) { report(error.message || String(error)) }
+    setBusy(true); report('')
+    try { await action() } catch (error) { report(error?.shortMessage || error?.reason || error?.message || String(error)) }
     finally { setBusy(false) }
   }
 
   async function connect() {
-    if (!provider) throw Error('Open this page with an Ethereum wallet (MetaMask recommended). This test uses Sepolia test ETH for gas only.')
+    if (!provider) throw Error('Open this page with an Ethereum wallet (MetaMask recommended). This uses Sepolia testnet.')
     const address = await globalThis.TrixSepoliaWallet.connect(provider, undefined, report)
-    setAccount(address); setRecipient(address); setPlan(null); setRow(null)
+    setAccount(address); setOwner(''); setTxHash('')
     report('Wallet connected on Sepolia.')
   }
 
-  async function review() {
-    setPlan(null); setRow(null); report('')
-    const existing = records()[inscriptionTag(pet.id, account, recipient.trim())]
-    if (existing) {
-      setRow(existing)
-      report(existing.hash ? 'This inscription was already submitted. Check the receipt below.' : 'A wallet request was started. Check wallet activity before retrying.')
-      return
+  async function refreshOwner() {
+    try {
+      const res = await eth(provider,'eth_call',[{to:CONTRACT,data:encodeOwnerOf(tokenId)},'latest'])
+      const o = decodeAddress(res)
+      if(!o || /^0x0{40}$/i.test(o)) { setOwner(''); report('This companion is available to mint on Sepolia.'); return }
+      setOwner(o)
+      report(o.toLowerCase() === account.toLowerCase() ? 'You own this companion on Sepolia.' : 'This companion is already minted on Sepolia.')
+    } catch {
+      setOwner('')
+      report('This companion is available to mint on Sepolia.')
     }
-    const next = await prepareInscription({ provider, from: account, to: recipient.trim(), pet, portrait: art.current.querySelector('svg') })
-    setPlan(next)
-    report('Review the details, then confirm in your wallet.')
   }
 
   async function mint() {
-    await navigator.locks.request(receiptKey, async () => {
-      const existing = records()[plan.tag]
-      if (existing) { setRow(existing); setPlan(null); throw Error('This inscription already has a wallet request.') }
-      await checkWallet(provider, plan.tx.from)
-      if (Date.now() >= plan.expires) { setPlan(null); throw Error('Gas quote expired. Review again.') }
-      const entry = { tag: plan.tag, from: plan.tx.from, to: plan.tx.to, data: plan.tx.data, hash: '' }
-      save(plan.tag, entry)
-      let hash
-      try { hash = await provider.request({ method: 'eth_sendTransaction', params: [plan.tx] }) }
-      catch (error) {
-        if (Number(error.code) === 4001) save(plan.tag, null)
-        else setRow(entry)
-        setPlan(null)
-        throw error
+    await navigator.locks.request('scuph-sepolia-public-mint', async () => {
+      const accounts = await eth(provider,'eth_accounts',[])
+      const addr = (accounts?.[0]||'').toLowerCase()
+      if (!addr || addr !== account.toLowerCase()) throw Error('Wallet changed. Reconnect.')
+      // check not minted
+      try {
+        const res = await eth(provider,'eth_call',[{to:CONTRACT,data:encodeOwnerOf(tokenId)},'latest'])
+        const o = decodeAddress(res)
+        if(o && !/^0x0{40}$/i.test(o)) { setOwner(o); throw Error('Token #' + tokenId + ' is already minted to ' + o.slice(0,6) + '...' + o.slice(-4)) }
+      } catch(e){ if(String(e?.message||'').includes('already minted')) throw e }
+      report('Building on-chain art + metadata (GIF + Field Log) in your browser...')
+      const meta = await companionMetadata(tokenId)
+      const bytes = utf8Bytes(meta)
+      if (bytes.length > 24575) throw Error('Metadata too large (' + bytes.length + ' bytes). Pick another companion.')
+      report('Confirm the mint in your wallet (Sepolia gas only). This writes the art on-chain...')
+      const data = encodePublicMint(tokenId, bytes)
+      const tx = { from: account, to: CONTRACT, data, value: '0x0', chainId: SEPOLIA }
+      const hash = await eth(provider,'eth_sendTransaction',[tx])
+      if(!validHash(hash)) throw Error('No transaction hash returned.')
+      setTxHash(hash)
+      report('Submitted: ' + hash.slice(0,10) + '... waiting for confirmation...')
+      // poll receipt
+      let receipt = null
+      for(let i=0;i<120;i++){
+        await new Promise(r=>setTimeout(r, 2500))
+        receipt = await eth(provider,'eth_getTransactionReceipt',[hash])
+        if(receipt) break
       }
-      setPlan(null)
-      if (!validHash(hash)) { setRow(entry); throw Error('No transaction hash returned. Check wallet activity.') }
-      entry.hash = hash
-      setRow(entry); save(entry.tag, entry)
-      report('Submitted to Sepolia. Check the receipt below.')
+      if(!receipt) throw Error('Submitted (tx ' + hash.slice(0,10) + '...). Check Etherscan for confirmation.')
+      if(receipt.status !== '0x1') throw Error('Transaction reverted on-chain. (It may already be minted.)')
+      try { const o = decodeAddress(await eth(provider,'eth_call',[{to:CONTRACT,data:encodeOwnerOf(tokenId)},'latest'])); setOwner(o) } catch {}
+      report('Minted on-chain! Companion #' + tokenId + ' delivered to your wallet.')
     })
   }
 
-  async function checkReceipt() {
-    await checkWallet(provider, row.from)
-    const hash = row.hash || document.getElementById('recovery-hash').value.trim()
-    if (!validHash(hash)) throw Error('Enter the transaction hash from your wallet activity.')
-    const [tx, receipt] = await Promise.all(['eth_getTransactionByHash', 'eth_getTransactionReceipt'].map(method =>
-      provider.request({ method, params: [hash] })))
-    if (!tx || !receipt) throw Error('Pending or not found on Sepolia. Do not resubmit.')
-    if (tx.from?.toLowerCase() !== row.from.toLowerCase() || tx.to?.toLowerCase() !== row.to.toLowerCase() ||
-        tx.input?.toLowerCase() !== row.data || BigInt(tx.value) !== 0n) throw Error('Transaction does not match this inscription.')
-    if (receipt.status === '0x0') {
-      save(row.tag, null); setRow(null); throw Error('Transaction reverted. Review again to retry.')
-    }
-    if (receipt.status !== '0x1') throw Error('No confirmed receipt yet.')
-    setRow({ ...row, hash }); save(row.tag, { ...row, hash })
-    report('Confirmed on Sepolia.')
-  }
-
-  const step = !account ? 1 : !plan && !row?.hash ? 2 : row?.hash ? 4 : 3
-
   return <main className="panel-card mint-studio" style={{maxWidth:720, margin:'24px auto', padding:24, overflowWrap:'anywhere'}}>
-    <a className="ghost-btn" href="./" style={{display:'inline-block', marginBottom:16}}>Back to SCŪPH SAFARI</a>
-    <p className="eyebrow">Olympus Companions · Sepolia Test</p>
-    <h1 style={{margin:'6px 0 8px'}}>Companion Portrait Inscription</h1>
-    <p style={{maxWidth:560, opacity:.86, marginTop:0}}>
-      Preview a companion portrait and inscribe a test record on Ethereum Sepolia. No real tokens, no mainnet ETH, and no purchase required.
-      Permanent collection home: <strong>Ethereum mainnet</strong> (announced at launch).
+    <a className="ghost-btn" href="./" style={{display:'inline-block', marginBottom:16}}>Back to SCUPH SAFARI</a>
+    <p className="eyebrow">Olympus Companions  - Sepolia Test (100% on-chain)</p>
+    <h1 style={{margin:'6px 0 8px'}}>Mint a Companion (testnet)</h1>
+    <p style={{maxWidth:600, opacity:.86, marginTop:0}}>
+      100% on-chain test mint on Ethereum Sepolia. Your wallet mints directly to the contract � the animated GIF + Field Log metadata are written on-chain (no server).
+      No real tokens, no mainnet ETH.
     </p>
+    <p style={{fontSize:12,opacity:.65,marginTop:-6}}>Contract: <code style={{fontSize:11}}>{CONTRACT}</code></p>
 
     <div style={{display:'grid', gridTemplateColumns:'minmax(140px,180px) 1fr', gap:20, alignItems:'start', margin:'20px 0'}}>
-      <div ref={art} style={{width:'100%', maxWidth:180}}><PetPortrait pet={pet}/></div>
+      <div style={{width:'100%', maxWidth:180}}><PetPortrait pet={pet}/></div>
       <div>
         <p style={{margin:'0 0 4px', fontSize:12, opacity:.7, letterSpacing:'.08em', textTransform:'uppercase'}}>Selected companion</p>
         <p style={{margin:0, fontSize:22}}><strong>{pet.name}</strong> <span style={{opacity:.75}}>#{String(pet.id).padStart(4,'0')}</span></p>
         <p style={{margin:'4px 0 14px', opacity:.8}}>{pet.breed.name}</p>
         <label style={{display:'grid', gap:6, maxWidth:220}}>
           <span>Companion number</span>
-          <input disabled={busy} type="number" min="1" max={SUPPLY} value={number} onChange={e=>{setNumber(e.target.value);setPlan(null);setRow(null);report('')}}/>
+          <input disabled={busy} type="number" min="1" max={SUPPLY} value={number} onChange={e=>{setNumber(e.target.value);setOwner('');setTxHash('');report('')}}/>
         </label>
       </div>
     </div>
 
-    <div style={{display:'grid', gap:10, margin:'18px 0 6px'}}>
-      {['Connect wallet', 'Review inscription', 'Confirm in wallet', 'Receipt'].map((label, i) => (
-        <div key={label} style={{display:'flex', alignItems:'center', gap:10, opacity: step === i + 1 ? 1 : .55}}>
-          <span style={{width:24,height:24,borderRadius:999,display:'inline-grid',placeItems:'center',fontSize:12,border:'1px solid currentColor',background: step > i + 1 ? 'currentColor' : 'transparent', color: step > i + 1 ? '#111' : 'inherit'}}>{step > i + 1 ? '✓' : i + 1}</span>
-          <span>{label}</span>
-        </div>
-      ))}
-    </div>
-
     <fieldset disabled={busy} style={{display:'grid', gap:14, marginTop:18, padding:16, border:'1px solid rgba(255,255,255,.14)', borderRadius:12}}>
-      <legend style={{padding:'0 8px'}}>Sepolia test inscription</legend>
-      <p style={{margin:0, opacity:.8}}>Gas is paid with Sepolia test ETH only. Your Solana assets are not used.</p>
+      <legend style={{padding:'0 8px'}}>Direct on-chain mint (Sepolia)</legend>
+      <p style={{margin:0, opacity:.8}}>Gas is paid with Sepolia test ETH only. Art + metadata are stored on-chain. No server, no $SCUPH needed.</p>
 
       {options.length > 1 && <label style={{display:'grid', gap:6}}>Ethereum wallet
-        <select value={chosen || options[0].id} onChange={e=>{choose(e.target.value);setAccount('');setRecipient('');setPlan(null);setRow(null);report('')}}>
+        <select value={chosen || options[0].id} onChange={e=>{choose(e.target.value);setAccount('');setOwner('');setTxHash('');report('')}}>
           {options.map(item=><option key={item.id} value={item.id}>{item.name}</option>)}
         </select>
       </label>}
 
-      {(provider?.isPhantom || /phantom/i.test(selected?.name)) && <p role="note" style={{margin:0, padding:10, borderRadius:8, background:'rgba(255,255,255,.06)'}}>
-        <strong>Phantom selected.</strong> This uses Phantom’s Ethereum address (0x…). Your Solana address and SOL balance are not used here.
-      </p>}
-
       <div style={{display:'flex', gap:10, flexWrap:'wrap'}}>
         <button className="primary-btn" onClick={()=>run(connect)}>{account ? 'Reconnect wallet' : 'Connect Sepolia wallet'}</button>
+        {account && <button className="ghost-btn" disabled={!validId} onClick={()=>run(refreshOwner)}>Check availability</button>}
       </div>
 
-      {account && <>
-        <div style={{display:'grid', gap:6}}>
-          <small style={{opacity:.7}}>Connected wallet (Sepolia)</small>
-          <code style={{fontSize:12, wordBreak:'break-all'}}>{account}</code>
-        </div>
-        <label style={{display:'grid', gap:6}}>Recipient address (receives the inscription)
-          <input style={{width:'100%'}} placeholder="0x..." value={recipient} onChange={e=>{setRecipient(e.target.value);setPlan(null);setRow(null);report('')}}/>
-        </label>
-        <div style={{display:'flex', gap:10, flexWrap:'wrap'}}>
-          <button className="ghost-btn" disabled={!validId} onClick={()=>run(review)}>Review inscription</button>
-        </div>
-      </>}
-
-      {plan && <div style={{display:'grid', gap:8, padding:14, borderRadius:10, background:'rgba(255,255,255,.05)'}}>
-        <p style={{margin:0}}><strong>Ready to inscribe</strong></p>
-        <p style={{margin:0, opacity:.85}}>Companion #{pet.id} · {pet.name}</p>
-        <p style={{margin:0, opacity:.85}}>Recipient: <code style={{fontSize:12}}>{plan.tx.to}</code></p>
-        <p style={{margin:0, opacity:.85}}>Wallet balance: {ether(plan.balance)} Sepolia ETH</p>
-        <p style={{margin:0, opacity:.85}}>Max gas allowance: {ether(plan.maxCost)} Sepolia ETH</p>
-        <p style={{margin:0, fontSize:12, opacity:.7}}>This creates a Sepolia test inscription. It does not mint an ERC-721 or transfer ownership.</p>
-        <div><button className="primary-btn" onClick={()=>run(mint)}>Inscribe test portrait</button></div>
+      {account && <div style={{display:'grid', gap:6}}>
+        <small style={{opacity:.7}}>Connected wallet (Sepolia)</small>
+        <code style={{fontSize:12, wordBreak:'break-all'}}>{account}</code>
       </div>}
 
-      {row && <div style={{display:'grid', gap:8, padding:14, borderRadius:10, background:'rgba(255,255,255,.05)'}}>
-        {validHash(row.hash) ? <p style={{margin:0}}>
-          <a href={`https://sepolia.etherscan.io/tx/${row.hash}`} target="_blank" rel="noreferrer">View transaction</a>
-          {' · '}
-          <a href={`https://sepolia.ethscriptions.com/ethscriptions/${row.hash}`} target="_blank" rel="noreferrer">View Ethscription</a>
-        </p>
-        : <label style={{display:'grid', gap:6}}>Recover transaction hash
-            <input id="recovery-hash" placeholder="0x..."/>
-          </label>}
-        <div><button className="ghost-btn" disabled={!account} onClick={()=>run(checkReceipt)}>Check receipt</button></div>
+      {account && <div style={{display:'flex', gap:10, flexWrap:'wrap', alignItems:'center'}}>
+        <button className="primary-btn" disabled={!validId} onClick={()=>run(mint)}>Mint #{pet.id} on-chain</button>
+        <span style={{fontSize:12,opacity:.7}}>writes full art + metadata to Sepolia</span>
       </div>}
+
+      {owner && <p style={{margin:0}}>Owner: <code style={{fontSize:12}}>{owner}</code>{owner.toLowerCase()===account.toLowerCase() ? ' (you)' : ''}</p>}
+      {validHash(txHash) && <p style={{margin:0}}>
+        <a href={`https://sepolia.etherscan.io/tx/${txHash}`} target="_blank" rel="noreferrer">View transaction</a>
+      </p>}
     </fieldset>
 
     {message && <p role="status" style={{marginTop:14, padding:'10px 12px', borderRadius:8, background:'rgba(255,255,255,.06)'}}>{message}</p>}
 
-    {message === 'Confirmed on Sepolia.' && row && <div style={{marginTop:14, border:'1px solid rgba(118,232,188,.45)', padding:16, borderRadius:12, background:'rgba(22,42,49,.8)'}}>
-      <strong style={{color:'#baffdd'}}>Portrait inscription confirmed</strong>
-      <p style={{margin:'8px 0 0', opacity:.9}}>{pet.name} #{String(tokenId).padStart(4,'0')} was inscribed on Sepolia as a test record. ERC-721 ownership remains separate from this test inscription.</p>
+    {owner && account && owner.toLowerCase() === account.toLowerCase() && <div style={{marginTop:14, border:'1px solid rgba(118,232,188,.45)', padding:16, borderRadius:12, background:'rgba(22,42,49,.8)'}}>
+      <strong style={{color:'#baffdd'}}>Companion minted on-chain</strong>
+      <p style={{margin:'8px 0 0', opacity:.9}}>{pet.name} #{String(tokenId).padStart(4,'0')} is owned by your wallet on Sepolia. The animated art + Field Log are stored on-chain (tokenURI).</p>
     </div>}
 
-    <p style={{marginTop:18, fontSize:12, opacity:.6}}>Test network only. No mainnet transaction will be requested by this flow.</p>
+    <p style={{marginTop:18, fontSize:12, opacity:.6}}>Test network only. Direct contract mint � no server. Gas = Sepolia test ETH.</p>
   </main>
 }

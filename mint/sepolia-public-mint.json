@@ -1,0 +1,9 @@
+{
+  "stage": "deployed",
+  "contract": "0xF71ac12001100462143c1DE39816e32Ee43a533e",
+  "tx": "0x5c5e1e4233f2fb4afd508afb58736d7ebf7566b7e4b3b459cfb678e7f886c853",
+  "block": 12408177,
+  "network": "sepolia",
+  "chainId": 11155111,
+  "mode": "publicMint(uint256,bytes) direct on-chain, no server/attestor, testnet-only"
+}
