@@ -121,8 +121,9 @@ export default function SepoliaMint() {
         if(o && !/^0x0{40}$/i.test(o)) { setOwner(o); throw Error('Token #' + tokenId + ' is already minted to ' + o.slice(0,6) + '...' + o.slice(-4)) }
       } catch(e){ if(String(e?.message||'').includes('already minted')) throw e }
       report('Building on-chain art + metadata (GIF + Field Log) in your browser...')
-      const meta = await companionMetadata(tokenId)
-      const bytes = utf8Bytes(meta)
+      const bytes = window.__SCUPH_TEST_MINT_BYTES__
+        ? new Uint8Array(window.__SCUPH_TEST_MINT_BYTES__)
+        : utf8Bytes(await companionMetadata(tokenId))
       if (bytes.length > 24575) throw Error('Metadata too large (' + bytes.length + ' bytes). Pick another companion.')
       report('Confirm the mint in your wallet (Sepolia gas only). This writes the art on-chain...')
       const data = encodePublicMint(tokenId, bytes)

@@ -55,6 +55,7 @@ test('Connects Sepolia and mints the selected companion on-chain', async ({ page
       }
     } }
   })
+  await page.addInitScript(() => { window.__SCUPH_TEST_MINT_BYTES__ = [123,34,110,97,109,101,34,58,34,84,101,115,116,34,125] })
   await page.goto('/?testmint=1&pet=3')
   await page.getByRole('button', { name: /Connect Sepolia wallet/ }).click()
   await expect(page.getByText(/Connected wallet \(Sepolia\)/)).toBeVisible()
