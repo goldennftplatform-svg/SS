@@ -1,25 +1,25 @@
-﻿# SCÅªPH SAFARI â€” On-Chain (Sepolia)
+﻿# SCŪPH SAFARI — On-Chain (Sepolia)
 
-[Play SCÅªPH SAFARI](https://goldennftplatform-svg.github.io/SS/). Both `/SS/` and [the existing `/SS/onchain/` link](https://goldennftplatform-svg.github.io/SS/onchain/) load the same EVERPAK EP-0001 cartridge (v7). Each URL keeps its previous saves: `/SS/` uses the original keys and `/SS/onchain/` uses the `scuph-special:` prefix. Progress stays on the device.
+[Play SCŪPH SAFARI](https://goldennftplatform-svg.github.io/SS/) for free, no wallet needed. Both `/SS/` and [the existing `/SS/onchain/` link](https://goldennftplatform-svg.github.io/SS/onchain/) load the same EVERPAK EP-0001 cartridge (v10). Each URL keeps its previous saves: `/SS/` uses the original keys and `/SS/onchain/` uses the `scuph-special:` prefix. Progress stays on the device.
 
-The browser verifies the pinned manifest, reads all 59 chunks directly via public Sepolia RPC, and rehashes local cached bytes offline before launch. The proof button downloads the verified game and the portable launcher file, which can recover independently. SHA-256 digests and contract addresses are pinned in `special` in `scripts/forever/read-sepolia.mjs`.
+The browser verifies the pinned manifest, reads all 121 chunks directly via public Sepolia RPC, and rehashes local cached bytes offline before launch. The proof button downloads the verified game and the portable launcher file, which can recover independently. SHA-256 digests and contract addresses are pinned in `special` in `scripts/forever/read-sepolia.mjs`.
 
-GitHub Pages is the gateway. Sepolia is a testnet with no guaranteed lifetime. Wallets are optional and not needed to play; wallet features and the portrait inscription diagnostic target testnet, and rehearsals inject a mock provider, so checkout remains testnet/mock preview only. An inscription does not grant ERC-721 ownership.
+GitHub Pages is the gateway; `SCUPH.ETH.LIMO` and `SS.AISP.LIVE` are the public CTAs. Sepolia is a testnet with no guaranteed lifetime. Wallets are optional and not needed to play; wallet features and the portrait inscription diagnostic target testnet, and rehearsals inject a mock provider, so checkout remains testnet/mock preview only. An inscription does not grant ERC-721 ownership.
 
 ## Compare release.bin
 
 The launcher reads contract code from Sepolia. The [HTML download](https://goldennftplatform-svg.github.io/SS/onchain/release.bin) is available for manual comparison.
 
-- [Sepolia manifest](https://sepolia.etherscan.io/address/0xCA799f6F7Bb21a65DCEAFbf5A4eEE4C509E959DA) SHA-256: `7abc1b8834836fb1bc2e567a984665e5b2938701c107f60e789b3b0b80bcd2fb`
-- HTML: 4,832,658 bytes; SHA-256 `7174a90c6cd793f99bf6f962ebe30b7eb8f861b577cf4095eee1d22b24ecb4c8`
-- Compressed Brotli: 1,001,254 bytes; SHA-256 `c60247c730af3e3778f1b906a13e355158cc6bb78196cfe0139620c81a57be44`
+- [Sepolia manifest](https://sepolia.etherscan.io/address/0x3F6a3bFD2418dDccc53c102406B2Cd79c59691e2) SHA-256: `9fcc1c3f4fbc8cebbf79dd8f26aba8e8ff470b32b25bc3f5c57eadbf3bd068ca`
+- HTML: 9,113,758 bytes; SHA-256 `d48fcccb80e64e427707d33f5160af60feb3711b0182da0dc420e9c65363d878`
+- Compressed Brotli: 2,899,599 bytes; SHA-256 `0771563c1b2b2f2b4a82e209f9add47766cf5da1e1ce23d6f63089fac28c9df0`
 
 ## Verify independently
 
 From the game directory with Node 22:
 
-- `node scripts/forever/read-sepolia.mjs --special --play` verifies v7 (manifest plus 59 chunks), decompresses and checks it, then serves loopback.
-- `--v6` selects v6; omit `--special` for the original release, and add `--play` to serve it.
+- `node scripts/forever/read-sepolia.mjs --special --play` verifies v10 (manifest plus 121 chunks), decompresses and checks it, then serves loopback.
+- `--v8` selects v8; omit `--special` for the original release, and add `--play` to serve it.
 - Set `SEPOLIA_READ_RPC` for another Sepolia endpoint.
 
 ## Rehearse
@@ -34,4 +34,3 @@ node tests/portrait-rehearsal.mjs artifacts/sepolia-special/rehearsal 'https://g
 ```
 
 The portrait rehearsal injects a mock provider into isolated contexts and does not spend gas or exercise a real checkout.
-

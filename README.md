@@ -12,7 +12,7 @@ EVERPAK EP-0001 is stored on Ethereum Sepolia, a testnet with no guaranteed life
 
 > **Making the world cleaner, one scoop at a time.**
 
-A free-to-play web game: **Paperboy meets dog-poop pickup meets a Clash-style service empire builder.** Built on the real [SCUPH.COM](https://scuph.com) brand and services. Designed to show kids (and grown-ups) how a business grows from one small job done well into a real franchise — while having a blast.
+A free-to-play web game: **Paperboy meets dog-poop pickup meets a Clash-style service empire builder.** Built on the real SCŪPH brand and services — play at [SCUPH.ETH.LIMO](https://scuph.eth.limo) or [SS.AISP.LIVE](https://ss.aisp.live). Designed to show kids (and grown-ups) how a business grows from one small job done well into a real franchise — while having a blast.
 
 **Repo name:** `SCUPH SAFARI`
 **Art direction:** "DuckTales meets Looney Tunes" — vintage cartoon frogs/knights/safari crew at heraldic sunset. The provided reference images are the canonical art source; this prototype uses emoji placeholders until real art is wired into `public/assets/`.
