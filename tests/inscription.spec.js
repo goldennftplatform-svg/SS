@@ -72,3 +72,60 @@ test('Connects Sepolia and mints the selected companion on-chain', async ({ page
   expect(tx.data.startsWith('0x0ed89c01')).toBe(true)
   await expect(page.getByRole('link', { name: 'View transaction' })).toHaveAttribute('href', /sepolia\.etherscan\.io\/tx\/0x/)
 })
+
+function mockSepoliaRpc(page, mintedIds = []) {
+  return page.route('https://sepolia.drpc.org', async route => {
+    const body = JSON.parse(route.request().postData() || '[]')
+    const calls = Array.isArray(body) ? body : [body]
+    const results = calls.map(call => {
+      const id = parseInt((call.params?.[0]?.data || '').slice(-64), 16)
+      if (mintedIds.includes(id)) return { id: call.id, jsonrpc: '2.0', result: '0x' + '0'.repeat(24) + '3333333333333333333333333333333333333333' }
+      return { id: call.id, jsonrpc: '2.0', error: { code: 3, message: 'execution reverted' } }
+    })
+    await route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(results) })
+  })
+}
+
+test('Auto-check blocks minted companions and Find available picks a free one', async ({ page }) => {
+  await mockSepoliaRpc(page, [30])
+  await page.goto('/?testmint=1&pet=30')
+  await expect(page.getByText('Already minted on Sepolia - pick another number')).toBeVisible()
+  await expect(page.getByText(/Owner:/)).toBeVisible()
+  await page.getByRole('button', { name: 'Find available companion' }).click()
+  await expect(page.getByRole('spinbutton', { name: 'Companion number' })).toHaveValue('31')
+  await expect(page.getByText('Available on Sepolia')).toBeVisible()
+})
+
+test('Shows clear low-balance and wrong-network guidance', async ({ page }) => {
+  await mockSepoliaRpc(page)
+  await page.addInitScript(() => {
+    let chain = '0x1'
+    window.ethereum = { async request({ method, params }) {
+      switch (method) {
+        case 'eth_requestAccounts': case 'eth_accounts': return ['0x1111111111111111111111111111111111111111']
+        case 'eth_chainId': return chain
+        case 'wallet_switchEthereumChain': chain = params[0].chainId; return null
+        case 'eth_getBalance': return '0x1000'
+        default: throw Error(method)
+      }
+    } }
+  })
+  await page.goto('/?testmint=1&pet=3')
+  await page.getByRole('button', { name: /Connect Sepolia wallet/ }).click()
+  await expect(page.getByText(/Low Sepolia ETH/)).toBeVisible()
+})
+
+test('Wrong network is reported clearly when the wallet cannot switch to Sepolia', async ({ page }) => {
+  await mockSepoliaRpc(page)
+  await page.addInitScript(() => {
+    window.ethereum = { async request({ method }) {
+      if (method === 'eth_requestAccounts' || method === 'eth_accounts') return ['0x1111111111111111111111111111111111111111']
+      if (method === 'eth_chainId') return '0x1'
+      if (method === 'wallet_switchEthereumChain') throw Error('Unrecognized chain ID')
+      throw Error(method)
+    } }
+  })
+  await page.goto('/?testmint=1&pet=3')
+  await page.getByRole('button', { name: /Connect Sepolia wallet/ }).click()
+  await expect(page.getByRole('status')).toContainText(/Could not switch your wallet to Ethereum Sepolia/i)
+})

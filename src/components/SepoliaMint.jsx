@@ -5,7 +5,9 @@ import PetPortrait from './PetPortrait.jsx'
 import { companionMetadata, utf8Bytes } from '../game/companionMedia.js'
 
 const CONTRACT = import.meta.env.VITE_TEST_MINT_CONTRACT || '0xF71ac12001100462143c1DE39816e32Ee43a533e'
+const RPC = import.meta.env.VITE_SEPOLIA_RPC_URL || 'https://sepolia.drpc.org'
 const SEPOLIA = '0xaa36a7'
+const ZERO = /^0x0{40}$/i
 const validHash = value => /^0x[0-9a-f]{64}$/i.test(value ?? '')
 
 function pad32(hex){ return hex.replace(/^0x/,'').padStart(64,'0') }
@@ -21,8 +23,58 @@ function encodePublicMint(tokenId, metadataBytes){
 }
 function encodeOwnerOf(tokenId){ return '0x6352211e' + pad32(BigInt(tokenId).toString(16)) }
 function decodeAddress(hex){ const h=(hex||'').replace(/^0x/,''); return h.length>=40 ? ('0x'+h.slice(-40)) : '' }
+function isMinted(owner){ return Boolean(owner) && !ZERO.test(owner) }
 
 async function eth(provider, method, params){ return provider.request({ method, params }) }
+
+async function rpcBatch(requests, timeoutMs=8000){
+  const controller = new AbortController()
+  const timer = setTimeout(()=>controller.abort(), timeoutMs)
+  try {
+    const res = await fetch(RPC, {
+      method:'POST',
+      headers:{'content-type':'application/json'},
+      body:JSON.stringify(requests),
+      signal:controller.signal,
+    })
+    if(!res.ok) throw Error('Sepolia RPC returned '+res.status)
+    const json = await res.json()
+    return Array.isArray(json) ? json : [json]
+  } finally { clearTimeout(timer) }
+}
+
+const unmintedRevert = text => /execution reverted|nonexistent token|erc721/i.test(String(text || ''))
+
+async function readOwners(ids, provider){
+  const owners = new Array(ids.length).fill('')
+  const calls = ids.map((id, index)=>({ jsonrpc:'2.0', id:index+1, method:'eth_call', params:[{to:CONTRACT,data:encodeOwnerOf(id)},'latest'] }))
+  // Free drpc allows batches of up to 3 requests. ERC721 ownerOf reverts for unminted tokens, so treat that as free.
+  for(let i=0;i<calls.length;i+=3){
+    const chunk = calls.slice(i,i+3)
+    let results
+    try {
+      results = await rpcBatch(chunk)
+      if(!Array.isArray(results)) results = [results]
+    } catch {
+      if(!provider?.request) throw Error('Sepolia RPC is unavailable. Check your connection and try again.')
+      results = []
+      for(const call of chunk){
+        try { results.push({ id:call.id, result: await eth(provider,'eth_call',call.params) }) }
+        catch(error){ if(unmintedRevert(error?.message)) results.push({ id:call.id, result:'0x' }); else throw error }
+      }
+    }
+    for(let j=0;j<chunk.length;j++){
+      const item = results.find(entry=>entry?.id===chunk[j].id) || results[j] || {}
+      if(item.error && !unmintedRevert(item.error.message)) throw Error(item.error.message || 'Sepolia RPC error')
+      owners[i+j] = decodeAddress(item.result)
+    }
+  }
+  return owners
+}
+async function checkOwner(id, provider){
+  const [owner] = await readOwners([id], provider)
+  return owner || ''
+}
 
 function walletKind(provider) {
   if (!provider) return ''
@@ -33,6 +85,22 @@ function walletKind(provider) {
   if (provider.isCoinbaseWallet) return 'Coinbase Wallet'
   if (provider.isRabby) return 'Rabby'
   return 'Ethereum wallet'
+}
+
+function friendlyError(error){
+  const message = String(error?.shortMessage || error?.reason || error?.message || error || '')
+  const code = Number(error?.code || error?.data?.originalError?.code)
+  if(code===4001 || /user rejected|user denied|rejected the request/i.test(message))
+    return Error('The wallet request was cancelled. Confirm the mint in your wallet when ready.')
+  if(code===-32002 || /already has a request open/i.test(message))
+    return Error('Your wallet already has a request open. Finish or reject it in the wallet extension, then try again.')
+  if(/insufficient funds|not enough.*(eth|gas)|exceeds the balance/i.test(message))
+    return Error('Not enough Sepolia test ETH for gas. Add free Sepolia ETH from a faucet, then try again.')
+  if(/execution reverted|revert/i.test(message) && !/already minted/i.test(message))
+    return Error('The contract rejected this mint. The companion may already be minted, or the art exceeds the on-chain limit. Check availability and try another number.')
+  if(/wallet_addEthereumChain|wallet_switchEthereumChain|wrong network|chainId|chain id|unrecognized chain|switch.*network/i.test(message))
+    return Error('Could not switch your wallet to Ethereum Sepolia (11155111). Add or select Sepolia in your wallet, then connect again.')
+  return Error(message || 'Something went wrong. Try again.')
 }
 
 export default function SepoliaMint() {
@@ -47,11 +115,18 @@ export default function SepoliaMint() {
   const [busy, setBusy] = useState(false)
   const [txHash, setTxHash] = useState('')
   const [owner, setOwner] = useState('')
+  const [availability, setAvailability] = useState('unknown') // checking | free | minted | unknown
+  const [checkedOwner, setCheckedOwner] = useState('')
+  const [walletChain, setWalletChain] = useState('')
+  const [balanceEth, setBalanceEth] = useState(null)
   const tokenId = Number(number)
   const validId = Number.isInteger(tokenId) && tokenId >= 1 && tokenId <= SUPPLY
   const pet = petFor(validId ? tokenId : 1)
   const selected = options.find(entry => entry.id === chosen) ?? options[0]
   const provider = selected?.provider
+  const wrongNetwork = Boolean(account) && Boolean(walletChain) && walletChain.toLowerCase() !== SEPOLIA
+  const lowBalance = balanceEth !== null && balanceEth < 0.005
+  const alreadyMinted = availability === 'minted' || isMinted(owner)
 
   useEffect(() => {
     function add(id, name, wallet) {
@@ -69,42 +144,87 @@ export default function SepoliaMint() {
   }, [])
 
   useEffect(() => {
-    function reset() { setAccount(''); setOwner(''); report('Wallet changed. Reconnect on Sepolia.') }
+    function reset() { setAccount(''); setOwner(''); setWalletChain(''); setBalanceEth(null); report('Wallet changed. Reconnect on Sepolia.') }
     for (const event of ['accountsChanged', 'chainChanged', 'disconnect']) provider?.on?.(event, reset)
     return () => { for (const event of ['accountsChanged', 'chainChanged', 'disconnect']) provider?.removeListener?.(event, reset) }
   }, [provider])
 
+  // Auto-check availability on load and whenever the companion number changes (read-only, no wallet prompt).
+  useEffect(() => {
+    if(!validId){ setAvailability('unknown'); setCheckedOwner(''); return }
+    let cancelled = false
+    setAvailability('checking')
+    setCheckedOwner('')
+    const timer = setTimeout(async () => {
+      try {
+        const o = await checkOwner(tokenId, provider)
+        if(cancelled) return
+        setCheckedOwner(o)
+        setAvailability(isMinted(o) ? 'minted' : 'free')
+        if(isMinted(o)) setOwner(o)
+      } catch { if(!cancelled) setAvailability('unknown') }
+    }, 200)
+    return () => { cancelled = true; clearTimeout(timer) }
+  }, [tokenId, validId, provider])
+
   async function run(action) {
     setBusy(true); report('')
-    try { await action() } catch (error) { report(error?.shortMessage || error?.reason || error?.message || String(error)) }
+    try { await action() } catch (error) { report(friendlyError(error).message) }
     finally { setBusy(false) }
+  }
+
+  async function inspectWallet(address, prov){
+    try {
+      const chain = await eth(prov,'eth_chainId',[])
+      setWalletChain(chain)
+      const bal = await eth(prov,'eth_getBalance',[address,'latest'])
+      setBalanceEth(Number(BigInt(bal)) / 1e18)
+    } catch { setWalletChain(''); setBalanceEth(null) }
   }
 
   async function connect() {
     if (!provider) throw Error('Open this page with an Ethereum wallet (MetaMask recommended). This uses Sepolia testnet.')
     const address = await globalThis.TrixSepoliaWallet.connect(provider, undefined, report)
     setAccount(address); setRecipient(address); setOwner(''); setTxHash(''); setPlan(null)
+    await inspectWallet(address, provider)
     report('Wallet connected on Sepolia.')
   }
 
   async function refreshOwner() {
     try {
-      const res = await eth(provider,'eth_call',[{to:CONTRACT,data:encodeOwnerOf(tokenId)},'latest'])
-      const o = decodeAddress(res)
-      if(!o || /^0x0{40}$/i.test(o)) { setOwner(''); report('This companion is available to mint on Sepolia.'); return }
+      const o = await checkOwner(tokenId, provider)
+      setAvailability(isMinted(o) ? 'minted' : 'free')
+      setCheckedOwner(o)
+      if(!isMinted(o)) { setOwner(''); report('This companion is available to mint on Sepolia.'); return }
       setOwner(o)
-      report(o.toLowerCase() === account.toLowerCase() ? 'You own this companion on Sepolia.' : 'This companion is already minted on Sepolia.')
+      report(o.toLowerCase() === account?.toLowerCase() ? 'You own this companion on Sepolia.' : 'This companion is already minted on Sepolia.')
     } catch {
+      setAvailability('unknown')
       setOwner('')
-      report('This companion is available to mint on Sepolia.')
+      report('Could not reach Sepolia to check availability. Try again.')
     }
+  }
+
+  async function findAvailable() {
+    const start = validId ? tokenId : 1
+    const ids = Array.from({length:15}, (_,i)=>((start+i-1)%SUPPLY)+1)
+    const owners = await readOwners(ids, provider)
+    const free = ids.find((_,i)=>!isMinted(owners[i]))
+    if(!free) throw Error('All 15 companions in this range are already minted. Try another number.')
+    setNumber(String(free)); setOwner(''); setCheckedOwner(''); setTxHash(''); setPlan(null)
+    setAvailability('free')
+    report('Companion #'+free+' is available on Sepolia.')
   }
 
   async function review() {
     if(!account) throw Error('Connect your wallet first.')
     const to = (recipient || '').trim()
     if(!/^0x[0-9a-fA-F]{40}$/.test(to)) throw Error('Enter a valid recipient address.')
-    await refreshOwner()
+    if(wrongNetwork) throw Error('Your wallet is not on Sepolia. Click "Switch to Sepolia" and try again.')
+    const o = await checkOwner(tokenId, provider)
+    setAvailability(isMinted(o) ? 'minted' : 'free')
+    setCheckedOwner(o)
+    if(isMinted(o)){ setOwner(o); throw Error('Companion #'+tokenId+' is already minted on Sepolia. Pick an available number.') }
     setPlan({ tokenId, to, name: pet.name })
     report('Ready to inscribe. Confirm in your wallet.')
   }
@@ -114,12 +234,16 @@ export default function SepoliaMint() {
       const accounts = await eth(provider,'eth_accounts',[])
       const addr = (accounts?.[0]||'').toLowerCase()
       if (!addr || addr !== account.toLowerCase()) throw Error('Wallet changed. Reconnect.')
-      // check not minted
-      try {
-        const res = await eth(provider,'eth_call',[{to:CONTRACT,data:encodeOwnerOf(tokenId)},'latest'])
-        const o = decodeAddress(res)
-        if(o && !/^0x0{40}$/i.test(o)) { setOwner(o); throw Error('Token #' + tokenId + ' is already minted to ' + o.slice(0,6) + '...' + o.slice(-4)) }
-      } catch(e){ if(String(e?.message||'').includes('already minted')) throw e }
+      const chain = await eth(provider,'eth_chainId',[])
+      if (String(chain).toLowerCase() !== SEPOLIA) {
+        setWalletChain(chain)
+        throw Error('Your wallet is not on Sepolia (chain '+chain+'). Switch to Sepolia before minting.')
+      }
+      // Final availability check before building metadata, so we never waste work on a taken ID.
+      const o = await checkOwner(tokenId, provider)
+      setAvailability(isMinted(o) ? 'minted' : 'free')
+      setCheckedOwner(o)
+      if(isMinted(o)) { setOwner(o); setPlan(null); throw Error('Companion #'+tokenId+' is already minted on Sepolia. Pick an available number.') }
       report('Building on-chain art + metadata (GIF + Field Log) in your browser...')
       const bytes = window.__SCUPH_TEST_MINT_BYTES__
         ? new Uint8Array(window.__SCUPH_TEST_MINT_BYTES__)
@@ -141,7 +265,12 @@ export default function SepoliaMint() {
       }
       if(!receipt) { report('Submitted (tx ' + hash.slice(0,10) + '...). Check Etherscan for confirmation.'); return }
       if(receipt.status !== '0x1') throw Error('Transaction reverted on-chain. (It may already be minted.)')
-      try { const o = decodeAddress(await eth(provider,'eth_call',[{to:CONTRACT,data:encodeOwnerOf(tokenId)},'latest'])); setOwner(o) } catch {}
+      try {
+        const finalOwner = decodeAddress(await checkOwner(tokenId, provider))
+        setOwner(finalOwner); setCheckedOwner(finalOwner)
+        setAvailability(isMinted(finalOwner) ? 'minted' : 'free')
+        await inspectWallet(account, provider)
+      } catch {}
       report('Minted on-chain! Companion #' + tokenId + ' delivered to your wallet.')
     })
   }
@@ -151,7 +280,7 @@ export default function SepoliaMint() {
     <p className="eyebrow">Olympus Companions  - Sepolia Test (100% on-chain)</p>
     <h1 style={{margin:'6px 0 8px'}}>Mint a Companion (testnet)</h1>
     <p style={{maxWidth:600, opacity:.86, marginTop:0}}>
-      100% on-chain test mint on Ethereum Sepolia. Your wallet mints directly to the contract � the animated GIF + Field Log metadata are written on-chain (no server).
+      100% on-chain test mint on Ethereum Sepolia. Your wallet mints directly to the contract - the animated GIF + Field Log metadata are written on-chain (no server).
       No real tokens, no mainnet ETH.
     </p>
     <p style={{fontSize:12,opacity:.65,marginTop:-6}}>Contract: <code style={{fontSize:11}}>{CONTRACT}</code></p>
@@ -164,8 +293,14 @@ export default function SepoliaMint() {
         <p style={{margin:'4px 0 14px', opacity:.8}}>{pet.breed.name}</p>
         <label style={{display:'grid', gap:6, maxWidth:220}}>
           <span>Companion number</span>
-          <input disabled={busy} type="number" min="1" max={SUPPLY} value={number} onChange={e=>{setNumber(e.target.value);setOwner('');setTxHash('');report('')}}/>
+          <input disabled={busy} type="number" min="1" max={SUPPLY} value={number} onChange={e=>{setNumber(e.target.value);setOwner('');setCheckedOwner('');setTxHash('');setPlan(null);setAvailability('unknown');report('')}}/>
         </label>
+        <div style={{display:'flex', gap:8, flexWrap:'wrap', alignItems:'center', marginTop:10}}>
+          {availability==='checking' && <small style={{opacity:.75}}>Checking Sepolia...</small>}
+          {availability==='free' && <small style={{color:'#baffdd'}}>Available on Sepolia</small>}
+          {availability==='minted' && <small style={{color:'#ffd28a'}}>Already minted on Sepolia - pick another number</small>}
+          <button className="ghost-btn" disabled={busy} onClick={()=>run(findAvailable)} style={{padding:'6px 10px', fontSize:12}}>Find available companion</button>
+        </div>
       </div>
     </div>
 
@@ -174,7 +309,7 @@ export default function SepoliaMint() {
       <p style={{margin:0, opacity:.8}}>Gas is paid with Sepolia test ETH only. Art + metadata are stored on-chain. No server, no $SCUPH needed.</p>
 
       {options.length > 1 && <label style={{display:'grid', gap:6}}>Ethereum wallet
-        <select value={chosen || options[0].id} onChange={e=>{choose(e.target.value);setAccount('');setRecipient('');setPlan(null);setOwner('');setTxHash('');report('')}}>
+        <select value={chosen || options[0].id} onChange={e=>{choose(e.target.value);setAccount('');setRecipient('');setPlan(null);setOwner('');setTxHash('');setWalletChain('');setBalanceEth(null);report('')}}>
           {options.map(item=><option key={item.id} value={item.id}>{item.name}</option>)}
         </select>
       </label>}
@@ -185,7 +320,16 @@ export default function SepoliaMint() {
 
       <div style={{display:'flex', gap:10, flexWrap:'wrap'}}>
         <button className="primary-btn" onClick={()=>run(connect)}>{account ? 'Reconnect wallet' : 'Connect Sepolia wallet'}</button>
+        {wrongNetwork && <button className="ghost-btn" onClick={()=>run(connect)}>Switch to Sepolia</button>}
       </div>
+
+      {wrongNetwork && <p role="alert" style={{margin:0, padding:'10px 12px', borderRadius:8, background:'rgba(255,120,90,.14)', border:'1px solid rgba(255,120,90,.45)'}}>
+        <strong>Wrong network.</strong> Your wallet is on chain {walletChain}, not Sepolia ({SEPOLIA}). Click "Switch to Sepolia" before minting.
+      </p>}
+
+      {lowBalance && !wrongNetwork && <p role="alert" style={{margin:0, padding:'10px 12px', borderRadius:8, background:'rgba(255,190,90,.12)', border:'1px solid rgba(255,190,90,.4)'}}>
+        <strong>Low Sepolia ETH.</strong> This wallet has {balanceEth.toFixed(5)} test ETH. Writing the full on-chain GIF + Field Log typically needs ~0.001-0.005 Sepolia ETH. Add free test ETH from a Sepolia faucet.
+      </p>}
 
       {account && <>
         <div style={{display:'grid', gap:6}}>
@@ -196,7 +340,7 @@ export default function SepoliaMint() {
           <input style={{width:'100%'}} placeholder="0x..." value={recipient} onChange={e=>{setRecipient(e.target.value);setPlan(null);setOwner('');report('')}}/>
         </label>
         <div style={{display:'flex', gap:10, flexWrap:'wrap'}}>
-          <button className="ghost-btn" disabled={!validId} onClick={()=>run(review)}>Review inscription</button>
+          <button className="ghost-btn" disabled={!validId || alreadyMinted || wrongNetwork} onClick={()=>run(review)}>Review inscription</button>
           <button className="ghost-btn" disabled={!validId} onClick={()=>run(refreshOwner)}>Check availability</button>
         </div>
       </>}
@@ -206,10 +350,10 @@ export default function SepoliaMint() {
         <p style={{margin:0, opacity:.85}}>Companion #{pet.id} - {pet.name}</p>
         <p style={{margin:0, opacity:.85}}>Recipient: <code style={{fontSize:12}}>{plan.to}</code></p>
         <p style={{margin:0, fontSize:12, opacity:.7}}>This mints the companion 100% on-chain on Sepolia (full art + metadata written to contract). No server.</p>
-        <div><button className="primary-btn" onClick={()=>run(mint)}>Inscribe test portrait</button></div>
+        <div><button className="primary-btn" disabled={alreadyMinted || wrongNetwork} onClick={()=>run(mint)}>Inscribe test portrait</button></div>
       </div>}
 
-      {owner && <p style={{margin:0}}>Owner: <code style={{fontSize:12}}>{owner}</code>{account && owner.toLowerCase()===account.toLowerCase() ? ' (you)' : ''}</p>}
+      {(owner || checkedOwner) && <p style={{margin:0}}>Owner: <code style={{fontSize:12}}>{owner || checkedOwner}</code>{account && (owner || checkedOwner).toLowerCase()===account.toLowerCase() ? ' (you)' : ''}</p>}
       {validHash(txHash) && <p style={{margin:0}}>
         <a href={`https://sepolia.etherscan.io/tx/${txHash}`} target="_blank" rel="noreferrer">View transaction</a>
       </p>}
@@ -217,11 +361,16 @@ export default function SepoliaMint() {
 
     {message && <p role="status" style={{marginTop:14, padding:'10px 12px', borderRadius:8, background:'rgba(255,255,255,.06)'}}>{message}</p>}
 
-    {owner && account && owner.toLowerCase() === account.toLowerCase() && <div style={{marginTop:14, border:'1px solid rgba(118,232,188,.45)', padding:16, borderRadius:12, background:'rgba(22,42,49,.8)'}}>
-      <strong style={{color:'#baffdd'}}>Companion minted on-chain</strong>
+    {owner && account && owner.toLowerCase() === account.toLowerCase() && <div style={{marginTop:14, border:'1px solid rgba(118,232,188,.55)', padding:16, borderRadius:12, background:'rgba(22,42,49,.85)'}}>
+      <strong style={{color:'#baffdd', fontSize:16}}>Companion minted on-chain</strong>
       <p style={{margin:'8px 0 0', opacity:.9}}>{pet.name} #{String(tokenId).padStart(4,'0')} is owned by your wallet on Sepolia. The animated art + Field Log are stored on-chain (tokenURI).</p>
+      <div style={{display:'flex', gap:12, flexWrap:'wrap', marginTop:12}}>
+        <a href={`https://sepolia.etherscan.io/token/${CONTRACT}?a=${tokenId}`} target="_blank" rel="noreferrer">View token on Etherscan</a>
+        <a href={`./?companion=${tokenId}`}>View companion card</a>
+        <button className="ghost-btn" disabled={busy} onClick={()=>run(findAvailable)}>Mint another companion</button>
+      </div>
     </div>}
 
-    <p style={{marginTop:18, fontSize:12, opacity:.6}}>Test network only. Direct contract mint � no server. Gas = Sepolia test ETH.</p>
+    <p style={{marginTop:18, fontSize:12, opacity:.6}}>Test network only. Direct contract mint - no server. Gas = Sepolia test ETH.</p>
   </main>
 }
