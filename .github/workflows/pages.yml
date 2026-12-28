@@ -33,6 +33,10 @@ jobs:
           VITE_SAVE_REGISTRY_CONTRACT: ${{ vars.VITE_SAVE_REGISTRY_CONTRACT }}
           VITE_SEPOLIA_RPC_URL: ${{ vars.VITE_SEPOLIA_RPC_URL }}
           VITE_SAVE_RELAYER_URL: ${{ vars.VITE_SAVE_RELAYER_URL }}
+          VITE_LISTINGS_URL: ${{ vars.VITE_LISTINGS_URL }}
+          VITE_OPENSEA_LISTINGS_URL: ${{ vars.VITE_OPENSEA_LISTINGS_URL }}
+          VITE_TRIXMOJI_LISTINGS_URL: ${{ vars.VITE_TRIXMOJI_LISTINGS_URL }}
+          VITE_COMPANION_CONTRACT: ${{ vars.VITE_COMPANION_CONTRACT }}
       - run: npm run test:release
       - run: node scripts/testnet-metadata.mjs
       - name: Verify the on-chain cartridge and both launch paths

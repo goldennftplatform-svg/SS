@@ -2,7 +2,7 @@ import React, { useRef, useState } from 'react'
 import { COMPANION_PRICE_LABEL } from '../data/mintPrice.js'
 import { SEASON_STAGES, SEASON_GATE_NOTICE } from '../data/seasonStages.js'
 import { COLLECTION_NAME, SUPPLY, collectionSummary, petFor, rarityBands } from '../data/petCollection.js'
-import PetPortrait from './PetPortrait.jsx'
+import CompanionPortrait from './ListingBadges.jsx'
 import CompanionFieldLog from './CompanionFieldLog.jsx'
 import { bondStatus } from '../game/companionBond.js'
 import MintFlowPreview from './MintFlowPreview.jsx'
@@ -65,7 +65,7 @@ export default function PetCollection({save,active,onEquip,onPlayWorld,onSaveNot
 
     <div className="pet-stage">
       <div className="pet-card" style={{ '--tier': pet.tier.color }}>
-        <div className="pet-art"><PetPortrait pet={pet} /></div>
+        <div className="pet-art"><CompanionPortrait pet={pet} /></div>
         <div className="pet-card-copy">
           <div className="pet-card-top">
             <span className="pet-id">#{String(pet.id).padStart(4, '0')}</span>
@@ -108,7 +108,7 @@ export default function PetCollection({save,active,onEquip,onPlayWorld,onSaveNot
         <button className="ghost-btn" onClick={() => setPreview(false)}>Close</button>
       </div>
       <div className="mint-preview-body">
-        <PetPortrait pet={pet} className="mint-art" />
+        <CompanionPortrait pet={pet} className="mint-art" />
         <div>
           <h4>Olympus Companion #{pet.id}</h4>
           <dl className="mint-receipt">
@@ -130,7 +130,7 @@ export default function PetCollection({save,active,onEquip,onPlayWorld,onSaveNot
         return <button key={id} className={`pet-thumb ${selected === id ? 'selected' : ''}`}
           style={{ '--tier': featured.tier.color }} onClick={() => choose(id)}
           aria-pressed={selected === id} aria-label={`View ${featured.name}, token ${id}`}>
-          <PetPortrait pet={featured} />
+          <CompanionPortrait pet={featured} compact />
           <span>#{id}</span>
         </button>
       })}

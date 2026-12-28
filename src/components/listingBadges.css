@@ -1,0 +1,32 @@
+.companion-portrait-wrap { position: relative; display: block; width: 100%; }
+.camp-bond .companion-portrait-wrap,
+.trail-guest .companion-portrait-wrap { width: 46px; height: 46px; flex: 0 0 auto; }
+.companion-pfp-art .companion-portrait-wrap { width: 100%; height: 100%; }
+.fieldlog .fieldlog-canon .companion-portrait-wrap { width: min(220px, 62%); aspect-ratio: 1; flex: none; margin: 0 auto; }
+.fieldlog .fieldlog-canon .companion-portrait-wrap .fieldlog-art { width: 100%; margin: 0; }
+@media (max-width: 760px) {
+  .fieldlog .fieldlog-canon .companion-portrait-wrap { width: min(170px, 48%); }
+}
+
+.listing-badges { position: absolute; left: 4px; bottom: 4px; z-index: 2; display: flex; flex-wrap: wrap; gap: 3px; pointer-events: none; }
+.listing-badge {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 4px;
+  background: rgba(20, 16, 27, .92);
+  border: 1px solid #8f7992;
+  color: #ffe6b6;
+  font: 800 8px/1 ui-monospace, monospace;
+  letter-spacing: .06em;
+  text-decoration: none;
+  box-shadow: 1px 1px 0 #0d0a12;
+}
+.listing-badge:hover, .listing-badge:focus-visible { border-color: #f0c35c; color: #fff2dc; }
+.listing-badge-opensea { border-color: #8fb3b8; }
+.listing-badge-trixmoji { border-color: #d9b06b; }
+.listing-mark { display: block; width: 13px; height: 13px; image-rendering: pixelated; flex: 0 0 auto; }
+.listing-badges-compact { left: 2px; bottom: 2px; gap: 2px; }
+.listing-badges-compact .listing-badge { padding: 1px 2px; }
+.listing-badges-compact .listing-mark { width: 11px; height: 11px; }

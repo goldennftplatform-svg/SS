@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import { SUPPLY, petFor } from '../data/petCollection.js'
-import PetPortrait from './PetPortrait.jsx'
+import CompanionPortrait from './ListingBadges.jsx'
 import './companionPfp.css'
 
 export default function CompanionPFP({ tokenId = 1, onEquip, compact = false }) {
@@ -17,7 +17,7 @@ export default function CompanionPFP({ tokenId = 1, onEquip, compact = false }) 
 
   return <section className={`companion-pfp ${compact ? 'companion-pfp-compact' : ''}`} aria-label="Companion PFP">
     <div className="companion-pfp-art">
-      <PetPortrait pet={pet} />
+      <CompanionPortrait pet={pet} compact={compact} />
       <span className="companion-pfp-chip">#{String(pet.id).padStart(4, '0')}</span>
     </div>
     <div className="companion-pfp-copy">

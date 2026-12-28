@@ -13,6 +13,7 @@ import OlympusCamp from './OlympusCamp.jsx'
 import TrialToggle from '../TrialToggle.jsx'
 import CompanionFieldLog from '../CompanionFieldLog.jsx'
 import PetPortrait from '../PetPortrait.jsx'
+import CompanionPortrait from '../ListingBadges.jsx'
 import { activeCompanion, bondStatus } from '../../game/companionBond.js'
 import { isUnlocked, streakDay } from '../../game/firstRun.js'
 import { petFor, SUPPLY } from '../../data/petCollection.js'
@@ -107,7 +108,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
       <button className="ghost-btn" onClick={()=>onNavigate('career')}>Career ranks →</button>
     </div>
     <div className="camp-bond">
-      <PetPortrait pet={pet} />
+      <CompanionPortrait pet={pet} compact />
       <div><strong>{pet.name} · {bond.rank}</strong><small>{bond.next}</small></div>
       <button className="ghost-btn" onClick={()=>{onFieldLog?.();setReading(pet.id)}}>Field Log · {bond.unlocked}/4</button>
       <button className="ghost-btn" onClick={()=>{
@@ -116,7 +117,7 @@ export default function HomeScreen({save, cityId, onPlay, onNavigate, onTrialCha
       }}>Choose companion</button>
     </div>
     <section className="trail-guest" aria-label="Today’s trail guest">
-      <PetPortrait pet={guest}/>
+      <CompanionPortrait pet={guest} compact />
       <div><span>Today’s trail guest · #{String(today).padStart(4,'0')}</span>
         <strong>{guest.name} · {guest.breed.name}</strong></div>
       <small>Adventured with {partners.toLocaleString()} / {SUPPLY.toLocaleString()}<br/>New guest at 00:00 UTC</small>

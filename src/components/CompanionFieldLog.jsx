@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import PetPortrait from './PetPortrait.jsx'
+import CompanionPortrait from './ListingBadges.jsx'
 import CompanionShare from './CompanionShare.jsx'
 import { oracleReply, oracleSuggestions } from '../game/fieldLogOracle.js'
 import { personalReply } from '../game/companionVoice.js'
@@ -356,7 +356,7 @@ export default function CompanionFieldLog({ pet, mastery, active, onEquip, onClo
 
       <div className="fieldlog-body">
         <div className="fieldlog-canon" ref={portraitRef}>
-          <PetPortrait pet={pet} className="fieldlog-art" />
+          <CompanionPortrait pet={pet} className="fieldlog-art" />
 
           {canonState === 'loading' && <p className="fieldlog-note">Opening the sealed canon…</p>}
           {canonState === 'unavailable' && <p className="fieldlog-note">
