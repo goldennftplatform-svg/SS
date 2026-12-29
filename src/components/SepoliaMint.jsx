@@ -438,6 +438,8 @@ export default function SepoliaMint() {
       </div>
     </div>}
 
-    <p className="mint-footnote">Test network only. Direct contract mint - no server. Gas = Sepolia test ETH.</p>
+    <p className="mint-footnote">Test network only. Direct contract mint - no server. Gas = Sepolia test ETH.
+      {' '}<a href={`?testmint=1&mode=scuph&pet=${tokenId}`}>Or use the 45,000 test $SCUPH automated exchange →</a>
+    </p>
   </main>
 }

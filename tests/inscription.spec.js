@@ -84,6 +84,44 @@ test('One-click flow connects, switches to Sepolia, and mints without manual rev
   await expect(page.getByRole('link', { name: 'View token on Etherscan' })).toBeVisible()
 })
 
+test('One-click flow builds the real animated GIF + Field Log metadata in the browser', async ({ page }) => {
+  await mockSepoliaRpc(page)
+  await page.addInitScript(() => {
+    const address = '0x1111111111111111111111111111111111111111'
+    const hash = '0x' + 'a'.repeat(64)
+    let minted = false
+    window.sent = []
+    const zeroOwner = '0x' + '0'.repeat(64)
+    const ownerOf = '0x' + '0'.repeat(24) + address.slice(2).toLowerCase()
+    window.ethereum = { async request({ method, params }) {
+      switch (method) {
+        case 'eth_requestAccounts': case 'eth_accounts': return [address]
+        case 'eth_chainId': return '0xaa36a7'
+        case 'eth_getBalance': return '0xde0b6b3a7640000'
+        case 'eth_call': {
+          const data = params?.[0]?.data || ''
+          if (data.startsWith('0x6352211e')) return minted ? ownerOf : zeroOwner
+          return '0x'
+        }
+        case 'eth_sendTransaction': window.sent.push(params[0]); minted = true; return hash
+        case 'eth_getTransactionReceipt': return { status: '0x1', blockNumber: '0x1' }
+        default: throw Error(method)
+      }
+    } }
+  })
+  await page.goto('/?testmint=1&pet=3')
+  await page.getByRole('button', { name: 'Connect & mint #3 (1 click)' }).click()
+  await expect(page.getByText(/Minted on-chain/)).toBeVisible({ timeout: 30000 })
+  const [tx] = await page.evaluate(() => window.sent)
+  const byteLen = parseInt(tx.data.slice(10 + 128, 10 + 192), 16)
+  const payload = Buffer.from(tx.data.slice(10 + 192, 10 + 192 + byteLen * 2), 'hex').toString('utf8')
+  const meta = JSON.parse(payload)
+  expect(meta.name).toContain('#3')
+  expect(meta.image).toMatch(/^data:image\/gif;base64,R0lGOD/)
+  expect(meta.field_log).toBeTruthy()
+  expect(Buffer.byteLength(payload, 'utf8')).toBeLessThanOrEqual(24575)
+})
+
 test('Auto-check blocks minted companions and Find available picks a free one', async ({ page }) => {
   await mockSepoliaRpc(page, [30])
   await page.goto('/?testmint=1&pet=30')
@@ -178,6 +216,15 @@ test('Wrong network is reported clearly when the wallet cannot switch to Sepolia
   await openAdvanced(page)
   await page.getByRole('button', { name: /Connect Sepolia wallet/ }).click()
   await expect(page.getByRole('status')).toContainText(/Could not switch your wallet to Ethereum Sepolia/i)
+})
+
+test('45,000 test $SCUPH exchange screen explains the automated flow and falls back safely', async ({ page }) => {
+  await page.goto('/?testmint=1&mode=scuph&pet=3')
+  await expect(page.getByRole('heading', { name: '45,000 test $SCUPH = automated mint' })).toBeVisible()
+  await expect(page.getByText(/isn’t connected to this site yet/)).toBeVisible()
+  const direct = page.getByRole('link', { name: 'Use free direct mint →' })
+  await expect(direct).toHaveAttribute('href', '?testmint=1&pet=3')
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
 })
 
 test('$SCUPH nav button leads to one-tap mobile companion claim', async ({ page }) => {

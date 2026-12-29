@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client'
 import { flushSync } from 'react-dom'
 import App from './App.jsx'
 import SepoliaMint from './components/SepoliaMint.jsx'
+import DepositCheckout from './components/DepositCheckout.jsx'
 import './styles.css'
 import './styles2.css'
 import './components/blockWorld.css'
@@ -123,11 +124,15 @@ startButton.addEventListener('click', async () => {
   root.focus({ preventScroll: true })
 }, { once: true })
 
-if (new URLSearchParams(location.search).get('testmint') === '1') {
+const mintParams = new URLSearchParams(location.search)
+const isScuphExchange = mintParams.get('testmint') === '1' && mintParams.get('mode') === 'scuph'
+if (mintParams.get('testmint') === '1') {
   document.getElementById('game-boot').remove()
   root.inert = false
   root.classList.add('game-ready')
-  createRoot(root).render(<SepoliaMint />)
+  createRoot(root).render(isScuphExchange
+    ? <DepositCheckout petId={Math.max(1, Math.min(2222, Number(mintParams.get('pet')) || 1))} />
+    : <SepoliaMint />)
 } else setTimeout(() => {
   const house = profile().name
   if (house) document.getElementById('boot-greeting').textContent = `Hello, House of ${house}.`

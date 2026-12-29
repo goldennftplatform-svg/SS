@@ -1,0 +1,50 @@
+{
+  "flow": "bare devnet SOL deposit -> sweep -> 45,000 test $SCUPH SPL settlement -> sponsored Sepolia ERC-721 delivery",
+  "verifiedAt": "2026-12-28",
+  "networks": { "solana": "devnet", "ethereum": "sepolia" },
+  "fakeScuphMint": "4Bfty8NtC2UgUAoxAh1KBH3BxbFd4JJbE1TUJziLCMao",
+  "scuphAmountBaseUnits": "45000000000",
+  "scuphDecimals": 6,
+  "scuphAmountHuman": 45000,
+  "scuphSourceTokenAccount": "5dVY3usSbQQXvnAqHf4trEjS5XKiLuKavnyPQKKb6mH5",
+  "scuphTreasuryTokenAccount": "HsXwEGJrbRaUyWYaQe6VqrnjRP2KMdo5ayuD39wi76Wr",
+  "order": {
+    "id": "09a7d8a0-7da2-4a46-8f2b-812973beb0cf",
+    "pet": 22,
+    "recipient": "0xFD295Fa6CdCA0927c1Ed8e6d98f2e3690C6fF419",
+    "deposit": "JAnNqVe4sw5rEJZw8uDShLc1pUdiv5GkTf66FXtVXD5W",
+    "lamports": 1000000,
+    "payment": "5UaRNRenrXuZ4U4RD3oCkv2HDyAYemdFgSYJirCv2SSoZSuJo7kAyE8ZsZYhryChAVRCVydCPDuTvhkR2wUCoXca",
+    "scuphSig": "5EtddsVuP8eaEa3YQfxMXr9g8u7TFEUQHLhfmPfSDVPUUEPPSLcvAvrwpsWtQnSLtrPHRDWj4yzmUkGCvrD6oPUS",
+    "simulatedScuph": 45000,
+    "hash": "0xbf8f1d7f908e375e2d2c4efea47b3e640c6379ae9fc653c61f0f662f3a1bcec0",
+    "state": "confirmed"
+  },
+  "sepoliaContract": "0xd86d47B6a3B7E5deeB32CE973b2e320Ad44B2591",
+  "sepoliaReceipt": {
+    "status": 1,
+    "blockNumber": 12433922,
+    "from": "0x4C37793E784571cAfc3d188406F29b2aEc0D8ECb",
+    "to": "0xd86d47B6a3B7E5deeB32CE973b2e320Ad44B2591",
+    "gasUsed": "6143377",
+    "deliveredTokenId": "22",
+    "ownerOf22": "0xFD295Fa6CdCA0927c1Ed8e6d98f2e3690C6fF419"
+  },
+  "notes": "Local depositServer.mjs with our wallets; fake SCUPH settlement verified as transferChecked 45000 from source ATA to treasury ATA; ERC-721 delivered with full on-chain Field Log/GIF metadata. No mainnet funds used.",
+  "uiExchangeProof": {
+    "verifiedAt": "2026-12-28",
+    "url": "http://127.0.0.1:5174/?testmint=1&mode=scuph&pet=24",
+    "checkoutEndpoint": "http://127.0.0.1:8787",
+    "requireOrderIntent": true,
+    "recipient": "0xE79DA2BB99ebE45c8fbAf86098701212FC7Bc57d",
+    "pet": 24,
+    "payment": "61Y6gqMR9sddbZ7RvKhKndYjEif7owQEXyggA7RPX8RMbdjRz9dd9wRzBK6f613RA6enzWKh92Hh7puaoseJqjzB",
+    "orderId": "769131b0-7133-46e4-a1d2-3aab52b1ab00",
+    "scuphSig": "4jdRbpb6QPtZ39VWe4hQgpFJqzhcQ6qkbcWppNPyg3Cxny93KCij2FHKLoGqBaWcwBoqSbzFA9Ukbbhcr9BvMf7h",
+    "scuphAmountBaseUnits": "45000000000",
+    "simulatedScuph": 45000,
+    "sepoliaHash": "0xb4fec4be2343984be582aab06ee42a3d872a07cd1eadaaa649142e905db2de24",
+    "ownerOf24": "0xE79DA2BB99ebE45c8fbAf86098701212FC7Bc57d",
+    "uiStatus": "Inscription confirmed on Sepolia · delivered to your ETH wallet"
+  }
+}

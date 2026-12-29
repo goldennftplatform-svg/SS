@@ -1,5 +1,4 @@
-import gifenc from 'gifenc'
-const { GIFEncoder, quantize, applyPalette } = gifenc
+import { GIFEncoder } from 'gifenc'
 import { petFor, COLLECTION_NAME } from '../data/petCollection.js'
 import { GRID, petPixels, portraitSky, portraitTimings } from './petArt.js'
 
