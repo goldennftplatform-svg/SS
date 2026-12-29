@@ -1,6 +1,21 @@
 /* Glanceable $SCUPH hub: friendly summary first, technical detail folded away. */
 .token-screen { display: grid; gap: 16px; }
 
+.token-claim {
+  border: 2px solid #84f000;
+  background: linear-gradient(180deg, #20331a 0%, #131a10 100%);
+  box-shadow: 0 0 0 1px #84f00033, 0 10px 28px rgba(0,0,0,.28);
+}
+.token-claim h3 { margin: 6px 0 8px; font-size: clamp(22px, 5vw, 34px); color: #f4ffd8; }
+.token-claim-lead { margin: 0; color: #edf7de; font-size: 16px; line-height: 1.45; max-width: 40rem; }
+.token-claim-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; align-items: center; }
+.token-claim-btn { min-height: 52px; padding: 14px 20px; font-size: 16px; text-align: center; }
+.token-claim-steps { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 14px; color: #dcffab; font: 700 13px/1.3 system-ui, sans-serif; }
+.token-claim-steps span { padding: 6px 0; }
+.token-claim-steps strong { color: #84f000; margin-right: 4px; }
+.token-claim-note { margin: 10px 0 0; color: #cfe3b6; }
+.token-claim-copied { flex: 1 0 100%; color: #baffdd; font-weight: 800; }
+
 .token-glance {
   border: 2px solid #ffc53d;
   background: linear-gradient(180deg, #2b2317 0%, #17140f 100%);

@@ -3,6 +3,7 @@ import '../game/trixSepoliaWallet.js'
 import { petFor, SUPPLY } from '../data/petCollection.js'
 import PetPortrait from './PetPortrait.jsx'
 import { companionMetadata, utf8Bytes } from '../game/companionMedia.js'
+import './sepoliaMint.css'
 
 const CONTRACT = import.meta.env.VITE_TEST_MINT_CONTRACT || '0xF71ac12001100462143c1DE39816e32Ee43a533e'
 const RPC = import.meta.env.VITE_SEPOLIA_RPC_URL || 'https://sepolia.drpc.org'
@@ -10,6 +11,7 @@ const SEPOLIA = '0xaa36a7'
 const ZERO = /^0x0{40}$/i
 const validHash = value => /^0x[0-9a-f]{64}$/i.test(value ?? '')
 const DEEP_LINKED = new URLSearchParams(location.search).has('pet')
+const FAUCET = 'https://cloud.google.com/application/web3/faucet/ethereum/sepolia'
 
 function pad32(hex){ return hex.replace(/^0x/,'').padStart(64,'0') }
 function encodePublicMint(tokenId, metadataBytes){
@@ -119,6 +121,7 @@ export default function SepoliaMint() {
   const [checkedOwner, setCheckedOwner] = useState('')
   const [walletChain, setWalletChain] = useState('')
   const [balanceEth, setBalanceEth] = useState(null)
+  const [copiedLink, setCopiedLink] = useState(false)
   const jumped = useRef(false)
   const tokenId = Number(number)
   const validId = Number.isInteger(tokenId) && tokenId >= 1 && tokenId <= SUPPLY
@@ -128,6 +131,9 @@ export default function SepoliaMint() {
   const wrongNetwork = Boolean(account) && Boolean(walletChain) && walletChain.toLowerCase() !== SEPOLIA
   const lowBalance = balanceEth !== null && balanceEth < 0.005
   const alreadyMinted = availability === 'minted' || isMinted(owner)
+  const currentUrl = typeof location !== 'undefined' ? location.href : ''
+  const metamaskApp = `https://metamask.app.link/dapp/${currentUrl}`
+  const phantomApp = `https://phantom.app/ul/browse/${encodeURIComponent(currentUrl)}?ref=${encodeURIComponent(location.origin)}`
 
   useEffect(() => {
     function add(id, name, wallet) {
@@ -308,38 +314,76 @@ export default function SepoliaMint() {
     ? (message || 'Working...')
     : account ? `Mint companion #${tokenId} (1 click)` : `Connect & mint #${tokenId} (1 click)`
 
-  return <main className="panel-card mint-studio" style={{maxWidth:720, margin:'24px auto', padding:24, overflowWrap:'anywhere'}}>
-    <a className="ghost-btn" href="./" style={{display:'inline-block', marginBottom:16}}>Back to SCUPH SAFARI</a>
-    <p className="eyebrow">Olympus Companions  - Sepolia Test (100% on-chain)</p>
-    <h1 style={{margin:'6px 0 8px'}}>Mint a Companion (testnet)</h1>
-    <p style={{maxWidth:600, opacity:.86, marginTop:0}}>
-      100% on-chain test mint on Ethereum Sepolia. Your wallet mints directly to the contract - the animated GIF + Field Log metadata are written on-chain (no server).
-      No real tokens, no mainnet ETH.
+  return <main className="panel-card mint-studio sepolia-mint" style={{maxWidth:720, margin:'24px auto', padding:24}}>
+    <a className="ghost-btn mint-back" href="./">← Back to SCUPH SAFARI</a>
+    <p className="eyebrow">FREE TEST MINT · ETHEREUM SEPOLIA · 100% ON-CHAIN</p>
+    <h1 style={{margin:'6px 0 8px'}}>Claim your companion</h1>
+    <p className="mint-lead">
+      One tap connects your wallet and mints <strong>{pet.name} #{String(pet.id).padStart(4,'0')}</strong> directly on Sepolia.
+      The animated portrait + Field Log are written on-chain. Free (Sepolia test gas only), no $SCUPH needed, no real ETH.
     </p>
-    <p style={{fontSize:12,opacity:.65,marginTop:-6}}>Contract: <code style={{fontSize:11}}>{CONTRACT}</code></p>
 
-    <div style={{display:'grid', gridTemplateColumns:'minmax(140px,180px) 1fr', gap:20, alignItems:'start', margin:'20px 0'}}>
-      <div style={{width:'100%', maxWidth:180}}><PetPortrait pet={pet}/></div>
-      <div>
-        <p style={{margin:'0 0 4px', fontSize:12, opacity:.7, letterSpacing:'.08em', textTransform:'uppercase'}}>Selected companion</p>
-        <p style={{margin:0, fontSize:22}}><strong>{pet.name}</strong> <span style={{opacity:.75}}>#{String(pet.id).padStart(4,'0')}</span></p>
-        <p style={{margin:'4px 0 14px', opacity:.8}}>{pet.breed.name}</p>
+    <div className="mint-preview-grid">
+      <div className="mint-portrait-wrap"><PetPortrait pet={pet} /></div>
+      <div className="mint-picker">
+        <p className="mint-picker-label">Selected companion</p>
+        <p className="mint-picker-name"><strong>{pet.name}</strong> <span>#{String(pet.id).padStart(4,'0')}</span></p>
+        <p className="mint-picker-breed">{pet.breed.name}</p>
         <label style={{display:'grid', gap:6, maxWidth:220}}>
           <span>Companion number</span>
           <input disabled={busy} type="number" min="1" max={SUPPLY} value={number} onChange={e=>{setNumber(e.target.value);setOwner('');setCheckedOwner('');setTxHash('');setPlan(null);setAvailability('unknown');report('')}}/>
         </label>
-        <div style={{display:'flex', gap:8, flexWrap:'wrap', alignItems:'center', marginTop:10}}>
+        <div className="mint-availability">
           {availability==='checking' && <small style={{opacity:.75}}>Checking Sepolia...</small>}
-          {availability==='free' && <small style={{color:'#baffdd'}}>Available on Sepolia</small>}
+          {availability==='free' && <small style={{color:'#baffdd'}}>✓ Available on Sepolia</small>}
           {availability==='minted' && <small style={{color:'#ffd28a'}}>Already minted on Sepolia - pick another number</small>}
-          <button className="ghost-btn" disabled={busy} onClick={()=>run(()=>findAvailable())} style={{padding:'6px 10px', fontSize:12}}>Find available companion</button>
+          <button className="ghost-btn" disabled={busy} onClick={()=>run(()=>findAvailable())} style={{padding:'8px 12px', fontSize:12}}>Find available companion</button>
         </div>
+        <button className="ghost-btn" disabled={!validId} onClick={async()=>{
+          try {
+            await navigator.clipboard.writeText(`${location.origin}${location.pathname}?testmint=1&pet=${tokenId}`)
+            setCopiedLink(true); report('Claim link copied - send it to a friend.')
+            setTimeout(()=>setCopiedLink(false), 2500)
+          } catch { report('Could not copy the link. Copy it from your browser address bar.') }
+        }} style={{marginTop:8, padding:'8px 12px', fontSize:12}}>{copiedLink ? '✓ Claim link copied' : '🔗 Copy claim link'}</button>
       </div>
     </div>
 
-    <fieldset disabled={busy} style={{display:'grid', gap:14, marginTop:18, padding:16, border:'1px solid rgba(255,255,255,.14)', borderRadius:12}}>
-      <legend style={{padding:'0 8px'}}>Direct on-chain mint (Sepolia)</legend>
-      <p style={{margin:0, opacity:.8}}>Gas is paid with Sepolia test ETH only. Art + metadata are stored on-chain. No server, no $SCUPH needed.</p>
+    {options.length === 0 && <div className="mint-no-wallet" role="note">
+      <strong>No wallet detected in this browser.</strong>
+      <p style={{margin:'6px 0 10px'}}>On a phone, open this page inside MetaMask or Phantom to mint in one tap:</p>
+      <div className="mint-app-links">
+        <a className="ghost-btn" href={metamaskApp}>Open in MetaMask ↗</a>
+        <a className="ghost-btn" href={phantomApp}>Open in Phantom ↗</a>
+      </div>
+      <p style={{margin:'10px 0 0'}}>On desktop, install the MetaMask browser extension and reload.</p>
+    </div>}
+
+    {(provider?.isPhantom || /phantom/i.test(selected?.name)) && <p role="note" className="mint-wallet-note">
+      <strong>Phantom selected.</strong> This uses Phantom's Ethereum address (0x...). Your Solana address and SOL balance are not used here.
+    </p>}
+
+    {wrongNetwork && <p role="alert" className="mint-alert mint-alert-warn">
+      <strong>Wrong network.</strong> Your wallet is on chain {walletChain}, not Sepolia ({SEPOLIA}).
+      <span className="mint-alert-action"><button className="ghost-btn" onClick={()=>run(connect)}>Switch to Sepolia</button></span>
+    </p>}
+
+    {lowBalance && !wrongNetwork && <p role="alert" className="mint-alert mint-alert-warn">
+      <strong>Low Sepolia ETH.</strong> This wallet has {balanceEth.toFixed(5)} test ETH. Writing the full on-chain GIF + Field Log typically needs ~0.001-0.005 Sepolia ETH.
+      <span className="mint-alert-action"><a className="ghost-btn" href={FAUCET} target="_blank" rel="noreferrer">Get free Sepolia ETH ↗</a></span>
+    </p>}
+
+    <div className="mint-cta-bar">
+      <button className="primary-btn mint-primary" disabled={!validId || alreadyMinted} onClick={()=>run(quickMint)}>{buttonLabel}</button>
+      <div className="mint-cta-status">
+        {account && <small>Wallet <code>{account.slice(0,6)}...{account.slice(-4)}</code>{walletChain.toLowerCase()===SEPOLIA ? ' · Sepolia ✓' : ''}</small>}
+        {availability==='free' && <small style={{color:'#baffdd'}}>Ready to claim</small>}
+      </div>
+    </div>
+
+    <fieldset disabled={busy} className="mint-direct">
+      <legend>Direct on-chain mint (Sepolia)</legend>
+      <p style={{margin:0, opacity:.8}}>Gas is paid with Sepolia test ETH only. Art + metadata are stored on-chain. No server, no $SCUPH needed. Contract: <code style={{fontSize:11}}>{CONTRACT}</code></p>
 
       {options.length > 1 && <label style={{display:'grid', gap:6}}>Ethereum wallet
         <select value={chosen || options[0].id} onChange={e=>{choose(e.target.value);setAccount('');setRecipient('');setPlan(null);setOwner('');setTxHash('');setWalletChain('');setBalanceEth(null);report('')}}>
@@ -347,29 +391,11 @@ export default function SepoliaMint() {
         </select>
       </label>}
 
-      {(provider?.isPhantom || /phantom/i.test(selected?.name)) && <p role="note" style={{margin:0, padding:10, borderRadius:8, background:'rgba(255,255,255,.06)'}}>
-        <strong>Phantom selected.</strong> This uses Phantom's Ethereum address (0x...). Your Solana address and SOL balance are not used here.
-      </p>}
-
-      {wrongNetwork && <p role="alert" style={{margin:0, padding:'10px 12px', borderRadius:8, background:'rgba(255,120,90,.14)', border:'1px solid rgba(255,120,90,.45)'}}>
-        <strong>Wrong network.</strong> Your wallet is on chain {walletChain}, not Sepolia ({SEPOLIA}). The mint button will prompt you to switch.
-      </p>}
-
-      {lowBalance && !wrongNetwork && <p role="alert" style={{margin:0, padding:'10px 12px', borderRadius:8, background:'rgba(255,190,90,.12)', border:'1px solid rgba(255,190,90,.4)'}}>
-        <strong>Low Sepolia ETH.</strong> This wallet has {balanceEth.toFixed(5)} test ETH. Writing the full on-chain GIF + Field Log typically needs ~0.001-0.005 Sepolia ETH. Add free test ETH from a Sepolia faucet.
-      </p>}
-
-      <div style={{display:'flex', gap:10, flexWrap:'wrap', alignItems:'center'}}>
-        <button className="primary-btn" style={{fontSize:16, padding:'12px 18px'}} disabled={!validId || alreadyMinted} onClick={()=>run(quickMint)}>{buttonLabel}</button>
-        {account && <small style={{opacity:.7}}>Wallet: <code>{account.slice(0,6)}...{account.slice(-4)}</code></small>}
-      </div>
-
       <details className="mint-advanced">
         <summary style={{cursor:'pointer', fontSize:13, opacity:.8}}>Advanced: manual steps, custom recipient &amp; wallet</summary>
-        <div style={{display:'grid', gap:12, marginTop:12}}>
+        <div className="mint-advanced-body">
           <div style={{display:'flex', gap:10, flexWrap:'wrap'}}>
             <button className="primary-btn" onClick={()=>run(connect)}>{account ? 'Reconnect wallet' : 'Connect Sepolia wallet'}</button>
-            {wrongNetwork && <button className="ghost-btn" onClick={()=>run(connect)}>Switch to Sepolia</button>}
           </div>
           {account && <>
             <div style={{display:'grid', gap:6}}>
@@ -384,7 +410,7 @@ export default function SepoliaMint() {
               <button className="ghost-btn" disabled={!validId} onClick={()=>run(refreshOwner)}>Check availability</button>
             </div>
           </>}
-          {plan && <div style={{display:'grid', gap:8, padding:14, borderRadius:10, background:'rgba(255,255,255,.05)'}}>
+          {plan && <div className="mint-plan">
             <p style={{margin:0}}><strong>Ready to inscribe</strong></p>
             <p style={{margin:0, opacity:.85}}>Companion #{pet.id} - {pet.name}</p>
             <p style={{margin:0, opacity:.85}}>Recipient: <code style={{fontSize:12}}>{plan.to}</code></p>
@@ -400,18 +426,18 @@ export default function SepoliaMint() {
       </p>}
     </fieldset>
 
-    {message && <p role="status" style={{marginTop:14, padding:'10px 12px', borderRadius:8, background:'rgba(255,255,255,.06)'}}>{message}</p>}
+    {message && <p role="status" className="mint-status">{message}</p>}
 
-    {owner && account && owner.toLowerCase() === account.toLowerCase() && <div style={{marginTop:14, border:'1px solid rgba(118,232,188,.55)', padding:16, borderRadius:12, background:'rgba(22,42,49,.85)'}}>
-      <strong style={{color:'#baffdd', fontSize:16}}>Companion minted on-chain</strong>
+    {owner && account && owner.toLowerCase() === account.toLowerCase() && <div className="mint-success">
+      <strong>Companion minted on-chain</strong>
       <p style={{margin:'8px 0 0', opacity:.9}}>{pet.name} #{String(tokenId).padStart(4,'0')} is owned by your wallet on Sepolia. The animated art + Field Log are stored on-chain (tokenURI).</p>
-      <div style={{display:'flex', gap:12, flexWrap:'wrap', marginTop:12}}>
-        <a href={`https://sepolia.etherscan.io/token/${CONTRACT}?a=${tokenId}`} target="_blank" rel="noreferrer">View token on Etherscan</a>
+      <div className="mint-success-links">
+        <a href={`https://sepolia.etherscan.io/token/${CONTRACT}?a=${tokenId}`} target="_blank" rel="noreferrer">View token on Etherscan ↗</a>
         <a href={`./?companion=${tokenId}`}>View companion card</a>
         <button className="ghost-btn" disabled={busy} onClick={()=>run(()=>findAvailable(tokenId + 1))}>Mint another companion</button>
       </div>
     </div>}
 
-    <p style={{marginTop:18, fontSize:12, opacity:.6}}>Test network only. Direct contract mint - no server. Gas = Sepolia test ETH.</p>
+    <p className="mint-footnote">Test network only. Direct contract mint - no server. Gas = Sepolia test ETH.</p>
   </main>
 }

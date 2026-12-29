@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useState } from 'react'
 import RewardDisclosure, { GAME_REWARD_NOTICE } from '../RewardDisclosure.jsx'
 import PetCollection from '../PetCollection.jsx'
 import { activeCompanion, bondStatus } from '../../game/companionBond.js'
@@ -19,11 +19,39 @@ const jumpTo = id => document.getElementById(id)?.scrollIntoView({ behavior: 'sm
 
 export default function TokenScreen({ save, onRestore, onPlayWorld, onEquip, onSaveNotes, ltcvmAdapter = globalThis.scuphLtcvmPreview }){
   const token=activeCompanion(save)
+  const pet=petFor(token)
   const mastery=save.companionMastery[token]
   const bond=bondStatus(mastery)
+  const [copiedClaim, setCopiedClaim] = useState(false)
   const copy = async () => { try { await navigator.clipboard.writeText(COIN.mint) } catch {} }
+  const mintHref = `?testmint=1&pet=${token}`
+  const copyClaim = async () => {
+    try {
+      await navigator.clipboard.writeText(`${location.origin}${location.pathname}${mintHref}`)
+      setCopiedClaim(true)
+      setTimeout(() => setCopiedClaim(false), 2500)
+    } catch {}
+  }
   return <div className="token-screen">
     <div className="section-title"><h2>Game Rewards &amp; $SCUPH</h2></div>
+
+    <section className="panel-card token-claim" aria-label="Claim a test companion">
+      <div className="eyebrow">Testnet · free · 1 click</div>
+      <h3>Claim your companion</h3>
+      <p className="token-claim-lead">Mint <strong>{pet.name} #{String(token).padStart(4,'0')}</strong> to your wallet on Sepolia. 100% on-chain, one tap, free (test gas only).</p>
+      <div className="token-claim-actions">
+        <a className="primary-btn token-claim-btn" href={mintHref}>Mint {pet.name} now →</a>
+        <button className="ghost-btn" onClick={() => jumpTo('pet-collection-title')}>Pick another companion</button>
+        <button className="ghost-btn" onClick={copyClaim}>🔗 Copy claim link</button>
+        {copiedClaim && <small className="token-claim-copied" role="status">Claim link copied - send it to a friend.</small>}
+      </div>
+      <div className="token-claim-steps" aria-label="How it works">
+        <span><strong>1.</strong> Tap mint</span>
+        <span><strong>2.</strong> Connect wallet</span>
+        <span><strong>3.</strong> Confirm</span>
+      </div>
+      <p className="small token-claim-note">MetaMask / Phantom (Ethereum). No $SCUPH or real ETH needed. Mainnet opens later.</p>
+    </section>
 
     <section className="panel-card token-glance" aria-label="At a glance">
       <div className="token-glance-chips">
@@ -31,10 +59,9 @@ export default function TokenScreen({ save, onRestore, onPlayWorld, onEquip, onS
         <span className="token-chip">🪙 $SCUPH on Solana</span>
         <span className="token-chip">💾 Saved in this browser</span>
       </div>
-      <p><strong>Game coins are rewards, not $SCUPH.</strong> No wallet or sign-in to play. Minting opens at launch.</p>
+      <p><strong>Game coins are rewards, not $SCUPH.</strong> No wallet or sign-in to play.</p>
       <div className="token-glance-actions">
-        <button className="primary-btn" onClick={() => jumpTo('save-anchor-title')}>💾 Back up my save</button>
-        <button className="ghost-btn" onClick={() => jumpTo('pet-collection-title')}>🐾 Companion preview</button>
+        <button className="ghost-btn" onClick={() => jumpTo('save-anchor-title')}>💾 Back up my save</button>
         <button className="ghost-btn" onClick={() => jumpTo('wallet-link-title')}>🔗 Optional wallets</button>
       </div>
       <details className="token-fold">

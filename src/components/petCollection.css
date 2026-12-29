@@ -8,6 +8,16 @@
 .pet-gate p { flex: 1 1 260px; margin: 0; }
 .mint-lock { min-height: 48px; padding: 10px 16px; border: 1px solid #78677c; background: #2b2433; color: #b8abb9; font: 800 14px/1.2 ui-monospace, monospace; cursor: not-allowed; }
 .mint-lock:disabled { opacity: 1; }
+.pet-gate-claim { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 10px 16px; border-color: #84f00099; background: #1c2b17; }
+.pet-gate-copy { min-width: 0; }
+.pet-gate-live { display: inline-block; margin-bottom: 4px; color: #84f000; font: 800 11px/1.2 ui-monospace, monospace; letter-spacing: .08em; }
+.pet-gate-claim #mint-lock-note { color: #edf7de; }
+.pet-gate-cta { min-height: 52px; padding: 14px 18px; font-size: 15px; }
+.pet-gate-sub { grid-column: 1 / -1; }
+@media (max-width: 760px) {
+  .pet-gate-claim { grid-template-columns: 1fr; }
+  .pet-gate-cta { width: 100%; }
+}
 
 .pet-stage { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 16px; }
 .pet-card { display: grid; grid-template-columns: minmax(120px, 42%) minmax(0, 1fr); gap: 12px; padding: 10px; background: #1b1624; border: 2px solid var(--tier, #8f7992); box-shadow: 4px 4px #0d0a12; }

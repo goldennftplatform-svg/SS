@@ -49,10 +49,13 @@ export default function PetCollection({save,active,onEquip,onPlayWorld,onSaveNot
       <span className="pet-supply">{SUPPLY.toLocaleString()} supply</span>
     </div>
 
-    <div className="pet-gate">
-      <button className="mint-lock" disabled aria-describedby="mint-lock-note">🔒 Mint locked · Stage 2</button>
-      <p id="mint-lock-note">Minting opens at launch. Preview the companions below for free.</p>
-      <a className="primary-btn" href={`?testmint=1&pet=${selected}`}>Explore testnet mint →</a>
+    <div className="pet-gate pet-gate-claim">
+      <div className="pet-gate-copy">
+        <span className="pet-gate-live">LIVE TEST MINT · SEPOLIA</span>
+        <p id="mint-lock-note"><strong>Claim {pet.name} #{String(selected).padStart(4,'0')} for free.</strong> One tap, connect your wallet, confirm on Sepolia. 100% on-chain test mint.</p>
+      </div>
+      <a className="primary-btn pet-gate-cta" href={`?testmint=1&pet=${selected}`}>Claim this companion →</a>
+      <p className="pet-small pet-gate-sub">Mainnet mint opens later. No $SCUPH or real ETH needed for this test.</p>
     </div>
 
     <details className="token-fold pet-gate-details">

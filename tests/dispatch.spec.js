@@ -226,11 +226,12 @@ test('relay clock stops showing the tip threshold once it is missed', async ({ p
   await expect(page.getByText(/195 relay pts/)).toBeVisible()
 })
 
-test('the $SCUPH page previews the pet collection behind a locked mint', async ({ page, isMobile }) => {
+test('the $SCUPH page previews the pet collection with a live testnet claim', async ({ page, isMobile }) => {
   await startCampaign(page, isMobile)
   await page.getByRole('button', { name: '$SCUPH', exact: true }).click()
   await expect(page.getByRole('heading', { name: 'Olympus Companions' })).toBeVisible()
-  await expect(page.getByRole('button', { name: /mint locked/i })).toBeDisabled()
+  await expect(page.getByRole('link', { name: 'Claim this companion →' })).toHaveAttribute('href', /\?testmint=1&pet=\d+/)
+  await expect(page.getByText(/Mainnet mint opens later/)).toBeVisible()
   const portrait = page.locator('.pet-card .pet-portrait')
   const before = await portrait.getAttribute('aria-label')
   expect(before).toContain('Legendary rarity')
@@ -246,12 +247,12 @@ test('the $SCUPH page previews the pet collection behind a locked mint', async (
   expect(fits).toBe(true)
 })
 
-test('the locked mint previews LITEcrib and TRIXmoji wallet entry without connecting', async ({ page, isMobile }) => {
+test('the mainnet-locked mint previews LITEcrib and TRIXmoji wallet entry without connecting', async ({ page, isMobile }) => {
   await startCampaign(page, isMobile)
   await page.getByRole('button', { name: '$SCUPH', exact: true }).click()
   const flow = page.getByRole('region', { name: 'Mint flow preview' })
   await expect(flow).toBeVisible()
-  await expect(page.getByRole('button', { name: /mint locked/i })).toBeDisabled()
+  await expect(page.getByRole('link', { name: 'Claim this companion →' })).toBeVisible()
   await expect(flow).toContainText('LITEcrib')
   await expect(flow).toContainText('TRIXmoji')
   await expect(flow.getByRole('button', { name: /preview next step/i })).toBeDisabled()

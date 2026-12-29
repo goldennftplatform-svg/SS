@@ -119,7 +119,7 @@ export default function Shell({save,screen,setScreen,children,onToggleSound,mute
           const locked = !isUnlocked(save, id)
           return <button key={id} aria-label={label.toUpperCase()} disabled={locked}
             title={locked ? 'Finish your first dispatch to unlock' : undefined}
-            className={(screen===id || (screen==='locker'&&id==='characters'))?'active':''}
+            className={`${(screen===id || (screen==='locker'&&id==='characters'))?'active':''}${id==='token'?' nav-scuph':''}`}
             onClick={()=>setScreen(id)}>{label}{locked?' 🔒':''}</button>
         })}
       </nav>

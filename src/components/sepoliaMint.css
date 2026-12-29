@@ -1,0 +1,77 @@
+/* Mobile-first one-tap Sepolia claim screen. */
+.sepolia-mint { overflow-wrap: anywhere; }
+.mint-back { display: inline-block; margin-bottom: 14px; min-height: 44px; }
+.sepolia-mint h1 { font-size: clamp(24px, 6vw, 34px); }
+.mint-lead { max-width: 60ch; margin: 0; opacity: .9; font-size: 15px; line-height: 1.5; }
+
+.mint-preview-grid { display: grid; grid-template-columns: 1fr; gap: 14px; align-items: start; margin: 18px 0; }
+.mint-portrait-wrap { width: min(180px, 100%); margin: 0 auto; border: 1px solid #6d5a70; background: #191524; }
+.mint-picker { min-width: 0; text-align: center; }
+.mint-picker-label { margin: 0 0 4px; font-size: 12px; opacity: .7; letter-spacing: .08em; text-transform: uppercase; }
+.mint-picker-name { margin: 0; font-size: 22px; }
+.mint-picker-name span { opacity: .75; }
+.mint-picker-breed { margin: 4px 0 12px; opacity: .8; }
+.mint-picker label { max-width: 100%; width: 100%; text-align: left; }
+.mint-picker input { min-height: 48px; box-sizing: border-box; width: 100%; padding: 8px 10px; background: #191524; color: #fff2dc; border: 1px solid #8f7992; font: inherit; }
+.mint-availability { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center; margin-top: 10px; }
+.mint-availability button { min-height: 44px; }
+
+.mint-no-wallet, .mint-wallet-note, .mint-alert {
+  margin: 0 0 14px;
+  padding: 12px;
+  border: 1px solid #8fb3b8;
+  border-radius: 8px;
+  background: rgba(255,255,255,.06);
+  font-size: 14px;
+}
+.mint-alert-warn { border-color: rgba(255,190,90,.5); background: rgba(255,190,90,.12); }
+.mint-alert-warn strong { color: #ffd28a; }
+.mint-alert-action { display: block; margin-top: 10px; }
+.mint-alert-action a, .mint-alert-action button { min-height: 44px; text-decoration: none; display: inline-flex; align-items: center; }
+.mint-app-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.mint-app-links a { min-height: 44px; display: inline-flex; align-items: center; text-decoration: none; }
+
+.mint-cta-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  margin: 16px -12px;
+  border: 1px solid #84f00088;
+  border-radius: 10px;
+  background: rgba(19, 26, 16, .97);
+  box-shadow: 0 -6px 24px rgba(0,0,0,.35);
+}
+.mint-primary { width: 100%; min-height: 56px; padding: 14px 18px; font-size: 16px; text-align: center; }
+.mint-cta-status { display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: center; opacity: .85; font-size: 12px; }
+
+.mint-direct { display: grid; gap: 12px; margin-top: 16px; padding: 14px; border: 1px solid rgba(255,255,255,.14); border-radius: 12px; }
+.mint-direct legend { padding: 0 8px; }
+.mint-direct select, .mint-direct input { box-sizing: border-box; width: 100%; min-height: 44px; padding: 8px 10px; background: #191524; color: #fff2dc; border: 1px solid #8f7992; font: inherit; }
+.mint-advanced { margin-top: 4px; }
+.mint-advanced summary { padding: 8px 0; }
+.mint-advanced-body { display: grid; gap: 12px; margin-top: 8px; }
+.mint-advanced-body button { min-height: 44px; }
+.mint-plan { display: grid; gap: 8px; padding: 14px; border-radius: 10px; background: rgba(255,255,255,.05); }
+.mint-status { margin: 14px 0 0; padding: 10px 12px; border-radius: 8px; background: rgba(255,255,255,.06); }
+
+.mint-success { margin-top: 14px; border: 1px solid rgba(118,232,188,.55); padding: 16px; border-radius: 12px; background: rgba(22,42,49,.85); }
+.mint-success strong { color: #baffdd; font-size: 16px; }
+.mint-success-links { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+.mint-success-links a, .mint-success-links button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; text-align: center; }
+.mint-footnote { margin-top: 18px; font-size: 12px; opacity: .6; }
+
+@media (min-width: 640px) {
+  .sepolia-mint { padding: 24px; }
+  .mint-preview-grid { grid-template-columns: minmax(140px,180px) 1fr; gap: 20px; align-items: start; }
+  .mint-portrait-wrap { margin: 0; }
+  .mint-picker { text-align: left; }
+  .mint-picker label { max-width: 220px; }
+  .mint-availability { justify-content: flex-start; }
+  .mint-cta-bar { position: static; display: flex; align-items: center; gap: 16px; margin: 16px 0; box-shadow: none; }
+  .mint-primary { width: auto; min-width: 300px; }
+  .mint-cta-status { justify-content: flex-start; }
+  .mint-success-links { flex-direction: row; flex-wrap: wrap; justify-content: flex-start; }
+}
