@@ -1,0 +1,23 @@
+{
+  "flow": "Live GitHub Pages one-click browser claim (built-in GIF + Field Log metadata)",
+  "verifiedAt": "2026-12-28",
+  "url": "https://goldennftplatform-svg.github.io/SS/?testmint=1&pet=5",
+  "pagesRun": "52439736506",
+  "commit": "c10289d",
+  "contract": "0xF71ac12001100462143c1DE39816e32Ee43a533e",
+  "network": "sepolia",
+  "chainId": 11155111,
+  "wallet": "0x4C37793E784571cAfc3d188406F29b2aEc0D8ECb",
+  "pet": 5,
+  "ownerOf5": "0x4C37793E784571cAfc3d188406F29b2aEc0D8ECb",
+  "txHash": "0xb7738ecb097831a4a56fee5c42c2eec5e36b50ce5a4794f059a92fd2a1008947",
+  "metadataBytes": 3786,
+  "onchainTokenURI": "data:application/json;base64,... (3786 UTF-8 bytes)",
+  "metadataName": "#5 Pepper",
+  "hasAnimatedGif": true,
+  "hasFieldLog": true,
+  "fieldLogTokenId": 5,
+  "traits": 9,
+  "uiStatus": "Minted on-chain! Companion #5 delivered to your wallet.",
+  "notes": "Real headless Chromium canary with a MetaMask-compatible Sepolia provider signing with our test sponsor wallet. Confirmed the production Vite bundle builds the animated GIF + Field Log in-browser (gifenc named import fix), submits publicMint(uint256,bytes), and the on-chain tokenURI decodes to the exact 3786-byte metadata. No mainnet funds used."
+}
