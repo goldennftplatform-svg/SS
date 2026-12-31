@@ -125,7 +125,7 @@ startButton.addEventListener('click', async () => {
 }, { once: true })
 
 const mintParams = new URLSearchParams(location.search)
-const isScuphExchange = mintParams.get('testmint') === '1' && mintParams.get('mode') === 'scuph'
+const isScuphExchange = mintParams.get('testmint') === '1' && mintParams.get('mode') !== 'direct'
 if (mintParams.get('testmint') === '1') {
   document.getElementById('game-boot').remove()
   root.inert = false

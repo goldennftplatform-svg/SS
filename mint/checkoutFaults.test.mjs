@@ -1,9 +1,34 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { randomUUID } from 'node:crypto'
+import { randomUUID, createPrivateKey, sign } from 'node:crypto'
+import { Keypair } from '@solana/web3.js'
 import { Wallet } from 'ethers'
 import { openOrder, orderStore, advanceOrder, matchDeposit } from './depositOrders.mjs'
 import { orderIntentTypes, verifyOrderAuthorization } from './orderAuthorization.mjs'
+import { solanaCheckoutMessage } from '../src/game/solanaCheckoutIntent.js'
+
+test('Solana wallet authorizes delivery to an ETH address without an Ethereum signature', async () => {
+  const { db, rails } = setup()
+  const now = Date.now()
+  const sol = Keypair.generate()
+  const domain = { verifyingContract: address }
+  const key = createPrivateKey({ format: 'der', type: 'pkcs8',
+    key: Buffer.concat([Buffer.from('302e020100300506032b657004220420', 'hex'), Buffer.from(sol.secretKey.slice(0, 32))]) })
+  const req = { ...request(), payer: sol.publicKey.toBase58(), intentExpires: now + 600000 }
+  req.signature = '0x' + sign(null, Buffer.from(solanaCheckoutMessage(req, address)), key).toString('hex')
+  rails.verifyIntent = (r, at) => verifyOrderAuthorization(domain, r, at)
+  try {
+    for (const bad of [
+      { ...req, recipient: '0x2222222222222222222222222222222222222222' },
+      { ...req, payer: Keypair.generate().publicKey.toBase58() },
+      { ...req, id: randomUUID() }, { ...req, pet: 2 },
+    ]) await assert.rejects(openOrder(db, rails, bad, now))
+    const order = await openOrder(db, rails, req, now)
+    assert.equal(order.recipient, address)
+    assert.deepEqual(await openOrder(db, rails, req, now), order)
+    assert.equal(db.prepare('SELECT payer FROM orders WHERE id=?').get(req.id).payer, req.payer)
+  } finally { db.close() }
+})
 
 const address = '0x1111111111111111111111111111111111111111'
 const request = () => ({ id: randomUUID(), pet: 1, recipient: address })

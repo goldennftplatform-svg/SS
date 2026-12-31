@@ -51,11 +51,11 @@ export default function PetCollection({save,active,onEquip,onPlayWorld,onSaveNot
 
     <div className="pet-gate pet-gate-claim">
       <div className="pet-gate-copy">
-        <span className="pet-gate-live">LIVE TEST MINT · SEPOLIA</span>
-        <p id="mint-lock-note"><strong>Claim {pet.name} #{String(selected).padStart(4,'0')} for free.</strong> One tap, connect your wallet, confirm on Sepolia. 100% on-chain test mint.</p>
+        <span className="pet-gate-live">PHANTOM · SOLANA DEVNET CHECKOUT</span>
+        <p id="mint-lock-note"><strong>Claim {pet.name} #{String(selected).padStart(4,'0')}.</strong> Phantom payment · sponsored Sepolia delivery.</p>
       </div>
-      <a className="primary-btn pet-gate-cta" href={`?testmint=1&pet=${selected}`}>Claim this companion →</a>
-      <p className="pet-small pet-gate-sub">Mainnet mint opens later. No $SCUPH or real ETH needed for this test.</p>
+      <a className="primary-btn pet-gate-cta" href={`?testmint=1&mode=scuph&pet=${selected}`}>Claim this companion →</a>
+      <p className="pet-small pet-gate-sub">Mainnet mint opens later. {!import.meta.env.VITE_TEST_CHECKOUT_URL && 'Test checkout not connected yet.'}</p>
     </div>
 
     <details className="token-fold pet-gate-details">

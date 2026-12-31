@@ -26,7 +26,7 @@ export default function TokenScreen({ save, onRestore, onPlayWorld, onEquip, onS
   const [copiedClaim, setCopiedClaim] = useState(false)
   const copy = async () => { try { await navigator.clipboard.writeText(COIN.mint) } catch {} }
   const checkoutConfigured = Boolean(import.meta.env.VITE_TEST_CHECKOUT_URL)
-  const mintHref = checkoutConfigured ? `?testmint=1&mode=scuph&pet=${token}` : `?testmint=1&pet=${token}`
+  const mintHref = `?testmint=1&mode=scuph&pet=${token}`
   const copyClaim = async () => {
     try {
       await navigator.clipboard.writeText(`${location.origin}${location.pathname}${mintHref}`)
@@ -38,26 +38,24 @@ export default function TokenScreen({ save, onRestore, onPlayWorld, onEquip, onS
     <div className="section-title"><h2>Game Rewards &amp; $SCUPH</h2></div>
 
     <section className="panel-card token-claim" aria-label="Claim a test companion">
-      <div className="eyebrow">{checkoutConfigured ? 'Testnet · 45,000 test $SCUPH → auto-mint' : 'Testnet · free · 1 click'}</div>
+      <div className="eyebrow">Phantom · Solana devnet → Ethereum Sepolia</div>
       <h3>Claim your companion</h3>
-      <p className="token-claim-lead">{checkoutConfigured
-        ? <>Pay <strong>45,000 test $SCUPH</strong> on Solana devnet to automatically mint <strong>{pet.name} #{String(token).padStart(4,'0')}</strong> to your Ethereum wallet on Sepolia. Sponsored gas, no real funds.</>
-        : <>Mint <strong>{pet.name} #{String(token).padStart(4,'0')}</strong> to your wallet on Sepolia. 100% on-chain, one tap, free (test gas only).</>}</p>
+      <p className="token-claim-lead"><strong>Phantom → test SOL → 45,000 fake $SCUPH.</strong> Receive <strong>{pet.name} #{String(token).padStart(4,'0')}</strong> on Sepolia. Gas sponsored.</p>
       <div className="token-claim-actions">
         <ScuphProof />
-        <a className="primary-btn token-claim-btn" href={mintHref}>{checkoutConfigured ? `Claim with 45,000 test $SCUPH →` : `Mint ${pet.name} now →`}</a>
+        <a className="primary-btn token-claim-btn" href={mintHref}>Claim with Phantom →</a>
         <button className="ghost-btn" onClick={() => jumpTo('pet-collection-title')}>Pick another companion</button>
         <button className="ghost-btn" onClick={copyClaim}>🔗 Copy claim link</button>
         {copiedClaim && <small className="token-claim-copied" role="status">Claim link copied - send it to a friend.</small>}
       </div>
       <div className="token-claim-steps" aria-label="How it works">
-        <span><strong>1.</strong> {checkoutConfigured ? 'Hookup wallet' : 'Tap mint'}</span>
-        <span><strong>2.</strong> {checkoutConfigured ? 'Deposit devnet SOL' : 'Connect wallet'}</span>
-        <span><strong>3.</strong> {checkoutConfigured ? '45,000 $SCUPH settles & auto-mints' : 'Confirm'}</span>
+        <span><strong>1.</strong> Phantom</span>
+        <span><strong>2.</strong> Devnet SOL</span>
+        <span><strong>3.</strong> NFT → ETH address</span>
       </div>
       <p className="small token-claim-note">{checkoutConfigured
-        ? 'MetaMask / Phantom + devnet SOL. 45,000 fake $SCUPH settles on Solana devnet, then Sepolia ERC-721 delivers to your ETH wallet. Mainnet opens later.'
-        : 'MetaMask / Phantom (Ethereum). No $SCUPH or real ETH needed. Mainnet opens later.'}</p>
+        ? 'Test networks only. No Ethereum wallet connection required.'
+        : 'Checkout not connected yet. Do not send funds.'}</p>
     </section>
 
     <section className="panel-card token-glance" aria-label="At a glance">

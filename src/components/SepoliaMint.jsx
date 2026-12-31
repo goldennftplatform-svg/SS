@@ -345,7 +345,7 @@ export default function SepoliaMint() {
         </div>
         <button className="ghost-btn" disabled={!validId} onClick={async()=>{
           try {
-            await navigator.clipboard.writeText(`${location.origin}${location.pathname}?testmint=1&pet=${tokenId}`)
+            await navigator.clipboard.writeText(`${location.origin}${location.pathname}?testmint=1&mode=direct&pet=${tokenId}`)
             setCopiedLink(true); report('Claim link copied - send it to a friend.')
             setTimeout(()=>setCopiedLink(false), 2500)
           } catch { report('Could not copy the link. Copy it from your browser address bar.') }

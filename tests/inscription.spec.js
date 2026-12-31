@@ -1,6 +1,17 @@
 import { test, expect } from '@playwright/test'
 
-for (const mode of ['', '&mode=scuph']) {
+test('default claim opens Solana checkout without prompting an Ethereum wallet', async ({ page }) => {
+  await page.addInitScript(() => {
+    window.ethereumRequests = []
+    window.ethereum = { request: async ({ method }) => { window.ethereumRequests.push(method); throw Error('Unexpected Ethereum wallet call') } }
+  })
+  await page.goto('/?testmint=1&pet=3')
+  await expect(page.getByRole('heading', { name: '45,000 test $SCUPH = automated mint' })).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Phantom checkout · not connected yet' })).toBeDisabled()
+  expect(await page.evaluate(() => window.ethereumRequests)).toEqual([])
+})
+
+for (const mode of ['&mode=direct', '&mode=scuph']) {
   test(`proof dashboard opens and closes with testnet receipts ${mode || 'direct'}`, async ({ page }) => {
     await mockSepoliaRpc(page)
     await page.goto('/?testmint=1&pet=3' + mode)
@@ -53,7 +64,7 @@ test('Phantom guidance follows the chosen Ethereum provider and switching clears
     })
     window.ethereum = {isPhantom:true, providers:[wallet('isPhantom','1'),wallet('isMetaMask','2')]}
   })
-  await page.goto('/?testmint=1')
+  await page.goto('/?testmint=1&mode=direct')
   const warning = page.getByText('Phantom selected.')
   const recipient = page.getByLabel(/Recipient address/)
   await expect(warning).toBeVisible()
@@ -95,7 +106,7 @@ test('One-click flow connects, switches to Sepolia, and mints without manual rev
     } }
   })
   await page.addInitScript(() => { window.__SCUPH_TEST_MINT_BYTES__ = [123,34,110,97,109,101,34,58,34,84,101,115,116,34,125] })
-  await page.goto('/?testmint=1&pet=3')
+  await page.goto('/?testmint=1&mode=direct&pet=3')
   await page.getByRole('button', { name: 'Connect & mint #3 (1 click)' }).click()
   await expect(page.getByText(/Minted on-chain/)).toBeVisible()
   const [tx] = await page.evaluate(() => window.sent)
@@ -133,7 +144,7 @@ test('One-click flow builds the real animated GIF + Field Log metadata in the br
       }
     } }
   })
-  await page.goto('/?testmint=1&pet=3')
+  await page.goto('/?testmint=1&mode=direct&pet=3')
   await page.getByRole('button', { name: 'Connect & mint #3 (1 click)' }).click()
   await expect(page.getByText(/Minted on-chain/)).toBeVisible({ timeout: 30000 })
   const [tx] = await page.evaluate(() => window.sent)
@@ -148,7 +159,7 @@ test('One-click flow builds the real animated GIF + Field Log metadata in the br
 
 test('Auto-check blocks minted companions and Find available picks a free one', async ({ page }) => {
   await mockSepoliaRpc(page, [30])
-  await page.goto('/?testmint=1&pet=30')
+  await page.goto('/?testmint=1&mode=direct&pet=30')
   await expect(page.getByText('Already minted on Sepolia - pick another number')).toBeVisible()
   await expect(page.getByText(/Owner:/)).toBeVisible()
   await expect(page.getByRole('button', { name: /mint #30 \(1 click\)/i })).toBeDisabled()
@@ -159,7 +170,7 @@ test('Auto-check blocks minted companions and Find available picks a free one', 
 
 test('Landing without a linked companion auto-skips an already-minted ID', async ({ page }) => {
   await mockSepoliaRpc(page, [1])
-  await page.goto('/?testmint=1')
+  await page.goto('/?testmint=1&mode=direct')
   await expect(page.getByRole('spinbutton', { name: 'Companion number' })).toHaveValue('2')
   await expect(page.getByText(/picked available #2/)).toBeVisible()
 })
@@ -190,7 +201,7 @@ test('Advanced flow supports custom recipient and manual review', async ({ page 
     } }
   })
   await page.addInitScript(() => { window.__SCUPH_TEST_MINT_BYTES__ = [123,34,110,97,109,101,34,58,34,84,101,115,116,34,125] })
-  await page.goto('/?testmint=1&pet=3')
+  await page.goto('/?testmint=1&mode=direct&pet=3')
   await openAdvanced(page)
   await page.getByRole('button', { name: /Connect Sepolia wallet/ }).click()
   await expect(page.getByText(/Connected wallet \(Sepolia\)/)).toBeVisible()
@@ -220,7 +231,7 @@ test('Shows clear low-balance and wrong-network guidance', async ({ page }) => {
       }
     } }
   })
-  await page.goto('/?testmint=1&pet=3')
+  await page.goto('/?testmint=1&mode=direct&pet=3')
   await openAdvanced(page)
   await page.getByRole('button', { name: /Connect Sepolia wallet/ }).click()
   await expect(page.getByText(/Low Sepolia ETH/)).toBeVisible()
@@ -236,7 +247,7 @@ test('Wrong network is reported clearly when the wallet cannot switch to Sepolia
       throw Error(method)
     } }
   })
-  await page.goto('/?testmint=1&pet=3')
+  await page.goto('/?testmint=1&mode=direct&pet=3')
   await openAdvanced(page)
   await page.getByRole('button', { name: /Connect Sepolia wallet/ }).click()
   await expect(page.getByRole('status')).toContainText(/Could not switch your wallet to Ethereum Sepolia/i)
@@ -246,8 +257,8 @@ test('45,000 test $SCUPH exchange screen explains the automated flow and falls b
   await page.goto('/?testmint=1&mode=scuph&pet=3')
   await expect(page.getByRole('heading', { name: '45,000 test $SCUPH = automated mint' })).toBeVisible()
   await expect(page.getByText(/isn’t connected to this site yet/)).toBeVisible()
-  const direct = page.getByRole('link', { name: 'Use free direct mint →' })
-  await expect(direct).toHaveAttribute('href', '?testmint=1&pet=3')
+  await expect(page.getByRole('button', { name: 'Phantom checkout · not connected yet' })).toBeDisabled()
+  await expect(page.getByRole('link', { name: /direct mint/i })).toHaveCount(0)
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
 })
 
@@ -266,16 +277,14 @@ test('$SCUPH nav button leads to one-tap mobile companion claim', async ({ page 
   await claim.getByRole('button', { name: 'View $SCUPH proof dashboard' }).click()
   await expect(page.getByRole('dialog', { name: '$SCUPH PROOF' })).toBeVisible()
   await page.getByRole('button', { name: 'Close proof dashboard' }).click()
-  const cta = claim.getByRole('link', { name: /Mint .* now/ })
-  await expect(cta).toHaveAttribute('href', /\?testmint=1&pet=\d+/)
+  const cta = claim.getByRole('link', { name: 'Claim with Phantom →' })
+  await expect(cta).toHaveAttribute('href', /\?testmint=1&mode=scuph&pet=\d+/)
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
   await claim.getByRole('button', { name: '🔗 Copy claim link' }).click()
   await expect(claim.getByRole('status')).toContainText('Claim link copied')
-  expect(await page.evaluate(() => navigator.clipboard.readText())).toMatch(/\?testmint=1&pet=\d+$/)
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toMatch(/\?testmint=1&mode=scuph&pet=\d+$/)
   await page.getByRole('link', { name: 'Claim this companion →' }).click()
-  await expect(page.getByRole('heading', { name: 'Claim your companion' })).toBeVisible()
-  await expect(page.getByRole('button', { name: /mint #\d+ \(1 click\)/i })).toBeVisible()
-  await expect(page.getByRole('link', { name: 'Open in MetaMask ↗' })).toBeVisible()
-  await expect(page.getByRole('link', { name: 'Open in Phantom ↗' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: '45,000 test $SCUPH = automated mint' })).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Phantom checkout · not connected yet' })).toBeDisabled()
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
 })

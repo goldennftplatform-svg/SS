@@ -45,6 +45,7 @@ export function orderStore(file) {
       db.exec("UPDATE orders SET state='needs_review' WHERE state='sweeping'")
     }
     if (!columns.has('scuphHeight')) db.exec('ALTER TABLE orders ADD COLUMN scuphHeight INTEGER')
+    if (!columns.has('payer')) db.exec('ALTER TABLE orders ADD COLUMN payer TEXT')
     db.exec('CREATE INDEX IF NOT EXISTS orders_state_created ON orders(state,created)')
     db.exec('COMMIT')
   } catch (error) { db.exec('ROLLBACK'); db.close(); throw error }
@@ -57,14 +58,15 @@ export function publicOrder(row) {
     solanaNetwork: 'devnet', ethereumNetwork: 'sepolia' }
 }
 
-export async function openOrder(db, rails, { pet, recipient, id = randomUUID(), signature, intentExpires }, now = Date.now()) {
+export async function openOrder(db, rails, { pet, recipient, id = randomUUID(), signature, intentExpires, payer }, now = Date.now()) {
   if (!Number.isInteger(pet) || pet < 1 || pet > MAX_SUPPLY || getAddress(recipient) === ZeroAddress) throw Error('Invalid companion or Ethereum recipient')
   recipient = getAddress(recipient)
   if (!/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i.test(id)) throw Error('Invalid order reference')
-  if (rails.verifyIntent) await rails.verifyIntent({ id, pet, recipient, signature, intentExpires }, now)
+  if (payer != null && (typeof payer !== 'string' || !/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(payer))) throw Error('Invalid Solana payer')
+  if (rails.verifyIntent) await rails.verifyIntent({ id, pet, recipient, signature, intentExpires, payer }, now)
   const existing = db.prepare('SELECT * FROM orders WHERE id=?').get(id)
   if (existing) {
-    if (existing.pet !== pet || existing.recipient !== recipient) throw Error('Order details changed')
+    if (existing.pet !== pet || existing.recipient !== recipient || existing.payer !== (payer || null)) throw Error('Order details changed')
     return publicOrder(existing)
   }
   const deposit = depositWallet(rails.seed, id).publicKey.toBase58()
@@ -75,7 +77,7 @@ export async function openOrder(db, rails, { pet, recipient, id = randomUUID(), 
     // Recheck under the write lock so concurrent retries return the same order.
     const raced = db.prepare('SELECT * FROM orders WHERE id=?').get(id)
     if (raced) {
-      if (raced.pet !== pet || raced.recipient !== recipient) throw Error('Order details changed')
+      if (raced.pet !== pet || raced.recipient !== recipient || raced.payer !== (payer || null)) throw Error('Order details changed')
       db.exec('COMMIT')
       return publicOrder(raced)
     }
@@ -84,8 +86,8 @@ export async function openOrder(db, rails, { pet, recipient, id = randomUUID(), 
     const reserve = BigInt(rails.gasReserve ?? 0)
     if (open.reduce((total, row) => total + BigInt(row.reserved), fee + reserve) > balance) throw Error('Gas tank needs a refill before taking another deposit')
     if (db.prepare("SELECT id FROM orders WHERE pet=? AND state != 'expired'").get(pet)) throw Error('This companion is already reserved. Pick another.')
-    db.prepare(`INSERT INTO orders (id,pet,recipient,deposit,amount,created,expires,state,reserved,data)
-      VALUES(?,?,?,?,?,?,?,'awaiting_sol',?,?)`).run(id, pet, recipient, deposit, rails.lamports, now, now + ORDER_TTL, String(fee), data)
+    db.prepare(`INSERT INTO orders (id,pet,recipient,deposit,amount,created,expires,state,reserved,data,payer)
+      VALUES(?,?,?,?,?,?,?,'awaiting_sol',?,?,?)`).run(id, pet, recipient, deposit, rails.lamports, now, now + ORDER_TTL, String(fee), data, payer || null)
     db.exec('COMMIT')
   } catch (error) {
     db.exec('ROLLBACK'); throw error

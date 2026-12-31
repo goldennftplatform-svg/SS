@@ -230,7 +230,7 @@ test('the $SCUPH page previews the pet collection with a live testnet claim', as
   await startCampaign(page, isMobile)
   await page.getByRole('button', { name: '$SCUPH', exact: true }).click()
   await expect(page.getByRole('heading', { name: 'Olympus Companions' })).toBeVisible()
-  await expect(page.getByRole('link', { name: 'Claim this companion →' })).toHaveAttribute('href', /\?testmint=1&pet=\d+/)
+  await expect(page.getByRole('link', { name: 'Claim this companion →' })).toHaveAttribute('href', /\?testmint=1&mode=scuph&pet=\d+/)
   await expect(page.getByText(/Mainnet mint opens later/)).toBeVisible()
   const portrait = page.locator('.pet-card .pet-portrait')
   const before = await portrait.getAttribute('aria-label')

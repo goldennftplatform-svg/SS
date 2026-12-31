@@ -25,6 +25,7 @@ jobs:
       - run: npm ci --prefix mint
       - run: npm test --prefix mint
       - run: npx playwright install --with-deps chromium
+      - run: node tests/phantom-checkout.mjs
       - run: npm run test:e2e -- --workers=2
       - run: npm run build
         env:

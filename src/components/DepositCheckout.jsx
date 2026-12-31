@@ -3,6 +3,7 @@ import { COMPANION_PRICE_LABEL } from '../data/mintPrice.js'
 import { petFor } from '../data/petCollection.js'
 import PetPortrait from './PetPortrait.jsx'
 import ScuphProof from './ScuphProof.jsx'
+import { solanaCheckoutMessage } from '../game/solanaCheckoutIntent.js'
 import './sepoliaMint.css'
 
 const key = 'scuph.devnet.deposit-order.v1'
@@ -26,38 +27,21 @@ async function api(path, options) {
   return result
 }
 function walletProvider() {
-  const providers = globalThis.ethereum?.providers
-  return providers?.find(p => p?.isMetaMask) || providers?.[0] || globalThis.ethereum
+  return globalThis.phantom?.solana || (globalThis.solana?.isPhantom ? globalThis.solana : null)
 }
 async function signIntent(request) {
   const provider = walletProvider()
-  if (!provider?.request) throw Error('Connect MetaMask or Phantom (Ethereum mode) to authorize this reservation.')
-  const accounts = await provider.request({ method: 'eth_requestAccounts' })
-  const account = accounts?.[0]
-  if (!account || account.toLowerCase() !== request.recipient.toLowerCase()) {
-    throw Error('The connected wallet must match the Ethereum recipient.')
-  }
+  if (!provider?.connect || !provider?.signMessage) throw Error('Open this page in Phantom’s browser or install Phantom. This checkout uses the Solana wallet.')
   if (!/^0x[0-9a-f]{40}$/i.test(intentContract || '')) {
     throw Error('Checkout authorization is not configured on this site yet.')
   }
-  const chainHex = await provider.request({ method: 'eth_chainId' })
-  if (BigInt(chainHex) !== 11155111n) {
-    await provider.request({ method: 'wallet_switchEthereumChain', params: [{ chainId: '0xaa36a7' }] })
-  }
-  const expiresAt = Date.now() + 10 * 60 * 1000
-  const typed = {
-    types: {
-      OrderIntent: [
-        { name: 'orderId', type: 'string' }, { name: 'pet', type: 'uint256' },
-        { name: 'recipient', type: 'address' }, { name: 'expiresAt', type: 'uint256' },
-      ],
-    },
-    primaryType: 'OrderIntent',
-    domain: { name: 'Olympus Checkout', version: '1', chainId: '11155111', verifyingContract: intentContract },
-    message: { orderId: request.id, pet: request.pet, recipient: request.recipient, expiresAt },
-  }
-  const signature = await provider.request({ method: 'eth_signTypedData_v4', params: [account, JSON.stringify(typed)] })
-  return { ...request, signature, intentExpires: expiresAt }
+  const connection = await provider.connect()
+  const payer = (connection.publicKey || provider.publicKey)?.toString()
+  if (!payer) throw Error('Phantom did not return a Solana address.')
+  const authorized = { ...request, payer, intentExpires: Date.now() + 10 * 60 * 1000 }
+  const signed = await provider.signMessage(new TextEncoder().encode(solanaCheckoutMessage(authorized, intentContract)), 'utf8')
+  const signature = '0x' + Array.from(signed.signature, byte => byte.toString(16).padStart(2, '0')).join('')
+  return { ...authorized, signature }
 }
 
 export default function DepositCheckout({ petId }) {
@@ -91,7 +75,8 @@ export default function DepositCheckout({ petId }) {
         ? existing
         : { pet: petId, recipient: recipient.trim(), id: crypto.randomUUID() }
       if (!/^0x[0-9a-f]{40}$/i.test(request.recipient)) throw Error('Enter the Ethereum address that should receive the art.')
-      const authorized = request.signature ? request : await signIntent(request)
+      const authorized = request.payer && request.signature && request.intentExpires > Date.now() + 30000
+        ? request : await signIntent(request)
       localStorage.setItem(key, JSON.stringify(authorized))
       const latest = await api('/api/test-orders', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(authorized) })
       setOrder(latest); setMessage('')
@@ -115,22 +100,23 @@ export default function DepositCheckout({ petId }) {
       <div className="mint-picker">
         <p className="mint-picker-label">Reserved companion</p>
         <p className="mint-picker-name"><strong>{pet.name}</strong> <span>#{String(pet.id).padStart(4,'0')}</span></p>
-        <a className="ghost-btn" href={`?testmint=1&pet=${petId}`}>Free direct mint instead →</a>
+        <small>Pay from Phantom on Solana devnet. The sponsor handles Ethereum gas.</small>
       </div>
     </div>
 
     {!endpoint ? <div className="mint-no-wallet" role="note">
       <strong>The 45,000 test $SCUPH checkout service isn’t connected to this site yet.</strong>
-      <p style={{margin:'6px 0 10px'}}>No devnet deposit address is being issued. You can still claim with the free direct one-tap Sepolia mint.</p>
-      <a className="primary-btn" href={`?testmint=1&pet=${petId}`}>Use free direct mint →</a>
+      <p style={{margin:'6px 0 10px'}}>Phantom checkout is waiting for the public payment service. No payment address is available yet; do not send funds.</p>
+      <button className="primary-btn" disabled>Phantom checkout · not connected yet</button>
     </div> : !order ? <div className="mint-cta-bar" style={{display:'grid', gap:12}}>
       <label style={{display:'grid', gap:6}}>Ethereum recipient for automated delivery (0x address)
         <input style={{width:'100%'}} value={recipient} onChange={e=>setRecipient(e.target.value)} placeholder="0x..." autoComplete="off" />
       </label>
       <button className="primary-btn mint-primary" disabled={busy} onClick={open}>
-        {busy ? 'Authorizing...' : 'Hookup wallet & get devnet deposit address'}
+        {busy ? 'Authorizing in Phantom...' : 'Connect Phantom · get Solana payment address'}
       </button>
-      <small style={{opacity:.8}}>MetaMask or Phantom (Ethereum mode) signs a free Sepolia reservation; no gas, no ETH spent.</small>
+      <small style={{opacity:.8}}>Sign a free reservation with Phantom’s Solana wallet, then send the quoted devnet SOL amount. Your 0x address only receives the NFT; no Ethereum wallet connection or Sepolia gas is required.</small>
+      <a href={`https://phantom.app/ul/browse/${encodeURIComponent(location.href)}?ref=${encodeURIComponent(location.origin)}`}>Open in Phantom mobile ↗</a>
     </div> : <div className="mint-cta-bar" style={{display:'grid', gap:10}}>
       <p style={{margin:0}}>Companion #{order.pet} → <code style={{fontSize:12}}>{order.recipient}</code></p>
       <strong role="status">{phases[order.state] || order.state}</strong>
