@@ -1,0 +1,49 @@
+{
+  "startedAt": "2026-12-31T00:05:33.758Z",
+  "state": "passed",
+  "rpc": "Helius devnet",
+  "contract": "0xd86d47B6a3B7E5deeB32CE973b2e320Ad44B2591",
+  "mint": "4Bfty8NtC2UgUAoxAh1KBH3BxbFd4JJbE1TUJziLCMao",
+  "plannedMints": 2,
+  "orders": [
+    {
+      "id": "e6851c23-64e1-4cff-b55a-b15c3640715b",
+      "pet": 1202,
+      "recipient": "0xd1b57a05626e7F2363a6F06b21DD488eB5cBF241",
+      "scenario": "restart-before-broadcast",
+      "payment": "3dbrsGyhdXaepi7fZamXarqs5pq3WBwRfC6oSSm94jFKmEBgcqZPq79xrgrZ3hXiSwehg2Wk3a395h8qehLpvqCs",
+      "scuphSig": "2BaqgHQUfBNrsFe7o69RegTRNkNvGnSDRmdLGaaxzaNpZHHzpx7d439NghVjKep5oAc737GuEQufYcodVDSc5y4A",
+      "persistedBeforeRestart": true,
+      "verified": true,
+      "hash": "0x7fb5543a84cf567c20fdaa570e22a8c9731ce83b151ba566bb642459b557c377",
+      "owner": "0xd1b57a05626e7F2363a6F06b21DD488eB5cBF241",
+      "memoVerified": true,
+      "savedBytesUnchanged": true,
+      "scuphBaseUnits": "45000000000",
+      "hasGif": true,
+      "hasFieldLog": true
+    },
+    {
+      "id": "94c1bf39-4a7c-40e9-a84d-bee0d85cdf72",
+      "pet": 1203,
+      "recipient": "0xA23fC96D8573c44B1FA6731df3833df1F96E320B",
+      "scenario": "restart-after-broadcast-before-state-update",
+      "payment": "28Cr9bpjyDc1PCBX2mE28Y1nrPJ3ss3SreN3ftA26yS4rQt1fj6Frmda9NuJMRvsmcREZ1qpRtxaJenrJz535km7",
+      "scuphSig": "58gYhj1iQV7CBppwGpWud39vYovsFfWNZW3zPU4xpd2qvw7frSPAxWbXVPEFAgeofBw737Ey6kmpDxygN31wQ5Lt",
+      "persistedBeforeRestart": true,
+      "broadcastBeforeRestart": true,
+      "verified": true,
+      "hash": "0x4d3e58d4ff41349c3abe07493ed9175a9a71984c59cda98de542d61fd79023cb",
+      "owner": "0xA23fC96D8573c44B1FA6731df3833df1F96E320B",
+      "memoVerified": true,
+      "savedBytesUnchanged": true,
+      "scuphBaseUnits": "45000000000",
+      "hasGif": true,
+      "hasFieldLog": true
+    }
+  ],
+  "treasuryBefore": "15435000000000",
+  "treasuryAfter": "15525000000000",
+  "treasuryDelta": "90000000000",
+  "finishedAt": "2026-12-31T00:08:19.000Z"
+}

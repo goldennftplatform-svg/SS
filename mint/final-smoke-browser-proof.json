@@ -1,0 +1,19 @@
+{
+  "verifiedAt": "2026-12-31T00:09:37.717Z",
+  "commit": "3266d9c",
+  "pagesRun": "52867388256",
+  "network": "sepolia",
+  "contract": "0xF71ac12001100462143c1DE39816e32Ee43a533e",
+  "url": "https://goldennftplatform-svg.github.io/SS/?testmint=1&pet=6",
+  "proofDashboardOpened": true,
+  "status": "Minted on-chain! Companion #6 delivered to your wallet.",
+  "txHref": "https://sepolia.etherscan.io/tx/0x65412da998f42c4a74f814e3a0d83aa95e9b96cfbe27e54c2ab05d4b502d8d0a",
+  "pet": 6,
+  "owner": "0x4C37793E784571cAfc3d188406F29b2aEc0D8ECb",
+  "wallet": "0x4C37793E784571cAfc3d188406F29b2aEc0D8ECb",
+  "metadataBytes": 3993,
+  "metadataName": "#6 Truffle",
+  "hasAnimatedGif": true,
+  "hasFieldLog": true,
+  "onchainUriMatchesTx": true
+}
