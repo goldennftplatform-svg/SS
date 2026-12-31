@@ -52,7 +52,12 @@ try {
     const timer = setTimeout(() => reject(Error('Vite startup timed out')), 30000)
     vite.on('error', reject)
     vite.on('exit', code => { clearTimeout(timer); reject(Error(`Vite exited ${code}`)) })
-    vite.stdout.on('data', data => { if (String(data).includes('http://127.0.0.1:5193')) { clearTimeout(timer); resolve() } })
+    let output = ''
+    vite.stdout.on('data', data => {
+      output += String(data)
+      const plain = output.replace(/\u001b\[[0-9;]*m/g, '')
+      if (plain.includes('http://127.0.0.1:5193')) { clearTimeout(timer); resolve() }
+    })
   })
   browser = await chromium.launch()
   const page = await browser.newPage({ viewport: { width: 390, height: 844 } })
