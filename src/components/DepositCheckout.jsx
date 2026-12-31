@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react'
 import { COMPANION_PRICE_LABEL } from '../data/mintPrice.js'
 import { petFor } from '../data/petCollection.js'
 import PetPortrait from './PetPortrait.jsx'
+import ScuphProof from './ScuphProof.jsx'
 import './sepoliaMint.css'
 
 const key = 'scuph.devnet.deposit-order.v1'
@@ -11,6 +12,7 @@ const phases = {
   awaiting_sol: 'Waiting for finalized devnet SOL',
   deposited: 'Deposit received · checking settlement',
   sweeping: 'Moving test SOL to the collection treasury',
+  settling: 'Confirming the saved 45,000 test $SCUPH transfer on Solana devnet',
   settled: `45,000 test $SCUPH settled on Solana devnet · queued for automated Sepolia mint`,
   submitted: 'Sepolia inscription queued or submitted',
   confirmed: 'Inscription confirmed on Sepolia · delivered to your ETH wallet',
@@ -97,7 +99,10 @@ export default function DepositCheckout({ petId }) {
     finally { setBusy(false) }
   }
   return <main className="panel-card mint-studio sepolia-mint" style={{maxWidth:720, margin:'24px auto', padding:24}}>
-    <a className="ghost-btn mint-back" href="./">← Back to SCUPH SAFARI</a>
+    <div className="mint-topbar">
+      <a className="ghost-btn mint-back" href="./">← Back to SCUPH SAFARI</a>
+      <ScuphProof />
+    </div>
     <p className="eyebrow">SOLANA DEVNET → ETHEREUM SEPOLIA · 45,000 TEST $SCUPH</p>
     <h1 style={{margin:'6px 0 8px'}}>45,000 test $SCUPH = automated mint</h1>
     <p className="mint-lead">

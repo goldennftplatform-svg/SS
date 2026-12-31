@@ -1,0 +1,49 @@
+{
+  "startedAt": "2026-12-30T16:08:27.541Z",
+  "state": "passed",
+  "rpc": "Helius devnet",
+  "contract": "0xd86d47B6a3B7E5deeB32CE973b2e320Ad44B2591",
+  "mint": "4Bfty8NtC2UgUAoxAh1KBH3BxbFd4JJbE1TUJziLCMao",
+  "plannedMints": 2,
+  "orders": [
+    {
+      "id": "8a4591d6-1728-4838-9d30-bc5584adac36",
+      "pet": 1200,
+      "recipient": "0xd1b57a05626e7F2363a6F06b21DD488eB5cBF241",
+      "scenario": "restart-before-broadcast",
+      "payment": "62SBr58QywMjNPkXdeeS9U4iJov4zxbg6Y3vjqpuUxCibA1MfLH4R4mwq2tJEoYCjZggN7mbdJcZcEkQ29TSKyXu",
+      "scuphSig": "W9USAzpGztdwRq3eeBRhFgqoroEg5Q3xFtiTQD58B7gxPdAu4mkeg3UkK6UuJJ4p8Yt414zswENzuxJYTJ9xVsE",
+      "persistedBeforeRestart": true,
+      "verified": true,
+      "hash": "0xc65dcbc615d7fdd0af4b0909ca4b7f085e9e4f08ceb830f8aea9c903fb53afa7",
+      "owner": "0xd1b57a05626e7F2363a6F06b21DD488eB5cBF241",
+      "memoVerified": true,
+      "savedBytesUnchanged": true,
+      "scuphBaseUnits": "45000000000",
+      "hasGif": true,
+      "hasFieldLog": true
+    },
+    {
+      "id": "caa3c83f-39d4-430d-be92-419b4cbd2d45",
+      "pet": 1201,
+      "recipient": "0xA23fC96D8573c44B1FA6731df3833df1F96E320B",
+      "scenario": "restart-after-broadcast-before-state-update",
+      "payment": "4R5VEur3tHpaqCBjq6sn7DTrhNuzsDyMxGDEJV4jdGdPN4Xg5zvtRfEq5zrYyz2dLR2LfVA8ETNQMesEVS99Jp9v",
+      "scuphSig": "2bPEcR15d7F2DNCUA3ydjStthWSCfvc4f3qEr9SG3GtTNsLvMYFqTFxDf4dWje4UCU9xndZCwax32i8DzkN1WuN9",
+      "persistedBeforeRestart": true,
+      "broadcastBeforeRestart": true,
+      "verified": true,
+      "hash": "0x9c20bdc7bb28c833e3ee15cf8398734ec651dfae3e75b0b51b49d089ce11e924",
+      "owner": "0xA23fC96D8573c44B1FA6731df3833df1F96E320B",
+      "memoVerified": true,
+      "savedBytesUnchanged": true,
+      "scuphBaseUnits": "45000000000",
+      "hasGif": true,
+      "hasFieldLog": true
+    }
+  ],
+  "treasuryBefore": "15345000000000",
+  "treasuryAfter": "15435000000000",
+  "treasuryDelta": "90000000000",
+  "finishedAt": "2026-12-30T16:11:22.881Z"
+}

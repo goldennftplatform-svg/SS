@@ -1,6 +1,8 @@
 /* Mobile-first one-tap Sepolia claim screen. */
 .sepolia-mint { overflow-wrap: anywhere; }
 .mint-back { display: inline-block; margin-bottom: 14px; min-height: 44px; }
+.mint-topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+.mint-topbar .mint-back { margin-bottom: 0; }
 .sepolia-mint h1 { font-size: clamp(24px, 6vw, 34px); }
 .mint-lead { max-width: 60ch; margin: 0; opacity: .9; font-size: 15px; line-height: 1.5; }
 

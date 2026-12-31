@@ -3,10 +3,11 @@ import { isIP } from 'node:net'
 import { readFile } from 'node:fs/promises'
 import { gzipSync } from 'node:zlib'
 import { Connection, Keypair, PublicKey, SystemProgram, Transaction } from '@solana/web3.js'
-import { Interface, JsonRpcProvider, Wallet, encodeBase58, getAddress, hexlify, keccak256, parseUnits, sha256, verifyTypedData } from 'ethers'
+import { Interface, JsonRpcProvider, Wallet, encodeBase58, hexlify, keccak256, parseUnits, sha256 } from 'ethers'
 import { advanceOrder, depositWallet, matchDeposit, openOrder, orderStore, publicOrder } from './depositOrders.mjs'
 import { scuphRail } from './devnetScuph.mjs'
 import { recordIntent } from './record.mjs'
+import { verifyOrderAuthorization } from './orderAuthorization.mjs'
 
 function required(name) {
   if (!process.env[name]) throw Error(`Configure ${name} on the backend`)
@@ -35,14 +36,6 @@ const intentDomain = {
   version: '1',
   chainId: 11155111,
   verifyingContract: contractAddress || '0x0000000000000000000000000000000000000000',
-}
-const intentTypes = {
-  OrderIntent: [
-    { name: 'orderId', type: 'string' },
-    { name: 'pet', type: 'uint256' },
-    { name: 'recipient', type: 'address' },
-    { name: 'expiresAt', type: 'uint256' },
-  ],
 }
 if ((await evm.getNetwork()).chainId !== 11155111n ||
     await sol.getGenesisHash() !== 'EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG') throw Error('Expected Sepolia and Solana devnet')
@@ -84,18 +77,9 @@ async function price(to, data) {
 }
 const rails = {
   seed: Buffer.from(seed, 'hex'), lamports, limit, gasReserve,
-  async verifyIntent({ id, pet, recipient, signature, intentExpires }, now) {
+  async verifyIntent(request, now) {
     if (!requireOrderIntent) return
-    if (typeof signature !== 'string' || !/^0x[0-9a-f]+$/i.test(signature)) {
-      throw Error('Sign the checkout authorization with the recipient wallet')
-    }
-    if (!Number.isSafeInteger(intentExpires) || intentExpires < now + 30_000 || intentExpires > now + 15 * 60_000) {
-      throw Error('Checkout authorization expired or has an invalid expiry')
-    }
-    const recovered = getAddress(verifyTypedData(intentDomain, intentTypes, {
-      orderId: id, pet, recipient, expiresAt: intentExpires,
-    }, signature))
-    if (recovered !== recipient) throw Error('Checkout authorization does not match the recipient')
+    verifyOrderAuthorization(intentDomain, request, now)
   },
   async quote(pet, recipient, id) {
     if (await evm.getCode(recipient) !== '0x') throw Error('Use a standard Ethereum receiving wallet')
@@ -153,8 +137,11 @@ const rails = {
     await sol.sendRawTransaction(Buffer.from(row.sweepRaw, 'base64'), { maxRetries: 2 })
     return 'pending'
   },
-  async settle(row) {
-    return scuph.settle(row)
+  async prepareSettlement(row) {
+    return scuph.prepareSettlement(row)
+  },
+  async settlement(row) {
+    return scuph.settlement(row)
   },
   async sign(row) {
     if (row.simulatedScuph !== 45000 || !row.payment || !row.sweepSig) throw Error('Missing test settlement')
@@ -239,7 +226,7 @@ const port = Number(process.env.PORT || 8787)
 service.listen(port, process.env.HOST || '127.0.0.1', () => console.log(`Test checkout port ${port}; refill Sepolia gas tank: ${gasWallet.address}`))
 async function tick() {
   try {
-    const rows = db.prepare("SELECT * FROM orders WHERE state IN ('awaiting_sol','deposited','sweeping','settled','submitted') ORDER BY created").all()
+    const rows = db.prepare("SELECT * FROM orders WHERE state IN ('awaiting_sol','deposited','sweeping','settling','settled','submitted') ORDER BY created").all()
     for (const row of rows) {
       try { await advanceOrder(db, rails, row) }
       catch (error) { console.error('Order queued:', row.id, row.state, error.code || error.name, error.message) }

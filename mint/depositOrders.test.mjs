@@ -15,7 +15,8 @@ test('one bare devnet deposit resumes through sweep, simulated SCUPH and one ins
     payment: async () => ({ signature: 'test payment' }),
     prepareSweep: async () => ({ raw: 'same sweep', signature: 'test sweep', height: 10 }),
     sweep: async () => 'finalized',
-    settle: async () => 'test SCUPH settlement',
+    prepareSettlement: async () => ({ raw: 'saved SPL bytes', signature: 'test SCUPH settlement', height: 20 }),
+    settlement: async row => { assert.equal(row.scuphRaw, 'saved SPL bytes'); return 'finalized' },
     sign: async () => { signing++; return { nonce: 0, raw: 'signed once', hash: 'test hash' } },
     submitOrRecover: async row => { assert.equal(row.raw, 'signed once'); return submitted++ ? { status: 1 } : null },
   }
@@ -31,7 +32,7 @@ test('one bare devnet deposit resumes through sweep, simulated SCUPH and one ins
     assert.ok(matchDeposit(tx, row))
     assert.equal(matchDeposit(tx, { ...row, amount: 2 }), false)
     assert.equal(matchDeposit(tx, { ...row, expires: row.created - 2000 }), false)
-    for (const state of ['deposited','sweeping','settled','submitted','submitted','confirmed']) {
+    for (const state of ['deposited','sweeping','settling','settled','submitted','submitted','confirmed']) {
       await advanceOrder(db, rails, get())
       assert.equal(get().state, state)
     }

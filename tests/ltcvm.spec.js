@@ -30,7 +30,7 @@ test('basic wallet preference survives reload without requesting external wallet
   await expect(basic).toHaveAttribute('aria-pressed','true')
   await panel.getByRole('button').click()
   await expect(panel).toContainText('cannot receive Solana')
-  await page.evaluate(()=>window.mints.push(document.querySelector('.token-screen code').textContent))
+  await page.evaluate(()=>window.mints.push(document.querySelector('.token-strip code').textContent))
   await panel.getByRole('button').click()
   await expect(panel).toContainText('exchanges are still disabled')
   expect(await page.evaluate(()=>window.calls)).toEqual([])

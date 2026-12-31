@@ -22,6 +22,8 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run test:core
+      - run: npm ci --prefix mint
+      - run: npm test --prefix mint
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e -- --workers=2
       - run: npm run build
@@ -29,6 +31,7 @@ jobs:
           VITE_RANKS_URL: ${{ vars.VITE_RANKS_URL }}
           VITE_RANKS_KEY: ${{ vars.VITE_RANKS_KEY }}
           VITE_TEST_CHECKOUT_URL: ${{ vars.VITE_TEST_CHECKOUT_URL }}
+          VITE_CHECKOUT_INTENT_CONTRACT: ${{ vars.VITE_CHECKOUT_INTENT_CONTRACT }}
           VITE_TEST_MINT_CONTRACT: ${{ vars.VITE_TEST_MINT_CONTRACT }}
           VITE_SAVE_REGISTRY_CONTRACT: ${{ vars.VITE_SAVE_REGISTRY_CONTRACT }}
           VITE_SEPOLIA_RPC_URL: ${{ vars.VITE_SEPOLIA_RPC_URL }}

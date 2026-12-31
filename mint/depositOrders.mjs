@@ -24,7 +24,7 @@ export function matchDeposit(tx, order) {
 
 export function orderStore(file) {
   const db = new DatabaseSync(file)
-  db.exec(`PRAGMA journal_mode=WAL; PRAGMA busy_timeout=5000;
+  db.exec(`PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL; PRAGMA busy_timeout=5000;
     CREATE TABLE IF NOT EXISTS orders (
       id TEXT PRIMARY KEY, pet INTEGER NOT NULL, recipient TEXT NOT NULL, deposit TEXT UNIQUE NOT NULL,
       amount INTEGER NOT NULL, created INTEGER NOT NULL, expires INTEGER NOT NULL,
@@ -35,6 +35,19 @@ export function orderStore(file) {
     );
     CREATE UNIQUE INDEX IF NOT EXISTS reserved_pet ON orders(pet) WHERE state != 'expired';`)
   try { db.exec('ALTER TABLE orders ADD COLUMN scuphSig TEXT') } catch {}
+  const columns = new Set(db.prepare('PRAGMA table_info(orders)').all().map(column => column.name))
+  db.exec('BEGIN IMMEDIATE')
+  try {
+    if (!columns.has('scuphRaw')) {
+      db.exec('ALTER TABLE orders ADD COLUMN scuphRaw TEXT')
+      // Old sweeping rows may have broadcast an unrecorded SPL transfer.
+      // Preserve them for reconciliation rather than blindly paying again.
+      db.exec("UPDATE orders SET state='needs_review' WHERE state='sweeping'")
+    }
+    if (!columns.has('scuphHeight')) db.exec('ALTER TABLE orders ADD COLUMN scuphHeight INTEGER')
+    db.exec('CREATE INDEX IF NOT EXISTS orders_state_created ON orders(state,created)')
+    db.exec('COMMIT')
+  } catch (error) { db.exec('ROLLBACK'); db.close(); throw error }
   return db
 }
 
@@ -58,7 +71,15 @@ export async function openOrder(db, rails, { pet, recipient, id = randomUUID(), 
   const { data, fee, balance } = await rails.quote(pet, recipient, id)
   db.exec('BEGIN IMMEDIATE')
   try {
-    const open = db.prepare("SELECT reserved FROM orders WHERE state IN ('awaiting_sol','deposited','sweeping','settled','submitted')").all()
+    // Another request can finish its quote and insert while this one awaits RPC.
+    // Recheck under the write lock so concurrent retries return the same order.
+    const raced = db.prepare('SELECT * FROM orders WHERE id=?').get(id)
+    if (raced) {
+      if (raced.pet !== pet || raced.recipient !== recipient) throw Error('Order details changed')
+      db.exec('COMMIT')
+      return publicOrder(raced)
+    }
+    const open = db.prepare("SELECT reserved FROM orders WHERE state IN ('awaiting_sol','deposited','sweeping','settling','settled','submitted')").all()
     if (db.prepare("SELECT count(*) AS n FROM orders WHERE state != 'expired'").get().n >= rails.limit) throw Error('Test order limit reached')
     const reserve = BigInt(rails.gasReserve ?? 0)
     if (open.reduce((total, row) => total + BigInt(row.reserved), fee + reserve) > balance) throw Error('Gas tank needs a refill before taking another deposit')
@@ -73,6 +94,8 @@ export async function openOrder(db, rails, { pet, recipient, id = randomUUID(), 
 }
 
 export async function advanceOrder(db, rails, row, now = Date.now()) {
+  // Ignore a stale snapshot from an earlier tick.
+  row = db.prepare('SELECT * FROM orders WHERE id=?').get(row.id)
   if (row.state === 'awaiting_sol') {
     const result = await rails.payment(row)
     if (result.signature) {
@@ -90,11 +113,21 @@ export async function advanceOrder(db, rails, row, now = Date.now()) {
   } else if (row.state === 'sweeping') {
     const outcome = await rails.sweep(row)
     if (outcome === 'finalized') {
-      const scuphSig = await rails.settle(row)
-      db.prepare("UPDATE orders SET state='settled',simulatedScuph=?,scuphSig=? WHERE id=? AND state='sweeping'")
-        .run(COMPANION_PRICE, scuphSig, row.id)
+      const signed = await rails.prepareSettlement(row)
+      // Commit signed bytes before any network broadcast. A competing prepare
+      // can only discard its unsigned-to-network candidate, never send it.
+      db.prepare("UPDATE orders SET state='settling',scuphRaw=?,scuphSig=?,scuphHeight=? WHERE id=? AND state='sweeping'")
+        .run(signed.raw, signed.signature, signed.height, row.id)
     } else if (outcome === 'expired' || outcome === 'failed') {
       db.prepare("UPDATE orders SET state=? WHERE id=? AND state='sweeping'").run(outcome === 'expired' ? 'deposited' : 'needs_review', row.id)
+    }
+  } else if (row.state === 'settling') {
+    const outcome = await rails.settlement(row)
+    if (outcome === 'finalized') {
+      db.prepare("UPDATE orders SET state='settled',simulatedScuph=? WHERE id=? AND state='settling'")
+        .run(COMPANION_PRICE, row.id)
+    } else if (outcome === 'failed' || outcome === 'needs_review') {
+      db.prepare("UPDATE orders SET state='needs_review' WHERE id=? AND state='settling'").run(row.id)
     }
   } else if (row.state === 'settled') {
     const tx = await rails.sign(row)

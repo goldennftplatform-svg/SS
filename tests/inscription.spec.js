@@ -1,5 +1,29 @@
 import { test, expect } from '@playwright/test'
 
+for (const mode of ['', '&mode=scuph']) {
+  test(`proof dashboard opens and closes with testnet receipts ${mode || 'direct'}`, async ({ page }) => {
+    await mockSepoliaRpc(page)
+    await page.goto('/?testmint=1&pet=3' + mode)
+    const trigger = page.getByRole('button', { name: 'View $SCUPH proof dashboard' })
+    await trigger.click()
+    const dialog = page.getByRole('dialog', { name: '$SCUPH PROOF' })
+    await expect(dialog).toBeVisible()
+    await expect(dialog.getByText('test $SCUPH per exchange')).toBeVisible()
+    await expect(dialog.getByText(/Static test receipts/)).toBeVisible()
+    for (const link of await dialog.getByRole('link').all()) {
+      const href = await link.getAttribute('href')
+      expect(href).toMatch(/^https:\/\/(solscan\.io\/.*\?cluster=devnet|sepolia\.etherscan\.io\/tx\/0x)/)
+    }
+    expect(await dialog.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true)
+    await page.keyboard.press('Escape')
+    await expect(dialog).not.toBeVisible()
+    await expect(trigger).toBeFocused()
+    await trigger.click()
+    await dialog.getByRole('button', { name: 'Close proof dashboard' }).click()
+    await expect(dialog).not.toBeVisible()
+  })
+}
+
 function openAdvanced(page){
   return page.getByText('Advanced: manual steps, custom recipient & wallet').click()
 }
@@ -239,6 +263,9 @@ test('$SCUPH nav button leads to one-tap mobile companion claim', async ({ page 
   await page.getByRole('button', { name: '$SCUPH', exact: true }).click()
   const claim = page.locator('.token-claim')
   await expect(claim).toBeVisible()
+  await claim.getByRole('button', { name: 'View $SCUPH proof dashboard' }).click()
+  await expect(page.getByRole('dialog', { name: '$SCUPH PROOF' })).toBeVisible()
+  await page.getByRole('button', { name: 'Close proof dashboard' }).click()
   const cta = claim.getByRole('link', { name: /Mint .* now/ })
   await expect(cta).toHaveAttribute('href', /\?testmint=1&pet=\d+/)
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)

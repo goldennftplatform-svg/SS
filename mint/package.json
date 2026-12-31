@@ -6,7 +6,7 @@
     "checkout:devnet": "node depositServer.mjs",
     "fixture:scuph": "node devnetScuphCli.mjs",
     "mint:test-scuph": "node devnetScuphCli.mjs topup",
-    "test": "node --test rehearsal.test.mjs depositOrders.test.mjs onchainContract.test.mjs",
+    "test": "node --test rehearsal.test.mjs depositOrders.test.mjs settlementRecovery.test.mjs checkoutFaults.test.mjs onchainContract.test.mjs",
     "cost:art": "node compare-art.mjs",
     "cost:supply": "node rehearse-supply.mjs",
     "deploy:sepolia": "node sepolia.mjs deploy",

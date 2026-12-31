@@ -4,6 +4,8 @@ import {Wallet} from 'ethers'
 import {localCollection} from './localCollection.mjs'
 import {recordIntent} from './record.mjs'
 import {CANON} from '../netlify/functions/_lore.mjs'
+import {randomUUID} from 'node:crypto'
+import {openOrder,orderStore} from './depositOrders.mjs'
 
 function decode(uri){
   assert.match(uri,/^data:application\/json;base64,/)
@@ -29,5 +31,21 @@ test('v2: the NFT alone recovers the exact animated art, traits and approved Fie
     assert.equal(await nft.ownerOf(tokenId),recipient)
     assert.equal(await provider.getCode(await nft.metadataRecord(tokenId)),`0x00${args[4].toString('hex')}`)
     await assert.rejects(nft.deliver(...args,signature),/already minted|already used/)
+    // The checkout quotes delivery before issuing a deposit address. A fresh
+    // order/signature must still fail for an already-minted companion.
+    const db=orderStore(':memory:')
+    try {
+      const rails={
+        seed:Buffer.alloc(32,6),limit:10,lamports:1000000,
+        quote:async(pet,to,id)=>{
+          const intent=recordIntent({chainId:31337,contract,tokenId:pet,recipient:to,nonce:pet+10000,orderId:id})
+          const sig=await attestor.signTypedData(intent.domain,intent.types,intent.message)
+          await nft.deliver.estimateGas(...intent.args,sig)
+          return {data:'0x',fee:1n,balance:100n}
+        },
+      }
+      await assert.rejects(openOrder(db,rails,{id:randomUUID(),pet:tokenId,recipient}),/already minted/)
+      assert.equal(db.prepare('SELECT count(*) AS n FROM orders').get().n,0)
+    } finally {db.close()}
   }
 })

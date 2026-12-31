@@ -5,6 +5,7 @@ import { activeCompanion, bondStatus } from '../../game/companionBond.js'
 import { petFor } from '../../data/petCollection.js'
 import WalletLinkPanel from '../WalletLinkPanel.jsx'
 import SaveAnchorPanel from '../SaveAnchorPanel.jsx'
+import ScuphProof from '../ScuphProof.jsx'
 import '../companionLevel.css'
 import '../tokenScreen.css'
 
@@ -43,6 +44,7 @@ export default function TokenScreen({ save, onRestore, onPlayWorld, onEquip, onS
         ? <>Pay <strong>45,000 test $SCUPH</strong> on Solana devnet to automatically mint <strong>{pet.name} #{String(token).padStart(4,'0')}</strong> to your Ethereum wallet on Sepolia. Sponsored gas, no real funds.</>
         : <>Mint <strong>{pet.name} #{String(token).padStart(4,'0')}</strong> to your wallet on Sepolia. 100% on-chain, one tap, free (test gas only).</>}</p>
       <div className="token-claim-actions">
+        <ScuphProof />
         <a className="primary-btn token-claim-btn" href={mintHref}>{checkoutConfigured ? `Claim with 45,000 test $SCUPH →` : `Mint ${pet.name} now →`}</a>
         <button className="ghost-btn" onClick={() => jumpTo('pet-collection-title')}>Pick another companion</button>
         <button className="ghost-btn" onClick={copyClaim}>🔗 Copy claim link</button>

@@ -10,6 +10,7 @@ playwright-report/
 mint/*.sqlite*
 mint/devnet-scuph.json
 mint/test-wallets.json
+mint/loadtest-200-wallets.json
 
 # Local mood board and exploratory crops; not shipped game assets.
 /public/assets/brand/*

@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react'
 import '../game/trixSepoliaWallet.js'
 import { petFor, SUPPLY } from '../data/petCollection.js'
 import PetPortrait from './PetPortrait.jsx'
+import ScuphProof from './ScuphProof.jsx'
 import { companionMetadata, utf8Bytes } from '../game/companionMedia.js'
 import './sepoliaMint.css'
 
@@ -315,7 +316,10 @@ export default function SepoliaMint() {
     : account ? `Mint companion #${tokenId} (1 click)` : `Connect & mint #${tokenId} (1 click)`
 
   return <main className="panel-card mint-studio sepolia-mint" style={{maxWidth:720, margin:'24px auto', padding:24}}>
-    <a className="ghost-btn mint-back" href="./">← Back to SCUPH SAFARI</a>
+    <div className="mint-topbar">
+      <a className="ghost-btn mint-back" href="./">← Back to SCUPH SAFARI</a>
+      <ScuphProof />
+    </div>
     <p className="eyebrow">FREE TEST MINT · ETHEREUM SEPOLIA · 100% ON-CHAIN</p>
     <h1 style={{margin:'6px 0 8px'}}>Claim your companion</h1>
     <p className="mint-lead">
