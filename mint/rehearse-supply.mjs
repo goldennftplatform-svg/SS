@@ -40,7 +40,8 @@ for(const animated of [false,true]){
 }
 const gas=totals.animated.total+deploy
 const extra=totals.animated.total-totals.still.total
+console.log('Local Hardhat gas schedule only. Use live estimates on the target network before funding a sponsor.')
 console.log({supply:SUPPLY,deploy,...totals,gas,extra})
 for(const gwei of [0.1,0.25,1,5]){
-  console.log({gwei,deployedAndDeliveredETH:gas*gwei*1e-9,animationPremiumETH:extra*gwei*1e-9})
+  console.log({gwei,localSimulatedETH:gas*gwei*1e-9,localAnimationPremiumETH:extra*gwei*1e-9})
 }

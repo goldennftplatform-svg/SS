@@ -1,4 +1,4 @@
-import { createHmac, randomUUID } from 'node:crypto'
+import { createHmac, randomInt, randomUUID } from 'node:crypto'
 import { DatabaseSync } from 'node:sqlite'
 import { Keypair } from '@solana/web3.js'
 import { getAddress, ZeroAddress } from 'ethers'
@@ -9,16 +9,20 @@ export function depositWallet(seed, orderId) {
   return Keypair.fromSeed(createHmac('sha256', seed).update(`olympus:devnet:${orderId}`).digest())
 }
 
-// A fresh receiving wallet per order lets any devnet wallet make a normal SOL
-// transfer. No memo, matching by amount, or buyer-submitted signature required.
+// Legacy EIP-712 orders have no Solana identity. For Phantom the authorized
+// payer must actually sign the transfer that credits this order's wallet.
 export function matchDeposit(tx, order) {
   if (!tx || tx.meta?.err !== null || !Number.isInteger(tx.blockTime)) return false
-  const index = tx.transaction.message.accountKeys.findIndex(k => String(k.pubkey) === order.deposit)
+  const keys = tx.transaction.message.accountKeys
+  if (order.payer && !keys.some(k => k.signer && String(k.pubkey) === order.payer)) return false
+  if (order.paymentSig && tx.transaction.signatures?.[0] !== order.paymentSig) return false
+  const index = keys.findIndex(k => String(k.pubkey) === order.deposit)
   if (index < 0 || ![tx.meta.preBalances[index], tx.meta.postBalances[index]].every(Number.isSafeInteger)) return false
   const net = tx.meta.postBalances[index] - tx.meta.preBalances[index]
   return net === order.amount && tx.blockTime * 1000 >= order.created - 1000 &&
     tx.blockTime * 1000 < order.expires && tx.transaction.message.instructions.some(ix =>
       String(ix.programId) === '11111111111111111111111111111111' && ix.parsed?.type === 'transfer' &&
+      (!order.payer || ix.parsed.info.source === order.payer) &&
       ix.parsed.info.destination === order.deposit && ix.parsed.info.lamports === order.amount)
 }
 
@@ -46,6 +50,13 @@ export function orderStore(file) {
     }
     if (!columns.has('scuphHeight')) db.exec('ALTER TABLE orders ADD COLUMN scuphHeight INTEGER')
     if (!columns.has('payer')) db.exec('ALTER TABLE orders ADD COLUMN payer TEXT')
+    for (const [name, type] of Object.entries({
+      phantomOnly: 'INTEGER NOT NULL DEFAULT 0', paymentBlockhash: 'TEXT', paymentHeight: 'INTEGER',
+      paymentIssued: 'INTEGER', paymentRaw: 'TEXT', paymentSig: 'TEXT',
+    })) {
+      if (!columns.has(name)) db.exec(`ALTER TABLE orders ADD COLUMN ${name} ${type}`)
+    }
+    db.exec('CREATE UNIQUE INDEX IF NOT EXISTS unique_payment_sig ON orders(paymentSig)')
     db.exec('CREATE INDEX IF NOT EXISTS orders_state_created ON orders(state,created)')
     db.exec('COMMIT')
   } catch (error) { db.exec('ROLLBACK'); db.close(); throw error }
@@ -55,7 +66,30 @@ export function orderStore(file) {
 export function publicOrder(row) {
   const { id, pet, recipient, deposit, amount, expires, state, payment, sweepSig, scuphSig, simulatedScuph, hash } = row
   return { id, pet, recipient, deposit, lamports: amount, expires, state, payment, sweepSig, scuphSig, simulatedScuph, hash,
+    payer: row.payer, phantomOnly: Boolean(row.phantomOnly), paymentSig: row.paymentSig,
     solanaNetwork: 'devnet', ethereumNetwork: 'sepolia' }
+}
+
+// A draw is a read-only suggestion. Only the subsequent signed reservation
+// can claim the ID; openOrder rechecks it under the SQLite write lock.
+export async function drawCompanion(db, rails, excluded = []) {
+  if (!Array.isArray(excluded) || excluded.length > 64 ||
+      excluded.some(id => !Number.isInteger(id) || id < 1 || id > MAX_SUPPLY)) {
+    throw Error('Invalid companion exclusions')
+  }
+  if (!rails.available) throw Error('Companion shuffle unavailable')
+  const blocked = new Set(excluded)
+  for (const { pet } of db.prepare("SELECT pet FROM orders WHERE state != 'expired'").all()) blocked.add(pet)
+  const pool = []
+  for (let id = 1; id <= MAX_SUPPLY; id++) if (!blocked.has(id)) pool.push(id)
+  const reserved = db.prepare("SELECT 1 FROM orders WHERE pet=? AND state != 'expired'")
+  // Other rehearsals may already have minted tokens outside this database.
+  // Bound the number of remote checks, including near sell-out.
+  for (let i = 0; i < 8 && pool.length; i++) {
+    const [pet] = pool.splice(randomInt(pool.length), 1)
+    if (await rails.available(pet) && !reserved.get(pet)) return { pet }
+  }
+  throw Error('No other companion found. Try shuffling again later.')
 }
 
 export async function openOrder(db, rails, { pet, recipient, id = randomUUID(), signature, intentExpires, payer }, now = Date.now()) {
@@ -86,8 +120,8 @@ export async function openOrder(db, rails, { pet, recipient, id = randomUUID(), 
     const reserve = BigInt(rails.gasReserve ?? 0)
     if (open.reduce((total, row) => total + BigInt(row.reserved), fee + reserve) > balance) throw Error('Gas tank needs a refill before taking another deposit')
     if (db.prepare("SELECT id FROM orders WHERE pet=? AND state != 'expired'").get(pet)) throw Error('This companion is already reserved. Pick another.')
-    db.prepare(`INSERT INTO orders (id,pet,recipient,deposit,amount,created,expires,state,reserved,data,payer)
-      VALUES(?,?,?,?,?,?,?,'awaiting_sol',?,?,?)`).run(id, pet, recipient, deposit, rails.lamports, now, now + ORDER_TTL, String(fee), data, payer || null)
+    db.prepare(`INSERT INTO orders (id,pet,recipient,deposit,amount,created,expires,state,reserved,data,payer,phantomOnly)
+      VALUES(?,?,?,?,?,?,?,'awaiting_sol',?,?,?,?)`).run(id, pet, recipient, deposit, rails.lamports, now, now + ORDER_TTL, String(fee), data, payer || null, payer ? 1 : 0)
     db.exec('COMMIT')
   } catch (error) {
     db.exec('ROLLBACK'); throw error
@@ -99,14 +133,17 @@ export async function advanceOrder(db, rails, row, now = Date.now()) {
   // Ignore a stale snapshot from an earlier tick.
   row = db.prepare('SELECT * FROM orders WHERE id=?').get(row.id)
   if (row.state === 'awaiting_sol') {
+    // The new UI never asks for a manual transfer. No idle RPC traffic while
+    // a buyer is considering the quote. Reconcile once before releasing it.
+    if (row.phantomOnly && !row.paymentSig && now <= row.expires + 120000) return
     const result = await rails.payment(row)
     if (result.signature) {
       db.prepare("UPDATE orders SET state='deposited',payment=? WHERE id=? AND state='awaiting_sol'")
         .run(result.signature, row.id)
     } else if (result.review) {
       db.prepare("UPDATE orders SET state='needs_review' WHERE id=? AND state='awaiting_sol'").run(row.id)
-    } else if (now > row.expires + 120000) {
-      db.prepare("UPDATE orders SET state='expired' WHERE id=? AND state='awaiting_sol'").run(row.id)
+    } else if (now > row.expires + 120000 && !row.paymentSig) {
+      db.prepare("UPDATE orders SET state='expired' WHERE id=? AND state='awaiting_sol' AND paymentSig IS NULL").run(row.id)
     }
   } else if (row.state === 'deposited') {
     const sweep = await rails.prepareSweep(row)

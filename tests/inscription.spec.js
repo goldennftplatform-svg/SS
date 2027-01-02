@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test'
+import canary from '../mint/phantom-canary-proof.json' with { type: 'json' }
 
 test('default claim opens Solana checkout without prompting an Ethereum wallet', async ({ page }) => {
   await page.addInitScript(() => {
@@ -6,9 +7,56 @@ test('default claim opens Solana checkout without prompting an Ethereum wallet',
     window.ethereum = { request: async ({ method }) => { window.ethereumRequests.push(method); throw Error('Unexpected Ethereum wallet call') } }
   })
   await page.goto('/?testmint=1&pet=3')
-  await expect(page.getByRole('heading', { name: '45,000 test $SCUPH = automated mint' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Companion shuffle' })).toBeVisible()
+  await expect(page.locator('.companion-reveal')).toHaveAttribute('data-pet', '3')
   await expect(page.getByRole('button', { name: 'Phantom checkout · not connected yet' })).toBeDisabled()
   expect(await page.evaluate(() => window.ethereumRequests)).toEqual([])
+})
+
+test('free shuffle lands on distinct real portraits, can be skipped, and pins the reveal on reload', async ({ page, isMobile }) => {
+  const external = []
+  page.on('request', req => {
+    if (/^https?:/.test(req.url()) && !req.url().startsWith('http://127.0.0.1:4352/')) external.push(req.url())
+  })
+  await page.addInitScript(() => {
+    window.walletCalls = 0
+    window.ethereum = { request() { window.walletCalls++ } }
+    window.phantom = { solana: { connect() { window.walletCalls++ } } }
+  })
+  await page.goto('/?testmint=1')
+  const reveal = page.locator('.companion-reveal')
+  const motion = page.getByLabel('Animate shuffle')
+  await expect(motion).toBeChecked({ checked: !isMobile })
+  await expect(reveal).toHaveAttribute('data-phase', 'landed')
+  const first = await reveal.getAttribute('data-pet')
+  await motion.check()
+  await page.getByRole('button', { name: 'Shuffle again' }).click()
+  await expect(reveal).toHaveAttribute('data-phase', 'rolling')
+  await expect(reveal.locator('.reveal-slot')).toHaveCount(20)
+  await page.getByRole('button', { name: 'Skip reveal' }).click()
+  await expect(reveal).toHaveAttribute('data-phase', 'landed')
+  const picks = new Set([first, await reveal.getAttribute('data-pet')])
+  await motion.uncheck()
+  for (let i = 0; i < 6; i++) {
+    await page.getByRole('button', { name: 'Shuffle again' }).click()
+    await expect(reveal).toHaveAttribute('data-phase', 'landed')
+    const id = await reveal.getAttribute('data-pet')
+    expect(Number(id)).toBeGreaterThanOrEqual(1)
+    expect(Number(id)).toBeLessThanOrEqual(2222)
+    picks.add(id)
+  }
+  expect(picks.size).toBe(8)
+  const last = await reveal.getAttribute('data-pet')
+  const name = await reveal.locator('.reveal-title strong').textContent()
+  await expect(reveal.locator('.reveal-slot:nth-child(4) svg')).toHaveAttribute('aria-label', new RegExp(`^${name},`))
+  expect(new URL(page.url()).searchParams.get('pet')).toBe(last)
+  expect(await page.evaluate(() => window.walletCalls)).toBe(0)
+  await page.reload()
+  await expect(reveal).toHaveAttribute('data-pet', last)
+  await expect(reveal.locator('.reveal-title strong')).toHaveText(name)
+  await expect(page.getByRole('button', { name: /Phantom checkout/ })).toBeDisabled()
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
+  expect(external).toEqual([])
 })
 
 for (const mode of ['&mode=direct', '&mode=scuph']) {
@@ -21,6 +69,10 @@ for (const mode of ['&mode=direct', '&mode=scuph']) {
     await expect(dialog).toBeVisible()
     await expect(dialog.getByText('test $SCUPH per exchange')).toBeVisible()
     await expect(dialog.getByText(/Static test receipts/)).toBeVisible()
+    const recovered = dialog.locator('article').filter({ hasText: `#${canary.pet}` })
+    await expect(recovered.getByRole('link', { name: /SOL payment/ })).toHaveAttribute('href', `https://solscan.io/tx/${canary.payment}?cluster=devnet`)
+    await expect(recovered.getByRole('link', { name: /Settlement/ })).toHaveAttribute('href', `https://solscan.io/tx/${canary.scuphSig}?cluster=devnet`)
+    await expect(recovered.getByRole('link', { name: /Etherscan/ })).toHaveAttribute('href', `https://sepolia.etherscan.io/tx/${canary.hash}`)
     for (const link of await dialog.getByRole('link').all()) {
       const href = await link.getAttribute('href')
       expect(href).toMatch(/^https:\/\/(solscan\.io\/.*\?cluster=devnet|sepolia\.etherscan\.io\/tx\/0x)/)
@@ -117,6 +169,11 @@ test('One-click flow connects, switches to Sepolia, and mints without manual rev
   expect(tx.data.startsWith('0x0ed89c01')).toBe(true)
   await expect(page.getByRole('link', { name: 'View transaction' })).toHaveAttribute('href', /sepolia\.etherscan\.io\/tx\/0x/)
   await expect(page.getByRole('link', { name: 'View token on Etherscan' })).toBeVisible()
+  await expect(page.locator('.reveal-pack a')).toHaveAttribute('href', './?companion=3')
+  await page.getByRole('button', { name: 'Reveal another' }).click()
+  await expect(page.locator('.companion-reveal')).toHaveAttribute('data-phase', 'landed')
+  await expect(page.locator('.companion-reveal')).not.toHaveAttribute('data-pet', '3')
+  expect(await page.evaluate(() => window.sent.length)).toBe(1)
 })
 
 test('One-click flow builds the real animated GIF + Field Log metadata in the browser', async ({ page }) => {
@@ -157,22 +214,30 @@ test('One-click flow builds the real animated GIF + Field Log metadata in the br
   expect(Buffer.byteLength(payload, 'utf8')).toBeLessThanOrEqual(24575)
 })
 
-test('Auto-check blocks minted companions and Find available picks a free one', async ({ page }) => {
-  await mockSepoliaRpc(page, [30])
+test('Direct shuffle skips unavailable companions without stepping to the next number', async ({ page }) => {
+  await mockSepoliaRpc(page, [30, 31])
   await page.goto('/?testmint=1&mode=direct&pet=30')
   await expect(page.getByText('Already minted on Sepolia - pick another number')).toBeVisible()
   await expect(page.getByText(/Owner:/)).toBeVisible()
   await expect(page.getByRole('button', { name: /mint #30 \(1 click\)/i })).toBeDisabled()
   await page.getByRole('button', { name: 'Find available companion' }).click()
-  await expect(page.getByRole('spinbutton', { name: 'Companion number' })).toHaveValue('31')
+  await expect(page.locator('.companion-reveal')).toHaveAttribute('data-phase', 'landed')
+  const id = await page.getByRole('spinbutton', { name: 'Companion number' }).inputValue()
+  expect(['30', '31', '']).not.toContain(id)
+  await expect(page.locator('.companion-reveal')).toHaveAttribute('data-pet', id)
   await expect(page.getByText('Available on Sepolia')).toBeVisible()
 })
 
-test('Landing without a linked companion auto-skips an already-minted ID', async ({ page }) => {
-  await mockSepoliaRpc(page, [1])
+test('Landing without a linked companion draws a random available ID', async ({ page }) => {
+  await mockSepoliaRpc(page, [1, 2])
   await page.goto('/?testmint=1&mode=direct')
-  await expect(page.getByRole('spinbutton', { name: 'Companion number' })).toHaveValue('2')
-  await expect(page.getByText(/picked available #2/)).toBeVisible()
+  await expect(page.locator('.companion-reveal')).toHaveAttribute('data-phase', 'landed')
+  const id = await page.getByRole('spinbutton', { name: 'Companion number' }).inputValue()
+  expect(Number(id)).toBeGreaterThan(2)
+  expect(new URL(page.url()).searchParams.get('pet')).toBe(id)
+  await expect(page.getByText('Available on Sepolia')).toBeVisible()
+  await page.getByLabel('Companion number').fill('777')
+  await expect(page.locator('.reveal-title')).toContainText('Lucky')
 })
 
 test('Advanced flow supports custom recipient and manual review', async ({ page }) => {
@@ -255,7 +320,7 @@ test('Wrong network is reported clearly when the wallet cannot switch to Sepolia
 
 test('45,000 test $SCUPH exchange screen explains the automated flow and falls back safely', async ({ page }) => {
   await page.goto('/?testmint=1&mode=scuph&pet=3')
-  await expect(page.getByRole('heading', { name: '45,000 test $SCUPH = automated mint' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Companion shuffle' })).toBeVisible()
   await expect(page.getByText(/isn’t connected to this site yet/)).toBeVisible()
   await expect(page.getByRole('button', { name: 'Phantom checkout · not connected yet' })).toBeDisabled()
   await expect(page.getByRole('link', { name: /direct mint/i })).toHaveCount(0)
@@ -279,12 +344,18 @@ test('$SCUPH nav button leads to one-tap mobile companion claim', async ({ page 
   await page.getByRole('button', { name: 'Close proof dashboard' }).click()
   const cta = claim.getByRole('link', { name: 'Claim with Phantom →' })
   await expect(cta).toHaveAttribute('href', /\?testmint=1&mode=scuph&pet=\d+/)
+  const original = await cta.getAttribute('href')
+  await claim.getByRole('button', { name: 'Shuffle companions' }).click()
+  await expect(claim.locator('.companion-reveal')).toHaveAttribute('data-phase', 'landed')
+  await expect(cta).not.toHaveAttribute('href', original)
+  const selected = await claim.locator('.companion-reveal').getAttribute('data-pet')
+  await expect(cta).toHaveAttribute('href', `?testmint=1&mode=scuph&pet=${selected}`)
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
   await claim.getByRole('button', { name: '🔗 Copy claim link' }).click()
   await expect(claim.getByRole('status')).toContainText('Claim link copied')
   expect(await page.evaluate(() => navigator.clipboard.readText())).toMatch(/\?testmint=1&mode=scuph&pet=\d+$/)
   await page.getByRole('link', { name: 'Claim this companion →' }).click()
-  await expect(page.getByRole('heading', { name: '45,000 test $SCUPH = automated mint' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Companion shuffle' })).toBeVisible()
   await expect(page.getByRole('button', { name: 'Phantom checkout · not connected yet' })).toBeDisabled()
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
 })

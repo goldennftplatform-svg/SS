@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import {Wallet} from 'ethers'
+import {Wallet, Interface, id} from 'ethers'
 import {localCollection} from './localCollection.mjs'
 import {recordIntent} from './record.mjs'
 import {CANON} from '../netlify/functions/_lore.mjs'
@@ -13,6 +13,9 @@ function decode(uri){
 }
 test('v2: the NFT alone recovers the exact animated art, traits and approved Field Log',async()=>{
   const {nft,provider,attestor,contract}=await localCollection()
+  assert.equal(nft.interface.hasFunction('publicMint'),false)
+  const direct=new Interface(['function publicMint(uint256,bytes)'])
+  await assert.rejects(nft.runner.sendTransaction({to:contract,data:direct.encodeFunctionData('publicMint',[1,'0x1234'])}))
   const recipient=Wallet.createRandom().address
   const collection=decode(await nft.contractURI())
   assert.equal(collection.name,'Olympus Companions')
@@ -48,4 +51,36 @@ test('v2: the NFT alone recovers the exact animated art, traits and approved Fie
       assert.equal(db.prepare('SELECT count(*) AS n FROM orders').get().n,0)
     } finally {db.close()}
   }
+})
+
+test('direct diagnostic contract refuses deployment outside Sepolia',async()=>{
+  await assert.rejects(localCollection(undefined,'OlympusCompanionsDirectTest'),/Sepolia only/)
+})
+
+test('local ESIP-3 rehearsal emits one creation attempt with the exact on-chain JSON, GIF and Field Log',async()=>{
+  const {nft,provider,attestor,contract}=await localCollection(undefined,'EthscriptionsRehearsal')
+  const recipient=await nft.runner.getAddress()
+  const topic=id('ethscriptions_protocol_CreateEthscription(address,string)')
+  const uris=new Set()
+  for(const tokenId of [1,1204,2222]){
+    const {domain,types,message,args}=recordIntent({chainId:31337,contract,tokenId,recipient,nonce:tokenId,orderId:`local-${tokenId}`})
+    const signature=await attestor.signTypedData(domain,types,message)
+    const receipt=await (await nft.deliver(...args,signature)).wait()
+    const attempts=receipt.logs.filter(log=>log.topics[0]===topic)
+    assert.equal(attempts.length,1)
+    assert.equal(attempts[0].address,contract)
+    assert.equal(attempts[0].topics.length,2)
+    const {initialOwner,contentURI}=attempts[0].args
+    assert.equal(initialOwner,recipient)
+    assert.equal(contentURI,await nft.tokenURI(tokenId))
+    assert.deepEqual(decode(contentURI),JSON.parse(args[4]))
+    assert.deepEqual(decode(contentURI).field_log,CANON.get(tokenId))
+    assert.match(decode(contentURI).image,/^data:image\/gif;base64,R0lGODlh/)
+    uris.add(contentURI)
+    await assert.rejects(nft.deliver(...args,signature),/already minted|already used/)
+    const other=await provider.getSigner(1)
+    const resale=await (await nft.transferFrom(recipient,await other.getAddress(),tokenId)).wait()
+    assert.ok(!resale.logs.some(log=>log.topics[0]===topic))
+  }
+  assert.equal(uris.size,3)
 })

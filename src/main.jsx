@@ -129,9 +129,9 @@ const isScuphExchange = mintParams.get('testmint') === '1' && mintParams.get('mo
 if (mintParams.get('testmint') === '1') {
   document.getElementById('game-boot').remove()
   root.inert = false
-  root.classList.add('game-ready')
+  root.classList.add('game-ready', 'mint-page')
   createRoot(root).render(isScuphExchange
-    ? <DepositCheckout petId={Math.max(1, Math.min(2222, Number(mintParams.get('pet')) || 1))} />
+    ? <DepositCheckout />
     : <SepoliaMint />)
 } else setTimeout(() => {
   const house = profile().name

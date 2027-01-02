@@ -72,8 +72,11 @@ export default function ScuphProof() {
             </div>
             <p className="scuph-proof-to">To <code>{short(receipt.recipient, 8, 6)}</code> · <code>{short(receipt.contract)}</code></p>
             <div className="scuph-proof-links">
+              {receipt.paymentSig && <a href={solTx(receipt.paymentSig)} target="_blank" rel="noopener noreferrer">
+                SOL payment ↗
+              </a>}
               {receipt.solanaSig && <a href={solTx(receipt.solanaSig)} target="_blank" rel="noopener noreferrer">
-                Solscan {short(receipt.solanaSig, 4, 4)} ↗
+                {receipt.paymentSig ? 'Settlement' : `Solscan ${short(receipt.solanaSig, 4, 4)}`} ↗
               </a>}
               <a href={ethTx(receipt.sepoliaHash)} target="_blank" rel="noopener noreferrer">
                 Etherscan {short(receipt.sepoliaHash, 4, 4)} ↗

@@ -1,10 +1,11 @@
-import http from 'node:http'
-import { isIP } from 'node:net'
+import { checkoutHttp } from './checkoutHttp.mjs'
+import { watchPayment } from './phantomPayment.mjs'
+import { matchesDelivery, verifySettlement } from './checkoutReceipts.mjs'
 import { readFile } from 'node:fs/promises'
 import { gzipSync } from 'node:zlib'
 import { Connection, Keypair, PublicKey, SystemProgram, Transaction } from '@solana/web3.js'
-import { Interface, JsonRpcProvider, Wallet, encodeBase58, hexlify, keccak256, parseUnits, sha256 } from 'ethers'
-import { advanceOrder, depositWallet, matchDeposit, openOrder, orderStore, publicOrder } from './depositOrders.mjs'
+import { Contract, Interface, JsonRpcProvider, Wallet, ZeroAddress, encodeBase58, hexlify, keccak256, parseUnits, sha256 } from 'ethers'
+import { advanceOrder, depositWallet, orderStore } from './depositOrders.mjs'
 import { scuphRail } from './devnetScuph.mjs'
 import { recordIntent } from './record.mjs'
 import { verifyOrderAuthorization } from './orderAuthorization.mjs'
@@ -30,7 +31,11 @@ if (mintMode === 'erc721' && !/^0x[0-9a-f]{40}$/i.test(contractAddress || '')) {
 const contractInterface = new Interface([
   'function deliver(string orderId,address recipient,uint256 tokenId,uint256 nonce,bytes metadata,bytes signature)',
 ])
-const requireOrderIntent = process.env.REQUIRE_ORDER_INTENT === '1'
+const collection = mintMode === 'erc721' && new Contract(contractAddress, [
+  'function metadataRecord(uint256) view returns (address)',
+  'function usedNonce(uint256) view returns (bool)',
+], evm)
+if (process.env.REQUIRE_ORDER_INTENT === '0') throw Error('Unsigned reservations are disabled')
 const intentDomain = {
   name: 'Olympus Checkout',
   version: '1',
@@ -49,17 +54,17 @@ if (!Number.isSafeInteger(limit) || limit < 1) throw Error('Invalid test order l
 const feeCap = parseUnits(process.env.MAX_GAS_GWEI || '5', 'gwei')
 const gasReserve = parseUnits(process.env.MIN_GAS_RESERVE_ETH || '0', 'ether')
 const db = orderStore(process.env.CHECKOUT_DB || 'test-checkout.sqlite')
-let sponsorNonce = null
+// The single worker persists each signed transaction before taking another
+// order. A failed signing attempt must not leave an unused nonce in the queue.
 async function nextSponsorNonce() {
   const pending = BigInt(await evm.getTransactionCount(gasWallet.address, 'pending'))
   const saved = db.prepare('SELECT max(nonce) AS nonce FROM orders WHERE nonce IS NOT NULL').get().nonce
   const floor = saved == null ? 0n : BigInt(saved) + 1n
-  sponsorNonce = sponsorNonce == null ? (pending > floor ? pending : floor) : sponsorNonce
-  if (sponsorNonce < pending) sponsorNonce = pending
-  return sponsorNonce++
+  return pending > floor ? pending : floor
 }
 const scuphConfig = JSON.parse(await readFile(process.env.DEVNET_SCUPH_CONFIG || 'devnet-scuph.json', 'utf8'))
-if (!scuphConfig.mint || !scuphConfig.treasuryTokenAccount) throw Error('Configure devnet $SCUPH fixture first')
+if (!scuphConfig.mint || !scuphConfig.treasuryTokenAccount || !scuphConfig.sourceTokenAccount ||
+    scuphConfig.sourceTokenAccount === scuphConfig.treasuryTokenAccount) throw Error('Configure devnet $SCUPH fixture first')
 const scuphSource = Keypair.fromSecretKey(Uint8Array.from(JSON.parse(required('DEVNET_SCUPH_SOURCE_KEY'))))
 const scuph = scuphRail({ source: scuphSource, mint: scuphConfig.mint, treasuryTokenAccount: scuphConfig.treasuryTokenAccount })
 db.exec('CREATE TABLE IF NOT EXISTS config (id INTEGER PRIMARY KEY, identity TEXT NOT NULL)')
@@ -77,8 +82,13 @@ async function price(to, data) {
 }
 const rails = {
   seed: Buffer.from(seed, 'hex'), lamports, limit, gasReserve,
+  available: collection && (async pet => {
+    const [record, used] = await Promise.all([collection.metadataRecord(pet), collection.usedNonce(pet)])
+    return record === ZeroAddress && !used
+  }),
   async verifyIntent(request, now) {
-    if (!requireOrderIntent) return
+    if (request.payer && mintMode !== 'erc721') throw Error('Phantom payment requires sponsored ERC-721 delivery')
+    if (!request.payer && origin.startsWith('https:')) throw Error('Sign the checkout with your Solana wallet')
     verifyOrderAuthorization(intentDomain, request, now)
   },
   async quote(pet, recipient, id) {
@@ -105,13 +115,7 @@ const rails = {
     return { data, ...await price(to, data) }
   },
   async payment(row) {
-    const entries = await sol.getSignaturesForAddress(new PublicKey(row.deposit), { limit: 10 }, 'finalized')
-    for (const entry of entries.filter(e => !e.err)) {
-      const tx = await sol.getParsedTransaction(entry.signature, { commitment: 'finalized', maxSupportedTransactionVersion: 0 })
-      if (!tx) throw Error('Finalized transaction data temporarily unavailable')
-      if (matchDeposit(tx, row)) return { signature: entry.signature }
-    }
-    return { review: entries.some(e => !e.err) }
+    return watchPayment(sol, row)
   },
   async prepareSweep(row) {
     const owner = depositWallet(this.seed, row.id)
@@ -141,10 +145,10 @@ const rails = {
     return scuph.prepareSettlement(row)
   },
   async settlement(row) {
-    return scuph.settlement(row)
+    return verifySettlement(scuph, sol, row, scuphConfig)
   },
   async sign(row) {
-    if (row.simulatedScuph !== 45000 || !row.payment || !row.sweepSig) throw Error('Missing test settlement')
+    if (row.simulatedScuph !== 45000 || !row.payment || !row.sweepSig || !row.scuphSig) throw Error('Missing test settlement')
     const to = mintMode === 'erc721' ? contractAddress : row.recipient
     const { balance, fee, ...gas } = await price(to, row.data)
     if (balance < fee) return null
@@ -154,74 +158,18 @@ const rails = {
   },
   async submitOrRecover(row) {
     const receipt = await evm.getTransactionReceipt(row.hash)
-    if (receipt) return receipt
+    if (receipt) {
+      if (mintMode === 'erc721' && !matchesDelivery(receipt, row, contractAddress)) return { status: 0 }
+      return receipt
+    }
     if (!await evm.getTransaction(row.hash)) await evm.broadcastTransaction(row.raw)
     return null
   },
 }
 
 const origin = process.env.CHECKOUT_ORIGIN || 'http://localhost:5174'
-const requestWindowMs = 60_000
 const requestLimit = Number(process.env.CHECKOUT_RATE_LIMIT_PER_MINUTE || 30)
-if (!Number.isSafeInteger(requestLimit) || requestLimit < 1) throw Error('Invalid checkout rate limit')
-const requestCounters = new Map()
-function clientAddress(req) {
-  // Do not trust forwarded headers unless a trusted reverse proxy has already
-  // stripped and replaced them. The direct socket address is authoritative.
-  return req.socket.remoteAddress || 'unknown'
-}
-function allowRequest(req) {
-  const now = Date.now()
-  const key = `${clientAddress(req)}:${req.method === 'POST' ? 'write' : 'read'}`
-  const previous = requestCounters.get(key)
-  if (!previous || now - previous.started >= requestWindowMs) {
-    requestCounters.set(key, { started: now, count: 1 })
-    return true
-  }
-  previous.count += 1
-  return previous.count <= requestLimit
-}
-setInterval(() => {
-  const cutoff = Date.now() - requestWindowMs
-  for (const [key, value] of requestCounters) if (value.started < cutoff) requestCounters.delete(key)
-}, requestWindowMs).unref()
-const service = http.createServer(async (req, res) => {
-  res.setHeader('cache-control', 'no-store')
-  res.setHeader('content-type', 'application/json')
-  res.setHeader('x-content-type-options', 'nosniff')
-  res.setHeader('referrer-policy', 'no-referrer')
-  function send(code, object) { res.writeHead(code); res.end(JSON.stringify(object)) }
-  if (req.headers.origin && req.headers.origin !== origin) return send(403, { error: 'Origin not allowed' })
-  if (!isIP(clientAddress(req)) || !allowRequest(req)) {
-    res.setHeader('retry-after', '60')
-    return send(429, { error: 'Too many checkout requests. Try again shortly.' })
-  }
-  res.setHeader('access-control-allow-origin', origin)
-  res.setHeader('access-control-allow-methods', 'GET, POST, OPTIONS')
-  res.setHeader('access-control-allow-headers', 'Content-Type')
-  try {
-    if (req.method === 'OPTIONS') return send(204, {})
-    if (req.url === '/api/test-orders' && req.method === 'POST') {
-      if (!req.headers['content-type']?.startsWith('application/json')) return send(415, { error: 'Expected JSON' })
-      let body = ''
-      for await (const chunk of req) {
-        body += chunk
-        if (body.length > 1200) return send(413, { error: 'Request too large' })
-      }
-      return send(201, await openOrder(db, rails, JSON.parse(body)))
-    }
-    const match = /^\/api\/test-orders\/([0-9a-f-]{36})$/.exec(req.url)
-    if (req.method === 'GET' && match) {
-      const row = db.prepare('SELECT * FROM orders WHERE id=?').get(match[1])
-      return row ? send(200, publicOrder(row)) : send(404, { error: 'Unknown order' })
-    }
-    send(404, { error: 'Not found' })
-  } catch (error) {
-    console.error('Checkout request failed:', error.code || error.name)
-    const known = /^(Test order limit|Gas tank needs|This companion|Invalid companion|Use a standard|Sepolia gas|Sign the checkout|Checkout authorization)/
-    send(409, { error: known.test(error.message) ? error.message : 'Could not open order. Verify the recipient or contact the test operator.' })
-  }
-})
+const service = checkoutHttp({ db, rails, sol, origin, requestLimit })
 const port = Number(process.env.PORT || 8787)
 service.listen(port, process.env.HOST || '127.0.0.1', () => console.log(`Test checkout port ${port}; refill Sepolia gas tank: ${gasWallet.address}`))
 async function tick() {
@@ -229,7 +177,7 @@ async function tick() {
     const rows = db.prepare("SELECT * FROM orders WHERE state IN ('awaiting_sol','deposited','sweeping','settling','settled','submitted') ORDER BY created").all()
     for (const row of rows) {
       try { await advanceOrder(db, rails, row) }
-      catch (error) { console.error('Order queued:', row.id, row.state, error.code || error.name, error.message) }
+      catch (error) { console.error('Order queued:', row.id, row.state, error.code || error.name) }
     }
   } finally { setTimeout(tick, 10000) }
 }

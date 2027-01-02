@@ -1,0 +1,79 @@
+{
+  "startedAt": "2027-01-02T03:58:44.482Z",
+  "state": "passed",
+  "pet": 1204,
+  "recipient": "0xd1b57a05626e7F2363a6F06b21DD488eB5cBF241",
+  "payer": "4aVuoQcamho1SmXYoBdeRwTKY6LKBaHk1o7SiNHHd4nm",
+  "lamports": 1000000,
+  "contract": "0xd86d47B6a3B7E5deeB32CE973b2e320Ad44B2591",
+  "frontend": "local Vite production build, mobile-sized Chromium",
+  "service": "local SQLite payment worker",
+  "wallet": "injected test signer using Phantom Solana methods; no extension",
+  "networks": [
+    "Solana devnet",
+    "Ethereum Sepolia"
+  ],
+  "mint": "4Bfty8NtC2UgUAoxAh1KBH3BxbFd4JJbE1TUJziLCMao",
+  "treasury": "HsXwEGJrbRaUyWYaQe6VqrnjRP2KMdo5ayuD39wi76Wr",
+  "settlement": "test SPL transfer from fixture; no swap",
+  "stages": [
+    {
+      "state": "awaiting_sol",
+      "at": "2027-01-02T03:58:51.223Z"
+    },
+    {
+      "state": "deposited",
+      "at": "2027-01-02T03:59:09.800Z"
+    },
+    {
+      "state": "sweeping",
+      "at": "2027-01-02T03:59:17.804Z"
+    },
+    {
+      "state": "settling",
+      "at": "2027-01-02T03:59:41.833Z"
+    },
+    {
+      "state": "settled",
+      "at": "2027-01-02T03:59:57.857Z"
+    },
+    {
+      "state": "submitted",
+      "at": "2027-01-02T04:00:13.879Z"
+    },
+    {
+      "state": "confirmed",
+      "at": "2027-01-02T04:00:45.921Z"
+    }
+  ],
+  "treasuryBefore": "15525000000000",
+  "id": "de9a330e-312d-45f1-a2a0-3d3fe59e4ef1",
+  "payment": "2SHVrzb2PMZG8PDH2jTYABEVb8uVZ5b5Sf8xDqjQC6nTEzCV8CABYDFqZURmHBwzxGteFoQVNAWcWShmXtXMhHfh",
+  "approvals": 1,
+  "reservations": 1,
+  "approvedAt": "2027-01-02T03:58:52.080Z",
+  "workerRestarted": true,
+  "recoveredInBrowser": true,
+  "sweep": "26VV5rJ1un45hsYmJax4qB4xVUtdrLMhvtjgMYhvGe6ZxC2QfsStK6FEGAXNZn5JVeA8faqnSCeTwYMj6Xsvx5hy",
+  "scuphSig": "QMZmp2Fd3hxqruvLtBFRtABZT5E3SZHnbDwo3fYpefhs2AxKzcFqehvk4QeMVh37UYAZwz7UU8aEUXoVJR6SEHY",
+  "hash": "0x05e1a4cf872405b6246deff56d60b466b9668af95e8b0c2697efb88313b02712",
+  "buyerEthereumCalls": 0,
+  "deliveredAt": "2027-01-02T04:00:46.026Z",
+  "treasuryAfter": "15570000000000",
+  "treasuryDelta": "45000000000",
+  "paymentSlot": 539703044,
+  "sweepSlot": 539703176,
+  "settlementSlot": 539703264,
+  "matchedPayer": true,
+  "finalizedCreditAndMemo": true,
+  "owner": "0xd1b57a05626e7F2363a6F06b21DD488eB5cBF241",
+  "sponsor": "0x4C37793E784571cAfc3d188406F29b2aEc0D8ECb",
+  "block": 12459536,
+  "gasUsed": "6182082",
+  "record": "0x3D424c4A8454FBB580c8257fdC5F07936c3d9771",
+  "recordBytes": 3541,
+  "recordSha256": "94e9f5fb73e2938b42258b1ca82636c5fab53a3b7972b3149d8c2d1c37d5243d",
+  "matchedGifAndFieldLog": true,
+  "esip3Event": false,
+  "finishedAt": "2027-01-02T04:00:46.607Z"
+}

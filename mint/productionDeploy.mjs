@@ -27,6 +27,10 @@ const output = JSON.parse(solc.compile(JSON.stringify({
 const errors = output.errors?.filter(item => item.severity === 'error') ?? []
 if (errors.length) throw Error(errors.map(item => item.formattedMessage).join('\n'))
 const artifact = output.contracts['OlympusCompanionsOnchain.sol'].OlympusCompanionsOnchain
+if (artifact.abi.some(item => item.type === 'function' && item.name === 'publicMint')) {
+  throw Error('Refusing a production build with the direct test mint')
+}
+if (admin === deployer.address) throw Error('Use a separate deployment wallet')
 const factory = new ContractFactory(artifact.abi, artifact.evm.bytecode.object, deployer)
 const tx = await factory.getDeployTransaction(admin, attestor, name, symbol)
 const gas = await provider.estimateGas({ ...tx, from: deployer.address })

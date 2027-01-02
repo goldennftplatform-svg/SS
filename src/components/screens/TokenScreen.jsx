@@ -6,6 +6,7 @@ import { petFor } from '../../data/petCollection.js'
 import WalletLinkPanel from '../WalletLinkPanel.jsx'
 import SaveAnchorPanel from '../SaveAnchorPanel.jsx'
 import ScuphProof from '../ScuphProof.jsx'
+import CompanionReveal from '../CompanionReveal.jsx'
 import '../companionLevel.css'
 import '../tokenScreen.css'
 
@@ -20,13 +21,15 @@ const jumpTo = id => document.getElementById(id)?.scrollIntoView({ behavior: 'sm
 
 export default function TokenScreen({ save, onRestore, onPlayWorld, onEquip, onSaveNotes, ltcvmAdapter = globalThis.scuphLtcvmPreview }){
   const token=activeCompanion(save)
-  const pet=petFor(token)
+  const [pick, setPick] = useState(null)
+  const [drawing, setDrawing] = useState(false)
+  const pet = petFor(pick ?? token)
   const mastery=save.companionMastery[token]
   const bond=bondStatus(mastery)
   const [copiedClaim, setCopiedClaim] = useState(false)
   const copy = async () => { try { await navigator.clipboard.writeText(COIN.mint) } catch {} }
   const checkoutConfigured = Boolean(import.meta.env.VITE_TEST_CHECKOUT_URL)
-  const mintHref = `?testmint=1&mode=scuph&pet=${token}`
+  const mintHref = `?testmint=1&mode=scuph&pet=${pet.id}`
   const copyClaim = async () => {
     try {
       await navigator.clipboard.writeText(`${location.origin}${location.pathname}${mintHref}`)
@@ -39,13 +42,15 @@ export default function TokenScreen({ save, onRestore, onPlayWorld, onEquip, onS
 
     <section className="panel-card token-claim" aria-label="Claim a test companion">
       <div className="eyebrow">Phantom · Solana devnet → Ethereum Sepolia</div>
-      <h3>Claim your companion</h3>
-      <p className="token-claim-lead"><strong>Phantom → test SOL → 45,000 fake $SCUPH.</strong> Receive <strong>{pet.name} #{String(token).padStart(4,'0')}</strong> on Sepolia. Gas sponsored.</p>
+      <h3>Companion shuffle</h3>
+      <CompanionReveal pet={pet} onPick={id => { setPick(id); setCopiedClaim(false) }}
+        setDrawing={setDrawing} label={pick ? 'Shuffle again' : 'Shuffle companions'} />
+      <p className="token-claim-lead"><strong>Phantom → test SOL → 45,000 fake $SCUPH.</strong></p>
       <div className="token-claim-actions">
         <ScuphProof />
-        <a className="primary-btn token-claim-btn" href={mintHref}>Claim with Phantom →</a>
+        <a className="primary-btn token-claim-btn" href={drawing ? undefined : mintHref} aria-disabled={drawing}>Claim with Phantom →</a>
         <button className="ghost-btn" onClick={() => jumpTo('pet-collection-title')}>Pick another companion</button>
-        <button className="ghost-btn" onClick={copyClaim}>🔗 Copy claim link</button>
+        <button className="ghost-btn" disabled={drawing} onClick={copyClaim}>🔗 Copy claim link</button>
         {copiedClaim && <small className="token-claim-copied" role="status">Claim link copied - send it to a friend.</small>}
       </div>
       <div className="token-claim-steps" aria-label="How it works">

@@ -11,6 +11,7 @@ mint/*.sqlite*
 mint/devnet-scuph.json
 mint/test-wallets.json
 mint/loadtest-200-wallets.json
+mint/phantom-20-wallets-*.json
 
 # Local mood board and exploratory crops; not shipped game assets.
 /public/assets/brand/*

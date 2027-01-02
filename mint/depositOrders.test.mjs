@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { randomUUID } from 'node:crypto'
-import { advanceOrder, depositWallet, matchDeposit, openOrder, orderStore } from './depositOrders.mjs'
+import { advanceOrder, depositWallet, drawCompanion, matchDeposit, openOrder, orderStore } from './depositOrders.mjs'
 
 test('one bare devnet deposit resumes through sweep, simulated SCUPH and one inscription', async () => {
   const db = orderStore(':memory:')
@@ -39,5 +39,63 @@ test('one bare devnet deposit resumes through sweep, simulated SCUPH and one ins
     assert.equal(signing, 1)
     assert.equal(get().simulatedScuph, 45000)
     assert.equal(get().scuphSig, 'test SCUPH settlement')
+  } finally { db.close() }
+})
+
+test('a draw never repeats excluded, reserved or minted companions', async () => {
+  const db = orderStore(':memory:')
+  try {
+    const minted = new Set([5, 6, 7, 8, 9, 10, 11, 12])
+    const rails = { available: async pet => !minted.has(pet) }
+    // Reserve #3 with a live order; expired orders must not block a draw.
+    await openOrder(db, { available: async () => true, seed: Buffer.alloc(32, 2), limit: 5, lamports: 1000000,
+      quote: async () => ({ fee: 10n, balance: 20n, data: '0x01' }) },
+      { id: randomUUID(), pet: 3, recipient: '0x1111111111111111111111111111111111111111' })
+    const excluded = [1, 2, 4]
+    for (let i = 0; i < 25; i++) {
+      const { pet } = await drawCompanion(db, rails, excluded)
+      assert.ok(!excluded.includes(pet), `excluded ${pet} returned`)
+      assert.ok(pet !== 3, 'reserved companion returned')
+      assert.ok(!minted.has(pet), `minted ${pet} returned`)
+      assert.ok(pet >= 1 && pet <= 2222)
+    }
+  } finally { db.close() }
+})
+
+test('a draw rechecks the database after async availability reads', async () => {
+  const db = orderStore(':memory:')
+  try {
+    // Leave exactly one candidate so the availability read must see it.
+    const filler = db.prepare("INSERT INTO orders (id,pet,recipient,deposit,amount,created,expires,state,reserved,data) VALUES (?,?,?,?,?,?,?,'awaiting_sol',?,?)")
+    for (let pet = 1; pet <= 2222; pet++) if (pet !== 13) filler.run(`block-${pet}`, pet,
+      '0x1111111111111111111111111111111111111111', `d-${pet}`, 1, 1, 2, '0', '0x00')
+    let raced = false
+    const rails = { available: async pet => {
+      assert.equal(pet, 13)
+      // A concurrent checkout reserves #13 while this read is in flight.
+      await openOrder(db, { available: async () => true, seed: Buffer.alloc(32, 3), limit: 3000, lamports: 1000000,
+        quote: async () => ({ fee: 10n, balance: 20n, data: '0x01' }) },
+        { id: randomUUID(), pet: 13, recipient: '0x1111111111111111111111111111111111111111' })
+      raced = true
+      return true
+    } }
+    // Without the post-read recheck this would hand out #13.
+    await assert.rejects(drawCompanion(db, rails, []), /No other companion found/)
+    assert.ok(raced, 'the availability read must run')
+  } finally { db.close() }
+})
+
+test('a draw fails safely when every candidate is unavailable', async () => {
+  const db = orderStore(':memory:')
+  try {
+    await assert.rejects(drawCompanion(db, { available: async () => false }, []),
+      /No other companion found/)
+    await assert.rejects(drawCompanion(db, {}, []), /shuffle unavailable/)
+    await assert.rejects(drawCompanion(db, { available: async () => true }, [0]), /Invalid companion exclusions/)
+    await assert.rejects(drawCompanion(db, { available: async () => true }, [2223]), /Invalid companion exclusions/)
+    await assert.rejects(drawCompanion(db, { available: async () => true }, [1.5]), /Invalid companion exclusions/)
+    await assert.rejects(drawCompanion(db, { available: async () => true }, new Array(65).fill(1)),
+      /Invalid companion exclusions/)
+    await assert.rejects(drawCompanion(db, { available: async () => true }, '1'), /Invalid companion exclusions/)
   } finally { db.close() }
 })

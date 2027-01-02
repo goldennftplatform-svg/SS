@@ -1,8 +1,10 @@
 // Snapshot of the verified testnet receipts recorded in mint/*.json.
 // Static on purpose: instant load on GitHub Pages, with one-tap explorer links
 // so anyone can confirm the transactions live without a server or secrets.
+import canary from '../../mint/phantom-canary-proof.json' with { type: 'json' }
+
 export const SCUPH_PROOF = {
-  verifiedAt: '2026-12-28',
+  verifiedAt: canary.state === 'passed' ? canary.finishedAt.slice(0, 10) + ' UTC' : '2026-12-28',
   fakeScuphMint: '4Bfty8NtC2UgUAoxAh1KBH3BxbFd4JJbE1TUJziLCMao',
   scuphAmountHuman: 45000,
   scuphAmountBaseUnits: '45000000000',
@@ -10,6 +12,18 @@ export const SCUPH_PROOF = {
   sourceAta: '5dVY3usSbQQXvnAqHf4trEjS5XKiLuKavnyPQKKb6mH5',
   treasuryAta: 'HsXwEGJrbRaUyWYaQe6VqrnjRP2KMdo5ayuD39wi76Wr',
   receipts: [
+    ...canary.state === 'passed' ? [{
+      id: canary.id,
+      pet: canary.pet,
+      title: 'SOL checkout · restart recovery',
+      amount: '45,000 test $SCUPH',
+      recipient: canary.recipient,
+      contract: canary.contract,
+      paymentSig: canary.payment,
+      solanaSig: canary.scuphSig,
+      sepoliaHash: canary.hash,
+      note: 'One devnet approval with a test signer. After restart, the service settled once and delivered the ERC-721 with its GIF and Field Log.',
+    }] : [],
     {
       id: 'api-45k',
       pet: 22,

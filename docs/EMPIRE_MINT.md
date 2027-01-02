@@ -1,6 +1,12 @@
 # Olympus Companions mint: cross-chain architecture
 
-## Current mint: Ethereum ERC-721 (supersedes the RH and native-Ethscription designs below)
+## Current delivery: Ethereum ERC-721
+
+The deployed Sepolia checkout produces an ERC-721 with immutable records.
+`mint/EthscriptionsRehearsal.sol` tests an ESIP-3 creation event on local
+chain 31337 only. It uses the full JSON data URI. An indexer must accept the
+creation and check uniqueness; ERC-721 transfers do not transfer a separate
+Ethscription. No live contract has been switched to the rehearsal variant.
 
 ## Season release policy
 
@@ -24,26 +30,26 @@ Production deployment is intentionally a dry-run-first operation. The deployer
 script estimates gas unless `CONFIRM_MAINNET_DEPLOY=YES` is explicitly set:
 
 ```powershell
-$env:MAINNET_RPC_URL = '<private Helius mainnet URL>'
+$env:MAINNET_RPC_URL = '<private Ethereum mainnet RPC URL>'
 $env:MAINNET_DEPLOYER_KEY = '<fresh deployer key, local only>'
-$env:MAINNET_ADMIN_SAFE = '0x1A203Cb038A310F575f3dAb5F84fd60e0B30ec5a'
+$env:MAINNET_ADMIN_SAFE = '0xFD295Fa6CdCA0927c1Ed8e6d98f2e3690C6fF419'
 $env:MAINNET_ATTESTOR = '<fresh attestor address>'
 npm run deploy:mainnet
 ```
 
 The production contract stores each token's image and metadata on-chain and
 returns a Base64 `data:application/json` token URI, so no IPFS or Arweave root
-is required. It is constructed with the Safe as administrator, so no
-unprotected ownership handoff is needed. Mainnet checkout remains disabled
+is required. The constructor assigns the administrator directly. Confirm
+the final admin's custody and use a separate deployer. Mainnet checkout remains disabled
 until the `$SCUPH` CA, finalized settlement adapter, signed intents, HTTPS
 deployment, and gas circuit breakers are configured.
 
-Open [Connect & mint on Sepolia](https://goldennftplatform-svg.github.io/SS/?testmint=1).
-The test contract is deployed at
-`0x3AD9F561c1c9120b66ce03ed45aebB9A8938CBC5` on Sepolia. The backend uses
-TRIXmoji's wallet rails for operator setup, signs EIP-712 delivery
-authorizations, and submits `deliver(orderId, recipient, tokenId, nonce,
-signature)` from the refillable sponsor gas wallet. The recipient needs no ETH.
+The [test checkout](https://goldennftplatform-svg.github.io/SS/?testmint=1)
+stays disabled without a hosted checkout endpoint and matching contract settings.
+The current sponsored delivery contract is
+`0xd86d47B6a3B7E5deeB32CE973b2e320Ad44B2591` on Sepolia. The backend signs
+EIP-712 delivery authorizations and submits `deliver(orderId, recipient, tokenId,
+nonce, metadata, signature)` from the sponsor gas wallet. The recipient needs no ETH.
 The contract exposes ERC-165, ERC-721 and ERC-721Metadata; `tokenURI()` points
 to the permanent companion metadata. This is the path that OpenSea can index
 as a standard collection with token IDs.
@@ -54,23 +60,22 @@ SOL input and purchase the same 45,000 $SCUPH for the treasury. If no route
 exists, the quote expires or output is insufficient, do not inscribe. Production
 requires a launched token with liquidity, an actual swap route and a backend
 that verifies finalized treasury token balance changes for each unique order.
-The browser simulates both payment paths and performs no real Solana swap.
-Only the connected wallet's Sepolia transaction is real. Never treat a browser
-simulation or a bare SOL deposit as evidence of a mainnet purchase.
+The test service performs testnet transfers using fixture tokens. Never treat a
+simulation, fixture transfer or bare SOL deposit as evidence of a mainnet purchase.
 
 ### Backend-first SOL test checkout
 
-The intended buyer experience is now a plain deposit flow:
+See [Phantom checkout](../mint/PHANTOM-CHECKOUT.md) for the current test path:
 
-1. The backend reserves a companion and generates a fresh devnet SOL deposit
-   address.
-2. The buyer sends the displayed exact SOL amount to that address. No memo,
-   wallet swap flow, or ETH is required from the buyer.
+1. The buyer signs a free Phantom Solana reservation binding an Ethereum address.
+   The backend reserves a companion and generates a fresh devnet deposit address.
+2. The same Phantom wallet approves the quoted SOL transfer in the checkout.
+   The backend saves the signed payment before broadcasting it.
 3. The backend watches finalized devnet transactions, sweeps the deposit to
    the collection treasury, and records the payment once.
 4. For the fixture, the backend transfers exactly 45,000 test `$SCUPH` from
    the devnet fixture source to the fixture treasury token account. Only after
-   that token settlement does the Sepolia gas wallet inscribe the art.
+   verifying the exact finalized treasury credit does the sponsor submit the ERC-721.
 
 Create the test token and its funded source wallet with:
 
