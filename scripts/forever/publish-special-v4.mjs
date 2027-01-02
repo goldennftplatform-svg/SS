@@ -14,20 +14,22 @@ const v7=process.argv.includes('--v7')
 const v8=process.argv.includes('--v8')
 const v9=process.argv.includes('--v9')
 const v10=process.argv.includes('--v10')
-assert.ok([v5,v6,v7,v8,v9,v10].filter(Boolean).length<=1)
-const modern=v7||v8||v9||v10
+const v11=process.argv.includes('--v11')
+assert.ok([v5,v6,v7,v8,v9,v10,v11].filter(Boolean).length<=1)
+const modern=v7||v8||v9||v10||v11
+const v11Release=['c4e4d9df1c3c22a05d96e60541202f2112671e7cf8d20e6f854a2a947a71f6e1','bce3b9a31d2fdf36fa718cc24215224c04870c723ab26078f0789f942d4d00f9',125]
 const v10Release=['d48fcccb80e64e427707d33f5160af60feb3711b0182da0dc420e9c65363d878','0771563c1b2b2f2b4a82e209f9add47766cf5da1e1ce23d6f63089fac28c9df0',121]
 const v9Release=['b6dfdc515a5c0b96b586cc1813839b362e138c3315585e7213e59435d0dfa16e','a2c1e106dfecc0a99ccedc2c5ea39e5e4d93a9e2365cc1043216e0d297274e1c',104]
 const expected={v8:['7174a90c6cd793f99bf6f962ebe30b7eb8f861b577cf4095eee1d22b24ecb4c8','c60247c730af3e3778f1b906a13e355158cc6bb78196cfe0139620c81a57be44',59],v7:['1f074c92262c68dd46d2e6abeeee38c82ac2ccf1b0d3146ec7073016ffac969e','a9bf2551612a69c3e3b2b01e1f1c21cbee551af6a03ff3c1c81bb75c3aeb2670',42],v6:['9599c5c8047b0d52d644eef078c862054ba0f22c4dd392fda0a17deef22d49f0','bda0d0eb740e2ee74eef76ed2d8125b489592b37d1c9e8e6f1572a2d3d9fa369',39],v5:['cad1b3de9386f5e7196de2dd533f20d6a9744ff22f87c535bb9d499a861f3bf8','4016644b87327b248ec63e881745355217bf1258ded806f7bf262315add94a57',39],v4:['4d7cb074fd644bf13acc8b8aaaa9844cfe56cac1f86285a60a8bbe9f03252a75','e6369e135fedc7f0e00f109f55fee093868f8a503adea2675a5a1e290e28a87a',39]}[v8?'v8':v7?'v7':v6?'v6':v5?'v5':'v4']
-const pin=v10?v10Release:v9?v9Release:expected
+const pin=v11?v11Release:v10?v10Release:v9?v9Release:expected
 assert.equal(sha(source),pin[0])
 assert.ok(source.includes('Phantom selected.'))
-assert.ok(source.includes((v9||v10)?'Keep playing':'Connect Ethereum gas wallet (Sepolia)'))
-if(v9||v10)assert.ok(source.includes('scuph-special:')&&source.includes('player-options')&&source.includes('park-runner'))
+assert.ok(source.includes((v9||v10||v11)?'Keep playing':'Connect Ethereum gas wallet (Sepolia)'))
+if(v9||v10||v11)assert.ok(source.includes('scuph-special:')&&source.includes('player-options')&&source.includes('park-runner'))
 const packed=brotliCompressSync(source)
 assert.equal(sha(packed),pin[1])
 const from=modern?'0x05b68fba27357515b489FFc2B0b89B04770CF7B3':'0xc4009C9ad20d7B56a7Ac9753E3014B65Cc8fbaf2',chainId=11155111n
-const startNonce=v10?208:v9?103:v8?43:v6?80:v5?40:0
+const startNonce=v11?330:v10?208:v9?103:v8?43:v6?80:v5?40:0
 const plan=[],chunks=[]
 function add(bytes){
   assert.ok(bytes.length>0&&bytes.length<=24000)
@@ -54,7 +56,7 @@ async function rpc(method,params=[]){
     await new Promise(done=>setTimeout(done,1000*2**i))
   }
 }
-const gasLimit=42000000n,maxFeePerGas=v10?50000000n:v9?1800n:v8?4000n:v7?9000n:v6?17000n:v5?34000n:120000n,maxPriorityFeePerGas=v10?1000000n:v9?500n:v8?1000n:v7?2000n:v6?8000n:v5?20000n:100000n
+const gasLimit=v11?40000000n:42000000n,maxFeePerGas=v11?1500000n:v10?50000000n:v9?1800n:v8?4000n:v7?9000n:v6?17000n:v5?34000n:120000n,maxPriorityFeePerGas=v11?1000n:v10?1000000n:v9?500n:v8?1000n:v7?2000n:v6?8000n:v5?20000n:100000n
 const gas='0x'+gasLimit.toString(16)
 async function check(nonce){
   assert.equal(BigInt(await rpc('eth_chainId')),chainId)
@@ -94,7 +96,7 @@ if(process.argv[2]==='--send'&&remaining.length){
       assert.equal(r.contractAddress.toLowerCase(),item.address.toLowerCase())
       await verify(item,r.blockNumber)
       const record={nonce:item.nonce,address:item.address,hash,block:Number(r.blockNumber),feeWei:String(BigInt(r.gasUsed)*BigInt(r.effectiveGasPrice))}
-      appendFileSync(dir+(v10?'receipts-v10.jsonl':v9?'receipts-v9.jsonl':v8?'receipts-v8.jsonl':v7?'receipts-v7.jsonl':v6?'receipts-v6.jsonl':v5?'receipts-v5.jsonl':'receipts-v4.jsonl'),JSON.stringify(record)+'\n')
+      appendFileSync(dir+(v11?'receipts-v11.jsonl':v10?'receipts-v10.jsonl':v9?'receipts-v9.jsonl':v8?'receipts-v8.jsonl':v7?'receipts-v7.jsonl':v6?'receipts-v6.jsonl':v5?'receipts-v5.jsonl':'receipts-v4.jsonl'),JSON.stringify(record)+'\n')
       console.log('Verified',item.nonce,hash)
       return
     }

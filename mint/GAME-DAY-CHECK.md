@@ -8,6 +8,13 @@ The ENS gateway `scuph.eth.limo` returned HTTP 404, “ENS Domain Not Configured
 service configured. The new browser payment ran against a local service and two
 real test networks. No mainnet transactions were sent.
 
+**Companion shuffle:** shipped to the [GitHub Pages game](https://goldennftplatform-svg.github.io/SS/)
+(commit `401556e`, workflow `53355694599` green) and packed into the immutable
+Sepolia cartridge v11. Unlocked mint pages draw a random unreserved companion,
+`&pet=N` links keep their chosen one, and the reveal shows real artwork, name,
+token and rarity before approval. Unconfigured checkout shuffles locally with no
+wallet or RPC calls; no new SOL payment was made to exercise the animation.
+
 ## #1205–1224: 20/20 verified on January 2, 2027
 
 Each browser reserved one companion with a fresh Solana account and supplied
@@ -95,18 +102,25 @@ and restore preserved the confirmed row, signed transactions and integrity check
 
 ## What else passed
 
-- **Release suites:** 27 core tests, 32 checkout and contract tests, all 2,222
+- **Release suites:** 27 core tests, 35 checkout and contract tests, all 2,222
   lore records, the offline web build and standalone HTML. Browser suite:
-  95 passed; one touch-only test was skipped on desktop and ran on mobile.
+  97 passed; one touch-only test was skipped on desktop and ran on mobile.
 - **Published game:** desktop and mobile-sized first session through cleanup,
   reload, catch, Field Log, camp and return. A fresh player and both disabled
   Phantom checkout URLs made zero wallet calls and no requests to other hosts
   in the anonymous session check.
-- **Cartridges:** fetched and validated the 121 current pieces and 39 archive
-  pieces directly from Sepolia. The current 9,113,758-byte cartridge matched
-  SHA-256 `d48fcccb80e64e427707d33f5160af60feb3711b0182da0dc420e9c65363d878`.
-  Both published launchers worked offline with isolated saves. Corrupt data
-  stopped launch and offered retry. The immutable releases were unchanged.
+- **Cartridges:** fetched and validated the 125 current pieces and 39 archive
+  pieces directly from Sepolia. The current 9,456,629-byte cartridge (v11,
+  carrying the companion shuffle) matched SHA-256
+  `c4e4d9df1c3c22a05d96e60541202f2112671e7cf8d20e6f854a2a947a71f6e1` at
+  manifest `0xf650CF855Bbb0Da1Ff03beB0e5bE86ca2552311D`. It was published from
+  `0x05b68fba27357515b489FFc2B0b89B04770CF7B3` as 126 sequential creations
+  (nonces 330–455) with 126 receipts in `receipts-v11.jsonl`; each was verified
+  by code hash before the next batch. The previous v10 pieces remain readable at
+  `0x3F6a3bFD2418dDccc53c102406B2Cd79c59691e2`. Both published launchers
+  worked offline with isolated saves. Corrupt data stopped launch and offered
+  retry. The immutable releases other than this intentional v11 pack were
+  unchanged.
 - **Progress:** retrieved 20/20 earlier `SavedBytes` receipts independently from
   Sepolia, checked hashes, decompressed campaigns and checked revisions and
   balances. Free play still saves locally. A public gasless save relayer is

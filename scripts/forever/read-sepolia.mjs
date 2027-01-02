@@ -27,9 +27,9 @@ const v8={
   release:'7174a90c6cd793f99bf6f962ebe30b7eb8f861b577cf4095eee1d22b24ecb4c8',size:4832658,count:59
 }
 export const special={
-  root:'0x3F6a3bFD2418dDccc53c102406B2Cd79c59691e2',
-  seal:'9fcc1c3f4fbc8cebbf79dd8f26aba8e8ff470b32b25bc3f5c57eadbf3bd068ca',
-  release:'d48fcccb80e64e427707d33f5160af60feb3711b0182da0dc420e9c65363d878',size:9113758,count:121
+  root:'0xf650CF855Bbb0Da1Ff03beB0e5bE86ca2552311D',
+  seal:'2dbcbea6e73d7cb587bcf3417ff68aabd4d325487e1b556c7f6fb5b01fe65919',
+  release:'c4e4d9df1c3c22a05d96e60541202f2112671e7cf8d20e6f854a2a947a71f6e1',size:9456629,count:125
 }
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex')
 
